@@ -73,6 +73,15 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
+      - name: Fetch pinned native engine source
+        uses: actions/checkout@v4
+        with:
+          repository: ggml-org/llama.cpp
+          ref: a7a98e0fffed794396b3fbad4dcdbbc184963645
+          path: research-models/llama-source
+          persist-credentials: false
+      - name: Provision pinned native Android toolchain
+        run: sdkmanager --install 'ndk;27.2.12479018' 'cmake;3.22.1' 'platforms;android-35' 'build-tools;35.0.0'
       - name: Require owner-provided signing material
         shell: bash
         env:
@@ -96,15 +105,24 @@ jobs:
           WOLFIE_RELEASE_STORE_PASSWORD: ${{ secrets.WOLFIE_RELEASE_STORE_PASSWORD }}
           WOLFIE_RELEASE_KEY_ALIAS: ${{ secrets.WOLFIE_RELEASE_KEY_ALIAS }}
           WOLFIE_RELEASE_KEY_PASSWORD: ${{ secrets.WOLFIE_RELEASE_KEY_PASSWORD }}
-        run: gradle --no-daemon :app:verifyReleaseSigningConfiguration :app:assembleRelease
+        run: gradle --no-daemon -PwolfieLlamaSource="$GITHUB_WORKSPACE/research-models/llama-source" :app:verifyReleaseSigningConfiguration :app:assembleRelease
       - name: Verify packaged lessons and audio in owner release
-        run: python3 scripts/verify_context_apk.py app/build/outputs/apk/release/app-release.apk
+        run: |
+          python3 scripts/verify_context_apk.py app/build/outputs/apk/release/app-release.apk
+          python3 scripts/verify_native_apk.py app/build/outputs/apk/release/app-release.apk
       - name: Verify signature and checksum
+        env:
+          WOLFIE_EXPECTED_CERT_SHA256: ${{ vars.WOLFIE_RELEASE_CERT_SHA256 }}
         shell: bash
         run: |
           set -euo pipefail
           cd app/build/outputs/apk/release
+          [[ "$WOLFIE_EXPECTED_CERT_SHA256" =~ ^[0-9a-f]{64}$ ]] || { echo "Missing pinned owner certificate fingerprint"; exit 1; }
+          "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -P 16 -v 4 app-release.apk
           "$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)/apksigner" verify --verbose --print-certs app-release.apk | tee app-release.certificate.txt
+          actual="$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' app-release.certificate.txt)"
+          test "$(grep -c '^Signer #[0-9]* certificate SHA-256 digest:' app-release.certificate.txt)" -eq 1
+          test "$actual" = "$WOLFIE_EXPECTED_CERT_SHA256" || { echo "Owner certificate mismatch"; exit 1; }
           sha256sum app-release.apk > app-release.apk.sha256
           sha256sum -c app-release.apk.sha256
       - name: Remove temporary owner key

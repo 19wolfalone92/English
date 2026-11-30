@@ -12,9 +12,9 @@ android {
         applicationId 'com.wolfie.english'
         minSdk 24
         targetSdk 35
-        versionCode 38
+        versionCode 39
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
-        versionName '0.10.12'
+        versionName '0.10.13'
         manifestPlaceholders = [appLabel: 'Wolfie English']
     }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
@@ -23,7 +23,7 @@ android {
         ndkVersion '27.2.12479018'
         defaultConfig {
             ndk { abiFilters 'arm64-v8a', 'x86_64' }
-            externalNativeBuild { cmake { arguments "-DLLAMA_SOURCE_DIR=${project.property('wolfieLlamaSource')}", '-DANDROID_STL=c++_shared' } }
+            externalNativeBuild { cmake { arguments "-DLLAMA_SOURCE_DIR=${project.property('wolfieLlamaSource')}", '-DANDROID_STL=c++_shared', '-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON' } }
         }
         externalNativeBuild { cmake { path file('src/main/cpp/CMakeLists.txt'); version '3.22.1' } }
     }
@@ -79,5 +79,17 @@ tasks.register('verifyReleaseSigningConfiguration') {
 tasks.configureEach { task ->
     if (task.name == 'assembleRelease') {
         task.dependsOn('verifyReleaseSigningConfiguration')
+        task.dependsOn('verifyNativeReleaseConfiguration')
+    }
+}
+
+// Do not label a deterministic-only fallback as the complete native product.
+tasks.register('verifyNativeReleaseConfiguration') {
+    group = 'verification'
+    doLast {
+        if (!project.hasProperty('wolfieLlamaSource') ||
+                !project.file(project.property('wolfieLlamaSource')).isDirectory()) {
+            throw new GradleException('WOLFIE_NATIVE_SOURCE_NOT_CONFIGURED')
+        }
     }
 }

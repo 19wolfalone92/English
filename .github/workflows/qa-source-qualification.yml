@@ -1,0 +1,73 @@
+name: Isolated QA identity and fail-closed signing qualification
+on:
+  push:
+    branches: ['recovery/wolfie-qa-signing-cp75-20261130']
+    paths: ['app/build.gradle', '.github/workflows/qa-source-qualification.yml', '.github/workflows/qa-candidate.yml']
+  workflow_dispatch:
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - uses: android-actions/setup-android@07976c6290703d34c16d382cb36445f98bb43b1f
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
+          log-accepted-android-sdk-licenses: 'false'
+      - name: Require fail-closed QA signer without a keystore
+        shell: bash
+        run: |
+          set -euo pipefail
+          unset WOLFIE_QA_STORE_FILE WOLFIE_QA_STORE_PASSWORD WOLFIE_QA_KEY_ALIAS WOLFIE_QA_KEY_PASSWORD
+          set +e
+          gradle --no-daemon :app:verifyQaSigningConfiguration > qa-signing-absence.log 2>&1
+          rc=$?
+          set -e
+          test "$rc" -ne 0
+          grep -Fq WOLFIE_QA_SIGNING_NOT_CONFIGURED qa-signing-absence.log
+          echo "PASS: missing QA signing inputs fail closed"
+      - name: Resolve actual merged manifests for all three variants
+        run: gradle --no-daemon :app:processDebugManifest :app:processPreviewManifest :app:processQaManifest
+      - name: Verify actual application identities and QA non-debuggability
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, xml.etree.ElementTree as ET
+          expected = {'debug':'com.wolfie.english','preview':'com.wolfie.english.preview','qa':'com.wolfie.english.qa'}
+          ns = '{http://schemas.android.com/apk/res/android}'
+          roots = pathlib.Path('app/build/intermediates/merged_manifests')
+          report = {}
+          for variant, package in expected.items():
+              files = list((roots / variant).rglob('AndroidManifest.xml'))
+              assert files, f'No merged manifest: {variant}'
+              for file in files:
+                  root = ET.parse(file).getroot()
+                  assert root.get('package') == package, (variant, root.get('package'))
+                  assert root.get(ns+'sharedUserId') is None, (variant, 'shared UID')
+                  app = root.find('application')
+                  assert app is not None
+                  if variant == 'qa':
+                      assert app.get(ns+'debuggable','false') == 'false', 'QA must not be debuggable'
+                  authorities = [p.get(ns+'authorities') for p in app.findall('provider')]
+                  assert not authorities, (variant, 'provider authority needs isolation review')
+              report[variant] = {'package': package, 'manifest_count':len(files), 'verified':True}
+          assert len(set(expected.values())) == 3
+          pathlib.Path('qa-identity-report.json').write_text(json.dumps(report,indent=2))
+          print(json.dumps(report,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Wolfie-QA-source-qualification
+          path: |
+            qa-signing-absence.log
+            qa-identity-report.json
+          if-no-files-found: error

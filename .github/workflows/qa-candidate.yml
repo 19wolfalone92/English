@@ -5,6 +5,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    environment: wolfie-qa-signing
     permissions:
       contents: read
       actions: read
@@ -135,6 +136,7 @@ jobs:
           WOLFIE_QA_STORE_PASSWORD: ${{ secrets.WOLFIE_QA_STORE_PASSWORD }}
           WOLFIE_QA_KEY_ALIAS: ${{ secrets.WOLFIE_QA_KEY_ALIAS }}
           WOLFIE_QA_KEY_PASSWORD: ${{ secrets.WOLFIE_QA_KEY_PASSWORD }}
+          WOLFIE_QA_CERT_SHA256: ${{ vars.WOLFIE_QA_CERT_SHA256 }}
         run: |
           set -euo pipefail
           for name in WOLFIE_QA_KEYSTORE_BASE64 WOLFIE_QA_STORE_PASSWORD WOLFIE_QA_KEY_ALIAS WOLFIE_QA_KEY_PASSWORD; do
@@ -143,8 +145,11 @@ jobs:
               exit 1
             fi
           done
+          umask 077
           printf '%s' "$WOLFIE_QA_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/wolfie-qa.jks"
           chmod 600 "$RUNNER_TEMP/wolfie-qa.jks"
+          actual="$(keytool -exportcert -keystore "$RUNNER_TEMP/wolfie-qa.jks" -alias "$WOLFIE_QA_KEY_ALIAS" -storepass:env WOLFIE_QA_STORE_PASSWORD | sha256sum | cut -d' ' -f1)"
+          test "$actual" = "$WOLFIE_QA_CERT_SHA256" || { echo "::error::QA keystore certificate does not match pinned owner fingerprint"; exit 1; }
           echo "WOLFIE_QA_STORE_FILE=$RUNNER_TEMP/wolfie-qa.jks" >> "$GITHUB_ENV"
       - name: Build owner-signed QA APK
         env:

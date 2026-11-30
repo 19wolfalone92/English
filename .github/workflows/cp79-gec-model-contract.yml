@@ -1,0 +1,93 @@
+name: CP79 exact T5 ONNX model and tokenizer contract
+on:
+  push:
+    branches: ['recovery/wolfie-neural-cp79-20261201']
+    paths: ['.github/workflows/cp79-gec-model-contract.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch exact original T5 model revision and verify preserved hashes
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p gec-model gec-evidence
+          base=https://huggingface.co/visheratin/t5-efficient-tiny-grammar-correction/resolve/a98f126664317cf2e68d33234c7072fdd6b289f3
+          for name in encoder_model_quant.onnx init_decoder_quant.onnx decoder_model.onnx tokenizer.json tokenizer_config.json special_tokens_map.json config.json; do
+            curl --fail --silent --show-error --location --retry 2 --max-time 120 "$base/$name" -o "gec-model/$name"
+          done
+          cd gec-model
+          printf '%s\n' \
+            'ba0b3277cd0b956070d41d9fd57d36620171a4325e1a2a946afaee2354dd784d  encoder_model_quant.onnx' \
+            '472a1609d7cc004424826ed61dc99a59dc7ec07d9c43e9394fbeb3595734a596  init_decoder_quant.onnx' \
+            'eb52a9f6cb326cb1908b486c04e089dfd18668e91e6ebf3f49fcfce3d60e6b0c  decoder_model.onnx' | sha256sum -c
+          sha256sum * | tee ../gec-evidence/SHA256SUMS
+      - name: Read actual tensor contracts and run genuine encoder-decoder with development controls
+        env:
+          ORT_DISABLE_TELEMETRY: '1'
+        run: |
+          python3 -m pip install onnxruntime==1.32.0 tokenizers==0.22.1 numpy==2.5.5
+          python3 - <<'PY'
+          import json, pathlib, numpy as np, onnxruntime as ort, time
+          from tokenizers import Tokenizer
+          ort.disable_telemetry_events()
+          root=pathlib.Path('gec-model'); out=pathlib.Path('gec-evidence')
+          tok=Tokenizer.from_file(str(root/'tokenizer.json'))
+          meta=json.loads((root/'tokenizer.json').read_text())
+          contract={k:meta.get(k) for k in ('normalizer','pre_tokenizer','post_processor','decoder','added_tokens')}
+          if isinstance(contract.get('normalizer'),dict):
+              contract['normalizer']={k:v for k,v in contract['normalizer'].items() if k!='precompiled_charsmap'}
+          contract['model']={k:v for k,v in meta['model'].items() if k!='vocab'}
+          contract['vocab_first']=meta['model']['vocab'][:10] if isinstance(meta['model']['vocab'],list) else list(meta['model']['vocab'].items())[:10]
+          (out/'tokenizer-contract.json').write_text(json.dumps(contract,ensure_ascii=False,indent=2))
+          print('TOKENIZER',json.dumps({k:v for k,v in contract.items() if k!='added_tokens'},ensure_ascii=False))
+          options=ort.SessionOptions(); options.intra_op_num_threads=2;options.inter_op_num_threads=1
+          sessions={}
+          for n in ('encoder_model_quant','init_decoder_quant','decoder_model'):
+              s=ort.InferenceSession(str(root/(n+'.onnx')),sess_options=options,providers=['CPUExecutionProvider'])
+              sessions[n]=s
+          graphs={n:{'input':[(x.name,x.type,x.shape) for x in s.get_inputs()],'output':[(x.name,x.type,x.shape) for x in s.get_outputs()]} for n,s in sessions.items()}
+          (out/'graphs.json').write_text(json.dumps(graphs,indent=2));print('GRAPHS',json.dumps(graphs))
+          conf=json.loads((root/'config.json').read_text());print('CONFIG',json.dumps(conf))
+          # Development inputs, not the existing teacher examination, not a held-out score.
+          rows=[]
+          for text in ['The students was ready for class.', 'I bought two books yesterday.', 'We has three small dogs.', '  My friend walks to school.  ', "I doesn't work on Sundays."]:
+              ids=tok.encode(text).ids
+              e=sessions['encoder_model_quant'];d=sessions['init_decoder_quant']
+              ids_arr=np.array([ids],dtype=np.int64);mask=np.ones_like(ids_arr)
+              enc=e.run(None,{'input_ids':ids_arr,'attention_mask':mask})[0]
+              prefix=[conf.get('decoder_start_token_id',0)]
+              start=time.monotonic()
+              for _ in range(64):
+                  feeds={'input_ids':np.array([prefix],dtype=np.int64),'encoder_attention_mask':mask,'encoder_hidden_states':enc}
+                  result=d.run(None,{x.name:feeds[x.name] for x in d.get_inputs()})
+                  logits=result[0]
+                  next_id=int(np.argmax(logits[0,-1,:]));prefix.append(next_id)
+                  if next_id==conf.get('eos_token_id',1):break
+              row={'text':text,'ids':ids,'generated_ids':prefix,'decoded':tok.decode(prefix,skip_special_tokens=True),'seconds':time.monotonic()-start,'eos':prefix[-1]==conf.get('eos_token_id',1)}
+              rows.append(row);print('REAL_GEC',json.dumps(row,ensure_ascii=False))
+              (out/'development-inference.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP79-GEC-contract
+          path: gec-evidence/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: Wolfie-CP79-GEC-pinned-inputs
+          path: gec-model/
+          retention-days: 7
+          if-no-files-found: error

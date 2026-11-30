@@ -7,7 +7,8 @@ on:
 jobs:
   release:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
+    if: github.ref == 'refs/heads/recovery/wolfie-qa-signing-cp75-20261130'
     environment: wolfie-qa-signing
     permissions:
       contents: read
@@ -22,6 +23,7 @@ jobs:
           WOLFIE_QA_KEY_PASSWORD: ${{ secrets.WOLFIE_QA_KEY_PASSWORD }}
           WOLFIE_QA_CERT_SHA256: ${{ vars.WOLFIE_QA_CERT_SHA256 }}
           WOLFIE_QA_BACKUP_ATTESTED: ${{ vars.WOLFIE_QA_BACKUP_ATTESTED }}
+          WOLFIE_QA_APPROVED_COMMIT: ${{ vars.WOLFIE_QA_APPROVED_COMMIT }}
         run: |
           set -euo pipefail
           for name in WOLFIE_QA_KEYSTORE_BASE64 WOLFIE_QA_STORE_PASSWORD WOLFIE_QA_KEY_ALIAS WOLFIE_QA_KEY_PASSWORD; do
@@ -29,23 +31,28 @@ jobs:
           done
           [[ "$WOLFIE_QA_CERT_SHA256" =~ ^[0-9a-f]{64}$ ]] || { echo "::error::Missing pinned QA certificate"; exit 1; }
           [[ "$WOLFIE_QA_BACKUP_ATTESTED" == "true" ]] || { echo "::error::Owner backup recovery attestation missing"; exit 1; }
+          test "$WOLFIE_QA_APPROVED_COMMIT" = "$GITHUB_SHA" || { echo "::error::Exact consolidated QA commit not approved by owner"; exit 1; }
           echo "QA prerequisites present; this is not independent proof of backup recovery."
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Restore exact verified frozen audio from successful CI artifact
+      - name: Restore previously verified frozen audio against original source
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --location --retry 2 --max-time 180 \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15427087750/zip" -o "$RUNNER_TEMP/wolfie-frozen-audio.zip"
-          python3 scripts/restore_frozen_audio_from_apk.py --archive "$RUNNER_TEMP/wolfie-frozen-audio.zip" --variant debug --out "$RUNNER_TEMP/frozen-audio" --restore
-          rm -f "$RUNNER_TEMP/wolfie-frozen-audio.zip" "$RUNNER_TEMP/frozen-audio/app-debug.apk"
+          curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15427087750/zip" -o "$RUNNER_TEMP/frozen.zip"
+          git cat-file -e cbf1242f448292ead63fd69d0b4ad7819e6d0319^{commit}
+          git worktree add --detach "$RUNNER_TEMP/baseline" cbf1242f448292ead63fd69d0b4ad7819e6d0319
+          cp scripts/restore_frozen_audio_from_apk.py "$RUNNER_TEMP/baseline/scripts/"
+          (cd "$RUNNER_TEMP/baseline"; python3 scripts/restore_frozen_audio_from_apk.py --archive "$RUNNER_TEMP/frozen.zip" --variant debug --out "$RUNNER_TEMP/frozen" --restore)
+          for dir in context_audio reading_audio neural_audio neural_dialogue foundation_audio foundation_practice_audio main_neural; do
+            cp -a "$RUNNER_TEMP/baseline/app/src/main/assets/$dir" app/src/main/assets/
+          done
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -91,6 +98,51 @@ jobs:
           test -x "$ANDROID_HOME/build-tools/35.0.0/zipalign"
           grep -Fx 'Pkg.Revision = 27.2.12479018' "$ANDROID_HOME/ndk/27.2.12479018/source.properties"
           "$ANDROID_HOME/cmake/3.22.1/bin/cmake" --version
+      - name: Build exact tokenizer for both Android ABIs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p native-evidence
+          rustup toolchain install 1.94.0 --profile minimal
+          rustup target add --toolchain 1.94.0 aarch64-linux-android x86_64-linux-android
+          ndk="$ANDROID_HOME/ndk/27.2.12479018/toolchains/llvm/prebuilt/linux-x86_64/bin"
+          export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$ndk/aarch64-linux-android24-clang"
+          export CARGO_TARGET_X86_64_LINUX_ANDROID_LINKER="$ndk/x86_64-linux-android24-clang"
+          export RUSTFLAGS="-C link-arg=-Wl,-z,max-page-size=16384"
+          cd native-tokenizer
+          cargo +1.94.0 generate-lockfile
+          cp Cargo.lock ../native-evidence/tokenizer-Cargo.lock
+          for pair in aarch64-linux-android:arm64-v8a x86_64-linux-android:x86_64; do
+            target="${pair%:*}"; abi="${pair#*:}"
+            cargo +1.94.0 build --release --locked --target "$target"
+            mkdir -p "../app/src/gec/jniLibs/$abi"
+            cp "target/$target/release/libwolfie_tokenizer.so" "../app/src/gec/jniLibs/$abi/"
+          done
+      - name: Fetch original pinned GEC inputs without CI artifact dependency
+        run: |
+          set -euo pipefail
+          mkdir -p gec-models
+          base=https://huggingface.co/visheratin/t5-efficient-tiny-grammar-correction/resolve/a98f126664317cf2e68d33234c7072fdd6b289f3
+          for n in encoder_model_quant.onnx init_decoder_quant.onnx tokenizer.json; do curl --fail --silent --show-error --location --retry 2 "$base/$n" -o "gec-models/$n"; done
+      - name: Verify and bundle original T5 weights and exact tokenizer; generate parity corpus
+        run: |
+          set -euo pipefail
+          mkdir -p app/src/main/assets/gec app/src/androidTest/assets native-evidence
+          cd gec-models
+          printf '%s\n' 'ba0b3277cd0b956070d41d9fd57d36620171a4325e1a2a946afaee2354dd784d  encoder_model_quant.onnx' '472a1609d7cc004424826ed61dc99a59dc7ec07d9c43e9394fbeb3595734a596  init_decoder_quant.onnx' 'd7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335  tokenizer.json' | sha256sum -c
+          cp encoder_model_quant.onnx init_decoder_quant.onnx tokenizer.json ../app/src/main/assets/gec/
+          cd ..
+          python3 -m pip install tokenizers==0.22.1
+          python3 - <<'PY'
+          import json
+          from tokenizers import Tokenizer
+          tok=Tokenizer.from_file('gec-models/tokenizer.json')
+          cases=["The students was ready for class.","I bought two books yesterday.","We has three small dogs.","  My friend walks to school.  ","I doesn't work on Sundays.","I don’t know.", "She’s here.", "He said “hello”.", "a\u00a0book", "a\u202fbook", "a\tbook", "a\nbook", "Price: 1,234.50.", "Café", "Cafe\u0301", "English и русский", "ＡＢＣ １２３", "Emoji 🙂 test", "He paid £10.50.", "The U.S.A. is large.", "a—b…c", "one   two", "The long sentence contains many separate words and punctuation; "*8]
+          rows=[dict(text=s,ids=tok.encode(s).ids) for s in cases]
+          assert all(1<len(r['ids'])<=256 for r in rows)
+          open('app/src/androidTest/assets/gec-parity.json','w').write(json.dumps(rows,ensure_ascii=False))
+          open('native-evidence/gec-parity.json','w').write(json.dumps(rows,ensure_ascii=False))
+          PY
       - name: Require owner-provided QA signing material
         shell: bash
         env:

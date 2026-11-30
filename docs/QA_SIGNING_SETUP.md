@@ -77,3 +77,7 @@ Do not configure the secret until the consolidated QA workflow and protected bra
 5. On the phone, use `gh auth login --hostname github.com --web` and the earlier secret provisioning steps from `$HOME/.wolfie-owner-qa`. Use the original permanent PKCS12, same key and store password, public fingerprint from public.der. The owner should verify the environment policy via GitHub UI/CLI before provisioning. Set the backup attestation only after both recovery tests. Do not send the secrets, key file, authentication token or backup passwords in chat.
 
 The script prepares only the permanent identity and encrypted recovery evidence; it does not pretend to configure GitHub or create an APK. No owner operation was performed by the assistant.
+
+## CP81: exact source review before signing
+
+The QA source now includes the integrated GEC engine and exact tokenizer. Qwen and speech qualification remain open. No signing request is authorized until the consolidated feature scope and workflow have been reviewed. Set environment variable `WOLFIE_QA_APPROVED_COMMIT` to the exact reviewed workflow commit SHA, not a branch name; a different commit fails closed. The owner phone script writes `public.der` under `$HOME/.wolfie-owner-qa/`; use that file for the SHA-256 pin. Do not copy secret material to the repository. This change does not constitute a signed or runtime-qualified QA APK.

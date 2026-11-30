@@ -1,0 +1,159 @@
+{
+  "checkpoint": "CP79-WIP",
+  "previous_revision": 78,
+  "release": "NO GO",
+  "feature_freeze": true,
+  "content_freeze": true,
+  "counts": {
+    "PASS": 6,
+    "FAIL": 3,
+    "PARTIAL": 18,
+    "NOT TESTED": 2,
+    "UNVERIFIED": 3,
+    "BLOCKED": 1
+  },
+  "previous_counts": {
+    "PASS": 6,
+    "FAIL": 3,
+    "PARTIAL": 16,
+    "NOT TESTED": 2,
+    "UNVERIFIED": 3,
+    "BLOCKED": 3
+  },
+  "pr5": {
+    "state": "open",
+    "merged": false,
+    "head": "402b3f925bb875b533e4e2db7977a1f2ed437a57"
+  },
+  "full_build": {
+    "commit": "cbf1242f448292ead63fd69d0b4ad7819e6d0319",
+    "tree": "259847427a28326f5d95b91e4c1a20eb20da9c49",
+    "run": 46518641483,
+    "job": 142201035799,
+    "result": "SUCCESS",
+    "debug_cert": "ca45489f17149219a5f729f28373f4a91de9988edc261f9817ccad98e6471fcc",
+    "apk": [
+      {
+        "package": "com.wolfie.english",
+        "version": "0.10.13",
+        "code": 39,
+        "artifact": 15427087750,
+        "archive_sha256": "a3788490e2156ec3756edf8cb6c135e8df771a36150dd65ce0abda356b85d531",
+        "apk_sha256": "0abf0003fbec3b5311a1c847ca381fc71d8561d4853232783daf3a38d369c4a6",
+        "bytes": 289251030
+      },
+      {
+        "package": "com.wolfie.english.preview",
+        "version": "0.10.13-preview",
+        "code": 39,
+        "artifact": 15426734626,
+        "archive_sha256": "d82fe660ff80d135bd07b66a21c3f5d686ebcf26d3aface554f3066d6520b0f8",
+        "apk_sha256": "5d963974f930230ba0f1da889d8dbe47c448643a87755c8828e728d3d3f2a8a0",
+        "bytes": 289251058
+      }
+    ],
+    "browser": {
+      "artifact": 15426773983,
+      "sha256": "fa098d20cc6e244a25f904dfe00be2708f5101c9208236a37b1bb37fb41f2932"
+    }
+  },
+  "audit": {
+    "commit": "71ab547cf51740f8f72e4552ef513e9a2e70b085",
+    "tree": "742f6fb9ec78a2627e8540af58f4671a881e0e9b",
+    "run": 46522907784,
+    "job": 142216167266,
+    "result": "SUCCESS",
+    "artifact": 15427898327,
+    "archive_sha256": "1fbb94a80855d647bc24d5c2e7966cd1be3cbef3d66e3978c44571bcc67876fc",
+    "audio_files": 1227
+  },
+  "native": {
+    "failed_run": 46520262387,
+    "failed_job": 142206787997,
+    "failed_artifact": 15427236534,
+    "failed_archive_sha256": "7152bff83c4ef659c2f6ae4c33ceac09c0a5a051cb708826867d2ba43c568b14",
+    "commit": "4a8702a00cdf202058facb001a3c31bf5c42a369",
+    "workflow_blob": "b22659dad5eb7a2b3f4af57e7132d728eb62668b",
+    "run": 46522024300,
+    "job": 142213034104,
+    "steps_1_13": "SUCCESS",
+    "page_size": 16384,
+    "install_launch": "PASS research APK only",
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "jni": "IN_PROGRESS"
+  },
+  "qa": {
+    "commit": "b02eb7b9cd9a1a551a2b2d511ad08633dd711443",
+    "tree": "b8b4e6fb5f92ad214ab38d28f448bfa45907eb2c",
+    "workflow_blob": "373d4637abde553bcb31a1f37bd4ce33b688885c",
+    "gradle_blob": "46cca58fc8996267e8fe45732e941242a50e80a7",
+    "package": "com.wolfie.english.qa",
+    "version": "0.10.13-qa",
+    "code": 39,
+    "permanent_key": "NOT_PROVISIONED",
+    "owner_backup": "UNVERIFIED",
+    "apk": null
+  },
+  "gec": {
+    "contract_commit": "8e28e145f3640ade073ac684bb22fc32834a257b",
+    "run": 46523447900,
+    "job": 142218085853,
+    "result": "SUCCESS",
+    "model_artifact": 15427348498,
+    "model_archive_sha256": "cdc21bd45bc6f134837be4c366c2786bdb5e96516b79d38eaaf8e742b2abd552",
+    "evidence_artifact": 15427298529,
+    "evidence_sha256": "5c918cafbd39e4bde4b4280ac93d27393169397e9b644fdb175d9d1f0b11dd9d",
+    "development_outputs": 5,
+    "android_commit": "a016a08d49c7e3ec79ee8d447445ed1e58e6505f",
+    "android_tree": "a6770e685aeca7945b0aeb057561bf0fc2726a99",
+    "android_run": 46524380781,
+    "android_job": 142221365704,
+    "android_status": "IN_PROGRESS",
+    "scope": "ASCII opt-in GEC; no product integration or independent exam claim"
+  },
+  "remaining": {
+    "asr": "CT2 weights not yet Android integrated",
+    "tts": "dynamic neural TTS not integrated",
+    "teacher": "independent exam FAIL unchanged",
+    "education": "independent CEFR/experts and learning time not qualified",
+    "physical": "S23 unavailable",
+    "signing": "owner environment and key backup must be verified; connector does not expose protected secret writes",
+    "local": "ClientError; Heavy Executor NOT_CONNECTED"
+  },
+  "lab": {
+    "missing": [],
+    "unexpected": [],
+    "not_passed": [
+      "AI01",
+      "AI02",
+      "AI03",
+      "AI04",
+      "AI05",
+      "AI06",
+      "AI07",
+      "ASR",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10"
+    ],
+    "declared_complete": false,
+    "scope": "supplied_statuses_not_independent_proof",
+    "request_id": "c7742275-0f66-4fbb-a52c-8abd74177657"
+  }
+}

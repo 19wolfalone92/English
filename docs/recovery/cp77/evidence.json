@@ -1,0 +1,138 @@
+{
+  "checkpoint": "CP77-WIP",
+  "baseline": "CP76-WIP",
+  "release": "NO GO",
+  "feature_freeze": true,
+  "content_freeze": true,
+  "counts": {
+    "PASS": 6,
+    "FAIL": 3,
+    "PARTIAL": 16,
+    "NOT TESTED": 2,
+    "UNVERIFIED": 3,
+    "BLOCKED": 3
+  },
+  "oldCounts": {
+    "PASS": 6,
+    "FAIL": 4,
+    "PARTIAL": 15,
+    "NOT TESTED": 2,
+    "UNVERIFIED": 3,
+    "BLOCKED": 3
+  },
+  "build": {
+    "sha": "cbf1242f448292ead63fd69d0b4ad7819e6d0319",
+    "tree": "259847427a28326f5d95b91e4c1a20eb20da9c49",
+    "blob": "c83432dd6506491ec68e797d87e7f5215fa9bca2",
+    "run": 46518641483,
+    "job": 142201035799,
+    "status": "in_progress",
+    "prior_failure": {
+      "run": 46510161381,
+      "job": 142171011726,
+      "exit": 127,
+      "error": "sdkmanager: command not found"
+    },
+    "invalid_workflow_runs": [
+      46518373031,
+      46518572172
+    ]
+  },
+  "native": {
+    "sha": "d8dcd52ab4f697a768a26bf881cb4337a6d96c6b",
+    "blob": "1d3d294871dffe7b50d1babe8ea661bc78c3ed12",
+    "run": 46519056374,
+    "job": 142202526758,
+    "status": "in_progress",
+    "prior_failure": {
+      "run": 46509467877,
+      "job": 142168563779,
+      "exit": 124,
+      "stage": "adb wait-for-device"
+    },
+    "diagnostic_failure": {
+      "run": 46518446412,
+      "job": 142200338684,
+      "commit": "f028ea2b62ca4017fff80a4efd3f719f12755926",
+      "exit": 127,
+      "error": "qemu-system-x86_64: error while loading shared libraries: libpulse.so.0: cannot open shared object file: No such file or directory",
+      "artifact": 15426541166,
+      "artifact_sha256": "9ba95c8a461031367952cdfac6ebd49f6e25e0565becd452114e0fedc98c4358"
+    },
+    "page_size": null,
+    "inference": null
+  },
+  "device": {
+    "run": 46510161048,
+    "sha": "64964b2ff3acc9908956f22a4d55860f773cb4a0",
+    "jobs": {
+      "33": 142171010771,
+      "34": 142171010820,
+      "35": 142171010587,
+      "36": 142171010149,
+      "37": 142171010808
+    },
+    "artifacts": {
+      "33": 15423777139,
+      "34": 15424210629,
+      "35": 15424000665,
+      "36": 15421559914,
+      "37": 15422699157
+    },
+    "status": "success",
+    "scope": "debug emulator qualification, not owner signed QA or physical device"
+  },
+  "qa": {
+    "sha": "19420a6656d21c5981ded576b8e71002421ee426",
+    "workflow_blob": "69b2633077aee0d546783b085ccad1b8e1102465",
+    "package": "com.wolfie.english.qa",
+    "version": "0.10.13-qa",
+    "code": 39,
+    "environment": "wolfie-qa-signing",
+    "source_run": 46508397123,
+    "source_sha": "a0f81102d715ffe6c309561f9fdc3b0f1ad64c38",
+    "key": "not created; no protected owner provisioning interface",
+    "apk": null,
+    "backup": null,
+    "install": null,
+    "upgrade": null
+  },
+  "local": "ClientError",
+  "heavy_executor": "NOT_CONNECTED",
+  "lab_check": {
+    "missing": [],
+    "unexpected": [],
+    "not_passed": [
+      "AI01",
+      "AI02",
+      "AI03",
+      "AI04",
+      "AI05",
+      "AI06",
+      "AI07",
+      "ASR",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10"
+    ],
+    "declared_complete": false,
+    "scope": "supplied_statuses_not_independent_proof",
+    "request_id": "0d1e72df-3673-4aaa-8474-3711a2914af7"
+  }
+}

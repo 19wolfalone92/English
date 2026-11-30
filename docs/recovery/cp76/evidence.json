@@ -1,0 +1,221 @@
+{
+  "date": "2026-11-30",
+  "status": "PARTIAL/HOLD",
+  "release": "NO GO",
+  "recovery": {
+    "originalLocalHead": "feaf8fa87aa308ebce9326c3fc8ae0f6b11d8930",
+    "originalTree": "6521bb794ee2a5f02270a51015181b530dab0a9a",
+    "files": 343,
+    "patchVerified": 239,
+    "artifactIDsPresent": 42,
+    "wipIDsPresent": 9,
+    "rawArtifactRehash": false,
+    "baselineCommit": "793f01d0a14ee23444672028644f06cd36845ec1",
+    "candidate": "64964b2ff3acc9908956f22a4d55860f773cb4a0",
+    "candidateTree": "76c827337bfeefdb23a4f1bcb9b1f71f9d3c01e1",
+    "cmakeBlob": "91dca6f22a5365a1bb66c4ae2ba17b62e4b78b59",
+    "cmakeSHA256": "8c1b43df7fdb84f10d50b877e15dd14ea1f562a2f3d6497a3819dcb4a0192e97"
+  },
+  "ci": {
+    "oldBuild": 46507133012,
+    "oldDevices": 46507133250,
+    "qa": {
+      "run": 46508397123,
+      "conclusion": "success",
+      "commit": "a0f81102d715ffe6c309561f9fdc3b0f1ad64c38",
+      "artifact": 15421996017
+    },
+    "browserFix": 46509204984,
+    "latestBuild": 46510161381,
+    "latestDevices": 46510161048,
+    "native": {
+      "run": 46509467877,
+      "commit": "ff22b0ebe01229c96f73e76bb053aa4f1ea4c829",
+      "build": "PASS",
+      "structural": "PASS",
+      "runtime": "IN_PROGRESS"
+    }
+  },
+  "counts": {
+    "PASS": 6,
+    "FAIL": 4,
+    "PARTIAL": 15,
+    "NOT TESTED": 2,
+    "UNVERIFIED": 3,
+    "BLOCKED": 3
+  },
+  "allCriteria": [
+    {
+      "id": "A",
+      "status": "PASS"
+    },
+    {
+      "id": "B",
+      "status": "FAIL"
+    },
+    {
+      "id": "C",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "D",
+      "status": "NOT TESTED"
+    },
+    {
+      "id": "E",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "F",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "G",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "H",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "I",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "J",
+      "status": "FAIL"
+    },
+    {
+      "id": "K",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "L",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "M",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "N",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "O",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "R01",
+      "status": "PASS"
+    },
+    {
+      "id": "R02",
+      "status": "PASS"
+    },
+    {
+      "id": "R03",
+      "status": "PASS"
+    },
+    {
+      "id": "R04",
+      "status": "PASS"
+    },
+    {
+      "id": "R05",
+      "status": "PASS"
+    },
+    {
+      "id": "R06",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "R07",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "R08",
+      "status": "NOT TESTED"
+    },
+    {
+      "id": "R09",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "R10",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "ASR",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "AI01",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "AI02",
+      "status": "FAIL"
+    },
+    {
+      "id": "AI03",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "AI04",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "AI05",
+      "status": "FAIL"
+    },
+    {
+      "id": "AI06",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "AI07",
+      "status": "BLOCKED"
+    }
+  ],
+  "qaApk": null,
+  "permanentKey": null,
+  "releaseFreeze": true,
+  "contentFreeze": true,
+  "completionCheck": {
+    "missing": [],
+    "unexpected": [],
+    "not_passed": [
+      "AI01",
+      "AI02",
+      "AI03",
+      "AI04",
+      "AI05",
+      "AI06",
+      "AI07",
+      "ASR",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10"
+    ],
+    "declared_complete": false,
+    "scope": "supplied_statuses_not_independent_proof",
+    "request_id": "763bcafc-6d77-49dd-a080-d534fd1b413a"
+  }
+}

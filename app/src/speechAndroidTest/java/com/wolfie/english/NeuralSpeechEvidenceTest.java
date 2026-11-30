@@ -19,7 +19,7 @@ public class NeuralSpeechEvidenceTest {
  static String[] words(String s){s=s.toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9' ]"," ").trim().replaceAll(" +"," ");return s.isEmpty()?new String[0]:s.split(" ");}
  static int edits(String[] a,String[] b){int[] row=new int[b.length+1];for(int j=0;j<=b.length;j++)row[j]=j;for(int i=1;i<=a.length;i++){int prior=row[0];row[0]=i;for(int j=1;j<=b.length;j++){int old=row[j];row[j]=Math.min(Math.min(row[j]+1,row[j-1]+1),prior+(a[i-1].equals(b[j-1])?0:1));prior=old;}}return row[b.length];}
  static byte[] read(File f)throws IOException{try(InputStream in=new FileInputStream(f);ByteArrayOutputStream o=new ByteArrayOutputStream()){byte[] b=new byte[65536];int n;while((n=in.read(b))!=-1){if(o.size()+n>4000000)throw new IOException("Fixture limit");o.write(b,0,n);}return o.toByteArray();}}
- @Test public void actualSpeechAndDynamicSynthesis()throws Exception{
+ @Test public void actualWhisper()throws Exception{
   Context c=InstrumentationRegistry.getInstrumentation().getTargetContext();File root=new File(c.getFilesDir(),"speech-fixtures");
   NeuralSpeechEngine e=new NeuralSpeechEngine();JSONArray manifest=new JSONArray(new String(read(new File(root,"manifest.json")),StandardCharsets.UTF_8));JSONArray results=new JSONArray();int errors=0,total=0;
   for(int i=0;i<manifest.length();i++){
@@ -30,7 +30,12 @@ public class NeuralSpeechEvidenceTest {
    JSONObject r=new JSONObject().put("id",id).put("kind",m.getString("kind")).put("reference",m.getString("reference")).put("hypothesis",hyp).put("errors",err).put("words",n).put("elapsedMs",SystemClock.elapsedRealtime()-start);results.put(r);Log.i("WolfieSpeechEvidence",r.toString());
   }
   assertTrue(total>0);Log.i("WolfieSpeechEvidence","human-clean WER="+((double)errors/total)+" words="+total+" errors="+errors);
-  // WER is measured but not declared accepted against a newly invented threshold.
+  try(FileOutputStream out=new FileOutputStream(new File(root,"results.json"))){out.write(results.toString().getBytes(StandardCharsets.UTF_8));}
+ }
+ @Test public void actualPiper()throws Exception{
+  Context c=InstrumentationRegistry.getInstrumentation().getTargetContext();File root=new File(c.getFilesDir(),"speech-fixtures");
+  NeuralSpeechEngine e=new NeuralSpeechEngine();
+  // Independent process for synthesis; no acceptance threshold changed.
   for(String locale:new String[]{"en_US-ljspeech-medium","en_GB-alba-medium"}){
    File dir=new File(root,locale);
    for(int i=0;i<2;i++){String prompt=i==0?"Dr. Smith will arrive at 10:30. Please bring two books.":"I haven't seen you since Monday. How are you?";
@@ -39,6 +44,5 @@ public class NeuralSpeechEvidenceTest {
    }
    try{e.synthesize(dir,locale+".onnx","Cancelled.",()->true);fail("cancel ignored");}catch(CancellationException ok){}
   }
-  try(FileOutputStream out=new FileOutputStream(new File(root,"results.json"))){out.write(results.toString().getBytes(StandardCharsets.UTF_8));}
  }
 }

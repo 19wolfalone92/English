@@ -172,7 +172,9 @@ jobs:
           "$emulator" -list-avds | tee native-evidence/avds.txt
           grep -Fx wolfie16k native-evidence/avds.txt
           adb start-server
-          "$emulator" -avd wolfie16k -port 5554 -no-window -no-audio -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 4096 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
+          free -m | tee native-evidence/host-memory.txt
+          awk '/MemAvailable:/ {exit !($2 >= 8704000)}' /proc/meminfo
+          "$emulator" -avd wolfie16k -port 5554 -no-window -no-audio -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 6144 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
           pid=$!
           echo "$pid" > native-evidence/emulator.pid
           for i in $(seq 1 150); do
@@ -210,17 +212,29 @@ jobs:
           adb push speech-fixtures /data/local/tmp/wolfie-speech
           adb shell chmod -R a+rX /data/local/tmp/wolfie-speech
           adb shell "run-as com.wolfie.english sh -c 'mkdir -p files/speech-fixtures; cp -R /data/local/tmp/wolfie-speech/. files/speech-fixtures/'"
+          adb shell am kill-all
+          adb shell cat /proc/meminfo | tee native-evidence/guest-memory-before.txt
           adb logcat -c
-          timeout 420 adb shell am instrument -w -e class com.wolfie.english.NeuralSpeechEvidenceTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/instrumentation.txt
-          grep -F 'OK (1 test)' native-evidence/instrumentation.txt
+          adb logcat -v threadtime > native-evidence/live-logcat.txt 2>&1 &
+          logpid=$!
+          trap 'kill "$logpid" 2>/dev/null || true' EXIT
+          status=0
+          for test in actualWhisper actualPiper; do
+            adb shell am force-stop com.wolfie.english
+            adb shell am kill-all
+            adb shell cat /proc/meminfo > "native-evidence/memory-$test.txt"
+            if ! timeout 420 adb shell am instrument -w -e class "com.wolfie.english.NeuralSpeechEvidenceTest#$test" com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee "native-evidence/$test.txt"; then status=1; fi
+            grep -F 'OK (1 test)' "native-evidence/$test.txt" || status=1
+          done
           adb logcat -d -s WolfieSpeechEvidence:I | tee native-evidence/speech-output.txt
-          adb exec-out run-as com.wolfie.english cat files/speech-fixtures/results.json > native-evidence/results.json
+          adb exec-out run-as com.wolfie.english cat files/speech-fixtures/results.json > native-evidence/results.json || status=1
           for voice in en_US-ljspeech-medium en_GB-alba-medium; do
             for i in 0 1; do
               adb exec-out run-as com.wolfie.english cat "files/speech-fixtures/$voice-$i.wav" > "native-evidence/$voice-$i.wav"
-              test -s "native-evidence/$voice-$i.wav"
+              test -s "native-evidence/$voice-$i.wav" || status=1
             done
           done
+          exit "$status"
       - name: Capture actual runtime diagnostics
         if: always()
         shell: bash
@@ -228,6 +242,7 @@ jobs:
           mkdir -p native-evidence
           adb devices -l > native-evidence/adb-final.txt 2>&1 || true
           if [ -f native-evidence/emulator.log ]; then tail -100 native-evidence/emulator.log; fi
+          timeout 20 adb logcat -b crash -d > native-evidence/crash.txt 2>&1 || true
           timeout 20 adb logcat -d -t 3000 > native-evidence/logcat.txt 2>&1 || true
           timeout 20 adb shell dumpsys meminfo com.wolfie.english > native-evidence/meminfo.txt 2>&1 || true
       - uses: actions/upload-artifact@v4

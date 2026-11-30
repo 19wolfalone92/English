@@ -29,6 +29,7 @@ add_library(wolfie_llm SHARED wolfie_llm.cpp)
 target_link_libraries(wolfie_llm PRIVATE llama)
 # NDK r27: explicitly align ELF LOAD segments for 16 KiB Android devices.
 if(ANDROID)
+ target_link_libraries(wolfie_llm PRIVATE log)
  target_link_options(wolfie_llm PRIVATE "-Wl,-z,max-page-size=16384" "-Wl,-z,common-page-size=16384")
 endif()
 if(NOT ANDROID)

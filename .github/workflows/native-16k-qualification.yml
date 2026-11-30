@@ -10,6 +10,7 @@ jobs:
     timeout-minutes: 30
     permissions:
       contents: read
+      actions: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -23,6 +24,26 @@ jobs:
         with:
           packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
           log-accepted-android-sdk-licenses: 'false'
+      - name: Inspect immutable cancelled-run diagnostics before retry
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p native-evidence
+          curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15429168875/zip" -o "$RUNNER_TEMP/old.zip"
+          printf '%s  %s\n' 9a5c62a70979bcf164d7c9982d5ac93a64819188109c96d12040e3dd738a6301 "$RUNNER_TEMP/old.zip" | sha256sum -c
+          python3 - <<'PY'
+          import zipfile, os, pathlib
+          with zipfile.ZipFile(pathlib.Path(os.environ['RUNNER_TEMP'])/'old.zip') as z:
+              assert z.testzip() is None
+              print(z.namelist())
+              for n in z.namelist():
+                  if n.split('/')[-1] in {'instrumentation.txt','logcat.txt','raw-model-output.txt','meminfo.txt','adb-final.txt'}:
+                      s=z.read(n).decode(errors='replace')
+                      pathlib.Path('native-evidence','prior-'+n.split('/')[-1]).write_text(s)
+                      print(n, 'bytes',len(s))
+                      print('\n'.join(x for x in s.splitlines() if any(k in x.lower() for k in ('wolfie','llama','ggml','fatal','anr','oom','instrumentation','total pss')))[-16000:])
+          PY
       - name: Fetch exact reviewed llama.cpp
         uses: actions/checkout@v4
         with:
@@ -160,20 +181,28 @@ jobs:
           adb shell run-as com.wolfie.english mkdir -p files/local-models
           adb shell "run-as com.wolfie.english sh -c 'cat /data/local/tmp/wolfie-model.gguf > files/local-models/$digest.gguf'"
           adb shell rm -f /data/local/tmp/wolfie-model.gguf
-      - name: Execute actual Java JNI model generation and existing strict qualification
+      - name: Execute short actual smoke then unchanged strict JNI qualification
         shell: bash
         run: |
           set -euo pipefail
           digest=74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db
           adb logcat -c
-          adb shell am instrument -w -e class 'com.wolfie.english.LocalModelRuntimeEvidenceTest,com.wolfie.english.LocalModelQualificationTest' -e modelSha256 "$digest" com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/instrumentation.txt
-          adb logcat -d -s WolfieNativeEvidence:I > native-evidence/raw-model-output.txt
+          adb logcat -v threadtime > native-evidence/live-logcat.txt 2>&1 &
+          logpid=$!
+          (while true; do date -u; timeout 10 adb shell dumpsys meminfo com.wolfie.english; sleep 15; done) > native-evidence/memory-series.txt 2>&1 &
+          mempid=$!
+          trap 'kill "$logpid" "$mempid" 2>/dev/null || true' EXIT
+          timeout 240 adb shell am instrument -w -r -e class com.wolfie.english.LocalModelStageTest -e modelSha256 "$digest" com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/smoke.txt
+          grep -F 'OK (1 test)' native-evidence/smoke.txt
+          timeout 900 adb shell am instrument -w -r -e class 'com.wolfie.english.LocalModelRuntimeEvidenceTest,com.wolfie.english.LocalModelQualificationTest' -e modelSha256 "$digest" com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/instrumentation.txt
           grep -F 'OK (2 tests)' native-evidence/instrumentation.txt
       - name: Capture actual runtime diagnostics
         if: always()
         shell: bash
         run: |
           mkdir -p native-evidence
+          timeout 20 adb logcat -d -s WolfieNativeStage:I WolfieNativeEvidence:I WolfieSmoke:I > native-evidence/raw-model-output.txt 2>&1 || true
+          tail -100 native-evidence/raw-model-output.txt || true
           adb devices -l > native-evidence/adb-final.txt 2>&1 || true
           if [ -f native-evidence/emulator.log ]; then tail -100 native-evidence/emulator.log; fi
           timeout 20 adb logcat -d -t 3000 > native-evidence/logcat.txt 2>&1 || true

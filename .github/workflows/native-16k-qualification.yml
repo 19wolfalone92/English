@@ -82,6 +82,23 @@ jobs:
           git rev-parse HEAD | tee native-evidence/commit.txt
           echo "Native research harness only: generated curriculum audio is not part of this qualification" | tee native-evidence/scope.txt
           gradle --no-daemon -PwolfieLlamaSource="$GITHUB_WORKSPACE/research-models/llama-source" :app:assembleDebug :app:assembleDebugAndroidTest 2>&1 | tee native-evidence/gradle.log
+      - name: Record actual native optimization flags
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json,pathlib,shlex
+          rows=[]
+          for p in pathlib.Path('app/.cxx').rglob('compile_commands.json'):
+            for r in json.loads(p.read_text()):
+              f=r['file']
+              if not any(x in f for x in ('ggml','llama','wolfie_llm.cpp')):continue
+              flags=[x for x in shlex.split(r['command']) if x.startswith('-O')]
+              rows.append(dict(file=f,flags=flags))
+          assert rows,'No native compile commands'
+          assert all(r['flags'] and r['flags'][-1] in ('-O2','-O3','-Ofast') for r in rows),[r for r in rows if not r['flags'] or r['flags'][-1] not in ('-O2','-O3','-Ofast')][:10]
+          pathlib.Path('native-evidence/optimization-flags.json').write_text(json.dumps(rows,indent=2))
+          print('Verified optimized compilation commands',len(rows))
+          PY
       - name: Verify all packaged native libraries and official APK checks
         shell: bash
         run: |

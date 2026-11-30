@@ -7,6 +7,7 @@
 #include <stdexcept>
 #include <string>
 #include <algorithm>
+#include <thread>
 #ifdef __ANDROID__
 #include <android/log.h>
 #define W_STAGE(s) __android_log_print(ANDROID_LOG_INFO,"WolfieNativeStage","%s",s)
@@ -31,7 +32,7 @@ extern "C" JNIEXPORT jint JNICALL Java_com_wolfie_english_LocalModel_generateNat
   auto cls=e->GetObjectClass(self);State state{e,self,e->GetMethodID(cls,"isCancelled","()Z")};e->DeleteLocalRef(cls);auto sc=e->GetObjectClass(sink);auto cb=e->GetMethodID(sc,"onText","(Ljava/lang/String;)V");e->DeleteLocalRef(sc);if(!state.cancelled||!cb||e->ExceptionCheck())throw std::runtime_error("callback lookup");
   W_STAGE("load-model");auto mp=llama_model_default_params();mp.n_gpu_layers=0;mp.use_mmap=true;
   std::unique_ptr<llama_model,decltype(&llama_model_free)> model(llama_model_load_from_file(file.c_str(),mp),llama_model_free);if(!model)throw std::runtime_error("model load failed");W_STAGE("model-loaded");if(abort_decode(&state))return 0;
-  W_STAGE("context-init");auto cp=llama_context_default_params();cp.n_ctx=1024;cp.n_batch=128;cp.n_ubatch=128;cp.n_threads=4;cp.n_threads_batch=4; // CPU only; cancellation checked between calls (JNIEnv not thread-safe).
+  W_STAGE("context-init");auto cp=llama_context_default_params();cp.n_ctx=1024;cp.n_batch=128;cp.n_ubatch=128;const auto threads=std::max(1u,std::min(4u,std::thread::hardware_concurrency()));cp.n_threads=threads;cp.n_threads_batch=threads; // CPU only; cancellation checked between calls (JNIEnv not thread-safe).
   std::unique_ptr<llama_context,decltype(&llama_free)> ctx(llama_init_from_model(model.get(),cp),llama_free);if(!ctx)throw std::runtime_error("context allocation failed");W_STAGE("context-ready");
   W_STAGE("tokenize");auto vocab=llama_model_get_vocab(model.get());const char* tmpl=llama_model_chat_template(model.get(),nullptr);if(!tmpl)throw std::runtime_error("model chat template missing");
   llama_chat_message msgs[]={{"system","You are an English tutor. Give concise explanations in Russian or English as requested. Do not claim to grade exams."},{"user",user.c_str()}};

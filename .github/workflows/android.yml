@@ -195,10 +195,37 @@ jobs:
           ref: a7a98e0fffed794396b3fbad4dcdbbc184963645
           path: research-models/llama-source
           persist-credentials: false
+      - uses: android-actions/setup-android@07976c6290703d34c16d382cb36445f98bb43b1f
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
+          log-accepted-android-sdk-licenses: 'false'
       - name: Provision pinned native Android toolchain
-        run: sdkmanager --install 'ndk;27.2.12479018' 'cmake;3.22.1' 'platforms;android-35' 'build-tools;35.0.0'
+        shell: bash
+        run: |
+          set -euo pipefail
+          sdk="${ANDROID_HOME:?Android SDK setup did not export ANDROID_HOME}"
+          test -d "$sdk"
+          test "$(realpath "$sdk")" = "$(realpath "${ANDROID_SDK_ROOT:-$sdk}")"
+          manager="$(command -v sdkmanager)"
+          test -x "$manager"
+          manager="$(realpath "$manager")"
+          printf 'SDK=%s\nsdkmanager=%s\n' "$sdk" "$manager"
+          "$manager" --sdk_root="$sdk" --install 'ndk;27.2.12479018' 'cmake;3.22.1' 'platforms;android-35' 'build-tools;35.0.0'
+          printf '%s\n' "$(dirname "$manager")" "$sdk/platform-tools" "$sdk/build-tools/35.0.0" >> "$GITHUB_PATH"
       - name: Verify Android SDK
-        run: test -d "$ANDROID_HOME"
+        shell: bash
+        run: |
+          set -euo pipefail
+          command -v sdkmanager
+          command -v adb
+          java -version
+          gradle --version
+          adb version
+          test -f "$ANDROID_HOME/platforms/android-35/android.jar"
+          test -x "$ANDROID_HOME/build-tools/35.0.0/apksigner"
+          test -x "$ANDROID_HOME/build-tools/35.0.0/zipalign"
+          grep -Fx 'Pkg.Revision = 27.2.12479018' "$ANDROID_HOME/ndk/27.2.12479018/source.properties"
+          "$ANDROID_HOME/cmake/3.22.1/bin/cmake" --version
       - name: Run Android lint, unit tests and build
         run: gradle --no-daemon -PwolfieLlamaSource="$GITHUB_WORKSPACE/research-models/llama-source" :app:lintDebug :app:testDebugUnitTest :app:assembleDebug :app:assemblePreview
       - name: Verify release signing fails closed without owner inputs
@@ -225,7 +252,7 @@ jobs:
       - name: Generate and verify APK checksum
         run: |
           cd app/build/outputs/apk/debug
-          "$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)/apksigner" verify --verbose --print-certs app-debug.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs app-debug.apk
           sha256sum app-debug.apk > app-debug.apk.sha256
           sha256sum -c app-debug.apk.sha256
       - name: Upload installable APK and checksum
@@ -240,7 +267,7 @@ jobs:
       - name: Verify preview APK
         run: |
           cd app/build/outputs/apk/preview
-          "$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)/apksigner" verify --verbose --print-certs app-preview.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs app-preview.apk
           sha256sum app-preview.apk > app-preview.apk.sha256
           sha256sum -c app-preview.apk.sha256
       - name: Upload side-by-side preview APK

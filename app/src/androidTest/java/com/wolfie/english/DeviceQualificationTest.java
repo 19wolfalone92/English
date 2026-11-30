@@ -119,14 +119,14 @@ public class DeviceQualificationTest {
    js(scenario,"document.querySelector('#open-diagnostic').click();document.querySelector('[data-diag-level=\"A2\"]').click();true");
    waitTrue(scenario,"document.querySelector('#diag-next')");
    js(scenario,"document.querySelector('[name=\"diag-choice\"]').click();document.querySelector('#diag-next').click();true");
-   waitTrue(scenario,"document.querySelector('.diagnostic-shell').textContent.includes('2/8')");
+   waitTrue(scenario,"document.querySelector('.diagnostic-shell').textContent.includes('2/24')");
    js(scenario,"document.querySelector('#theme-toggle').click();true");
    waitTrue(scenario,"document.documentElement.dataset.theme==='dark'");
   }
   try(ActivityScenario<MainActivity> scenario=ActivityScenario.launch(MainActivity.class)){
    waitTrue(scenario,"document.querySelector('#open-diagnostic') && document.documentElement.dataset.theme==='dark'");
    js(scenario,"document.querySelector('#open-diagnostic').click();document.querySelector('#diag-resume').click();true");
-   waitTrue(scenario,"document.querySelector('.diagnostic-shell').textContent.includes('2/8')");
+   waitTrue(scenario,"document.querySelector('.diagnostic-shell').textContent.includes('2/24')");
    js(scenario,"document.querySelector('#diag-back').click();document.querySelector('[data-course=\"0\"]').click();document.querySelector('#begin-course').click();true");
    waitTrue(scenario,"document.querySelectorAll('[data-study]').length===8 && document.querySelector('[data-study=\"exam\"]').disabled");
   }

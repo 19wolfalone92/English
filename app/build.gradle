@@ -6,6 +6,10 @@ def ownerReleaseKeyAlias = System.getenv('WOLFIE_RELEASE_KEY_ALIAS')?.trim()
 def ownerReleaseKeyPassword = System.getenv('WOLFIE_RELEASE_KEY_PASSWORD')?.trim()
 def ownerReleaseSigningConfigured = [ownerReleaseStoreFile, ownerReleaseStorePassword, ownerReleaseKeyAlias, ownerReleaseKeyPassword].every { it != null && !it.isEmpty() }
 android {
+    if (project.hasProperty('wolfieGec')) {
+        sourceSets.main.java.srcDir 'src/gec/java'
+        sourceSets.androidTest.java.srcDir 'src/gecAndroidTest/java'
+    }
     namespace 'com.wolfie.english'
     compileSdk 35
     defaultConfig {
@@ -55,6 +59,7 @@ android {
 }
 
 dependencies {
+    if (project.hasProperty('wolfieGec')) implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.32.0'
     testImplementation 'junit:junit:4.13.2'
     androidTestImplementation 'androidx.test:core:1.6.1'
     androidTestImplementation 'androidx.test:runner:1.6.2'

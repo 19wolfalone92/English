@@ -1,0 +1,209 @@
+176|Sharing a skill with a neighbour|Обучение соседа новому навыку|Объяснить последовательность безопасной бытовой работы и дать понятные инструкции.
+W|a demonstration|показ приёма работы
+W|a practice sample|тренировочный образец
+W|a measuring tape|рулетка
+W|a pencil mark|карандашная отметка
+W|a straight edge|прямая кромка
+W|a final check|окончательная проверка
+D|Ivy|First, measure the piece of paper and mark the middle.|Сначала измерь лист бумаги и отметь середину.
+D|Noah|Should I fold it before drawing the line?|Мне сложить его до того, как рисовать линию?
+D|Ivy|Draw the line first so that you can see where to fold.|Сначала нарисуй линию, чтобы видеть, где сгибать.
+D|Noah|I'll try it on a spare sheet before using the good paper.|Попробую на запасном листе, прежде чем использовать хорошую бумагу.
+P|Let me know if any step is unclear.|Скажи мне, если какой-то шаг непонятен.
+R|Ivy makes simple paper models for a local craft group. Her neighbour Noah wants to learn how to make a small folded card. Ivy starts with a demonstration on a spare piece of paper. She shows him how to find the middle, make a pencil mark and fold along a straight line.
+R|Noah asks whether he should use the expensive coloured paper straight away. Ivy suggests practising on ordinary paper first. She watches him complete one card and asks him to explain each step in his own words. When he is confident about the sequence, they move on to the coloured paper. He keeps his practice sample as a reminder.
+Q|What does Noah want to make?|A folded card|A wooden shelf|A metal frame
+Q|Why does Ivy suggest ordinary paper first?|To practise before using expensive paper|To make a heavier card|To avoid measuring
+Q|How does Ivy check his understanding?|He explains the steps in his own words|He copies a list silently|He pays for a class
+L|What will Noah use first?|A spare sheet|The good paper|A sheet of metal
+G|Imperatives and purpose clauses|Повелительная форма начинается с глагола без подлежащего; so that + подлежащее и глагол выражает цель.|Measure first; so that you can fold accurately|Draw a line so that you can see where to fold.|Не опускай подлежащее после so that в полной конструкции.
+E|___ the instructions before you start.|Read|Reading|To reading|Imperative starts with the base verb.
+E|Write the address down ___ you can find it later.|so that|despite of|although of|So that explains purpose.
+E|___ use the expensive paper until you have practised.|Don't|Doesn't|Not to|Negative imperative: don't + verb.
+T|___ the lid closed until the paint dries.|Keep|Keeping|To kept|Imperative.
+T|Save a copy ___ you can recover your notes.|so that|despite|unless of|Purpose clause.
+T|Which gives an instruction not to rush?|Don't hurry.|You don't hurried.|Not hurrying yesterday.|Negative imperative.
+S|Explain how to fold a piece of paper using four ordered instructions.
+S|Ask a question when a demonstrated step is unclear.
+S|Describe why a practice sample is useful before using costly material.
+S|Teach a partner a safe everyday craft skill, then ask them to explain it back.
+S|Correct an unclear instruction without criticising the learner.
+Y|Write six ordered instructions for preparing a simple paper card.
+Y|Write a short message explaining why someone should practise before using special material.
+Y|Record two common mistakes and how to avoid them in a craft activity.
+N|measure /ˈmeʒə(r)/; straight /streɪt/; stress first, next and finally in instructions.|Draw the line first so that you can see where to fold, and practise on a spare sheet.
+===
+177|Evaluating a local festival|Оценка местного фестиваля|Сопоставить ожидания и фактический опыт; составить сбалансированный отзыв.
+W|an event programme|программа мероприятия
+W|a food stall|торговая точка с едой
+W|an outdoor stage|открытая сцена
+W|a waiting time|время ожидания
+W|a crowded entrance|переполненный вход
+W|a public review|публичный отзыв
+D|Hana|The music was much better than I expected.|Музыка была намного лучше, чем я ожидала.
+D|Elliot|Yes, but the entrance was more crowded than last year.|Да, но у входа было больше людей, чем в прошлом году.
+D|Hana|The food stalls were not as expensive as I feared.|Еда в палатках была не такой дорогой, как я боялась.
+D|Elliot|I'd go again if they improved the entrance arrangements.|Я бы пошёл снова, если бы они улучшили организацию входа.
+P|The programme was varied, although some queues were long.|Программа была разнообразной, хотя некоторые очереди были длинными.
+R|Hana and Elliot visited a local festival that included music, food stalls and craft demonstrations. They arrived in the late afternoon and found a long queue near the main entrance. Once inside, they discovered a smaller stage with acoustic music and enjoyed a performance by a local band. They also found a reasonably priced meal.
+R|On the way home, they discussed whether to recommend the festival. Hana wanted to praise the musicians and the varied programme. Elliot thought a public review should also mention the crowded entrance and suggest clearer signs. They agreed to describe their own experience rather than claim that every visitor had the same problems.
+Q|What caused a delay when they arrived?|A long entrance queue|A cancelled concert|An expensive meal
+Q|What did they enjoy?|An acoustic performance|A private hotel|A train journey
+Q|What improvement did Elliot suggest?|Clearer entrance signs|Removing all food stalls|Increasing every price
+L|How did Hana describe the music?|Much better than expected|Worse than expected|Too quiet to hear
+G|Comparatives and as ... as|Для сравнения употребляй -er или more; as ... as — равенство; not as ... as — меньшая степень. Much усиливает сравнительную форму.|much better than; not as crowded as|The food was not as expensive as I feared.|Не соединяй more и сравнительное -er: more better.
+E|The second stage was much ___ than the first.|quieter|more quieter|quietest than|Much + comparative.
+E|The meal wasn't as expensive ___ I expected.|as|than|that|Not as ... as.
+E|The entrance was ___ crowded than last year.|more|most|much crowded than|More + longer adjective + than.
+T|The small hotel was ___ cleaner than the old one.|much|more cleaner|most|Much intensifies a comparative.
+T|The new ticket isn't as cheap ___ the old ticket.|as|than|so that|As ... as.
+T|Which compares two routes correctly?|This route is shorter than that one.|This route is more shorter.|This route is shortest than that one.|Shorter + than.
+S|Compare two imaginary visits to a festival using comparatives.
+S|Explain which part of an event exceeded your expectations.
+S|Give one positive observation and one evidence-based criticism.
+S|Ask an organiser about access when the entrance is crowded.
+S|Recommend a festival conditionally and explain why.
+Y|Write a balanced public review of a fictional festival in 100 words.
+Y|Write a private suggestion to an organiser about queue management.
+Y|Compare two performances for a friend who prefers quiet music.
+N|festival /ˈfestɪvəl/; queue /kjuː/; practise the weak second as in not as expensive as.|The music was much better than I expected, but the entrance was more crowded than last year.
+===
+178|Returning to exercise gradually|Постепенное возвращение к физической активности|Описать изменение привычек и план постепенного возвращения без необоснованных обещаний.
+W|a daily walk|ежедневная прогулка
+W|a gradual increase|постепенное увеличение
+W|a realistic target|реалистичная цель
+W|a rest day|день отдыха
+W|a training log|дневник тренировок
+W|a change in routine|изменение распорядка
+D|Tess|I haven't walked regularly for several months.|Я не гуляла регулярно несколько месяцев.
+D|Rob|Why don't we start with a short walk around the park?|Почему бы нам не начать с короткой прогулки по парку?
+D|Tess|That sounds manageable, provided we keep a comfortable pace.|Это кажется посильным, при условии, что мы будем идти в комфортном темпе.
+D|Rob|We can review the plan at the end of the week.|Можем пересмотреть план в конце недели.
+P|I've been trying to build a more regular routine.|Я стараюсь выработать более регулярный распорядок.
+R|Tess used to walk to work, but her new job involves a much longer journey by bus. Over the last few months, she has spent less time outdoors and has missed her regular walks. Her friend Rob suggests meeting in the park twice a week. They agree to choose a short route and adjust it if necessary.
+R|Tess keeps a simple log of when she walks and how the activity feels. She does not treat the first week as a competition and does not promise to walk every day. Instead, she wants to find a routine that fits her work and family commitments. They arrange to review their plan on Sunday.
+Q|Why did Tess stop walking to work?|Her new job requires a longer bus journey|She sold her walking shoes|The park closed permanently
+Q|How often do they initially plan to meet?|Twice a week|Every morning|Once a month
+Q|What is Tess's aim?|A routine that fits her commitments|Winning a competition|Completing a marathon immediately
+L|What condition does Tess mention?|A comfortable pace|An expensive gym|A fixed speed
+G|Present Perfect Continuous|Have/has been + -ing подчёркивает процесс, который начался в прошлом и связан с настоящим; since — точка начала, for — период.|I've been walking for two weeks.|I've been trying to build a regular routine.|Не используй have been walk; нужна форма -ing.
+E|She ___ to walk more often recently.|has been trying|has been try|is been trying|Present Perfect Continuous.
+E|They have been meeting in the park ___ two weeks.|for|since|during since|For + duration.
+E|He has been working from home ___ March.|since|for|during for|Since + starting point.
+T|We ___ on the new project since Monday.|have been working|have been work|are been working|Have been + -ing.
+T|I've been learning to draw ___ six months.|for|since|from since|For + period.
+T|Which emphasises a continuing activity?|She's been practising lately.|She practised yesterday at noon.|She will practise next year.|Present Perfect Continuous links recent activity to now.
+S|Explain a change in your usual routine and its consequences.
+S|Suggest a realistic shared activity that can be adjusted.
+S|Use for and since to describe recent habits.
+S|Explain how a short log might help someone review a plan.
+S|Role-play changing a fictional walking arrangement after a busy week.
+Y|Write a message suggesting an easy shared walk with a flexible time.
+Y|Describe a change in routine using Present Perfect Continuous.
+Y|Write a weekly reflection distinguishing a plan from activities actually completed.
+N|gradual /ˈɡrædʒuəl/; comfortable /ˈkʌmftəbəl/ (variants exist); practise contraction I've been.|I've been trying to build a more regular routine for the last few weeks.
+===
+179|Resolving two conflicting invitations|Два приглашения на одно время|Сопоставить обязательства, вежливо отказаться и предложить альтернативу.
+W|a prior commitment|предыдущее обязательство
+W|an overlapping event|мероприятие в то же время
+W|a polite refusal|вежливый отказ
+W|an alternative date|другая дата
+W|an invitation reply|ответ на приглашение
+W|a schedule conflict|конфликт расписания
+D|Asha|Could you come to my birthday dinner on Friday?|Ты мог бы прийти на мой день рождения в пятницу?
+D|Max|I'd love to, but I've already agreed to help my sister that evening.|С удовольствием, но я уже согласился помочь сестре в тот вечер.
+D|Asha|Perhaps we could meet for coffee on Sunday instead.|Может быть, вместо этого встретимся за кофе в воскресенье?
+D|Max|That would be lovely; I'll check the time with you tomorrow.|Было бы здорово; завтра уточню с тобой время.
+P|I can't make Friday, but I hope we can find another date.|Я не смогу в пятницу, но надеюсь, что найдём другую дату.
+R|Max receives two invitations for the same Friday evening. He has already promised to help his sister prepare for a move. His friend Asha then invites him to a birthday dinner. Max would like to attend, but he does not want to cancel his earlier commitment without discussing it with his sister.
+R|He replies to Asha promptly and thanks her for the invitation. He explains that he is unavailable on Friday, without sharing unnecessary details about his sister. Asha suggests a coffee on Sunday. Max accepts the idea but says he needs to check the exact time. Both friends appreciate the honest reply and avoid making assumptions about each other's priorities.
+Q|What had Max already promised?|To help his sister prepare for a move|To attend Asha's dinner|To work all weekend
+Q|Why does he reply promptly?|To explain that he is unavailable|To demand a different birthday|To cancel his sister's plans
+Q|What is still uncertain?|The exact time on Sunday|The day of the dinner|Whether Asha knows Max
+L|Which alternative does Asha suggest?|Coffee on Sunday|Lunch on Friday|A meeting on Monday
+G|Polite refusals with would and contrast|I'd love to, but ... смягчает отказ. Could и would помогают предложить альтернативу; already + Present Perfect сообщает о существующем обязательстве.|I'd love to, but I've already...; Could we...?|I'd love to come, but I've already made plans.|Не обещай подтверждённое время словами I'll check the time.
+E|I'd love ___, but I have another appointment.|to come|coming to|come to|Would love + to-infinitive.
+E|Perhaps we ___ meet on Sunday instead.|could|must to|could to|Could + base verb suggests an option.
+E|I ___ already agreed to help my sister.|have|am|will have yesterday|Present Perfect links earlier commitment to now.
+T|I'd love ___ your exhibition, but I'm away that day.|to visit|visit to|visiting to|Would love + to-infinitive.
+T|Which proposes an alternative rather than confirms it?|Could we try Tuesday instead?|Tuesday is definitely booked.|I met you on Tuesday.|Could is a suggestion.
+T|She ___ already made another arrangement.|has|is|have|Has + V3 for third person singular.
+S|Accept an invitation in principle but explain a scheduling conflict.
+S|Suggest a different date without insisting that someone change their event.
+S|Describe the difference between tentative and confirmed arrangements.
+S|Role-play a friend who is disappointed but respects a prior commitment.
+S|Summarise the final arrangement and what still needs checking.
+Y|Write a polite refusal of an invitation with a realistic alternative.
+Y|Draft a reply to someone who has two conflicting commitments.
+Y|Write a short confirmation after both people agree on a new time.
+N|commitment /kəˈmɪtmənt/; invitation /ˌɪnvɪˈteɪʃən/; use a gentle fall on I'd love to, but.|I'd love to come, but I've already agreed to help my sister that evening.
+===
+180|A month of changed plans|Итог месяца: изменившиеся планы|Обобщить опыт, объяснить причины изменений и предложить реалистичный следующий шаг.
+W|a monthly reflection|итоговое размышление за месяц
+W|a revised goal|пересмотренная цель
+W|a missed deadline|пропущенный срок
+W|a useful lesson|полезный урок
+W|a practical adjustment|практическая корректировка
+W|a remaining difficulty|оставшаяся трудность
+D|Yuri|I managed to finish most of my tasks this month.|Мне удалось завершить большинство задач в этом месяце.
+D|Rose|What prevented you from finishing the others?|Что помешало тебе закончить остальные?
+D|Yuri|Two appointments changed, so I had to revise my plan.|Две встречи перенесли, поэтому пришлось пересмотреть план.
+D|Rose|What will you do differently next month?|Что ты сделаешь иначе в следующем месяце?
+P|I've learned to leave some time for unexpected changes.|Я научился оставлять немного времени на неожиданные изменения.
+R|At the end of a busy month, Yuri reviews a list of goals he wrote four weeks earlier. He had hoped to complete a short course, organise a family gathering and repair an old bicycle. He completed the course and arranged the gathering, but two appointments changed and he had to postpone the bicycle repair.
+R|Rather than mark the whole month as a failure, Yuri records what was completed and what prevented him from finishing the remaining task. He notices that his original plan left no time for unexpected events. Next month, he intends to choose fewer main goals and keep some time available for changes. Rose helps him identify a realistic next step.
+Q|Which task was postponed?|The bicycle repair|The completed course|The family gathering
+Q|What was missing from the original plan?|Time for unexpected changes|A list of goals|A calendar month
+Q|What does Yuri intend to do next month?|Choose fewer main goals and leave spare time|Promise to finish everything immediately|Stop planning altogether
+L|Why did Yuri revise his plan?|Two appointments changed|He lost his bicycle|Rose cancelled the course
+G|Manage to, prevent from and reason|Manage to + глагол описывает достигнутый результат; prevent + объект + from + -ing — помешать; so вводит следствие.|managed to finish; prevented me from leaving; so I changed it|I managed to finish most tasks, so I revised the remaining goal.|Не используй prevented me to finish.
+E|She managed ___ the course before the deadline.|to finish|finishing to|finish to|Manage + to-infinitive.
+E|The delay prevented us ___ on time.|from arriving|to arrive|arrived|Prevent + object + from + -ing.
+E|The appointment changed, ___ I revised my plan.|so|because of that of|despite of|So introduces a consequence.
+T|He managed ___ the report despite the interruption.|to complete|completing to|completed|Manage + to-infinitive.
+T|Heavy rain prevented them ___ the outdoor event.|from holding|to hold|held|Prevent + object + from + gerund.
+T|Which clearly separates cause and result?|The room was unavailable, so we moved the meeting.|We moved the room, because unavailable so.|The room was unavailable despite of we moved.|So connects consequence to cause.
+S|Summarise three fictional goals, including one unfinished task.
+S|Explain what prevented completion without blaming another person unfairly.
+S|Describe something you managed to do despite an unexpected change.
+S|Give feedback on a plan with too many commitments.
+S|Present a revised plan for next month with one measurable outcome.
+Y|Write a monthly reflection with completed, postponed and revised goals.
+Y|Write a factual update explaining why a deadline changed.
+Y|Prepare a concise plan for the next month that includes time for unexpected events.
+N|reflection /rɪˈflekʃən/; deadline /ˈdedlaɪn/; pronounce the final consonant in managed to clearly.|I managed to finish most of my tasks, but two appointments changed and I had to revise my plan.
+===
+181|A damaged parcel at delivery|Повреждённая посылка|Описать наблюдаемое состояние посылки, запросить решение и отличать факт от предположения.
+W|a damaged parcel|повреждённая посылка
+W|a delivery label|этикетка доставки
+W|a photograph of damage|фотография повреждения
+W|a replacement item|товар на замену
+W|a refund request|запрос возврата денег
+W|a case reference|номер обращения
+D|Customer|The parcel was delivered this morning, but the box is damaged.|Посылку доставили сегодня утром, но коробка повреждена.
+D|Agent|Has the item itself been damaged as well?|Сам товар тоже повреждён?
+D|Customer|I haven't opened the inner packaging yet.|Я ещё не вскрывал внутреннюю упаковку.
+D|Agent|Please send a photograph of the box and the delivery label.|Пожалуйста, пришлите фотографию коробки и этикетки доставки.
+P|I would like to know what replacement options are available.|Я хотел бы узнать, какие варианты замены доступны.
+R|A customer receives a parcel containing a desk lamp. One corner of the outer box is crushed, and there is a small tear near the delivery label. The customer photographs the box before opening it. He contacts the retailer and describes what he can see, without claiming that the courier caused the damage.
+R|The support agent asks whether the lamp itself is damaged. The customer explains that he has not checked the inner packaging yet. The agent requests photographs and provides a case reference. She says the retailer can review the evidence and explain the available options. No refund or replacement is confirmed during this first conversation.
+Q|What does the customer photograph first?|The outer box|The desk lamp after repair|The courier's car
+Q|What remains uncertain?|Whether the lamp itself is damaged|Whether the box has a crushed corner|Whether the parcel was delivered
+Q|What is confirmed at the end?|A case reference|A full refund|A replacement delivery date
+L|What does the agent request?|A photo of the box and label|A new payment|A telephone number of the courier
+G|Present and past passive|Passive: be + V3; Past Simple Passive — was/were + V3; Present Perfect Passive — has/have been + V3.|was delivered; has been damaged|The parcel was delivered this morning.|Не опускай been в Present Perfect Passive.
+E|The package ___ yesterday afternoon.|was delivered|was deliver|has deliver yesterday|Past Simple Passive.
+E|The case ___ opened by customer support.|has been|has be|is been|Has been + V3 in the perfect passive.
+E|The goods ___ checked before dispatch in the usual process.|are|has|is|Plural goods requires are in the present passive.
+T|The notice ___ sent last Friday.|was|has yesterday|were|Singular notice + was + V3.
+T|Two items have ___ returned this week.|been|be|being|Present Perfect Passive requires been.
+T|Which reports a fact without blaming a specific person?|The screen was scratched when I received it.|The courier definitely scratched it.|The warehouse must have broken it on purpose.|The first sentence reports observed condition without asserting cause.
+S|Describe visible damage to a fictional delivery without guessing its cause.
+S|Ask a customer support agent about replacement options.
+S|Use a passive sentence to report when a parcel arrived.
+S|Explain the distinction between a case reference and an approved refund.
+S|Role-play a follow-up conversation after inspecting the inner packaging.
+Y|Write a factual support request for a damaged parcel, with a specific request.
+Y|Write a short condition report for a fictional item using passive forms.
+Y|Draft a follow-up email referring to a case number and asking for the next step.
+N|parcel /ˈpɑːsəl/; damaged /ˈdæmɪdʒd/; pronounce final -ed in delivered and checked.|The parcel was delivered this morning, but the outer box has been damaged.

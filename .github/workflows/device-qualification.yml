@@ -38,11 +38,26 @@ jobs:
         with:
           packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
           log-accepted-android-sdk-licenses: 'false'
+      - name: Generate frozen main-route neural build inputs
+        env:
+          ORT_DISABLE_TELEMETRY: '1'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python3 -m pip install piper-tts==1.8.0 onnxruntime==1.32.0 numpy==2.5.5
+          python3 scripts/fetch_main_neural_models_112.py
+          python3 scripts/build_main_neural_112.py
+          python3 scripts/import_main_neural.py research-evidence/main-neural
       - name: Generate the same offline audio assets
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends espeak ffmpeg
           python3 scripts/build_context_audio.py
+          python3 scripts/compile_foundations_104.py --check
+          python3 scripts/compile_rza_depth_104.py --check
+          python3 scripts/build_foundation_audio.py
+          python3 scripts/compile_foundation_practice_105.py --check
+          python3 scripts/build_foundation_practice_audio.py
       # The pilot is a qualified immutable research artifact, not a network dependency in the APK.
       - name: Fetch qualified neural pilot
         uses: actions/download-artifact@v4
@@ -186,9 +201,10 @@ jobs:
         run: |
           set -o pipefail
           # Retry only a positively identified dependency HTTP 429, never a failing test.
+          expected_context_count="$(python3 -c 'import json; print(json.load(open("data/curriculum/inventory.json"))["contexts"])')"
           for attempt in 1 2 3; do
             log="device-evidence/gradle-attempt-$attempt.log"
-            if gradle --no-daemon :app:connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.wolfie.english.DeviceQualificationTest 2>&1 | tee "$log"; then exit 0; fi
+            if gradle --no-daemon :app:connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.wolfie.english.DeviceQualificationTest -Pandroid.testInstrumentationRunnerArguments.expectedContextCount="$expected_context_count" 2>&1 | tee "$log"; then exit 0; fi
             if ! grep -Eq 'Received status code 429 from server|HTTP[^ ]* 429|Too Many Requests' "$log" || [ "$attempt" = 3 ]; then exit 1; fi
             if grep -Eq 'Starting [0-9]+ tests on|tests completed,.*failed|There were failing tests' "$log"; then exit 1; fi
             sleep "$((attempt * 20))"
@@ -247,7 +263,8 @@ jobs:
           grep -F "name='com.wolfie.english' versionCode='22'" device-evidence/upgrade/old-package.txt
           expected_new_code="$(awk '$1 == "versionCode" {print $2; exit}' app/build.gradle)"
           expected_new_name="$(awk -F"'" '/versionName/ {print $2; exit}' app/build.gradle)"
-          test -n "$expected_new_code"
+          [[ "$expected_new_code" =~ ^[1-9][0-9]*$ ]]
+          test "$expected_new_code" -gt 22
           test -n "$expected_new_name"
           grep -F "name='com.wolfie.english' versionCode='$expected_new_code'" device-evidence/upgrade/new-package.txt
           grep -F "versionName='$expected_new_name'" device-evidence/upgrade/new-package.txt
@@ -260,10 +277,10 @@ jobs:
           grep -F 'OK (1 test)' device-evidence/upgrade/seed.txt
           adb shell am force-stop com.wolfie.english
           adb install -r "$RUNNER_TEMP/new-test.apk" | tee device-evidence/upgrade/install-new.txt
-          adb shell am instrument -w -e class 'com.wolfie.english.UpgradeQualificationTest#verifyNew' com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee device-evidence/upgrade/verify.txt
+          adb shell am instrument -w -e expectedNewVersionCode "$expected_new_code" -e class 'com.wolfie.english.UpgradeQualificationTest#verifyNew' com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee device-evidence/upgrade/verify.txt
           grep -F 'OK (1 test)' device-evidence/upgrade/verify.txt
           adb shell am force-stop com.wolfie.english
-          adb shell am instrument -w -e class 'com.wolfie.english.UpgradeQualificationTest#verifyNew' com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee device-evidence/upgrade/restart.txt
+          adb shell am instrument -w -e expectedNewVersionCode "$expected_new_code" -e class 'com.wolfie.english.UpgradeQualificationTest#verifyNew' com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee device-evidence/upgrade/restart.txt
           grep -F 'OK (1 test)' device-evidence/upgrade/restart.txt
           echo 'PASS: same disposable test key update, not owner signing'
       - name: Capture failure diagnostics even when instrumentation fails

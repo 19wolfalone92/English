@@ -11,6 +11,7 @@ import android.graphics.Color;
 import android.view.View;
 import android.view.WindowInsets;
 import android.speech.tts.TextToSpeech;
+import android.speech.tts.Voice;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebView;
@@ -25,6 +26,7 @@ import java.util.Locale;
 /** Offline activity: bundled HTML, verified progress transactions and native TTS. */
 public final class MainActivity extends Activity {
     private WebView webView;
+    private LocalTools localTools;
     private ProgressVault progress;
     private String pendingBackup;
     private static final int EXPORT_REQUEST=1043, IMPORT_REQUEST=1044;
@@ -70,7 +72,12 @@ public final class MainActivity extends Activity {
         webView.getSettings().setAllowFileAccessFromFileURLs(false);
         webView.getSettings().setAllowUniversalAccessFromFileURLs(false);
         webView.addJavascriptInterface(new Bridge(), "WolfieAndroid");
+        localTools=new LocalTools(this,webView);
+        webView.addJavascriptInterface(localTools,"WolfieLocal");
         webView.setWebViewClient(new WebViewClient() {
+            @Override public android.webkit.WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
+                return localTools.intercept(request);
+            }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 return !LOCAL_URL.equals(request.getUrl().toString());
             }
@@ -86,9 +93,22 @@ public final class MainActivity extends Activity {
 
     private boolean configureTts(Locale locale) {
         if (!ttsInitialized || tts == null) return false;
-        int available = tts.isLanguageAvailable(locale);
-        if (available < TextToSpeech.LANG_AVAILABLE) return false;
-        return tts.setLanguage(locale) >= TextToSpeech.LANG_AVAILABLE;
+        // Require an installed offline voice of the requested locale. Never
+        // silently fall back to a voice that needs a network connection.
+        try {
+            java.util.Set<Voice> voices = tts.getVoices();
+            if (voices == null) return false;
+            Voice best = null;
+            for (Voice v : voices) {
+                if (v == null || v.isNetworkConnectionRequired() || v.getLocale() == null
+                    || !v.getLocale().getLanguage().equals(locale.getLanguage())
+                    || !v.getLocale().getCountry().equals(locale.getCountry())
+                    || (v.getFeatures() != null && v.getFeatures().contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED))) continue;
+                if (best == null || v.getQuality() > best.getQuality()
+                    || (v.getQuality() == best.getQuality() && v.getName().compareTo(best.getName()) < 0)) best = v;
+            }
+            return best != null && tts.setVoice(best) == TextToSpeech.SUCCESS;
+        } catch (RuntimeException unavailable) { return false; }
     }
 
     private void setSystemBarIconMode(boolean dark) {
@@ -154,9 +174,7 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public boolean isSpeechAvailableFor(String languageTag) {
             if (!ttsInitialized || tts == null) return false;
             Locale locale = speechLocale(languageTag);
-            int available = tts.isLanguageAvailable(locale);
-            if (available < TextToSpeech.LANG_AVAILABLE) return false;
-            return tts.setLanguage(locale) >= TextToSpeech.LANG_AVAILABLE;
+            return configureTts(locale);
         }
         @JavascriptInterface public void recognizeSpeech() { recognizeSpeechFor("en-US"); }
         @JavascriptInterface public void recognizeSpeechFor(String languageTag) {
@@ -179,6 +197,7 @@ public final class MainActivity extends Activity {
 
     @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
+        if(localTools!=null&&localTools.result(requestCode,resultCode,data))return;
         if (requestCode == EXPORT_REQUEST || requestCode == IMPORT_REQUEST) {
             if(resultCode!=RESULT_OK||data==null||data.getData()==null){pendingBackup=null;backupStatus("Cancelled");return;}
             Uri uri=data.getData();
@@ -218,8 +237,13 @@ public final class MainActivity extends Activity {
     private void backupToWeb(String data) {
         if(webView!=null&&!isDestroyed())webView.evaluateJavascript("if(window.WOLFIE_BACKUP_IMPORT){window.WOLFIE_BACKUP_IMPORT("+JSONObject.quote(data)+");}",null);
     }
+    @Override protected void onPause() {
+        if(localTools!=null)localTools.pause();
+        super.onPause();
+    }
     @Override protected void onDestroy() {
-        if (webView != null) { webView.removeJavascriptInterface("WolfieAndroid"); webView.destroy(); webView=null; }
+        if(localTools!=null)localTools.close();
+        if (webView != null) { webView.removeJavascriptInterface("WolfieLocal"); webView.removeJavascriptInterface("WolfieAndroid"); webView.destroy(); webView=null; }
         if (tts != null) { tts.stop(); tts.shutdown(); }
         super.onDestroy();
     }

@@ -1,0 +1,30 @@
+{
+  "repository": "rhasspy/piper-voices",
+  "revision": "7d1912925c997866f80a3948d2122926c87a6058",
+  "files": [
+    {
+      "name": "en_US-ljspeech-medium.onnx",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/7d1912925c997866f80a3948d2122926c87a6058/en/en_US/ljspeech/medium/en_US-ljspeech-medium.onnx",
+      "bytes": 63531379,
+      "sha256": "6f52a751e2349abe7a76735eb09dc1875298c77ea2342ffd2fef79ff81b87f22"
+    },
+    {
+      "name": "en_US-ljspeech-medium.onnx.json",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/7d1912925c997866f80a3948d2122926c87a6058/en/en_US/ljspeech/medium/en_US-ljspeech-medium.onnx.json",
+      "bytes": 4972,
+      "sha256": "141d612cc0a95ed7efc1ca936b845c2364967f2e9217c5dbfcf69fc4d6c65860"
+    },
+    {
+      "name": "en_GB-alba-medium.onnx",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/7d1912925c997866f80a3948d2122926c87a6058/en/en_GB/alba/medium/en_GB-alba-medium.onnx",
+      "bytes": 63221984,
+      "sha256": "1f9da809b6da1ef4190bb5dd6cce4f4af803274539e9cf9e0693085150bac3d7"
+    },
+    {
+      "name": "en_GB-alba-medium.onnx.json",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/7d1912925c997866f80a3948d2122926c87a6058/en/en_GB/alba/medium/en_GB-alba-medium.onnx.json",
+      "bytes": 6295,
+      "sha256": "ed4b1f015a8aae5eb26d4bdeed7b712c660f5698a0dd954aa6df9c8be60b900b"
+    }
+  ]
+}

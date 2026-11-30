@@ -1,0 +1,503 @@
+241|A specification with an ambiguous requirement|Неоднозначное требование спецификации|Объяснять требования и формулировать проверяемые критерии приёмки.
+W|an acceptance criterion~критерий приёмки;an ambiguity~неоднозначность;a measurable requirement~измеримое требование;an operating condition~условие эксплуатации;a verification method~метод проверки;a tolerance~допуск
+D|Ada~The specification says the response must be fast.~В спецификации сказано, что ответ должен быть быстрым.
+D|Rob~Under which operating conditions?~При каких условиях эксплуатации?
+D|Ada~Those conditions have not been defined.~Эти условия не определены.
+D|Rob~We need an agreed test before we can accept the system.~Нам нужен согласованный тест, прежде чем принять систему.
+P|A requirement should be measurable under stated conditions.~Требование должно быть измеримым при указанных условиях.
+R|A team reviews a fictional specification for a document-search application. One requirement says that the system must respond quickly, without defining what quickly means or how many documents will be present. The developer demonstrates a search of a small folder, while the customer expects to search a much larger archive. Both believe they are interpreting the requirement reasonably.
+R|The reviewer recommends replacing the vague wording with a measurable target, a defined dataset and a stated measurement procedure. The parties will agree on the actual limits rather than borrow numbers from an unrelated project. They also specify what happens when the dataset is unavailable. The new wording makes disagreements easier to identify before acceptance.
+Q|What is ambiguous?~The required response speed~The customer's company name~The spelling of archive
+Q|Why does the demonstration differ from expectations?~It uses a smaller dataset~It uses the agreed dataset exactly~The customer requests a new colour
+Q|What should accompany the measurable target?~A defined dataset and measurement procedure~A marketing slogan~A competitor's logo
+L|What does Rob require before acceptance?~An agreed test~A verbal compliment~A new office
+G|Passive modal requirements~Must/should + be + V3 формулируют требования без указания исполнителя.~must be + past participle~The conditions must be defined.~Не пропускай be в модальном пассиве.
+E|The dataset must ___ identified before testing.~be~been~being~Must be + V3.
+E|The results should be ___ under the same conditions.~measured~measure~measuring~Пассив: be + V3.
+E|An ambiguous criterion cannot ___ verified reliably.~be~been~being~Cannot be + V3.
+T|The delivery format must be ___ in writing.~specified~specify~specifying~Пассивный причастный оборот.
+T|Every test result should ___ traceable to its input.~be~being~been~Should be + adjective.
+T|Which states a testable requirement without inventing limits?~The maximum response time must be agreed before testing.~The system must be fast enough somehow.~The maximum time must agreed.~Must be agreed — корректный пассив.
+S|Explain why fast is not a measurable requirement.~Ask the customer to define the expected dataset.~Describe a fair verification procedure.~Identify a condition that could invalidate a test.~Role-play a reviewer requesting clarification.
+Y|Rewrite a vague fictional requirement as a measurable specification with placeholders for agreed limits.~Draft a request for acceptance criteria.~Describe the difference between a demonstration and a qualification test.
+N|specification /ˌspesɪfɪˈkeɪʃən/; ambiguity /ˌæmbɪˈɡjuːəti/; stress must be.~The requirement must be measurable under conditions agreed before testing.
+===
+251|A support call about an intermittent defect|Звонок в поддержку о непостоянном дефекте|Передавать симптомы, границы наблюдений и условия воспроизведения дефекта.
+W|an intermittent fault~периодический дефект;a reproducible case~воспроизводимый случай;an event log~журнал событий;a triggering condition~условие возникновения;a timestamp~метка времени;a workaround~временный обход проблемы
+D|Eve~The display freezes occasionally after we open a large file.~Экран иногда зависает после открытия большого файла.
+D|Ian~Can you reproduce it with a smaller file?~Можете воспроизвести это с меньшим файлом?
+D|Eve~Not so far; we have saved the event log.~Пока нет, мы сохранили журнал событий.
+D|Ian~Please send the file size and the time of the incident.~Пожалуйста, пришлите размер файла и время события.
+P|The symptom has been observed, but its cause has not been established.~Симптом наблюдался, но его причина не установлена.
+R|A technician contacts support about a fictional monitoring application that occasionally stops responding while displaying archived information. The application resumes after being restarted, but restarting it does not explain the underlying problem. The technician notes the time, the file size and the actions immediately before each incident. She keeps a copy of the event log.
+R|The support engineer asks whether the issue occurs with smaller archives and whether the same sequence produces the fault every time. The technician reports that neither question has a confirmed answer yet. Together they define a reproducible test case and distinguish the temporary workaround from a permanent correction. Their discussion avoids claiming a root cause before evidence is collected.
+Q|What makes the application respond again?~Restarting it~Changing its name~Deleting the event log
+Q|What does the technician preserve?~An event log and incident details~Only a verbal description~A new unrelated archive
+Q|What is not established yet?~The underlying cause~The existence of a symptom~The support contact
+L|Which information does Ian request?~File size and incident time~A password and bank card~The colour of the monitor
+G|Present perfect passive~Has/have been + V3 связывает выполненное действие с текущим состоянием.~has been + V3~The fault has been observed twice.~Не говори has been observe.
+E|The incident has been ___.~recorded~record~recording~Been + V3.
+E|The cause ___ not been identified yet.~has~have~is~Cause — ед. число.
+E|Two logs have been ___ for review.~saved~save~saving~Have been + V3.
+T|The missing documents ___ been recovered.~have~has~are~Documents — мн. число.
+T|The reported symptom has not been ___ independently.~reproduced~reproduce~reproducing~Present perfect passive.
+T|Which statement avoids claiming a root cause?~The error has been observed, but its cause remains unknown.~The cause has been proved because a symptom exists.~The error has observed itself.~Первое отделяет наблюдение от причины.
+S|Describe an intermittent software symptom without diagnosing it.~Ask support what evidence it needs.~Explain why restarting is not a permanent fix.~Describe a controlled reproduction attempt.~Summarise the unresolved questions after the call.
+Y|Write a fictional support ticket with steps and observations.~Draft a follow-up message after an unsuccessful reproduction attempt.~Explain the difference between a workaround and a verified correction.
+N|intermittent /ˌɪntəˈmɪtənt/; reproducible /ˌriːprəˈdjuːsəbəl/; chunk the passive construction.~The incident has been recorded, but the cause has not been established.
+===
+252|An engineering change request|Запрос инженерного изменения|Писать запрос изменения, описывая основание, затронутые элементы и проверку.
+W|a change request~запрос на изменение;the affected scope~затронутый объём;a revision history~история редакций;a dependency~зависимость;a rollback plan~план возврата;an approval record~запись согласования
+D|Zoe~The drawing revision changes one equipment label.~Редакция чертежа меняет одну маркировку оборудования.
+D|Tim~Does the change affect the corresponding signal list?~Изменение затрагивает соответствующий список сигналов?
+D|Zoe~That dependency needs to be checked.~Эту зависимость необходимо проверить.
+D|Tim~Please document the scope before requesting approval.~Пожалуйста, опишите объём до запроса согласования.
+P|The requested change should be traceable to its documented reason.~Запрошенное изменение должно прослеживаться до документированного основания.
+R|A fictional engineering team receives a request to correct a label in a set of training drawings. The correction seems small, but the same label appears in a signal list and an inspection form. If only one document were amended, readers could encounter conflicting identifiers. The engineer prepares a change request instead of editing the approved files without a record.
+R|The request describes the reason, the affected documents and the checks required after the change. It also identifies the earlier revision that would be restored if the proposal were rejected. A reviewer will decide whether the scope is complete. This language exercise describes document control, not an instruction to change live equipment.
+Q|Why could a single document edit create a problem?~The label appears in other documents~The drawing is never used~The team has no computers
+Q|What is prepared before editing approved files?~A change request~A verbal instruction only~A new unrelated drawing
+Q|What should a reviewer assess?~Whether the scope is complete~The engineer's handwriting~The colour of the approval form
+L|Which dependency is questioned?~The corresponding signal list~A building permit~A travel schedule
+G|Need to be + past participle~Need(s) to be + V3 описывает необходимость действия над объектом.~needs to be + V3~The dependency needs to be checked.~Не говори needs to checked.
+E|The affected drawing needs ___ reviewed.~to be~to been~being to~Needs to be + V3.
+E|The previous revisions need to be ___.~retained~retain~retaining~Пассив требует V3.
+E|The change should be approved before it ___ implemented.~is~will is~be~Before + настоящее время.
+T|The reference numbers need ___ confirmed.~to be~to been~to being~Need to be + V3.
+T|The new checklist must be ___ against the old version.~compared~compare~comparing~Must be + V3.
+T|Which properly requests a controlled change?~The affected documents need to be identified before approval.~The documents need to identified.~The documents need be identify.~Need to be + identified.
+S|Explain the reason for a fictional document correction.~List the documents that may be affected.~Ask a reviewer to confirm the proposed scope.~Describe the purpose of retaining an earlier revision.~Explain why changing a label is not necessarily isolated.
+Y|Write a change request for a fictional documentation mismatch.~Draft an approval enquiry listing dependencies.~Prepare a short record of the planned verification steps.
+N|revision /rɪˈvɪʒən/; dependency /dɪˈpendənsi/; stress affected scope.~The affected documents need to be identified before the change is approved.
+===
+253|Two readings from different instruments|Два показания разных приборов|Описывать расхождения измерений, не делая неподтверждённых технических выводов.
+W|a measurement discrepancy~расхождение измерений;measurement uncertainty~неопределённость измерения;a reference instrument~эталонный прибор;repeatability~повторяемость;a measurement range~диапазон измерения;an observation~наблюдение
+D|Lin~The two instruments indicate different values.~Два прибора показывают разные значения.
+D|Kev~Were they used under the same conditions?~Их использовали в одинаковых условиях?
+D|Lin~The record does not confirm that.~Запись этого не подтверждает.
+D|Kev~Then we cannot determine the reason from these readings alone.~Тогда мы не можем установить причину только по этим показаниям.
+P|The discrepancy warrants investigation, but it does not identify a faulty instrument.~Расхождение требует исследования, но не указывает, какой прибор неисправен.
+R|During a fictional classroom measurement exercise, two instruments display slightly different values. One student immediately concludes that the second instrument is defective. The instructor asks whether the measurement points, ranges and environmental conditions were identical. The worksheet records the displayed values but not all of these conditions, so the comparison is incomplete.
+R|The class discusses how to document a controlled comparison with suitable reference equipment. They also consider measurement uncertainty and repeatability rather than treating every difference as evidence of failure. No operational limit or actual instrument procedure is specified in this language exercise. The objective is to explain why an observation may justify investigation without supporting a particular diagnosis.
+Q|What was omitted from the worksheet?~Some measurement conditions~Both displayed values~The fact that there were two instruments
+Q|What should be considered besides the values?~Uncertainty and repeatability~Only instrument colour~The students' ages
+Q|What is the language objective?~Separate an observation from a diagnosis~Declare an actual instrument unsafe~Supply a universal tolerance
+L|What does Kev say cannot be determined?~The reason for the discrepancy~Whether two readings exist~The wording of the question
+G|Cannot infer / might indicate~Cannot determine from X alone ограничивает вывод; might indicate выражает гипотезу.~cannot + base; might + base~The difference might indicate a measurement problem.~Не превращай возможность в установленный факт.
+E|The figures alone cannot ___ the cause.~establish~established~establishes~Cannot + инфинитив.
+E|The difference might ___ related to the setup.~be~been~being~Might be.
+E|It is unclear whether the conditions ___ identical.~were~was~being~Conditions — мн. число.
+T|A missing entry may ___ an incomplete record.~indicate~indicates~indicated~May + инфинитив.
+T|These observations are insufficient ___ a diagnosis.~for~of to~at~Insufficient for + noun.
+T|Which avoids a premature diagnosis?~The results differ, but further evidence is required.~The second instrument is certainly broken because values differ.~The results might differs.~Первое ограничивает вывод.
+S|Describe the observed discrepancy neutrally.~Ask which measurement conditions were recorded.~Explain why repeatability matters.~Distinguish a hypothesis from a diagnosis.~Summarise what remains unknown in the fictional exercise.
+Y|Write a neutral measurement-observation note.~Draft clarification questions for the worksheet.~Compare a premature conclusion with a cautious one.
+N|uncertainty /ʌnˈsɜːtənti/; repeatability /rɪˌpiːtəˈbɪləti/; contrast observed and established.~The results differ, but their discrepancy does not establish a cause.
+===
+254|A technical summary for a non-specialist|Техническое резюме для неспециалиста|Объяснять технический результат простым языком без потери точности.
+W|plain language~понятный язык;technical jargon~профессиональный жаргон;a key finding~основной вывод;an unresolved issue~нерешённый вопрос;a limitation~ограничение;an analogy~аналогия
+D|Jan~The report is accurate, but the audience may not understand it.~Отчёт точен, но аудитория может его не понять.
+D|Amy~Which detail is essential to the conclusion?~Какая деталь существенна для вывода?
+D|Jan~That the test covered only one operating mode.~То, что испытание охватывало только один режим работы.
+D|Amy~We can simplify the wording without removing that limitation.~Мы можем упростить формулировку, не убирая это ограничение.
+P|The summary should distinguish what was tested from what remains unverified.~Резюме должно отличать проверенное от неподтверждённого.
+R|An engineering team prepares a technical report about a fictional demonstration. Its managers request a short explanation for colleagues who do not specialise in the subject. One proposed summary says that the system works, although the demonstration covered only a single operating mode. Another summary includes several unexplained abbreviations and is difficult for the audience to follow.
+R|The writer decides to retain the observed result and its scope while replacing unnecessary jargon with ordinary language. She introduces an analogy only where it helps and explains where the analogy stops being accurate. The revised summary states the next required test. It is shorter than the full report without suggesting that all possible conditions have been verified.
+Q|What did the demonstration cover?~A single operating mode~Every possible mode~No operating mode
+Q|What is wrong with the second summary?~Unexplained abbreviations~Too much verified evidence~It describes a different audience only
+Q|What does the revised version retain?~The result and its scope~Only an attractive analogy~A claim of universal success
+L|Which limitation does Jan identify?~Only one operating mode was tested~The report has no title~The audience lacks a ticket
+G|Without + gerund~Without + -ing выражает отсутствие сопутствующего действия.~without + V-ing~We can simplify it without changing its meaning.~Не употребляй without to change.
+E|We can shorten the report without ___ its scope.~altering~to alter~altered~Without + герундий.
+E|The writer removed jargon while ___ the key finding.~retaining~retain to~retained to~While + -ing при одном исполнителе.
+E|The test was limited ___ one operating mode.~to~for to~of~Limited to.
+T|Explain the result without ___ unsupported claims.~making~to make~made~Without + -ing.
+T|The summary is intended ___ non-specialist readers.~for~at to~of~Intended for + audience.
+T|Which retains the limitation?~The tested mode worked, but other modes remain unverified.~All modes worked, because one was tested.~The tested mode working every mode.~Первое сохраняет область доказательства.
+S|Explain the fictional result to a non-specialist manager.~Replace an unexplained abbreviation with plain English.~Identify where an analogy might mislead.~State the scope of the demonstration.~Give a concise next-step recommendation.
+Y|Write a short technical summary retaining the limitation.~Rewrite a jargon-heavy paragraph for a general audience.~Draft a question checking whether a reader understood the scope.
+N|analogy /əˈnælədʒi/; limitation /ˌlɪmɪˈteɪʃən/; emphasise only one.~We can simplify the wording without removing the limitation of the test.
+===
+255|A backup that has never been restored|Резервная копия без проверки восстановления|Различать создание копии и подтверждённое восстановление данных.
+W|a restore test~проверка восстановления;data integrity~целостность данных;a recovery point~точка восстановления;an isolated environment~изолированная среда;a checksum~контрольная сумма;recovery evidence~доказательства восстановления
+D|Mel~The backup job completed successfully.~Задание резервного копирования завершилось успешно.
+D|Gus~Has the backup actually been restored in a test environment?~Копию действительно восстанавливали в тестовой среде?
+D|Mel~Not yet; only the creation log is available.~Пока нет, доступен только журнал создания.
+D|Gus~Then recovery remains unverified.~Тогда восстановление остаётся неподтверждённым.
+P|A successful backup job is not the same as a successful restore test.~Успешное создание копии не равно успешной проверке восстановления.
+R|A fictional company stores copies of important training records each night. Its dashboard shows that recent backup jobs completed without errors. A colleague asks whether anyone has restored the records into an isolated environment and compared them with the expected content. The team discovers that it has never performed this test for the latest format.
+R|Rather than alter the original records, the team plans a controlled restoration using a separate test location. It will document the recovered files, compare their integrity and verify that the application can read them. The result will be reported separately from the creation log. The scenario emphasises the difference between preparing for recovery and demonstrating that recovery works.
+Q|What does the dashboard confirm?~Backup creation jobs completed~Every restore has succeeded~All records were deleted
+Q|Why use a separate location?~Avoid altering original records~Make the test less reproducible~Hide the expected content
+Q|What additional check is planned?~Verify application readability~Ignore the recovered files~Only count backup jobs
+L|Which record is available so far?~The creation log~A successful restore report~A deleted-file receipt
+G|Not the same as / remain + adjective~Not the same as сопоставляет разные понятия; remain + adjective описывает продолжающееся состояние.~remains unverified; is not the same as~Recovery remains unverified.~Не говори remains to unverified.
+E|The restoration remains ___.~untested~untest~to untested~Remain + adjective.
+E|Creating a copy is not the same ___ restoring it.~as~than~with to~The same as.
+E|The recovered files need to be ___ with the originals.~compared~compare~comparing~Passive participle.
+T|The new procedure remains ___ until the trial is complete.~unverified~to verify of~unverify~Remain + adjective.
+T|Checking a file name is not the same as ___ its content.~checking~check to~checked~Параллельные герундии.
+T|Which distinguishes preparation from proof?~A backup exists, but its restoration has not been tested.~A backup exists, so recovery is guaranteed.~A backup exists because restoration must succeeded.~Первое отделяет два результата.
+S|Explain why a backup job is not a recovery test.~Describe what an isolated restore would demonstrate.~Ask about the expected recovered content.~Explain why originals should remain untouched during testing.~Report the current recovery status accurately.
+Y|Write a fictional backup qualification summary.~Draft an enquiry about recovery evidence.~Create a brief comparison of backup creation and restoration.
+N|integrity /ɪnˈteɡrəti/; recovery /rɪˈkʌvəri/; stress not the same as.~A successful backup job does not demonstrate that the records can be restored.
+===
+256|The drawing with conflicting legends|Чертёж с противоречивыми обозначениями|Обсуждать расхождения документации и запрашивать однозначное толкование.
+W|a legend~условные обозначения;a cross-reference~перекрёстная ссылка;a notation~обозначение;a drawing index~указатель чертежей;a conflicting entry~противоречащая запись;an authorised revision~утверждённая редакция
+D|Pia~The symbol is defined differently on the two drawings.~Символ по-разному определён на двух чертежах.
+D|Ray~Are the drawings from the same revision?~Чертежи относятся к одной редакции?
+D|Pia~One index is missing, so I cannot confirm that.~Один указатель отсутствует, поэтому не могу подтвердить.
+D|Ray~We should ask the document owner for the authoritative reference.~Нужно запросить у владельца документации авторитетную ссылку.
+P|The notation should be clarified before either interpretation is relied upon.~Обозначение нужно уточнить прежде, чем полагаться на любое из толкований.
+R|A training folder contains two fictional diagrams with the same symbol but different legends. One diagram identifies the symbol as a status indication; the other describes it as a different type of signal. A learner assumes the newer-looking drawing must be correct, although its revision information is incomplete. The instructor asks the class to list the actual differences and the missing references.
+R|They prepare a clarification request for the document owner and avoid treating appearance as evidence of authority. The request quotes both legends and asks which approved document applies to the exercise. Until a response is obtained, both interpretations remain unconfirmed. This case is about technical English and documentation consistency, not live wiring or operating instructions.
+Q|What differs between the diagrams?~The definitions of a symbol~The colour of the folder alone~The learners' names
+Q|Why is appearance insufficient?~Revision information is incomplete~New-looking drawings are always false~All drawings are identical
+Q|What should the clarification request quote?~Both legends~Only a guessed symbol meaning~An unrelated drawing title
+L|Who should provide the authoritative reference?~The document owner~A random visitor~The learner's neighbour
+G|Either / neither~Either означает любой из двух; neither — ни один. Neither of + plural noun допускает singular verb в формальном стиле.~either interpretation; neither is confirmed~Neither entry is confirmed.~Не добавляй not, если neither уже выражает отрицание.
+E|Neither interpretation ___ confirmed in the exercise.~is~are being of~be~Формальное согласование neither + singular.
+E|We should not rely on ___ entry until clarification.~either~neither of to~both of to~Not ... either — ни на одну.
+E|Either drawing ___ require revision.~may~may to~may requires~May + base.
+T|Neither reference has been ___.~verified~verify~verifying~Has been + V3.
+T|We may use either version only if its status ___ confirmed.~is~will is~be~Условие Present Simple.
+T|Which says both alternatives are unconfirmed?~Neither interpretation has been confirmed.~Either interpretation has been confirmed for sure.~Neither interpretation has not been confirmed.~Neither уже содержит отрицание.
+S|Describe the conflicting legends precisely.~Ask for the approved drawing index.~Explain why appearance is not authority.~Summarise both possible interpretations without choosing one.~Role-play a clarification call with a documentation owner.
+Y|Write a discrepancy notice quoting two fictional legends.~Draft a request for the authoritative reference.~Summarise the status before clarification arrives.
+N|notation /nəʊˈteɪʃən/; authoritative /ɔːˈθɒrɪtətɪv/; distinguish either and neither.~Neither interpretation should be relied upon until the notation has been clarified.
+===
+257|A handover between project teams|Передача проекта между командами|Передавать проверенный статус, незавершённые работы и ответственность.
+W|a handover~передача дел;an outstanding task~незавершённая задача;a responsible owner~ответственный исполнитель;a known limitation~известное ограничение;a dependency chain~цепочка зависимостей;a completion record~запись о завершении
+D|Nia~The first review is complete, but the second is still pending.~Первая проверка завершена, вторая ещё ожидается.
+D|Cal~Who is responsible for arranging the second review?~Кто отвечает за организацию второй проверки?
+D|Nia~The receiving team has agreed to nominate an owner.~Принимающая команда согласилась назначить ответственного.
+D|Cal~Let's record that rather than mark the task complete.~Зафиксируем это вместо отметки о завершении задачи.
+P|The handover should make outstanding obligations explicit.~При передаче дел незавершённые обязательства должны быть явно указаны.
+R|A project team hands a fictional training application over to another department. The outgoing team has completed a preliminary review, but a second review depends on materials that have not arrived. Its summary originally labels the entire review process complete. A receiving engineer notices that this could hide an important obligation from the new team.
+R|The two teams revise the handover record to show completed work, open tasks, dependencies and the responsible person for each action. They attach available evidence and state which claims remain unverified. The receiving team can now continue without unnecessarily repeating finished checks or assuming that pending work has already been done. The record serves continuity rather than merely celebrating progress.
+Q|What delays the second review?~Materials have not arrived~The first review never started~The receiving team already completed it
+Q|What was misleading in the first summary?~It labelled the whole review complete~It listed an open task accurately~It attached too much evidence
+Q|What does the revised handover specify?~Tasks, dependencies and owners~Only team names~Only the project title
+L|Who will nominate an owner?~The receiving team~A customer not involved~Nobody
+G|Still / yet / already~Still обозначает продолжающееся состояние; yet — ожидаемое действие, уже? или ещё нет; already — уже.~still pending; not completed yet; already done~The second review has not happened yet.~Не употребляй already как доказательство без записи.
+E|The second review is ___ pending.~still~yet to~already to~Still + adjective.
+E|The materials have not arrived ___.~yet~already to~still to~Yet в отрицании.
+E|The first team has ___ completed the preliminary review.~already~yet to~still to of~Already — уже.
+T|The approval remains outstanding; it has not been granted ___.~yet~already to~still of~Not ... yet.
+T|The meeting minutes are ___ awaiting confirmation.~still~yet to~already to~Still awaiting.
+T|Which reports an open action correctly?~The materials have arrived, but the verification is still pending.~The verification is complete because materials have arrived.~The verification still pending is done.~Первое различает получение и проверку.
+S|Give a concise handover report with three status categories.~Identify a responsible owner for a fictional pending review.~Explain why pending work should not be hidden.~Ask the receiving team about missing dependencies.~Summarise the evidence attached to a handover.
+Y|Write a handover record with completed and outstanding tasks.~Draft a request to nominate a responsible reviewer.~Rewrite a misleading completion statement accurately.
+N|handover /ˈhændəʊvə(r)/; outstanding /aʊtˈstændɪŋ/; contrast still pending and already completed.~The preliminary review is complete, but the second review remains outstanding.
+===
+258|An engineer explains a sequence of events|Инженер объясняет последовательность событий|Передавать последовательность наблюдений с точными временными связями.
+W|a sequence of events~последовательность событий;a preceding event~предшествующее событие;a subsequent change~последующее изменение;a log entry~запись журнала;a time reference~временная привязка;causation~причинная связь
+D|Uma~The warning appeared before the connection was lost.~Предупреждение появилось до потери соединения.
+D|Ben~Does the log establish a causal link?~Журнал устанавливает причинную связь?
+D|Uma~It establishes the order, not the cause.~Он устанавливает порядок, а не причину.
+D|Ben~Then let's report the sequence and keep the cause open.~Тогда сообщим последовательность и оставим причину открытой.
+P|The fact that one event preceded another does not prove causation.~То, что одно событие предшествовало другому, не доказывает причинную связь.
+R|A fictional training system records a warning followed by a loss of communication. The event list shows that the warning appeared first, so a learner writes that it caused the communication failure. The instructor points out that the log identifies the recorded order but contains no information about several other possible influences. The clocks also need a common time reference before separate logs can be compared reliably.
+R|The learner rewrites the summary using neutral descriptions of the observations and identifies the questions still open. He distinguishes a verified sequence from a proposed explanation. The revised report is useful because another reader can reconstruct the available observations without accepting an untested causal claim.
+Q|What appeared first in the fictional log?~A warning~The loss of communication~A confirmed cause
+Q|What is needed for comparison of separate logs?~A common time reference~Identical fonts~The same author name
+Q|What does the revised report distinguish?~Sequence and proposed explanation~Only the warning text~A confirmed cause and a confirmed cause
+L|What does Uma say the log establishes?~Order rather than cause~The cause rather than order~Neither recorded order nor warning
+G|Past perfect and temporal connectors~Had + V3 показывает более раннее действие относительно прошлого события; before/after сами могут задавать порядок.~had + V3; before + past clause~The warning had appeared before the link failed.~Past Perfect не доказывает причинность.
+E|The warning had ___ before the connection was lost.~appeared~appear~appearing~Had + V3.
+E|After the log had been saved, the learner ___ it.~reviewed~reviews yesterday~reviewing~Past Simple для следующего действия.
+E|The earlier event ___ the later one in the log.~preceded~preceding~precede to~Past Simple.
+T|The team had ___ the records before it compared them.~collected~collect~collecting~Past Perfect.
+T|By the time the meeting began, the report had been ___.~prepared~prepare~preparing~Past Perfect passive.
+T|Which accurately states a sequence without claiming causation?~A warning appeared before the connection failed.~The warning necessarily caused the failure because it came first.~A warning had appear before the failure.~Первое описывает порядок.
+S|Retell the fictional event sequence accurately.~Explain why sequence alone does not establish cause.~Ask about the clocks used by separate logs.~Identify a missing observation that could affect interpretation.~Give a neutral verbal event summary.
+Y|Write a chronological incident description with no unsupported diagnosis.~Draft a clarification request about time references.~Rewrite a causal claim as an observation and a hypothesis.
+N|precede /prɪˈsiːd/; causation /kɔːˈzeɪʃən/; stress before and not the cause.~The warning had appeared before the connection was lost, but its role remains uncertain.
+===
+259|A vendor email requesting compatibility evidence|Письмо поставщику о совместимости|Запрашивать точные сведения о совместимости версий, не предполагая её автоматически.
+W|a compatibility matrix~матрица совместимости;a firmware release~версия микропрограммы;a supported configuration~поддерживаемая конфигурация;a release note~примечание к выпуску;backward compatibility~обратная совместимость;a qualification report~отчёт о квалификации
+D|Ari~The new release supports the same file format.~Новый выпуск поддерживает тот же формат файла.
+D|Pat~Does that include files created by our earlier version?~Это включает файлы, созданные нашей прежней версией?
+D|Ari~The release note does not specify the older version.~В примечании к выпуску прежняя версия не указана.
+D|Pat~We should request explicit compatibility evidence.~Нужно запросить явное доказательство совместимости.
+P|Support for a file format does not automatically establish backward compatibility.~Поддержка формата файла не подтверждает автоматически обратную совместимость.
+R|A fictional organisation plans to update a document-management tool. The supplier's release notes state that the new release supports a familiar file format. However, the organisation has records created by several older versions, and the notes do not list which versions were tested. A colleague assumes that the format name is sufficient evidence of compatibility.
+R|The engineer drafts an enquiry specifying the current and proposed versions, the relevant file types and the evidence required. She asks whether documented migration steps or known limitations apply. Before any real change, a separate test would be needed. The lesson focuses on precise technical correspondence and does not prescribe an operational update procedure.
+Q|Why are the release notes insufficient?~They do not identify tested older versions~They describe every version fully~They contain no file format name
+Q|What does the enquiry identify?~Current and proposed versions and file types~Only the supplier's address~The colour of the tool
+Q|What is still needed before a real change?~A separate test~An assumption of compatibility~A new format name
+L|What does Pat request?~Explicit compatibility evidence~A sales discount only~A different supplier without enquiry
+G|Whether and noun clauses~Whether вводит альтернативный косвенный вопрос; после него обычный порядок слов.~confirm whether + subject + verb~Please confirm whether version A is supported.~Не ставь is перед подлежащим в косвенном вопросе.
+E|Please confirm whether the older files ___ supported.~are~are they~do are~Whether + subject + verb.
+E|Could you specify which versions ___ tested?~were~were they~did were~Косвенный вопрос без инверсии.
+E|We would like to know whether migration ___ required.~is~is it~does is~Утвердительный порядок.
+T|Please clarify whether the exported records ___ compatible.~remain~do remain they~remains~Records — мн. число.
+T|Could you confirm what limitations ___ apply?~may~may they~do may~Косвенный вопрос.
+T|Which is a clear vendor enquiry?~Could you confirm whether files from the previous release can be imported?~Could you confirm whether can files import?~The files must be compatible because the name is unchanged.~Первое запрашивает факт, не предполагая его.
+S|Describe the current and proposed versions in a fictional enquiry.~Ask about migration evidence.~Explain why a shared format name is insufficient.~Request a compatibility matrix politely.~Summarise what needs confirmation before an update.
+Y|Write a formal vendor compatibility enquiry.~Draft a follow-up asking for test evidence.~Prepare a concise summary of confirmed and unknown compatibility facts.
+N|compatibility /kəmˌpætəˈbɪləti/; firmware /ˈfɜːmweə(r)/; use indirect-question rhythm.~Could you confirm whether files created by the previous release have been tested?
+===
+260|A dashboard reporting only averages|Панель отображает только средние значения|Обсуждать распределение показателей и ограничения усреднения.
+W|an average response~среднее время ответа;a distribution~распределение;a percentile~процентиль;an outlier~выброс;a tail delay~задержка в хвосте распределения;a representative workload~репрезентативная нагрузка
+D|Ivy~The average response time improved.~Среднее время ответа улучшилось.
+D|Leo~What happened to the slowest requests?~Что произошло с самыми медленными запросами?
+D|Ivy~The dashboard does not show that distribution.~Панель не показывает это распределение.
+D|Leo~We need both typical and unusually slow outcomes.~Нам нужны и типичные, и необычно медленные результаты.
+P|An improved average can coexist with worse delays for some users.~Улучшенное среднее может сосуществовать с худшими задержками для некоторых пользователей.
+R|A team compares two fictional versions of a search service. The dashboard reports a lower average response time for the new version, and the manager initially celebrates the improvement. A tester asks whether unusually slow requests became more frequent. The average cannot answer that question by itself, because different distributions can have the same mean.
+R|The team requests the individual measurements, their distribution and a description of the workload. It also checks whether both versions were tested under comparable conditions. The report will distinguish typical response times from long delays experienced by a minority of users. No numerical performance target is assumed in this language exercise; the purpose is to describe evidence accurately.
+Q|What does the dashboard show?~A lower average response time~Every individual measurement~The distribution of all requests
+Q|Why is the mean insufficient?~Different distributions can have the same mean~Averages are always wrong~The manager dislikes numbers
+Q|What must be comparable?~Test conditions and workload~The colours of the charts~The names of the testers
+L|What does Leo want to see?~Typical and unusually slow outcomes~Only the average~Only the fastest request
+G|Comparatives and coexistence~A can coexist with B означает одновременное существование; comparative + than задаёт сравнение.~lower than; can coexist with~A lower mean can coexist with longer tail delays.~Не делай вывод о каждом случае из среднего.
+E|The average was lower ___ before.~than~then~that~Than — сравнение.
+E|Some delays became ___ despite the lower mean.~longer~more longer~longest than~Comparative longer.
+E|The mean can coexist ___ a wider distribution.~with~of~at~Coexist with.
+T|The new sample is larger ___ the earlier sample.~than~then~that of~Than сравнивает.
+T|A median may be ___ informative for a skewed distribution.~more~much more of~most than~More informative.
+T|Which states the limitation accurately?~The mean improved, but individual delays need separate analysis.~The mean improved, so every request improved.~The mean more improved every delay.~Первое не обобщает среднее на каждый случай.
+S|Explain why an average can hide slow requests.~Ask a tester for the distribution.~Describe a representative workload without inventing measurements.~Distinguish typical experience from extreme delays.~Summarise the evidence needed for a performance claim.
+Y|Write a performance report with a limitation about averages.~Draft a request for raw measurement data.~Explain a fictional mean-versus-distribution example in plain English.
+N|percentile /pəˈsentaɪl/; distribution /ˌdɪstrɪˈbjuːʃən/; contrast mean and distribution.~A lower average does not demonstrate that every request became faster.
+===
+261|A maintenance report with a missing observation|Отчёт об обслуживании без наблюдения|Отличать выполненную операцию от наблюдаемого результата и описывать пробелы.
+W|an inspection record~запись осмотра;an observed condition~наблюдаемое состояние;a recorded action~зафиксированное действие;an omission~пропуск;a follow-up inspection~повторный осмотр;traceability~прослеживаемость
+D|Fay~The form says the inspection was performed.~В форме сказано, что осмотр проведён.
+D|Ken~What condition did the inspector actually observe?~Какое состояние инспектор действительно наблюдал?
+D|Fay~That field has been left blank.~Это поле оставлено пустым.
+D|Ken~We need to distinguish the recorded action from its missing result.~Нужно отличить зафиксированное действие от отсутствующего результата.
+P|Completion of an action does not establish the outcome of that action.~Завершение действия не устанавливает результат этого действия.
+R|A fictional maintenance training form contains a tick beside an inspection task, but the field for observations is blank. The trainee assumes that the tick means the inspected item was in acceptable condition. The instructor explains that the record confirms only that someone marked the action as performed; it does not state the actual result or the evidence used to assess it.
+R|The trainee prepares a request for the missing observation and records the limitation instead of filling the field from memory or guesswork. The instructor discusses traceability and the difference between a completed task, a documented finding and an independently verified result. The exercise concerns accurate technical reporting, not real equipment maintenance instructions.
+Q|What is blank?~The observation field~The task label~The entire form
+Q|What does the tick alone establish?~The action was marked as performed~The item is definitely acceptable~An independent verification occurred
+Q|How does the trainee respond?~Requests the missing observation~Invents an observation~Deletes the original record
+L|What does Ken distinguish?~Recorded action and missing result~Two different maintenance teams~A form and a passport
+G|What clauses and noun phrases~What + subject + verb может обозначать содержание действия или наблюдения.~what the inspector observed~We need to know what was observed.~Не ставь did в утверждительном what-придаточном.
+E|We need to know what the inspector ___.~observed~did observed~observe did~Обычный порядок слов.
+E|The report does not state what ___ found.~was~was it~did was~What was found — подлежащее пассивной конструкции.
+E|The missing field should not be ___ by guesswork.~filled~fill~filling~Should not be + V3.
+T|The reviewer asked what the operator ___.~recorded~did recorded~records yesterday~Косвенный вопрос.
+T|The outcome has not been ___ in the form.~documented~document~documenting~Has been + V3.
+T|Which accurately reports a missing result?~The task is marked complete, but no observation is recorded.~The task is complete, so its outcome must be acceptable.~The task complete observation definitely.~Первое отделяет действие от результата.
+S|Describe a fictional form with a missing observation.~Ask the author to supply the missing evidence.~Explain the difference between a tick and a finding.~State the limitation without accusing the inspector.~Summarise a traceable report in your own words.
+Y|Write a missing-information request to a fictional colleague.~Draft a corrected status note preserving the original observation gap.~Explain why an empty field must not be reconstructed from guesswork.
+N|omission /əˈmɪʃən/; traceability /ˌtreɪsəˈbɪləti/; stress performed versus observed.~The inspection is marked as performed, but its outcome has not been documented.
+===
+262|A document release and an unapproved draft|Выпуск документа и несогласованный проект|Уточнять статус редакций и различать опубликованную и утверждённую версию.
+W|a controlled document~управляемый документ;an unapproved draft~несогласованный проект;a release date~дата выпуска;an approval signature~подпись согласования;a document register~реестр документов;a superseded revision~заменённая редакция
+D|Elle~The draft has a later date than the approved version.~У проекта более поздняя дата, чем у утверждённой версии.
+D|Noah~Has it been approved for use?~Его утвердили для использования?
+D|Elle~The register still lists the earlier revision.~В реестре ещё указана более ранняя редакция.
+D|Noah~Then the later date alone is not sufficient.~Тогда одной более поздней даты недостаточно.
+P|The most recent file is not necessarily the currently approved document.~Самый свежий файл не обязательно является действующим утверждённым документом.
+R|A fictional project folder contains an approved document and a draft with a later modification date. A student selects the draft because it appears newer. The instructor asks her to consult the document register, which still identifies the earlier revision as approved. The draft may contain useful changes, but those changes have not been authorised for use in the exercise.
+R|The student prepares a clarification request identifying both revision numbers and their status. She does not delete the draft or silently replace the approved version. The class discusses why recency, approval and applicability are different properties. A clear register helps readers identify which document governs a specific activity without confusing a proposed change with an accepted one.
+Q|Why did the student select the draft?~It appeared newer~The register approved it~The approved document was missing
+Q|Which revision does the register identify as approved?~The earlier revision~The draft~Neither, according to the exercise
+Q|What should the request identify?~Both revision numbers and status~Only file colour~A guessed approval signature
+L|What does Noah say is insufficient?~The later date alone~An approved register~A confirmed revision number
+G|Not necessarily / superlatives~The most recent — превосходная степень; not necessarily отделяет признак от вывода.~not necessarily + predicate~The newest file is not necessarily approved.~Не путай most recent и more recent than.
+E|The ___ recent revision remains a draft.~most~more than~much~Superlative most recent.
+E|A later date does not ___ indicate approval.~necessarily~necessary~necessity~Наречие.
+E|The draft is newer ___ the approved version.~than~then~that~Comparative than.
+T|The latest note is not ___ the final decision.~necessarily~necessary~necessity~Оговорка not necessarily.
+T|This is the ___ detailed of the three drafts.~most~more than~much~Superlative.
+T|Which distinguishes recency and authority?~The draft is newer, but the register identifies the earlier approved version.~The newest draft is approved because it is newest.~The older version is always more newest.~Первое использует реестр как основание.
+S|Compare the status of the draft and approved document.~Ask the document owner about the current revision.~Explain why dates alone do not establish authority.~Describe the role of a document register.~Summarise the clarification needed before use.
+Y|Write a fictional revision-status enquiry.~Draft a note preventing confusion between draft and approved versions.~Describe three distinct properties of a controlled document.
+N|superseded /ˌsuːpəˈsiːdɪd/; register /ˈredʒɪstə(r)/; contrast newest and approved.~The latest file is not necessarily the version that has been approved for use.
+===
+263|An incident report that separates symptoms and causes|Отчёт о событии: симптомы и причины|Использовать точную терминологию расследования и обозначать неподтверждённые гипотезы.
+W|a symptom~проявление дефекта;a suspected cause~предполагаемая причина;a contributing factor~сопутствующий фактор;root-cause analysis~анализ первопричины;an evidence trail~цепочка доказательств;a corrective measure~корректирующая мера
+D|Oli~The file disappeared from the display after the update.~Файл исчез с экрана после обновления.
+D|Jen~Do we know whether the underlying data were lost?~Известно ли, были ли потеряны сами данные?
+D|Oli~No, only the display symptom is confirmed.~Нет, подтверждён только симптом отображения.
+D|Jen~Let's avoid reporting data loss until we have evidence.~Не будем сообщать о потере данных до получения доказательств.
+P|A suspected cause must be labelled as a hypothesis until it is verified.~Предполагаемая причина должна быть обозначена как гипотеза до её проверки.
+R|In a fictional application exercise, a record disappears from a list after a software change. A participant describes the event as data loss, although nobody has checked whether the record still exists in storage. The instructor asks him to distinguish the user-visible symptom, the suspected cause and the evidence that would support or reject that cause.
+R|The group prepares a neutral incident report. It records the display behaviour and notes that storage status has not been verified. Possible explanations are listed as hypotheses rather than findings. Any corrective measure would need to address the confirmed cause and be tested separately. The revised report helps another team investigate without being misled by an unsupported diagnosis.
+Q|What is confirmed?~The record disappeared from the display~The underlying data were destroyed~A particular cause was proved
+Q|What remains unverified?~Storage status~The existence of the display~The fact that the exercise is fictional
+Q|How are possible explanations reported?~As hypotheses~As confirmed findings~As mandatory conclusions
+L|What does Jen avoid claiming?~Data loss~A display symptom~A need for evidence
+G|Modal perfect for hypotheses~May/might have + V3 выражает предположение о прошлом; must have выражает сильный вывод, требующий основания.~might have + past participle~A filter might have hidden the record.~Не употребляй might had.
+E|A display filter might have ___ the record.~hidden~hide~hiding~Might have + V3.
+E|The data may still ___ present in storage.~be~been~being~May + be.
+E|The cause has not been ___ yet.~confirmed~confirm~confirming~Present perfect passive.
+T|The message could have been ___ by a network delay.~affected~affect~affecting~Could have been + V3.
+T|The missing field might ___ a display issue.~indicate~indicated~indicates~Might + infinitive.
+T|Which describes an untested hypothesis?~A filter may have hidden the item, but this needs verification.~A filter certainly destroyed the data because the item is hidden.~A filter may had hidden the item.~May have + V3 preserves uncertainty.
+S|Describe the visible symptom without claiming data loss.~Explain what evidence could distinguish two hypotheses.~Ask a colleague about the underlying storage status.~State the difference between a suspected and confirmed cause.~Summarise a fictional incident report neutrally.
+Y|Write a report separating symptoms, hypotheses and missing evidence.~Draft a request for additional verification.~Describe how a misleading diagnosis could delay investigation.
+N|contributing /kənˈtrɪbjuːtɪŋ/; hypothesis /haɪˈpɒθəsɪs/; stress suspected and confirmed.~The visible symptom is confirmed, but the underlying cause remains unverified.
+===
+264|Explaining a limitation during a technical demonstration|Ограничение во время технической демонстрации|Честно описывать область демонстрации и отвечать на вопросы аудитории.
+W|a demonstration scope~объём демонстрации;a boundary condition~граничное условие;an excluded scenario~исключённый сценарий;an observed outcome~наблюдаемый результат;a qualification gap~пробел квалификации;a follow-up test~последующее испытание
+D|May~The demonstration shows the basic search function.~Демонстрация показывает базовую функцию поиска.
+D|Joe~Does it cover a disconnected network?~Она охватывает отключённую сеть?
+D|May~No, that scenario is outside today's scope.~Нет, этот сценарий вне сегодняшнего объёма.
+D|Joe~Please identify it as a follow-up test.~Пожалуйста, укажите его как последующее испытание.
+P|The demonstration confirms the tested scenario only.~Демонстрация подтверждает только испытанный сценарий.
+R|A presenter demonstrates a fictional information system to a group of colleagues. The basic search operates successfully in the prepared environment. During questions, a colleague asks what happens when the connection is unavailable. That scenario was not included in the demonstration, and the presenter has no recorded evidence about it.
+R|Instead of improvising an answer or treating the successful search as proof of every mode, the presenter explains the boundary of the demonstration. She adds the disconnected-network scenario to the follow-up test list. The audience receives a precise account of the observed outcome and the outstanding qualification gap. The lesson illustrates transparent communication about technical results without assuming untested behaviour.
+Q|Which function was demonstrated?~Basic search~Disconnected operation~Every possible function
+Q|What did the colleague ask about?~Unavailable connection~The presenter’s age~The colour of the search icon
+Q|How is the untested scenario handled?~Added to the follow-up list~Declared successful automatically~Removed from all records
+L|What does May say about the network scenario?~It is outside today's scope~It has already passed~It cannot be mentioned
+G|Only / scope expressions~Only ограничивает область утверждения; within/outside the scope уточняет применимость.~only the tested scenario; outside the scope~The result applies only to the tested case.~Положение only влияет на смысл.
+E|The result applies only ___ the tested configuration.~to~of~at~Applies to.
+E|Disconnected operation is outside the scope ___ this trial.~of~for to~at~Scope of.
+E|The next scenario remains ___ tested.~to be~to been~be to~Remains to be tested.
+T|The comparison is valid only ___ the stated conditions.~under~of~at to~Under conditions.
+T|The excluded case has not ___ tested.~been~be~being~Has not been + V3.
+T|Which preserves the demonstration boundary?~The search worked in the tested environment; other modes remain unverified.~The search worked, so every mode works.~The demonstration only proved every excluded mode.~Первое ограничивает область вывода.
+S|Explain the scope of a fictional demonstration.~Respond to a question about an excluded scenario.~Identify a follow-up test without promising its result.~Describe why a prepared demonstration differs from qualification.~Summarise the outcome to a manager.
+Y|Draft a demonstration report with an explicit limitation.~Write a follow-up test request.~Prepare a concise answer to an audience question about an untested mode.
+N|boundary /ˈbaʊndəri/; qualification /ˌkwɒlɪfɪˈkeɪʃən/; stress only.~The demonstration confirms the tested scenario only; disconnected operation remains unverified.
+===
+265|A meeting about access permissions|Совещание о правах доступа|Уточнять полномочия, ограничения и различать техническую возможность и разрешение.
+W|access permission~разрешение на доступ;read-only access~доступ только для чтения;an authorised action~разрешённое действие;a permission boundary~граница полномочий;a role assignment~назначение роли;an access request~запрос доступа
+D|Tia~I can view the record, but I cannot modify it.~Я могу просмотреть запись, но не могу изменить её.
+D|Zak~Has a write permission been granted for your role?~Для твоей роли предоставлено право записи?
+D|Tia~No, the assigned role is read-only.~Нет, назначенная роль только для чтения.
+D|Zak~Then any change must follow the authorised request process.~Тогда любое изменение должно пройти разрешённый процесс запроса.
+P|Technical availability does not imply authorisation to perform an action.~Техническая доступность не подразумевает разрешения выполнить действие.
+R|A fictional team is reviewing a shared archive. One member has access to view documents but not to edit them. A colleague suggests that the ability to see the records should be enough to make corrections. The project lead explains that reading and writing are separate permissions and that the assigned role deliberately restricts modification.
+R|The team records the required change and sends it through the documented approval process. Meanwhile, reviewers continue inspecting the documents within their existing permissions. They do not treat a limitation as a defect to be bypassed. The exercise develops language for describing access boundaries and coordinating authorised work, rather than instructions for changing real permissions or defeating security controls.
+Q|What permission does the reviewer have?~Read-only access~Unlimited modification rights~No access of any kind
+Q|How should the change be requested?~Through the documented approval process~By assuming permission~By deleting the access record
+Q|What can reviewers continue doing?~Inspecting within existing permissions~Modifying all records~Granting themselves roles
+L|What role was assigned?~Read-only~Administrator~Unrestricted editor
+G|Permission versus ability~Be allowed to обозначает разрешение; be able to — способность. Must follow — обязанность.~be allowed to + verb; be able to + verb~We can view it but are not allowed to edit it.~Не отождествляй can с официальным разрешением.
+E|Reviewers are allowed ___ view the record.~to~for~that~Allowed to + verb.
+E|The member is not authorised ___ it.~to modify~modifying to~modified~Authorised to + infinitive.
+E|A change must ___ the approval process.~follow~followed~following~Must + infinitive.
+T|Visitors may read the catalogue but are not permitted ___ files.~to alter~alter to~altering to~Permitted to.
+T|The system is able ___ export a report, but permission is separate.~to~for~that~Able to.
+T|Which correctly distinguishes permission from ability?~The function exists, but our role does not authorise its use.~The function exists, so we are authorised to use it.~The function exists, so permission is never needed.~Первое различает техническую возможность и разрешение.
+S|Describe the limits of a fictional read-only role.~Ask for clarification about an authorised action.~Explain why capability is not permission.~Suggest useful work within existing access.~Summarise an approval request neutrally.
+Y|Write a formal access clarification request.~Draft a note explaining why a proposed change is pending.~Compare read-only review and authorised modification responsibilities.
+N|permission /pəˈmɪʃən/; authorisation /ˌɔːθəraɪˈzeɪʃən/; contrast can and allowed.~The record can be viewed, but our role does not authorise modification.
+===
+266|An instruction manual with an undefined term|Руководство с неопределённым термином|Запрашивать определение термина и применимость инструкции без догадок.
+W|a definition~определение;an applicable section~применимый раздел;a prerequisite~предварительное условие;a terminology note~терминологическое примечание;an interpretation~толкование;a clarification request~запрос разъяснения
+D|Ann~The manual refers to the normal condition.~Руководство ссылается на нормальное состояние.
+D|Sid~Where is that term defined?~Где этот термин определён?
+D|Ann~The section does not provide a definition.~В разделе нет определения.
+D|Sid~We should request the manufacturer's clarification.~Нужно запросить разъяснение производителя.
+P|The intended meaning of the term must be confirmed before it is relied upon.~Предполагаемое значение термина необходимо подтвердить, прежде чем на него полагаться.
+R|A learner reads a fictional manual that refers to a normal condition without defining the term in the relevant section. She considers using the everyday meaning of normal, but the instructor explains that technical documents may assign precise meanings to ordinary words. A definition could appear elsewhere in the manual or in a related document.
+R|The learner searches the glossary and records the section reference. Since the intended meaning remains unclear in the exercise, she drafts a request asking the document owner to identify the applicable definition and any relevant prerequisites. She avoids inventing a definition or applying an unconfirmed interpretation. The lesson is about reading technical English, not about following a real equipment procedure.
+Q|Which term is undefined in the section?~Normal condition~Section reference~Manufacturer
+Q|Why might everyday meaning be insufficient?~Technical documents can define ordinary words precisely~Ordinary words never appear in manuals~All definitions are identical
+Q|What should the clarification identify?~The applicable definition and prerequisites~A guessed definition~An unrelated manual's cover
+L|Who should clarify the terminology?~The manufacturer~A random customer~Nobody
+G|Defined as / refers to~Be defined as + definition; refer to + term; apply to + object.~is defined as; refers to~The label refers to a stated condition.~Не путай refer to и refer as.
+E|The abbreviation is defined ___ a status label.~as~to~for to~Defined as.
+E|The note refers ___ the applicable section.~to~as~of~Refer to.
+E|The definition applies ___ this document only.~to~as~of~Apply to.
+T|The phrase is used ___ a technical term here.~as~to of~at~Used as.
+T|The reader asked whether the term ___ defined elsewhere.~was~was it~did was~Косвенный вопрос.
+T|Which requests a precise definition?~Could you identify where the term is defined?~Could you identify where is the term defined?~The term has an everyday meaning, so no clarification is needed.~В косвенном вопросе обычный порядок слов.
+S|Identify an undefined term in a fictional manual.~Explain why a glossary is important.~Ask the document owner which definition applies.~Distinguish everyday and technical meanings.~Summarise what remains unclear without inventing a definition.
+Y|Write a terminology clarification email.~Draft a plain-language note marking an unconfirmed interpretation.~Describe how to cite a manual section in a question.
+N|prerequisite /ˌpriːˈrekwɪzɪt/; interpretation /ɪnˌtɜːprɪˈteɪʃən/; stress defined as.~Could you identify the applicable definition and any relevant prerequisites?
+===
+267|A test plan with incomparable conditions|План испытаний с несопоставимыми условиями|Объяснять, почему сравнение требует одинаковых условий и сопоставимых метрик.
+W|a controlled comparison~контролируемое сравнение;a confounding factor~смешивающий фактор;a test fixture~испытательная оснастка;a measurement protocol~протокол измерения;a comparable metric~сопоставимая метрика;a reference case~эталонный случай
+D|Liv~Version B appears faster in the latest run.~Версия B кажется быстрее в последнем испытании.
+D|Raj~Was the same dataset used for both versions?~Использовался один набор данных для обеих версий?
+D|Liv~No, the latest run used a smaller dataset.~Нет, в последнем запуске использовался меньший набор.
+D|Raj~Then we cannot attribute the difference to the version alone.~Тогда мы не можем объяснить разницу только версией.
+P|The comparison should control factors that could independently affect the result.~Сравнение должно контролировать факторы, способные независимо влиять на результат.
+R|A fictional performance report compares an older application with a new release. The new release processes its test data more quickly, but the two tests used different dataset sizes. A developer presents the difference as a proven improvement. A reviewer notes that workload size may independently affect processing time, so the result cannot isolate the effect of the software change.
+R|The team agrees to use the same reference dataset, measurement protocol and reporting units for a paired comparison. It will also preserve the original results rather than overwrite them. If conditions cannot be matched, the report will state the limitation explicitly. The exercise develops language for evaluating test comparability and does not specify a real performance target.
+Q|What differs between the tests?~Dataset size~The reported unit only~The name of the reviewer
+Q|Why is the improvement not proved?~Workload may affect processing time~New versions are always slower~No test was performed at all
+Q|What should be preserved?~Original results~Only the favourable result~No measurement records
+L|What was smaller in the latest run?~The dataset~The screen~The team
+G|Attribute X to Y / due to~Attribute X to Y выражает приписывание причины; due to + noun. Причинное утверждение требует данных.~attribute a difference to a factor~We cannot attribute the change to software alone.~Не говори attribute X for Y.
+E|We cannot attribute the result ___ the new version alone.~to~for~with~Attribute to.
+E|The difference may be due ___ the smaller dataset.~to~of~at~Due to.
+E|The tests need to be ___ under comparable conditions.~repeated~repeat~repeating~Need to be + V3.
+T|The delay could be attributable ___ the workload.~to~for~of~Attributable to.
+T|Both measurements should be made under the ___ conditions.~same~same than~more same~The same conditions.
+T|Which describes a confounding factor?~A smaller workload may account for the faster result.~A smaller workload proves the new version caused the change.~The workloads differs therefore proves.~Первое указывает возможный фактор.
+S|Explain why the two tests are incomparable.~Ask which dataset was used in each run.~Propose a paired comparison in general terms.~Explain why old results must be preserved.~Give a cautious performance summary.
+Y|Write a review comment identifying the confounding factor.~Draft a request for comparable measurement conditions.~Summarise a test result without an unsupported improvement claim.
+N|confounding /kənˈfaʊndɪŋ/; attributable /əˈtrɪbjətəbəl/; stress alone.~We cannot attribute the faster result to the software version alone.
+===
+268|A status report with a stale snapshot|Отчёт о состоянии с устаревшим снимком|Различать историческое наблюдение и актуальное состояние системы.
+W|a snapshot~снимок состояния;an observation time~время наблюдения;a stale record~устаревшая запись;a live check~актуальная проверка;an immutable identifier~неизменяемый идентификатор;current status~текущее состояние
+D|Cel~The index matched the source when it was exported.~Индекс соответствовал исходнику во время экспорта.
+D|Dom~Has the source changed since then?~Исходник изменился с тех пор?
+D|Cel~We have not performed a new comparison.~Мы не выполняли нового сравнения.
+D|Dom~Then current freshness remains unknown.~Тогда текущая актуальность остаётся неизвестной.
+P|A historical match is evidence of the state at a particular observation time.~Историческое совпадение является доказательством состояния на определённый момент наблюдения.
+R|A fictional engineering archive stores an index created from an earlier source snapshot. The index includes an identifier and a report that it matched the source at the time of export. A colleague cites the report as proof that the index is still current, although the source may have changed since that observation.
+R|The reviewer asks for a fresh comparison of the source identifier against the stored identifier. If the check cannot be performed, the report will retain the historical result and mark current freshness unknown. Historical evidence remains useful when its scope is clear. The lesson develops language for describing time-bounded verification and avoiding unsupported claims about a continuously changing system.
+Q|When was the match established?~At export time~Continuously forever~After every future change
+Q|What is needed for a current claim?~A fresh identifier comparison~Only the old report~A new project name
+Q|What if comparison is unavailable?~Mark current freshness unknown~Declare current match~Erase the historical evidence
+L|What has not been performed?~A new comparison~The original export~Any indexing at all
+G|Since and at the time~Since + point links past to present with present perfect; at the time refers to a past observation.~has changed since; matched at the time~The source may have changed since export.~Не делай исторический факт текущим без проверки.
+E|The source may have ___ since the snapshot.~changed~change~changing~May have + V3.
+E|The identifiers matched ___ the time of export.~at~since to~for to~At the time.
+E|A new comparison has not been ___ yet.~performed~perform~performing~Present perfect passive.
+T|The archive has remained unchanged ___ Monday, according to the checked history.~since~for to~at to~Since + начальный момент.
+T|At the time of review, the record ___ complete.~was~has being~were~Past Simple.
+T|Which respects historical evidence?~The match was verified at export; current freshness needs a new check.~The match was verified once, so it remains current forever.~The match has matched at export because always.~Первое разделяет прошлое и настоящее.
+S|Explain the difference between a snapshot and live status.~Ask for a fresh comparison of identifiers.~Describe when historical evidence remains useful.~Report unknown freshness accurately.~Give a concise handover of the verified observation.
+Y|Write a status note distinguishing historical and live evidence.~Draft a request for a fresh source check.~Explain the limitations of a stored index in plain English.
+N|immutable /ɪˈmjuːtəbəl/; snapshot /ˈsnæpʃɒt/; stress at the time.~The index matched at export time, but its current freshness has not been established.
+===
+269|A release review with a missing test result|Выпускная проверка без результата испытания|Аргументировать решение о выпуске на основании обязательных доказательств.
+W|a release gate~выпускной критерий;a pending test~ожидающее испытание;an acceptance record~запись приёмки;a release decision~решение о выпуске;an exception rationale~обоснование исключения;a blocking issue~блокирующая проблема
+D|Dee~Most tests passed, but one required result is missing.~Большинство испытаний пройдено, но один обязательный результат отсутствует.
+D|Gil~Is that test part of the release criteria?~Это испытание входит в критерии выпуска?
+D|Dee~Yes, and no approved exception exists.~Да, утверждённого исключения нет.
+D|Gil~Then we cannot report the release as qualified.~Тогда мы не можем сообщить, что выпуск квалифицирован.
+P|Missing evidence cannot be treated as a successful test result.~Отсутствующее доказательство нельзя считать успешным результатом испытания.
+R|A fictional development team prepares a release report. Most component tests have passed, but an integration test required by the agreed acceptance criteria has not been performed. The product manager asks whether the successful component tests can compensate for the missing result. The qualification lead explains that the integration requirement addresses a different question about how the components work together.
+R|The team records the completed tests, the missing test and the reason it is pending. It continues work on independent tasks while withholding the final release decision. If an exception is ever considered, it must be handled through the agreed approval process rather than silently changing the criterion. The lesson concerns transparent release reporting.
+Q|Which test is missing?~A required integration test~All component tests~Only a spelling check unrelated to release
+Q|Why do component tests not substitute for it?~They address a different question~They all failed~They were never recorded
+Q|What does the team withhold?~The final release decision~The completed test evidence~All independent work
+L|Is an approved exception available?~No~Yes, automatically~Only the component test name
+G|Cannot be treated as~Be treated as + noun формулирует классификацию; cannot be + V3 запрещает необоснованную классификацию.~cannot be treated as + noun~A missing result cannot be counted as a pass.~Не заменяй unknown на pass.
+E|A pending test cannot be ___ as successful.~classified~classify~classifying~Cannot be + V3.
+E|The release remains subject ___ the integration test.~to~of~at~Subject to.
+E|The criterion must not be ___ silently.~changed~change~changing~Must not be + V3.
+T|An untested function cannot be counted ___ verified.~as~to~for to~Counted as.
+T|The decision should remain ___ until evidence is available.~pending~pend to~pended of~Remain + adjective.
+T|Which accurately describes incomplete qualification?~The component tests passed, but the required integration test is pending.~All tests passed because most component tests passed.~The integration test must passed because it is pending.~Первое сохраняет отдельные статусы.
+S|Explain why a required integration result cannot be replaced by component tests.~Report the missing evidence to a manager.~Describe useful work that can continue independently.~Explain the purpose of an approved exception process.~State a conditional release decision.
+Y|Write a release review note with separate completed and pending evidence.~Draft a request for the missing integration result.~Rewrite a misleading all-tests-passed claim accurately.
+N|criterion /kraɪˈtɪəriən/; qualification /ˌkwɒlɪfɪˈkeɪʃən/; emphasise pending versus passed.~Missing evidence cannot be treated as a successful result of the required integration test.
+===
+270|A technical briefing with a disputed conclusion|Технический брифинг со спорным выводом|Обосновывать технический вывод, отвечать на возражения и уточнять границы данных.
+W|a technical briefing~технический брифинг;a substantiated conclusion~обоснованный вывод;an evidence gap~пробел доказательств;an alternative explanation~альтернативное объяснение;a verification step~этап проверки;a provisional assessment~предварительная оценка
+D|Sal~The report suggests that the change improved reliability.~Отчёт предполагает, что изменение повысило надёжность.
+D|Bo~What evidence rules out the alternative explanation?~Какие доказательства исключают альтернативное объяснение?
+D|Sal~None yet; the assessment is provisional.~Пока никаких, оценка предварительная.
+D|Bo~Then the conclusion should identify that gap explicitly.~Тогда вывод должен явно указать этот пробел.
+P|The available evidence supports a provisional assessment, not a definitive conclusion.~Имеющиеся доказательства поддерживают предварительную оценку, а не окончательный вывод.
+R|A fictional technical briefing reports fewer recorded interruptions after an application change. The presenter attributes the improvement to the new design, but an audience member asks whether the workload was also reduced. The report does not contain comparable workload information. The presenter acknowledges that the observed reduction is real within the exercise, while its cause remains uncertain.
+R|The briefing is revised to separate observed changes, competing explanations and the additional evidence needed. The speaker explains how a controlled comparison could clarify the effect of the design. She ends with a provisional assessment rather than a definitive claim. This approach preserves useful observations while making uncertainty visible and gives the next team a specific investigation question.
+Q|What alternative explanation is raised?~Reduced workload~A change in the report font~A different speaker's name
+Q|What is missing from the report?~Comparable workload information~All interruption observations~The fact that a change occurred
+Q|What kind of assessment concludes the briefing?~Provisional~Definitive despite missing data~Unrelated to the observations
+L|What has not been ruled out?~The alternative explanation~All possible observations~The existence of a report
+G|Not until / remain provisional~Not until обозначает необходимый момент; remain + adjective сохраняет статус.~not until + clause; remains provisional~The conclusion remains provisional until tested.~Не превращай provisional в definitive.
+E|The conclusion remains ___ until the comparison is complete.~provisional~provisionally to~provision~Remain + adjective.
+E|We cannot confirm causation until the workloads ___ compared.~are~will be are~being~Until + Present Simple passive.
+E|The data support an observation, ___ a definitive causal claim.~not~but to~no to~Not противопоставляет объекты.
+T|The result will remain uncertain until further evidence ___ obtained.~is~will is~be~Until + Present Simple passive.
+T|The report should identify ___ the evidence establishes.~what~what does~which does~Косвенная what-clause.
+T|Which communicates a provisional finding?~Interruptions fell, but the reason remains uncertain pending comparison.~Interruptions fell, so the design necessarily caused the change.~Interruptions fell, which proves all other conditions equal.~Первое разделяет наблюдение и причинный вывод.
+S|Present the observed reduction without claiming a cause.~Respond to the alternative-workload explanation.~Explain what evidence would clarify the issue.~Give a provisional technical assessment.~Summarise the briefing for a non-specialist.
+Y|Write a technical briefing conclusion with a limitation.~Draft a follow-up question about comparable workloads.~Prepare a short rebuttal that acknowledges an evidence gap.
+N|provisional /prəˈvɪʒənəl/; substantiated /səbˈstænʃieɪtɪd/; contrast provisional and definitive.~The evidence supports a provisional assessment until the alternative explanation has been investigated.

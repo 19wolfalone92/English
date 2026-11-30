@@ -58,7 +58,10 @@ public class DeviceQualificationTest {
  }
  @Test public void actualContextLessonLoadsOfflineAudioAndPersistsDraft()throws Exception{
   try(ActivityScenario<MainActivity> scenario=ActivityScenario.launch(MainActivity.class)){
-   waitTrue(scenario,"document.querySelector('#home-course-progress') && window.WOLFIE_CONTEXT.packs.length===143");
+   String count=InstrumentationRegistry.getArguments().getString("expectedContextCount");
+   assertNotNull("Pass expectedContextCount from source inventory",count);
+   assertTrue(count.matches("[1-9][0-9]*"));
+   waitTrue(scenario,"document.querySelector('#home-course-progress') && window.WOLFIE_CONTEXT.packs.length==="+count);
    assertEquals("\"0/300\"",js(scenario,"document.querySelector('#home-course-progress').textContent"));
    js(scenario,"document.querySelector('[data-course=\"1\"]').click();document.querySelector('#begin-course').click();true");
    waitTrue(scenario,"document.querySelector('#study-context')");

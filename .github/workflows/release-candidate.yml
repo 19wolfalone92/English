@@ -13,11 +13,26 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Generate frozen main-route neural build inputs
+        env:
+          ORT_DISABLE_TELEMETRY: '1'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python3 -m pip install piper-tts==1.8.0 onnxruntime==1.32.0 numpy==2.5.5
+          python3 scripts/fetch_main_neural_models_112.py
+          python3 scripts/build_main_neural_112.py
+          python3 scripts/import_main_neural.py research-evidence/main-neural
       - name: Build offline synthetic dialogue audio
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends espeak ffmpeg
           python3 scripts/build_context_audio.py
+          python3 scripts/compile_foundations_104.py --check
+          python3 scripts/compile_rza_depth_104.py --check
+          python3 scripts/build_foundation_audio.py
+          python3 scripts/compile_foundation_practice_105.py --check
+          python3 scripts/build_foundation_practice_audio.py
       # The pilot is a qualified immutable research artifact, not a network dependency in the APK.
       - name: Fetch qualified neural pilot
         uses: actions/download-artifact@v4

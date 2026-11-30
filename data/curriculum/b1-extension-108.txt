@@ -1,0 +1,237 @@
+152
+W|a delayed response|запоздалый ответ
+W|a hasty assumption|поспешное предположение
+W|a postponed outing|отложенная прогулка
+W|a follow-up message|уточняющее сообщение
+D|Mila|Could you tell me whether Friday still works for you?|Можешь сказать, подходит ли тебе по-прежнему пятница?
+D|Friend|Yes, but I need to check the time first.|Да, но сначала мне нужно уточнить время.
+D|Mila|I wondered if my earlier message sounded impatient.|Я задумалась, не прозвучало ли моё прежнее сообщение нетерпеливо.
+D|Friend|Not at all. Thanks for asking rather than assuming.|Вовсе нет. Спасибо, что спросила, а не стала делать предположения.
+P|I wasn't sure whether you'd seen my message.|Я не была уверена, видела ли ты моё сообщение.
+R|The following day, Mila asks her friend whether they should agree on a time to confirm their plans. They decide that a short message is enough if either of them needs to cancel. Neither expects the other to be available all the time.
+Q|What do they agree to do next time?|Send a short message if plans change|Expect immediate replies|Avoid making plans
+E|Report: 'What time does the film start?' She asked what time the film ___.|started|Косвенный вопрос сохраняет прямой порядок слов; здесь сдвиг времени в прошлое.
+E|Complete: He asked me ___ I could meet later. Use whether.|whether|Whether вводит общий косвенный вопрос.
+E|Report: 'Where did you leave the phone?' She asked where I ___ (leave) the phone. Use Past Perfect.|had left|Past Perfect показывает действие до момента вопроса.
+N|Свяжи whether you и could you; не ставь вопросительную интонацию на конце косвенного утверждения.|She asked whether Friday still worked for me.
+===
+153
+W|a change of seats|смена места
+W|a misplaced object|вещь, положенная не туда
+W|a sequence of events|последовательность событий
+W|a false suspicion|ложное подозрение
+D|Ben|I was reading near the window when the sun got too bright.|Я читал у окна, когда солнце стало слишком ярким.
+D|Mila|Were you carrying the notebook when you moved?|У тебя был с собой блокнот, когда ты пересел?
+D|Ben|Yes, I put it down while I was moving my coffee.|Да, я положил его, пока переставлял кофе.
+D|Mila|Then the newspaper probably covered it.|Тогда его, вероятно, накрыла газета.
+P|While I was looking for clues, I overlooked my own actions.|Пока я искал улики, я не учёл собственные действия.
+R|In the story they write, the detective first makes a list of ordinary events rather than naming a suspect. Each witness explains what they were doing at the time. This gives the detective a timeline against which to check each explanation.
+Q|What does the detective list first?|Ordinary events|Names of criminals|Prices of newspapers
+E|Complete: While Ben ___ (look) under the table, Mila noticed the newspaper. Use Past Continuous.|was looking|Длительное фоновое действие.
+E|Complete: The waiter ___ (find) the notebook while he was clearing the table.|found|Завершённое событие в Past Simple.
+E|Complete: They ___ (talk) when the waiter returned. Use Past Continuous.|were talking|Для they используется were + -ing.
+N|Отработай контраст was reading и found; выделяй ударением смысловой глагол.|I was looking under the table when the waiter found my notebook.
+===
+154
+W|performance anxiety|тревога перед выступлением
+W|a solo appearance|сольное выступление
+W|a rehearsal venue|место репетиции
+W|an encouraging audience|поддерживающая публика
+D|Ben|Have you ever forgotten the words during a performance?|Ты когда-нибудь забывала слова во время выступления?
+D|Tara|Yes, I did that at a concert two years ago.|Да, это случилось на концерте два года назад.
+D|Ben|What have you changed since then?|Что ты изменила с тех пор?
+D|Tara|I've added short practice sessions with friends before each concert.|Я добавила короткие репетиции с друзьями перед каждым концертом.
+P|I've gained confidence, but I still prepare carefully.|Я стала увереннее, но всё равно тщательно готовлюсь.
+R|Before publishing, Ben sends Tara the paragraph about her first performance. She confirms the details and asks him to mention the people who helped her. He includes their role so readers understand that confidence can develop with support, not just individual talent.
+Q|Why does Ben send Tara the paragraph?|To confirm the details before publication|To sell her a ticket|To ask her to change the date
+E|Complete: Since that concert, Tara ___ (gain) confidence. Use Present Perfect.|has gained|Since связывает прошлое событие с настоящим.
+E|Complete: She ___ (forget) the opening notes at her first concert.|forgot|Конкретное завершённое событие.
+E|Complete: How many times ___ you performed this year? Use Present Perfect.|have|Have + причастие для ещё продолжающегося периода.
+N|Различай I've /aɪv/ и I; произнеси performed с ударением на втором слоге.|I've gained confidence since my first solo concert.
+===
+155
+W|an unexpected revelation|неожиданное раскрытие тайны
+W|a spoiler-free summary|краткое описание без спойлеров
+W|a believable character|правдоподобный персонаж
+W|a tense atmosphere|напряжённая атмосфера
+D|Tara|I want to mention the character who tells the story.|Я хочу упомянуть персонажа, который рассказывает историю.
+D|Mila|That's fine, as long as you don't explain the twist.|Это нормально, если ты не объяснишь сюжетный поворот.
+D|Tara|I'll describe the scenes that create tension.|Я опишу сцены, которые создают напряжение.
+D|Mila|Good. Readers can decide whether the film suits them.|Хорошо. Читатели смогут решить, подходит ли им фильм.
+P|It's a film that rewards careful attention.|Это фильм, который стоит смотреть внимательно.
+R|The shorter review is published first, and a link leads to a separate discussion of the ending. Readers who follow that link see a warning before the detailed analysis. The arrangement allows both new viewers and people who know the story to enjoy the review.
+Q|Who sees a warning before the detailed analysis?|Readers who follow the link|Only the actors|Nobody
+E|Complete: The reviewer praises the actor ___ plays the narrator. Use who.|who|Who относится к человеку.
+E|Complete: These are the scenes ___ create suspense. Use that.|that|That вводит определительное придаточное о предметах.
+E|Complete: The review is for people ___ haven't seen the film. Use who.|who|Относительное местоимение для людей.
+N|Произнеси scenes /siːnz/ и suspense; в определительном придаточном не делай обязательную паузу.|The scenes that create tension are described without spoilers.
+===
+156
+W|a service update|обновление информации о движении
+W|a revised departure platform|изменённая платформа отправления
+W|a delayed departure|задержка отправления
+W|a second-hand account|рассказ с чужих слов
+D|Passenger|The notice says that platform three is open.|В объявлении сказано, что третья платформа открыта.
+D|Ben|Did the clerk tell you which train to take?|Сотрудник сказал тебе, на какой поезд сесть?
+D|Passenger|She told me to check the departure time on the board.|Она сказала мне проверить время отправления на табло.
+D|Ben|Then we shouldn't tell others that every train is cancelled.|Тогда не стоит говорить другим, что все поезда отменены.
+P|I can't confirm what the other passenger said.|Я не могу подтвердить то, что сказал другой пассажир.
+R|A few minutes later, a new announcement changes the departure platform for Ben's train. He updates his plans without treating the earlier rumour as true. When another traveller asks for help, he points to the current information rather than relying on memory.
+Q|Why does Ben point to the current information?|It reflects the latest announcement|He wants to repeat the rumour|The café has closed
+E|Complete: The clerk ___ us to wait near the board. Use tell in the past.|told|Tell + получатель + инфинитив.
+E|Complete: The announcement ___ that the platform was open. Use say in the past.|said|Say + придаточное без прямого получателя.
+E|Complete: Please ___ me if the platform changes. Use tell.|tell|Tell me: получатель информации непосредственно после глагола.
+N|Различай said /sed/ и told /təʊld/; отработай связку told us.|The clerk told us to check the departure board.
+===
+157
+W|an archive entry|архивная запись
+W|a publication date|дата публикации
+W|an amended description|исправленное описание
+W|a source check|проверка источника
+D|Host|I said that the theatre had reopened in 1986.|Я сказала, что театр вновь открылся в 1986 году.
+D|Producer|The listener explained that the archive gave a different date.|Слушатель объяснил, что в архиве была указана другая дата.
+D|Host|I'll make it clear that the earlier date was incorrect.|Я ясно укажу, что прежняя дата была неверной.
+D|Producer|Let's include the references so others can check them.|Добавим ссылки на источники, чтобы другие могли их проверить.
+P|We had relied on a note that contained an error.|Мы опирались на заметку, в которой была ошибка.
+R|After the correction appears, the team keeps a record of the date on which it was published. This helps anyone who downloaded the original episode understand why it differs from the current description. The correction is specific rather than a vague apology.
+Q|What does the team record after publishing the correction?|The date of publication of the correction|The listener's password|The price of the theatre
+E|Complete: She said she ___ (read) the archive before recording. Use Past Perfect.|had read|Предшествующее действие в косвенной речи.
+E|Complete: He explained that the original date ___ wrong. Use past tense of be.|was|Согласование времён в контексте прошлого.
+E|Complete: They said the two documents ___ (agree). Use Past Simple.|agreed|Past Simple передаёт содержание сообщения в прошлом.
+N|В had read произноси read /red/; выделяй ударением исправленную дату.|She said she had read the archive before recording.
+===
+158
+W|a photo caption|подпись к фотографии
+W|a visible detail|видимая деталь
+W|a personal interpretation|личная интерпретация
+W|the foreground|передний план
+D|Member|The tree which stands behind the bench looks very old.|Дерево, которое стоит за скамейкой, выглядит очень старым.
+D|Leader|That's an observation, but we don't know its age.|Это наблюдение, но мы не знаем его возраста.
+D|Member|I'll describe the light and the place where I took the photo.|Я опишу свет и место, где сделал фотографию.
+D|Leader|That will help visitors form their own interpretations.|Это поможет посетителям сформировать собственное мнение.
+P|The person who took the picture cannot tell us everything about the scene.|Человек, сделавший снимок, не может рассказать нам всё об этой сцене.
+R|At the exhibition, two visitors interpret the same image differently. One finds the empty bench peaceful, while the other thinks it looks lonely. The photographer explains that both reactions are reasonable, provided nobody presents an imagined event as an established fact.
+Q|What do the two visitors demonstrate?|The same photograph can produce different reactions|The photographer changed the image|Every viewer knows the full story
+E|Complete: The visitor ___ wrote the caption lives here. Use who.|who|Who относится к человеку.
+E|Complete: This is the park ___ I took the photograph. Use where.|where|Where вводит придаточное места.
+E|Complete: The photograph ___ shows the bench is on the wall. Use which.|which|Which относится к фотографии.
+N|Различай who /huː/ и which /wɪtʃ/; произнеси foreground с ударением на первом слоге.|This is the park where I took the photograph.
+===
+182
+W|an additional service desk|дополнительная стойка обслуживания
+W|a peak period|пиковый период
+W|a queue at the desk|очередь у стойки
+W|a temporary staffing plan|временный план распределения персонала
+D|Reader|Although I booked a slot, I still had to queue.|Хотя я забронировал время, мне всё равно пришлось стоять в очереди.
+D|Librarian|We're testing a second collection point during busy hours.|Мы испытываем второй пункт выдачи в часы пик.
+D|Reader|Despite the extra desk, some delays may remain.|Несмотря на дополнительную стойку, некоторые задержки могут сохраниться.
+D|Librarian|Yes, we'll compare waiting times before making a decision.|Да, мы сравним время ожидания, прежде чем принять решение.
+P|Although the system accepts bookings, collection still takes time.|Хотя система принимает бронирования, выдача всё равно занимает время.
+R|The manager asks staff to record both the time a reader arrives and the time the book is collected. She compares the busiest periods separately from quiet hours. This prevents a good result on a quiet morning from hiding a problem in the afternoon.
+Q|Why are busy periods analysed separately?|To avoid hiding afternoon delays|To change book prices|To stop readers booking
+E|Complete with although or despite: ___ the booking was valid, the desk was busy.|although|Although + полное предложение.
+E|Complete with although or despite: ___ the additional cost, the trial continued.|despite|Despite + именная группа.
+E|Complete with although or despite: ___ waiting for twenty minutes, the reader remained polite.|despite|Despite + -ing.
+N|Выделяй контраст в двух частях предложения; отработай although /ɔːlˈðəʊ/.|Although the desk was busy, the booking was valid.
+===
+183
+W|a proposed compromise|предложенный компромисс
+W|an attendance figure|показатель посещаемости
+W|an evening pilot session|пробное вечернее занятие
+W|a review meeting|совещание по итогам
+D|Chair|I suggest using the same presentation at both sessions.|Предлагаю использовать одну и ту же презентацию на обоих занятиях.
+D|Member|Could we also ask people why they chose that time?|Можем также спросить людей, почему они выбрали это время?
+D|Chair|I suggest that we include that question on the form.|Предлагаю включить этот вопрос в форму.
+D|Member|Agreed. Let's review the responses together next week.|Согласен. Давайте вместе рассмотрим ответы на следующей неделе.
+P|We suggest postponing the final decision until the trial is over.|Мы предлагаем отложить окончательное решение до завершения испытания.
+R|At the next meeting, the chair separates attendance figures from people's reasons for attending. The group notices that a low turnout may reflect poor publicity rather than an unsuitable time. It agrees to record these limitations before recommending a permanent schedule.
+Q|What could explain low attendance besides the session time?|Poor publicity|The colour of the chairs|A new ticket price
+E|Complete: I suggest ___ (record) the reasons for attending.|recording|Suggest + герундий.
+E|Complete: She suggested that we ___ (compare) both sessions. Use the base form.|compare|Suggest that + базовая форма глагола.
+E|Complete: They suggested ___ (postpone) the decision.|postponing|Suggest doing: инфинитив с to здесь не используется.
+N|Произнеси suggest с ударением на втором слоге и плавно свяжи suggest using.|I suggest recording the reasons for attending.
+===
+184
+W|a locally stored lesson|локально сохранённый урок
+W|an error indicator|индикатор ошибки
+W|a test condition|условие испытания
+W|a reproducible result|воспроизводимый результат
+D|Tester|When I turn off the network, the progress panel fails to load.|Когда я отключаю сеть, панель прогресса не загружается.
+D|Developer|Does the lesson itself still open?|Сам урок всё ещё открывается?
+D|Tester|Yes. If I reopen the lesson, the saved text appears.|Да. Если я снова открываю урок, появляется сохранённый текст.
+D|Developer|Then we need to report those two behaviours separately.|Тогда нужно отдельно сообщить об этих двух вариантах поведения.
+P|When the connection returns, the panel requests fresh data.|Когда связь восстанавливается, панель запрашивает новые данные.
+R|The tester writes a short sequence of actions and asks a colleague to repeat it. The colleague observes the same message on one device but a different message on another. Both observations are recorded, and the team avoids claiming that the behaviour is identical on every phone.
+Q|What does the colleague observe?|Different messages on two devices|A broken screen|The loss of all saved data
+E|Complete: When the panel loads, it ___ (display) the latest result.|displays|Present Simple для повторяемого наблюдения.
+E|Complete: If the lesson is cached, it ___ (open) without a connection.|opens|В нулевом условном — Present Simple в обеих частях.
+E|Complete: When a test ___ (fail), the tester records the steps.|fails|Единственное число: глагол с -s.
+N|Различай cache /kæʃ/ и cash с тем же звучанием; выделяй fails to load.|When the connection drops, the saved lesson remains available.
+===
+185
+W|a survey sample|выборка опроса
+W|a paper questionnaire|бумажная анкета
+W|a response pattern|распределение ответов
+W|a gap in the sample|пробел в выборке
+D|Organiser|Most of the online respondents chose evenings.|Большинство ответивших онлайн выбрали вечера.
+D|Volunteer|But some of our neighbours don't use the online form.|Но некоторые из наших соседей не пользуются онлайн-формой.
+D|Organiser|We'll collect paper responses at the centre as well.|Мы также соберём бумажные ответы в центре.
+D|Volunteer|Then we'll know more about the people we missed.|Тогда узнаем больше о людях, которых не охватили.
+P|Most respondents are not necessarily representative of most residents.|Большинство ответивших не обязательно представляет большинство жителей.
+R|The team records how many replies come from each channel and keeps the original questions unchanged. If the results differ, it will report both patterns instead of combining them without explanation. A larger number of replies does not automatically make every conclusion reliable.
+Q|What does the team keep unchanged?|The original questions|The final timetable|The number of paper responses
+E|Complete with most or most of: ___ the replies came from the online form.|most of|Most of + the + существительное.
+E|Complete with most or most of: ___ surveys have some limitations.|most|Обобщение: most + существительное во множественном числе.
+E|Complete: Some ___ the paper responses arrived later.|of|Some of + определённая группа.
+N|Отработай связное most of /məʊst əv/; сравни respondents и residents.|Most of the online respondents chose evenings.
+===
+186
+W|an assessment slot|время для оценки состояния
+W|a repair request|заявка на ремонт
+W|a specialist volunteer|волонтёр-специалист
+W|an available appointment|свободное время приёма
+D|Visitor|If my request is accepted, will I get a confirmed time?|Если мою заявку примут, я получу подтверждённое время?
+D|Organiser|Yes, we'll send you a message with the available slot.|Да, мы отправим сообщение со свободным временем.
+D|Visitor|What if you need more information about the item?|А если вам потребуется больше сведений о предмете?
+D|Organiser|If that happens, we'll contact you before the session.|Если это случится, мы свяжемся с вами до занятия.
+P|If no suitable volunteer is available, we'll explain the alternatives.|Если подходящего волонтёра не будет, мы объясним альтернативы.
+R|The confirmation message now explains the difference between an appointment and a successful repair. It also asks visitors to cancel in advance if they cannot attend. The organisers can then offer the appointment to someone on the waiting list without promising a particular repair outcome.
+Q|Why should a visitor cancel in advance?|To free an appointment for someone else|To guarantee a repair|To avoid describing the item
+E|Complete: If you ___ (cancel) early, we can offer the slot to another visitor.|cancel|If + Present Simple.
+E|Complete: If no volunteer is available, we ___ (will / contact) you.|will contact|Будущий результат: will + инфинитив.
+E|Complete: If the request ___ (need) more details, we'll ask you.|needs|Present Simple в придаточном условия.
+N|Произнеси request и assessment с ударением на втором слоге; выделяй условие и результат.|If you cancel early, we can offer the slot to another visitor.
+===
+187
+W|a cover request|запрос на подмену
+W|a shift handover|передача смены
+W|a public opening-hours notice|объявление о часах работы
+W|an uncovered hour|час без назначенного сотрудника
+D|Coordinator|If someone can take the last hour, we'll stay open until three.|Если кто-нибудь сможет взять последний час, мы останемся открыты до трёх.
+D|Dan|I'll leave a handover note when my shift ends.|Я оставлю записку о передаче смены, когда моя смена закончится.
+D|Coordinator|If the replacement cancels, I'll update the notice.|Если сменщик отменит участие, я обновлю объявление.
+D|Dan|That way, visitors won't make an unnecessary journey.|Так посетители не совершат напрасную поездку.
+P|If nobody confirms the final hour, we'll close at two.|Если никто не подтвердит последний час, мы закроемся в два.
+R|The coordinator sends the final timetable to the volunteers and posts the opening hours for visitors. She also asks the replacement to acknowledge the message. This avoids treating an unconfirmed arrangement as a definite commitment and makes the handover easier for everyone.
+Q|Why does the coordinator request acknowledgement?|To confirm the replacement has received the message|To add a new fee|To extend Dan's shift without asking
+E|Complete: If the replacement ___ (cancel), we'll change the notice.|cancels|Present Simple после if.
+E|Complete: If no one replies, we ___ (will / close) early.|will close|Will + инфинитив для результата.
+E|Complete: When my shift ___ (end), I'll leave a note.|ends|После when в придаточном о будущем — Present Simple.
+N|Свяжи we'll stay и I'll leave; выдели числительные two и three.|If nobody confirms the final hour, we'll close at two.
+===
+188
+W|a loan record|запись о выдаче
+W|a borrower confirmation|подтверждение заёмщика
+W|a pre-existing defect|ранее существовавший дефект
+W|a loan receipt|квитанция о выдаче
+D|Volunteer|The condition of each item is recorded before it leaves.|Состояние каждого предмета записывается до его выдачи.
+D|Resident|Are missing accessories listed on the same form?|Отсутствующие аксессуары перечислены в той же форме?
+D|Volunteer|Yes, the notes are checked again when the item comes back.|Да, записи снова проверяются при возврате предмета.
+D|Resident|That's useful. Nobody should be blamed without evidence.|Это полезно. Никого не следует обвинять без доказательств.
+P|The return date is printed on the loan receipt.|Дата возврата напечатана в квитанции о выдаче.
+R|At the next meeting, the group adds a space for the borrower to confirm the condition note. The revised form is tested with several ordinary loans. Volunteers ask whether the information is clear rather than assuming that a longer form is necessarily a better one.
+Q|What does the revised form allow the borrower to do?|Confirm the condition note|Choose a new price|Remove all records
+E|Complete: Each accessory ___ (list) on the form. Use present simple passive.|is listed|Единственное число: is + причастие.
+E|Complete: The records ___ (check) at the desk. Use present simple passive.|are checked|Множественное число: are + причастие.
+E|Complete: A receipt is ___ (print) for each loan.|printed|Пассив: be + past participle.
+N|Произнеси checked /tʃekt/ и listed /ˈlɪstɪd/; сравни окончания -ed.|The records are checked when the item comes back.

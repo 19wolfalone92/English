@@ -1,0 +1,159 @@
+211
+W|a borrowing restriction|ограничение на выдачу книг
+W|a repayment threshold|порог суммы задолженности
+W|a comparison period|сопоставимый период
+W|a distributional effect|неодинаковое влияние на разные группы
+D|Mira|If we kept a charge only for lost books, would occasional readers feel less discouraged?|Если бы мы оставили плату только за потерянные книги, случайные читатели испытывали бы меньше затруднений?
+D|Jon|They might, but we would need to distinguish genuine losses from overdue returns.|Возможно, но нам нужно было бы отличать действительные потери от просроченных возвратов.
+D|Mira|Could we assess the impact on readers who currently owe small amounts?|Могли бы мы оценить влияние на читателей, которые сейчас должны небольшие суммы?
+D|Jon|Yes, provided we compare equivalent periods rather than relying on one unusually busy month.|Да, при условии, что мы сравним сопоставимые периоды, а не один необычно загруженный месяц.
+P|A rise in membership alone would not demonstrate that access had become fairer.|Один лишь рост числа читателей не доказал бы, что доступ стал более справедливым.
+R|The trial could be misleading if the library introduced a new booking system at the same time. A fall in late returns might then reflect easier renewals rather than the abolition of fines. To make the findings useful, the director would record other changes and consider whether the benefits reached readers who had previously stopped borrowing. The committee could reverse the policy if the evidence revealed persistent difficulties, but it would first examine whether targeted reminders were enough to address them.
+Q|Why should changes to the booking system be recorded?|They could offer an alternative explanation for changes in returns.|They would automatically invalidate all library policies.|They would prove that late fees are always necessary.
+E|Complete: If the trial ___ (produce) inconclusive results, we would extend the comparison period.|produced|Second conditional: Past Simple в if-части.
+E|Complete: A larger membership would not necessarily ___ (mean) fairer access.|mean|После would — инфинитив без to.
+E|Rewrite using the second conditional: We lack reliable data, so we cannot distinguish the effects. If we had reliable data, we ___ distinguish the effects. Use could.|could|Could передаёт гипотетическую возможность.
+===
+221
+W|a non-response pattern|закономерность среди неответивших
+W|a consultation window|период общественного обсуждения
+W|a participation barrier|барьер для участия
+W|a qualified conclusion|вывод с оговоркой
+D|Asha|The initial results may have overstated demand for evening buses.|Первые результаты могли преувеличить спрос на вечерние автобусы.
+D|Lee|Possibly, although the missing responses might also have strengthened that finding.|Возможно, хотя недостающие ответы могли бы и усилить этот вывод.
+D|Asha|Should we report the first sample separately from the additional one?|Стоит ли нам представить первую выборку отдельно от дополнительной?
+D|Lee|That would show how the consultation changed without implying that either group represents everyone.|Это показало бы, как изменилось обсуждение, не подразумевая, что какая-либо группа представляет всех.
+P|We cannot rule out a participation barrier merely because the form was publicly available.|Нельзя исключать барьер для участия только потому, что форма была общедоступна.
+R|Even a consultation that attracts many replies can miss people whose schedules make participation difficult. Conversely, a small set of late responses does not necessarily overturn an earlier result. The revised report therefore distinguishes the evidence it has from the conclusions it cannot yet support. If both groups express similar preferences, the council may have greater confidence in the pattern, but it still needs to explain the remaining limits of the sample.
+Q|What would similar preferences in both samples justify?|Greater confidence in the observed pattern, with limitations stated.|A guarantee that every resident agrees.|Deleting the original responses.
+E|Complete: The missing replies may ___ (have) influenced the original conclusion.|have|May have + причастие для предположения о прошлом.
+E|Complete: We cannot conclude that the timetable ___ necessarily suit everyone. Use would.|would|Would описывает предполагаемый результат.
+E|Complete: A larger sample might ___ (reduce) uncertainty, but not remove every limitation.|reduce|После might — базовая форма глагола.
+===
+222
+W|a supporting attachment|подтверждающее приложение к письму
+W|a disputed balance|оспариваемая сумма задолженности
+W|a revised breakdown|уточнённая разбивка расходов
+W|a written assurance|письменное заверение
+D|Eva|I would appreciate a breakdown of the additional labour charge.|Буду признательна за расшифровку дополнительной платы за работу.
+D|Sam|Could you specify which part of the agreement you believe is inconsistent with the invoice?|Не могли бы вы уточнить, какая часть соглашения, по вашему мнению, не соответствует счёту?
+D|Eva|Certainly. I have attached the relevant page and highlighted the agreed amount.|Конечно. Я приложила соответствующую страницу и выделила согласованную сумму.
+D|Sam|We will review the discrepancy and confirm our response in writing.|Мы рассмотрим несоответствие и подтвердим ответ письменно.
+P|Pending clarification, I would be grateful if you could confirm which amount remains undisputed.|До получения разъяснения буду признательна, если вы подтвердите, какая сумма не оспаривается.
+R|A constructive complaint does not require the writer to concede that the disputed charge is valid. It does, however, benefit from a clear distinction between the facts that can be documented and the interpretation being challenged. A deadline should be reasonable in the circumstances, and the proposed remedy should follow from the evidence. If further information reveals that part of the charge was agreed, the writer can acknowledge it without abandoning the remaining question.
+Q|Which feature makes the complaint constructive without weakening its position?|Separating documented facts from the disputed interpretation.|Accepting every charge before seeing the evidence.|Demanding a remedy unrelated to the agreement.
+E|Complete: I would be grateful if you ___ (could / provide) the revised breakdown.|could provide|Вежливая формальная просьба: would be grateful if + could.
+E|Complete: I would appreciate ___ (receive) a written response.|receiving|После appreciate допускается герундий.
+E|Complete: Could you clarify whether this charge ___ (include) in the original quotation? Use Past Simple Passive.|was included|Whether вводит косвенный вопрос; was included — пассив.
+===
+223
+W|a maintenance burden|нагрузка по обслуживанию
+W|a funding constraint|бюджетное ограничение
+W|a shared benefit|совместная польза
+W|a weighted criterion|взвешенный критерий оценки
+D|Lena|Whereas the first proposal requires substantial equipment, the second depends heavily on volunteers.|В то время как первый проект требует значительного оборудования, второй сильно зависит от волонтёров.
+D|Ivo|Although volunteer labour reduces costs, an unreliable rota could undermine the service.|Хотя работа волонтёров снижает расходы, ненадёжный график может поставить услугу под угрозу.
+D|Lena|We should therefore assess both proposals against their likely ongoing demands.|Поэтому нам следует оценить оба предложения с учётом их вероятных постоянных потребностей.
+D|Ivo|Agreed, and we should explain how much weight we give each criterion.|Согласен, и нам нужно объяснить, какой вес мы придаём каждому критерию.
+P|A low upfront cost should not be confused with a low total cost over several years.|Низкие начальные затраты не следует путать с низкой общей стоимостью за несколько лет.
+R|The committee could also fund a smaller version of each scheme. That option would spread risk, although it might prevent either team from achieving the scale needed to serve many residents. A comparison should therefore include the possibility of combining the proposals, not simply rank them in isolation. If the committee uses weighted criteria, it should make the trade-offs visible rather than presenting the final score as an entirely objective answer.
+Q|What limitation of funding both smaller schemes is identified?|Neither might reach sufficient scale.|Both would necessarily cost nothing.|The neighbourhood would no longer need services.
+E|Complete with whereas or despite: ___ the second proposal depends on volunteers, the first requires equipment.|whereas|Whereas соединяет два полных предложения для сопоставления.
+E|Complete with although or despite: ___ the first scheme is costly, it may serve more residents.|although|Although вводит уступительное придаточное.
+E|Complete: The cheaper scheme may be less reliable ___ it depends on an uncertain rota. Use because.|because|Because выражает причину; уступку нельзя использовать вместо причины.
+===
+224
+W|a tentative interpretation|предварительная интерпретация
+W|a contextual limitation|ограничение, связанное с условиями
+W|a verbatim quotation|дословная цитата
+W|an independent replication|независимое повторение исследования
+D|Ruth|The researcher acknowledged that the sample was too small for a broad conclusion.|Исследователь признала, что выборка слишком мала для общего вывода.
+D|Omar|Did she claim that the effect would occur in other settings?|Утверждала ли она, что эффект возникнет в других условиях?
+D|Ruth|No. She suggested that further trials might reveal whether the result was reproducible.|Нет. Она предположила, что дальнейшие испытания могут показать, воспроизводим ли результат.
+D|Omar|Then the headline should reflect that distinction rather than present the suggestion as a finding.|Тогда заголовок должен отражать это различие, а не представлять предположение как установленный факт.
+P|The researcher did not deny the result; she cautioned against generalising it prematurely.|Исследователь не отрицала результат; она предостерегла от преждевременного обобщения.
+R|A journalist can preserve the significance of a preliminary finding without turning it into a universal claim. Reporting verbs matter: 'demonstrated' suggests stronger evidence than 'suggested', while 'acknowledged' indicates that a speaker has accepted a limitation. An accurate account therefore needs both the numerical result and the context in which it was obtained. Even an exact quotation can mislead if the sentence that qualifies it is omitted.
+Q|Why can a verbatim quotation still mislead?|Its qualifying context may have been omitted.|Every exact quotation is grammatically incorrect.|It necessarily changes the numerical result.
+E|Complete: She acknowledged that the first trial ___ (have) limitations. Use Past Simple.|had|Reporting clause в прошлом; согласование времён.
+E|Complete: The expert warned the journalist against ___ (generalise) the finding. Use British spelling.|generalising|Against + герундий.
+E|Complete: The researcher suggested that the result ___ be reproducible, but further trials were needed. Use might.|might|Might сохраняет осторожную модальность исходного утверждения.
+===
+225
+W|a termination condition|условие прекращения договора
+W|a written notice requirement|требование письменного уведомления
+W|a point of ambiguity|неоднозначный пункт
+W|a contractual obligation|договорное обязательство
+D|Ben|Would early termination be possible provided that we gave notice by the agreed date?|Можно ли было бы досрочно расторгнуть договор при условии уведомления к согласованной дате?
+D|Nora|The draft seems to allow it, unless a separate condition applies.|Похоже, проект договора это допускает, если только не действует отдельное условие.
+D|Ben|Then we should ask for an example that identifies the exact deadline.|Тогда следует запросить пример с указанием точного срока.
+D|Nora|Yes, and the written clarification should be consistent with the final agreement.|Да, и письменное разъяснение должно соответствовать окончательному договору.
+P|A flexible arrangement is useful only if both parties understand its conditions in the same way.|Гибкая договорённость полезна лишь тогда, когда обе стороны одинаково понимают её условия.
+R|One difficulty with a conditional promise is that the parties may agree on its purpose while disagreeing about the circumstances in which it applies. A worked example can expose that difference before either party commits. It does not replace the wording of the agreement, however, and the friends decide to compare any clarification with the final text. This fictional scenario concerns the language of negotiation rather than any specific legal entitlement.
+Q|Why do the friends request a worked example?|It may reveal differing interpretations of the condition.|It automatically replaces the written agreement.|It guarantees that no obligations apply.
+E|Complete: You may end the fictional agreement early ___ that you give the agreed notice. Use provided.|provided|Provided that вводит строгое условие.
+E|Complete: The arrangement remains in force ___ both parties agree otherwise. Use unless.|unless|Unless означает if not.
+E|Complete: We would accept the draft provided that the ambiguous wording ___ (clarify). Use Past Simple Passive.|was clarified|Гипотетическое условие: was + причастие.
+===
+226
+W|an incomplete chain of ownership|неполная цепочка перехода права собственности
+W|an archival gap|пробел в архивных данных
+W|a provisional arrangement|временная договорённость
+W|a burden of evidence|бремя представления доказательств
+D|Hana|Although the ownership record is incomplete, the community has identified a credible line of inquiry.|Хотя сведения о владельцах неполны, сообщество определило заслуживающее внимания направление исследования.
+D|Paul|That merits investigation, but it does not yet settle the competing claims.|Это заслуживает изучения, но пока не разрешает конкурирующие требования.
+D|Hana|Would a temporary loan allow cooperation while the records are being examined?|Могла бы временная передача предмета способствовать сотрудничеству, пока изучаются документы?
+D|Paul|Possibly, provided that neither party treats it as a final decision about ownership.|Возможно, при условии, что ни одна сторона не сочтёт это окончательным решением о собственности.
+P|An absence of documentation should not be confused with documentation of an absence.|Отсутствие документов нельзя путать с документальным подтверждением отсутствия факта.
+R|The museum's public explanation should make room for uncertainty without making uncertainty an excuse for inaction. Opening the archive is one practical step, but access alone may not resolve disagreements about how particular records were produced. A provisional arrangement could allow the parties to collaborate without prejudging the eventual outcome. Its scope and limitations would need to be stated explicitly so that neither side is misled about what has been agreed.
+Q|What is the purpose of stating the provisional arrangement's limits?|To prevent cooperation being mistaken for a final ownership decision.|To prove that all competing claims are false.|To close the archive to researchers.
+E|Complete with although or despite: ___ the evidence remains incomplete, the parties can discuss a provisional arrangement.|although|Although + предложение с подлежащим и сказуемым.
+E|Complete with although or despite: ___ the missing records, the inquiry continues.|despite|Despite + именная группа.
+E|Complete: The records are currently ___ (examine) by the researchers. Use Present Continuous Passive.|being examined|Are being + past participle.
+===
+227
+W|a reciprocal concession|взаимная уступка
+W|a booking priority rule|правило приоритета бронирования
+W|a reviewable arrangement|договорённость, подлежащая пересмотру
+W|a minimum acceptable outcome|минимально приемлемый результат
+D|Iris|We could give up alternate Fridays provided we retained access on two longer weekends.|Мы могли бы отказаться от каждой второй пятницы при условии доступа в два более продолжительных выходных.
+D|Max|That might work if the weekend dates were agreed well in advance.|Это могло бы сработать, если бы даты выходных согласовывались заранее.
+D|Iris|In that case, could we publish the dates for the next two months today?|В таком случае могли бы мы сегодня опубликовать даты на ближайшие два месяца?
+D|Max|Yes, as long as any later changes require both groups to confirm them.|Да, если любые последующие изменения потребуют подтверждения обеих групп.
+P|A concession has little value if the other party cannot rely on it when planning an event.|Уступка мало что значит, если другая сторона не может положиться на неё при планировании мероприятия.
+R|The two groups decide to define a procedure for changing confirmed bookings. This matters because unexpected events may make a particular date inconvenient, even under a fair schedule. A review after two months should consider not only the number of sessions each group received but also how often it had to change its plans. The aim is a dependable arrangement rather than an apparently equal allocation that creates repeated disruption.
+Q|Which additional outcome should the two-month review consider?|How often confirmed plans had to change.|Only the number of tables in the room.|Whether the original disagreement can be forgotten.
+E|Complete: We could accept alternate Fridays if the weekend dates ___ (agree) in advance. Use Past Simple Passive.|were agreed|Гипотетическое условие во множественном числе: were agreed.
+E|Complete: We will reserve the room provided both groups ___ (confirm) the dates.|confirm|Реальное условие: Present Simple.
+E|Complete: If one booking changes, both groups ___ (need) to confirm the new date. Use will.|will need|First conditional: will + инфинитив.
+===
+228
+W|a connection margin|запас времени на пересадку
+W|an ambiguous announcement|неоднозначное объявление
+W|a contingency route|резервный маршрут
+W|a confirmed departure|подтверждённое отправление
+D|Ali|Could you tell me whether the replacement bus serves the junction or the final station?|Не могли бы вы сказать, идёт ли замещающий автобус до узловой или конечной станции?
+D|Beth|The written notice says it serves the final station, but the platform number is not clear.|В письменном объявлении сказано, что он идёт до конечной станции, но номер платформы неясен.
+D|Ali|Do you know how much time we have to make the connection?|Знаешь ли ты, сколько у нас времени на пересадку?
+D|Beth|Not yet. I'll ask where the bus departs from and whether another service is available.|Пока нет. Я спрошу, откуда отправляется автобус и есть ли другой рейс.
+P|The existence of a replacement service does not tell us whether we can reach our destination on time.|Наличие замещающего транспорта не говорит о том, успеем ли мы добраться вовремя.
+R|Beth separates three questions: which part of the route remains open, where passengers must change and how much time is available between services. An answer to the first question does not necessarily resolve the other two. She also avoids promising that a delayed connection will wait unless staff have actually confirmed that arrangement. Asking a precise indirect question can therefore prevent an inconvenience that a general request for information might not reveal.
+Q|Why does Beth avoid promising that the bus will wait?|The waiting arrangement has not been confirmed.|The bus is definitely cancelled.|She wants the train to depart late.
+E|Complete: Could you tell me where the replacement bus ___ (leave) from? Use Present Simple.|leaves|Косвенный вопрос: подлежащее перед глаголом.
+E|Complete: Do you know whether the rail section ___ still open? Use present tense of be.|is|Whether вводит общий косвенный вопрос с прямым порядком слов.
+E|Complete: Could you explain how much time we ___ before the connection? Use have.|have|В косвенном вопросе не используется инверсия do we have.
+===
+229
+W|an observable contribution|наблюдаемый вклад
+W|a supporting example|подтверждающий пример
+W|a defined responsibility|чётко определённая обязанность
+W|a relevant competency|соответствующая компетенция
+D|Ned|Could the letter mention the scheduling problem that I helped resolve?|Можно ли в письме упомянуть проблему с графиком, которую я помог решить?
+D|June|Yes. I'll describe the tasks for which you were responsible, rather than the whole festival's results.|Да. Я опишу задачи, за которые ты отвечал, а не результаты всего фестиваля.
+D|Ned|That would be more useful than saying that I was simply hardworking.|Это было бы полезнее, чем просто написать, что я был трудолюбивым.
+D|June|Exactly. The person who reads the letter needs an example relevant to the position.|Именно. Человеку, который читает письмо, нужен пример, относящийся к должности.
+P|A credible reference distinguishes a candidate's contribution from the achievements of the team as a whole.|Достоверная рекомендация отличает вклад кандидата от достижений команды в целом.
+R|June checks whether the proposed examples match the responsibilities in the new job description. A detailed account of an unrelated task may be less helpful than a concise example of a skill the employer needs. She also avoids vague superlatives for which she cannot provide support. This makes the reference more persuasive without encouraging the reader to infer qualifications that the candidate has not demonstrated.
+Q|Why does June compare the examples with the job description?|To identify evidence relevant to the employer's needs.|To claim that Ned performed every managerial task.|To avoid giving any specific example.
+E|Complete: The task for ___ Ned was responsible involved scheduling. Use which.|which|Предлог for + which в формальном определительном придаточном.
+E|Complete: A referee ___ has supervised the candidate can give concrete examples. Use who.|who|Who относится к человеку.
+E|Complete: The contribution ___ the letter describes is relevant to the new role. Use that.|that|That вводит определительное придаточное о вкладе.

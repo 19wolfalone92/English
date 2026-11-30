@@ -1,0 +1,335 @@
+212
+W|a Friday duty|дежурство по пятницам
+W|a seasonal workload|сезонная нагрузка
+W|a staffing arrangement|организация работы персонала
+W|an employee wellbeing measure|показатель благополучия сотрудников
+D|Director|Even though output rose, we need to examine who handled urgent Friday requests.|Хотя объём работы вырос, необходимо выяснить, кто обрабатывал срочные запросы по пятницам.
+D|Reviewer|Those duties may have shifted part of the workload to a smaller group.|Эти обязанности могли перенести часть нагрузки на меньшую группу.
+D|Director|We can compare departments during a busier period.|Мы можем сравнить отделы в более загруженный период.
+D|Reviewer|That would help distinguish the effects of the schedule from those of seasonal demand.|Это помогло бы отличить влияние расписания от влияния сезонного спроса.
+P|A positive trial result can coexist with an uneven distribution of its costs.|Положительный результат пилота может сочетаться с неравномерным распределением его издержек.
+R|The reviewer also asks employees who continued Friday work about their experience. A schedule that improves wellbeing for most employees could still create excessive pressure for a minority. The next comparison will record how urgent requests are distributed and whether service quality remains consistent during the busiest weeks.
+Q|Why does the reviewer examine Friday workers separately?|The benefits and workload may be distributed unevenly.|Friday work is irrelevant to the trial.|Every employee had exactly the same duties.
+E|Complete: Even ___ the trial was encouraging, its scope was limited.|though|Even though вводит уступку.
+E|Complete: While output rose, the distribution of duties ___ (remain) unclear. Use the past form.|remained|While противопоставляет два факта; Past Simple описывает прошлое.
+E|Complete: Despite the encouraging results, the arrangement needs ___ be evaluated further.|to|Need to be + V3 — необходимость дальнейшего пассивного действия.
+===
+213
+W|a recommendation rationale|обоснование рекомендации
+W|an encounter with unfamiliar vocabulary|встреча с новой лексикой
+W|a reading preference|предпочтение в чтении
+W|a learning-oriented setting|настройка, ориентированная на обучение
+D|Teacher|The challenging articles, which introduce unfamiliar vocabulary, should not all be excluded.|Сложные статьи, которые вводят незнакомую лексику, не следует исключать все без исключения.
+D|Developer|Would learners be able to adjust the amount of challenging content themselves?|Смогут ли учащиеся самостоятельно регулировать объём сложного материала?
+D|Teacher|Yes, but we should explain how the setting affects their learning route.|Да, но следует объяснить, как настройка влияет на учебный маршрут.
+D|Developer|We can then compare recall as well as reading time.|Тогда можно сравнивать запоминание наряду со временем чтения.
+P|Personalisation should support the learning objective, not simply repeat familiar choices.|Персонализация должна поддерживать учебную цель, а не просто повторять знакомый выбор.
+R|One learner chooses to read several articles on a favourite subject and then deliberately selects an unfamiliar topic. The service records both choices but does not infer a permanent preference from a single session. The teacher considers whether the learner can recall and use new expressions later, which provides a different kind of evidence from the number of minutes spent reading.
+Q|Why does the teacher consider later use of expressions?|It measures a learning outcome rather than only engagement time.|It proves reading preferences never change.|It removes the need to read unfamiliar material.
+E|Complete: The second mode, ___ offers more varied topics, is optional.|which|Which вводит необязательное относительное придаточное о предмете.
+E|Complete: The teacher, ___ reviewed the reading choices, suggested more variety.|who|Who относится к человеку в необязательном придаточном.
+E|Complete: The additional setting, which learners can disable, ___ (be) not compulsory.|is|Главное подлежащее setting — единственное число.
+===
+214
+W|an optional recording|необязательная запись
+W|a clear consent choice|ясный выбор согласия
+W|a deletion control|средство удаления
+W|a comprehension check|проверка понимания
+D|Designer|Learners can complete ordinary lessons without enabling the recording feature.|Учащиеся могут проходить обычные занятия, не включая функцию записи.
+D|Tester|Will they understand that before deciding whether to enable it?|Поймут ли они это до решения о включении функции?
+D|Designer|We will ask them to explain the choice in their own words.|Мы попросим их объяснить выбор своими словами.
+D|Tester|That will help reveal misunderstandings, provided that we do not give them the answers first.|Это поможет выявить недопонимание, если мы не дадим ответы заранее.
+P|A clear explanation should make an optional choice genuinely understandable.|Ясное объяснение должно делать необязательный выбор действительно понятным.
+R|During a fictional follow-up, one participant correctly identifies the purpose of recording but cannot explain how to remove a saved recording. The designers distinguish these two comprehension results instead of awarding a single success mark. They improve the explanation of the available controls and test it separately. The exercise concerns understandable communication, not a legal determination about a real privacy policy.
+Q|What does the follow-up reveal?|Understanding the purpose does not necessarily mean understanding the controls.|All participants understand every control.|A plain-language notice guarantees legal compliance.
+E|Complete: Recordings are not created unless the learner ___ (enable) the feature.|enables|Unless + Present Simple выражает условие исключения.
+E|Complete: We can offer the feature provided ___ the choice is clearly explained.|that|Provided that означает при условии что.
+E|Complete: Learners can continue ___ enabling the recording option.|without|Without + -ing означает отсутствие данного действия.
+===
+215
+W|a reuse cycle|цикл повторного использования
+W|a collection point|пункт сбора
+W|a transport burden|транспортная нагрузка
+W|a deposit explanation|объяснение залога
+D|Manager|We could have the deposit explained more clearly on each receipt.|Можно организовать более ясное объяснение залога на каждом чеке.
+D|Reviewer|Would customers then know where to return the cups?|Будут ли тогда покупатели знать, куда возвращать стаканы?
+D|Manager|We will get the return locations printed beside the instructions.|Мы организуем печать мест возврата рядом с инструкциями.
+D|Reviewer|The next comparison should examine completed reuse cycles, not only initial purchases.|Следующее сравнение должно изучать завершённые циклы повторного использования, а не только первоначальные покупки.
+P|A reusable product produces its intended benefit only under relevant usage conditions.|Многоразовый продукт даёт ожидаемую пользу лишь при соответствующих условиях использования.
+R|The company discovers that some cups are returned quickly at busy locations, while others remain unused at customers' homes. The next review considers these different outcomes instead of assuming that every distributed cup completes the same number of cycles. The team also records transport and washing arrangements because the environmental comparison depends on more than the material from which the cup is made.
+Q|Why are distributed cups not treated as identical reuse cycles?|Some cups are returned and reused more often than others.|Every cup is automatically reused the same number of times.|The company no longer collects any cups.
+E|Complete: We had the return instructions ___ (print) on the receipt.|printed|Have + object + V3 — организация выполнения действия.
+E|Complete: We will get the cups ___ (collect) from participating locations.|collected|Get + object + V3 — каузатив.
+E|Complete: The benefit depends ___ the actual number of reuse cycles.|on|Depend on — зависеть от.
+===
+216
+W|a printed label|печатная табличка
+W|an optional guide|необязательный путеводитель
+W|an interpretive choice|выбор способа интерпретации
+W|a contextual detail|существенная контекстная информация
+D|Curator|What visitors need first is enough context to understand what they are looking at.|Прежде всего посетителям нужен достаточный контекст, чтобы понимать, на что они смотрят.
+D|Visitor adviser|Some may want further details, while others prefer a brief explanation.|Некоторые захотят подробностей, другие предпочтут краткое объяснение.
+D|Curator|We can offer printed information as well as an optional guide.|Можно предложить печатную информацию наряду с необязательным путеводителем.
+D|Visitor adviser|What matters is that visitors can choose a suitable format.|Важно, чтобы посетители могли выбрать подходящий формат.
+P|Providing context need not prevent visitors from forming their own interpretation.|Предоставление контекста не обязательно мешает посетителям формировать собственную интерпретацию.
+R|A visitor uses the short printed captions and explains the exhibition's subject accurately without opening the guide. Another visitor chooses the audio description and requests more historical detail. The curator records both responses as examples of different access preferences. The evaluation examines understanding rather than assuming that the longest guide is always the most successful educational resource.
+Q|Why does the curator record both visitor responses?|Different formats may meet different access and information needs.|Every visitor must choose the longest guide.|Printed captions cannot convey basic context.
+E|Complete: ___ visitors need is a choice of accessible formats.|What|What-clause выделяет необходимое содержание.
+E|Complete: What matters ___ (be) whether the essential information is available.|is|What-clause здесь обозначает единый критерий.
+E|Complete: Visitors can form their own interpretation without ___ (ignore) the context.|ignoring|Without + герундий.
+===
+217
+W|a device-specific barrier|барьер, связанный с устройством
+W|an offline alternative|офлайн-альтернатива
+W|a completion disparity|различие в завершении заданий
+W|a comparable cohort|сопоставимая группа
+D|Analyst|Although the average improved, completion was lower on older devices.|Хотя среднее значение улучшилось, завершение заданий на старых устройствах было ниже.
+D|Manager|Could we distinguish access difficulties from difficulty with the learning task?|Можем ли мы отличить проблемы доступа от сложности учебного задания?
+D|Analyst|An offline option would help us investigate the connectivity issue.|Офлайн-вариант помог бы исследовать проблему подключения.
+D|Manager|We should retain the original findings and define the next comparison in advance.|Следует сохранить исходные результаты и заранее определить следующее сравнение.
+P|An aggregate gain does not establish an improvement for every learner subgroup.|Совокупный прирост не устанавливает улучшение для каждой подгруппы учащихся.
+R|The analyst notices that several learners stopped before submitting an answer, so their incomplete attempts cannot be interpreted as incorrect answers. The next report records both task accuracy and completion separately. It also examines whether the offline option reduces the access barrier without changing the educational task being assessed.
+Q|Why are incomplete attempts reported separately?|They may reflect access difficulties rather than incorrect understanding.|They always prove the learner answered correctly.|They must be excluded from every evaluation.
+E|Complete: Although the score rose, device-related differences ___ (remain) visible. Use the past form.|remained|Although вводит уступку, главное предложение сообщает другой факт.
+E|Complete: Despite ___ (have) a higher average, the pilot revealed barriers.|having|Despite + герундий.
+E|Complete: The report must distinguish accuracy ___ completion.|from|Distinguish X from Y — различать X и Y.
+===
+218
+W|a quiet-access guarantee|гарантия доступа к тихой зоне
+W|a collaborative area|зона совместной работы
+W|a shared-room trial|пилот совместного использования помещения
+W|a recurring disturbance|повторяющееся нарушение тишины
+D|Manager|Group discussion can continue as long as a genuinely quiet area remains available.|Групповое обсуждение может продолжаться, пока сохраняется действительно тихая зона.
+D|Visitor|How will you know whether people who need silence can still find a seat?|Как вы узнаете, могут ли люди, которым нужна тишина, по-прежнему найти место?
+D|Manager|We will record availability and feedback separately for both areas.|Мы отдельно зафиксируем доступность мест и отзывы по обеим зонам.
+D|Visitor|That seems fair, provided that recurring problems lead to a review.|Это кажется справедливым, если повторяющиеся проблемы приведут к пересмотру.
+P|A shared-space compromise must preserve the essential needs of both user groups.|Компромисс по общему пространству должен сохранять существенные потребности обеих групп пользователей.
+R|The library discovers that complaints have fallen, but several visitors who need silence have simply stopped using the room. The manager adds a question about unmet demand and asks whether the quiet zone provides sufficient space. A decline in complaints is useful information, but it does not by itself establish that the arrangement has become more inclusive.
+Q|Why is the fall in complaints insufficient on its own?|Some affected visitors may have stopped using the room.|Fewer complaints always establish equal access.|The library has no need to evaluate quiet space.
+E|Complete: Collaboration is allowed provided ___ quiet access is maintained.|that|Provided that — при условии что.
+E|Complete: We can retain the arrangement as ___ as both groups have suitable access.|long|As long as выражает условие.
+E|Complete: If either group is consistently excluded, the arrangement should be ___ (review).|reviewed|Should be + V3 — рекомендация о пересмотре.
+===
+242
+W|a signal description|описание сигнала
+W|an approved mapping|утверждённое соответствие сигналов
+W|a wording clarification|уточнение формулировки
+W|an unresolved reference|нерешённая ссылка
+D|Engineer|The description may have been clarified without changing the intended signal meaning.|Описание могло быть уточнено без изменения предполагаемого смысла сигнала.
+D|Colleague|Do the revision records confirm that interpretation?|Подтверждают ли записи редакций такую интерпретацию?
+D|Engineer|No, we need the authorised owner's explanation of the change.|Нет, нам нужно разъяснение изменения от уполномоченного владельца.
+D|Colleague|Then retain both descriptions as evidence of a documentation discrepancy.|Тогда сохрани оба описания как доказательство расхождения в документации.
+P|A difference in wording does not establish a difference in equipment behaviour.|Различие формулировки не устанавливает различие поведения оборудования.
+R|A second reviewer asks whether the new description could refer to a different documentation scope. The team adds this possibility to the open questions without presenting it as a finding. Its summary quotes the two descriptions and identifies which references need confirmation. The exercise is limited to written technical communication; it does not authorise a change to equipment or signals.
+Q|Why are the two descriptions quoted together?|They document the actual discrepancy without asserting its cause.|They prove that equipment behaviour changed.|They authorise a change to live protection logic.
+E|Complete: The meaning may have ___ (change), but this is not confirmed.|changed|May have + V3 — предположение о прошлом.
+E|Complete: The wording might have been ___ (clarify) without a functional change.|clarified|Might have been + V3 — предположение в пассиве.
+E|Complete: The available references cannot ___ (establish) the intended meaning.|establish|Cannot + инфинитив.
+===
+243
+W|a missing certificate reference|отсутствующая ссылка на сертификат
+W|an instrument designation|обозначение прибора
+W|an accompanying certificate|прилагаемый сертификат
+W|a documented verification gap|задокументированный пробел проверки
+D|Reviewer|The calibration is reported to have been completed, but the certificate is missing.|Сообщается, что калибровка завершена, но сертификат отсутствует.
+D|Engineer|Would you like us to identify the instrument and provide the relevant reference?|Хотите, чтобы мы указали прибор и предоставили соответствующую ссылку?
+D|Reviewer|Yes, please also distinguish the report statement from the available evidence.|Да, пожалуйста, также отличайте утверждение отчёта от доступных доказательств.
+D|Engineer|The review item will remain open until that reference is confirmed.|Пункт рассмотрения останется открытым до подтверждения ссылки.
+P|A reported calibration status and independently accessible calibration evidence are distinct.|Заявленный статус калибровки и независимо доступное доказательство калибровки — разные вещи.
+R|The team later receives a certificate but discovers that the equipment designation on it differs from the designation in the report. The reviewer records the new attachment and requests clarification of its applicability. The existence of a certificate does not resolve the question unless it can be linked to the instrument concerned. This fictional documentation exercise prescribes no instrument test or operating procedure.
+Q|Why does the new certificate not immediately close the review item?|Its applicability to the reported instrument is still unclear.|Certificates are always irrelevant to review.|The reviewer has established that all measurements are wrong.
+E|Complete: The instrument is reported ___ have been calibrated.|to|Reported to have been + V3 передаёт сообщение о прошлом пассивном действии.
+E|Complete: The missing reference has been ___ (request).|requested|Present Perfect Passive.
+E|Complete: It is not yet ___ (confirm) whether the certificate applies.|confirmed|It is not yet confirmed — безличная пассивная формулировка.
+===
+244
+W|an applicable drawing reference|ссылка на применимый чертёж
+W|a ratio discrepancy|расхождение коэффициентов трансформации
+W|an equipment schedule entry|запись перечня оборудования
+W|a revision clarification|разъяснение редакции
+D|Reviewer|Could you confirm which drawing revision applies to this equipment reference?|Не могли бы вы подтвердить, какая редакция чертежа применима к этой ссылке на оборудование?
+D|Document owner|Please identify both document entries before we assess their relationship.|Пожалуйста, укажите обе записи документов, прежде чем мы оценим их связь.
+D|Reviewer|I will include the exact identifiers and the differing ratio descriptions.|Я включу точные идентификаторы и различающиеся описания коэффициентов трансформации.
+D|Document owner|The documentation question should remain separate from any operational decision.|Вопрос документации должен оставаться отдельным от любого эксплуатационного решения.
+P|A ratio reference in a document is not by itself proof of installed equipment characteristics.|Ссылка на коэффициент трансформации в документе сама по себе не доказывает характеристики установленного оборудования.
+R|The clarification request lists the two conflicting references without selecting either as correct. It asks whether they concern the same device and whether one document supersedes the other. The owner can then respond to specific questions rather than infer what the reviewer meant. The case is a language exercise about documentation consistency, not a procedure for working on current transformer circuits.
+Q|What does the clarification request seek to establish?|The relationship between the references and their applicable revision.|An unverified numerical equipment setting.|Permission to modify the actual circuit.
+E|Complete: Could you confirm which revision ___ (apply) to this record?|applies|Косвенный вопрос сохраняет обычный порядок слов; revision — ед. число.
+E|Complete: Please clarify whether the references ___ (refer) to the same device.|refer|References — мн. число; refer без -s.
+E|Complete: We would like to know when the schedule ___ issued. Use the past singular of be.|was|В косвенном вопросе подлежащее стоит перед was.
+===
+245
+W|a bilingual event summary|двуязычное описание события
+W|a terminology distinction|терминологическое различие
+W|a reported indication|сообщаемая индикация
+W|an original function description|исходное описание функции
+D|Reviewer|Comparing the two descriptions, I noticed that the translation obscures their distinction.|Сравнивая два описания, я заметил, что перевод скрывает их различие.
+D|Engineer|Shall we request the original terminology before revising the summary?|Запросим исходную терминологию, прежде чем пересматривать описание?
+D|Reviewer|Yes, and retain the reported indications separately from any inferred event sequence.|Да, и сохраняйте сообщаемые индикации отдельно от предполагаемой последовательности событий.
+D|Engineer|That will make the terminology question clear without implying an operational conclusion.|Это прояснит терминологический вопрос без подразумеваемого эксплуатационного вывода.
+P|Precise terminology helps readers distinguish reported protection functions without inventing causal explanations.|Точная терминология помогает читателям различать сообщаемые функции защиты, не выдумывая причинных объяснений.
+R|The reviewer receives a revised translation that retains the separate names of the protection functions. She checks that the translated text does not add a claim about which function operated first. The review records a language correction and leaves the event chronology unverified. This distinction preserves the scope of the original report without drawing an operational conclusion from a terminology exercise.
+Q|What does the reviewer check in the revised translation?|It preserves separate function names without adding an unsupported chronology.|It establishes the complete cause of a real disturbance.|It provides new relay settings.
+E|Complete: ___ (compare) the two descriptions, the reviewer identified a terminology problem.|Comparing|Причастный оборот с -ing описывает действие того же лица.
+E|Complete: Having ___ (review) the original wording, she prepared a clarification request.|reviewed|Having + V3 обозначает предшествующее действие.
+E|Complete: The revised translation, ___ (check) against the original terms, was easier to understand.|checked|V3 в причастном обороте выражает пассивное действие.
+===
+246
+W|a publisher reference|ссылка на издателя сообщения
+W|a subscriber designation|обозначение подписчика
+W|a project revision reference|ссылка на редакцию проекта
+W|a documentation comment|замечание к документации
+D|Reviewer|Reviewing the document register, I found that the two references have different revision labels.|Просматривая реестр документов, я обнаружила разные обозначения редакций двух ссылок.
+D|Specialist|Do we know whether the functional report applies to the same project revision?|Знаем ли мы, применим ли функциональный отчёт к той же редакции проекта?
+D|Reviewer|That remains unconfirmed, so I will request clarification from the owner.|Это остаётся неподтверждённым, поэтому я запрошу разъяснение у владельца.
+D|Specialist|Keep the communication relationship as an open documentation question.|Оставьте связь обмена данными открытым вопросом документации.
+P|Incomplete communication documentation does not establish an actual communication failure.|Неполная документация обмена данными не устанавливает фактический отказ связи.
+R|The reviewer prepares a short note that identifies the available references and the missing applicability statement. It does not claim that a particular subscriber is incorrectly configured. The document owner is asked to confirm which approved records describe the same intended relationship. The exercise concerns the language of IEC 61850 documentation and does not provide a configuration or operating procedure.
+Q|What is the open question in the note?|Which approved references describe the intended relationship.|Which live subscription must be changed immediately.|Which protection function definitely failed.
+E|Complete: ___ (review) the register, the specialist identified an unclear reference.|Reviewing|Начальный -ing оборот описывает действие подлежащего.
+E|Complete: The report, ___ (list) in the register, has not been linked to the revision.|listed|V3 в обороте означает пассивное описание.
+E|Complete: Having ___ (identify) the gap, the reviewer requested clarification.|identified|Having + V3 описывает завершённое предшествующее действие.
+===
+247
+W|an export convention|соглашение формата экспорта
+W|a time-base comparison|сравнение временных баз
+W|an original timestamp record|исходная запись отметки времени
+W|an uncertain event order|неопределённый порядок событий
+D|Engineer|The apparent difference may have resulted from the export convention.|Кажущаяся разница могла возникнуть из-за соглашения формата экспорта.
+D|Reviewer|Could the clocks also have used different references?|Могли ли часы также использовать разные временные привязки?
+D|Engineer|Possibly, but neither explanation has been established from the records.|Возможно, но ни одно объяснение не установлено по записям.
+D|Reviewer|Then preserve the observed timestamps and keep the chronology open.|Тогда сохраните наблюдаемые отметки времени и оставьте хронологию открытой.
+P|A difference between exported timestamps may reflect more than one underlying condition.|Различие экспортированных отметок времени может отражать несколько исходных условий.
+R|The reviewer receives additional metadata for only one of the fictional exports. She records that progress but does not claim a complete comparison because the other time reference is still missing. A revised summary specifies which observation can be checked and which cross-record conclusion remains open. This preserves useful evidence without inventing an event chronology.
+Q|Why does one additional metadata record not settle the chronology?|The other time reference is still missing.|All timestamps become irrelevant once metadata arrives.|It proves that the clocks were synchronised.
+E|Complete: The clocks might have ___ (use) different references.|used|Might have + V3 выражает предположение о прошлом.
+E|Complete: The difference may have been ___ (cause) by the export convention.|caused|May have been + V3 — гипотеза в пассиве.
+E|Complete: The two explanations cannot yet ___ (be) distinguished from the available data.|be|Cannot be + V3 — невозможность различить по данным.
+===
+248
+W|a drawing-register entry|запись реестра чертежей
+W|an identifier clarification|разъяснение идентификатора
+W|an evidence reference pair|пара ссылок на доказательства
+W|an unconfirmed equivalence|неподтверждённая эквивалентность
+D|Reviewer|The report, which contains the earlier designation, is still part of the evidence record.|Отчёт, содержащий прежнее обозначение, по-прежнему входит в запись доказательств.
+D|Engineer|Can the document owner confirm whether the identifiers refer to the same item?|Может ли владелец документации подтвердить, относятся ли идентификаторы к одному элементу?
+D|Reviewer|We have requested that clarification and retained both original references.|Мы запросили это разъяснение и сохранили обе исходные ссылки.
+D|Engineer|Then no equivalence should be assumed until applicability has been established.|Тогда нельзя предполагать эквивалентность до установления применимости.
+P|Similar equipment designations do not establish that the references identify the same item.|Похожие обозначения оборудования не устанавливают, что ссылки идентифицируют один и тот же элемент.
+R|The reviewer adds a table quoting both designations, their document references and the open question. The table does not merge them into a single identifier because that would conceal the very discrepancy under review. When clarification becomes available, the record can be updated while retaining the original references. This exercise concerns documentation only and authorises no equipment operation.
+Q|Why does the table keep the two identifiers separate?|Their equivalence has not been established.|Similar identifiers always mean the same equipment.|The original records must be overwritten.
+E|Complete: The report, ___ was issued earlier, contains the first designation.|which|Which вводит необязательное придаточное о документе.
+E|Complete: The reviewer, ___ identified the mismatch, requested clarification.|who|Who относится к человеку.
+E|Complete: Both references, which remain unconfirmed, ___ (be) retained in the record.|are|Главное подлежащее references — мн. число.
+===
+272
+W|a revised claim|пересмотренное утверждение
+W|a learning-gain measure|показатель прироста знаний
+W|an access-related finding|результат, связанный с доступностью
+W|a peer-review observation|замечание рецензента
+D|Author|The evening sessions seem to attract learners who cannot attend in the morning.|Похоже, вечерние занятия привлекают учащихся, которые не могут посещать утренние занятия.
+D|Reviewer|That suggests improved access for a particular group, rather than a proven teaching advantage.|Это указывает на улучшение доступа для определённой группы, а не на доказанное преимущество преподавания.
+D|Author|We can retain the recommendation while narrowing the supporting claim.|Можно сохранить рекомендацию, сузив подтверждающее утверждение.
+D|Reviewer|A separate comparison of learning outcomes would address the remaining question.|Отдельное сравнение результатов обучения помогло бы ответить на оставшийся вопрос.
+P|Peer review can strengthen a recommendation by narrowing the claim to the evidence available.|Рецензирование может усилить рекомендацию, ограничив утверждение доступными доказательствами.
+R|The authors also note that several evening learners had previously studied the subject independently. Their starting knowledge may differ from that of the morning group. A comparison of final scores alone would therefore be difficult to interpret. The revised proposal considers starting knowledge and subsequent progress, while retaining the attendance finding as evidence about access.
+Q|Why should starting knowledge be considered?|Final scores may reflect differences that existed before the course.|Attendance proves every group started at the same level.|The authors must discard all attendance data.
+E|Complete: The sessions appear ___ improve access for some learners.|to|Appear to + инфинитив выражает осторожную интерпретацию.
+E|Complete: The findings suggest ___ the schedule may affect attendance.|that|Suggest that вводит осторожный вывод.
+E|Complete: The revised claim does not ___ (establish) a teaching advantage.|establish|Does not + инфинитив.
+===
+273
+W|a request deadline|срок выполнения просьбы
+W|a polite formulation|вежливая формулировка
+W|a tone mismatch|несоответствие тона
+W|a recipient interpretation|интерпретация получателя
+D|Coordinator|Could you send the document by next Wednesday, if that is convenient?|Не могли бы вы отправить документ до следующей среды, если это удобно?
+D|Colleague|That makes the expected timing much clearer than the previous message.|Это делает ожидаемый срок гораздо яснее прежнего сообщения.
+D|Coordinator|Would it help to explain that the request is not urgent?|Помогло бы уточнение, что просьба несрочная?
+D|Colleague|Yes, provided that the wording still communicates the actual deadline.|Да, если формулировка по-прежнему передаёт реальный срок.
+P|A successful translation preserves the practical meaning as well as the grammatical content.|Успешный перевод сохраняет практический смысл наряду с грамматическим содержанием.
+R|A colleague compares two revised messages. One uses polite wording but omits the deadline; the other gives a precise date but sounds like an immediate instruction. The team combines a clear request with the actual timing and checks that the resulting message reflects the original intention. The exercise shows why politeness and specificity are complementary rather than competing goals.
+Q|What does the final revised message combine?|A polite request and clear actual timing.|An immediate order and an omitted deadline.|A literal translation without context.
+E|Complete: ___ you send the document when convenient? Use Could.|Could|Could you ... — вежливая просьба.
+E|Complete: I would ___ (appreciate) a response by Wednesday.|appreciate|Would + инфинитив.
+E|Complete: Would it be possible ___ clarify the intended deadline?|to|Possible to + инфинитив.
+===
+274
+W|a cost concern|опасение по поводу затрат
+W|a trial compromise|компромисс в рамках пилота
+W|a restated argument|переформулированный аргумент
+W|a deliberative discussion|обсуждение с обдумыванием аргументов
+D|Critic|Admittedly, longer opening hours would increase some costs.|Следует признать, что более длительные часы работы увеличили бы некоторые затраты.
+D|Supporter|Nevertheless, evening access could benefit people who cannot attend during the day.|Тем не менее вечерний доступ мог бы помочь людям, которые не могут посещать центр днём.
+D|Facilitator|Could a limited trial provide information about both concerns?|Может ли ограниченный пилот предоставить информацию об обоих опасениях?
+D|Supporter|Yes, provided we agree on the evidence required before deciding whether to extend it.|Да, если мы согласуем необходимые доказательства до решения о продлении.
+P|Acknowledging a competing concern can improve an argument without abandoning its main objective.|Признание конкурирующего опасения может улучшить аргумент, не отказываясь от его главной цели.
+R|During the trial discussion, a critic acknowledges that daytime opening hours exclude some residents. A supporter, in turn, recognises that additional staffing must be feasible. Their statements do not resolve every difference, but they make the proposed comparison more informative. The council records which benefits and costs will be examined rather than treating the debate as a contest between good and bad intentions.
+Q|What changes when participants acknowledge each other's concerns?|They can define a more informative comparison of benefits and costs.|All differences automatically disappear.|Only one side is allowed to discuss the trial.
+E|Complete: ___, the trial would involve additional costs. Use Admittedly.|Admittedly|Admittedly признаёт существенную оговорку.
+E|Complete: The costs are real; ___, the access benefit deserves investigation. Use nevertheless.|nevertheless|Nevertheless вводит уступительный переход.
+E|Complete: Although the concerns differ, both groups ___ (agree) that evidence is needed.|agree|Both groups — множественное число.
+===
+275
+W|a retrieval task|задание на поиск
+W|a current-version label|метка актуальной версии
+W|a search success rate|доля успешного поиска
+W|a document description|описание документа
+D|Archivist|What we need to measure is whether users retrieve the intended document.|Нам нужно измерять, находят ли пользователи требуемый документ.
+D|Manager|Is it the missing version information that causes some retrieval difficulties?|Вызывает ли некоторые трудности поиска отсутствие информации о версии?
+D|Archivist|It may contribute, but we should compare realistic search tasks before drawing a conclusion.|Это может влиять, но следует сравнить реалистичные задания поиска до вывода.
+D|Manager|Then record the retrieved document as well as the time taken.|Тогда фиксируйте найденный документ наряду с затраченным временем.
+P|An archive is useful when the intended records can be retrieved reliably.|Архив полезен, когда нужные записи можно надёжно найти.
+R|A staff member quickly retrieves a report with the right title but an outdated approval status. The archivist marks that task as unsuccessful even though the search was fast. Another member takes longer but finds the intended approved revision. The evaluation distinguishes speed from correctness, allowing the team to improve both without rewarding quick retrieval of the wrong document.
+Q|Why is the quick retrieval marked unsuccessful?|The retrieved report has the wrong approval status.|Every fast search is necessarily wrong.|The document title is always irrelevant.
+E|Complete: ___ we need is a reliable way to retrieve approved documents.|What|What-cleft выделяет требуемую сущность.
+E|Complete: It is the approval status ___ matters for this task. Use that.|that|It-cleft: It is X that ... выделяет X.
+E|Complete: What matters ___ (be) whether the intended record was retrieved.|is|What-clause описывает единый критерий.
+===
+276
+W|a source verification|проверка источника
+W|a withdrawn claim|отозванное утверждение
+W|a relevant evaluation|релевантная оценка
+W|a citation discrepancy|расхождение ссылки
+D|Researcher|Had we checked the cited title earlier, we might have identified the unsupported claim.|Если бы мы раньше проверили указанное название, могли бы выявить неподкреплённое утверждение.
+D|Colleague|The available evaluation supports a narrower statement about attendance.|Доступная оценка поддерживает более узкое утверждение о посещаемости.
+D|Researcher|We should retain that statement and identify the claim that could not be verified.|Следует сохранить это утверждение и указать тезис, который не удалось проверить.
+D|Colleague|The correction should also explain which source was actually examined.|Исправление должно также объяснить, какой источник действительно изучен.
+P|Confident wording is not a substitute for checking relevant primary evidence.|Уверенная формулировка не заменяет проверку релевантных первичных доказательств.
+R|The researcher revises a second sentence that described the evaluation as independent, although the available document did not establish the authors' relationship to the project. She removes the unsupported description while retaining the observed attendance data. The review therefore separates the existence of a source from whether that source supports each individual claim made about it.
+Q|What does the second correction demonstrate?|A real source may still fail to support a particular description.|Every existing source proves all claims made about it.|The entire evaluation must be fabricated.
+E|Complete: If we had ___ (verify) the citation, we might have found the error sooner.|verified|Past Perfect в условии третьего типа.
+E|Complete: Had the source been checked, the claim might have been ___ (withdraw) earlier.|withdrawn|Might have been + V3 — гипотетический результат в прошлом.
+E|Complete: We could ___ avoided the unsupported statement by checking the source.|have|Could have + V3 — нереализованная возможность.
+===
+277
+W|a travel-time burden|нагрузка времени в пути
+W|a central-service option|вариант централизованной услуги
+W|a dispersed-service option|вариант распределённой услуги
+W|a user-group comparison|сравнение групп пользователей
+D|Adviser|Should the trial reveal serious access barriers, the committee should reconsider its scope.|Если пилот выявит серьёзные барьеры доступности, комиссии следует пересмотреть его объём.
+D|Chair|Which information would help us assess the journeys of different user groups?|Какая информация помогла бы оценить поездки разных групп пользователей?
+D|Adviser|We should examine travel time and completion of the service separately.|Следует отдельно изучить время поездки и завершение получения услуги.
+D|Chair|That would allow us to compare costs without treating access as irrelevant.|Это позволило бы сравнить затраты, не считая доступность несущественной.
+P|A defensible service recommendation must account for who benefits and who faces additional barriers.|Обоснованная рекомендация по услуге должна учитывать, кто получает пользу и кто сталкивается с дополнительными барьерами.
+R|The committee considers a resident who could reach the former local office on foot but would need public transport to visit the central location. The example does not establish how common that situation is, but it identifies a question for the trial. The adviser recommends recording actual access outcomes rather than assuming that a reduction in operating costs benefits all users equally.
+Q|What is the purpose of the resident example?|It identifies an access question that requires further evidence.|It proves all residents face identical travel costs.|It establishes that centralisation is always unacceptable.
+E|Complete with inversion: Should the trial ___ (reveal) barriers, we will review the proposal.|reveal|Should + подлежащее + инфинитив заменяет условие If.
+E|Complete: Should additional evidence become available, the recommendation ___ be revised. Use may.|may|May выражает возможность в результате условия.
+E|Complete: The trial should be assessed ___ terms of both cost and access.|in|In terms of — с точки зрения.
+===
+278
+W|a reported habit|сообщаемая привычка
+W|a self-reported outcome|самооценённый результат
+W|a causal headline|заголовок с причинным утверждением
+W|a temporal ordering|временная последовательность
+D|Editor|The data appear to show an association, not an established causal effect.|По-видимому, данные показывают связь, а не установленный причинный эффект.
+D|Writer|Should the headline say that participants with the habit reported higher productivity?|Следует ли в заголовке сказать, что участники с этой привычкой сообщили о более высокой продуктивности?
+D|Editor|Yes, and the article should distinguish self-reported productivity from independently measured performance.|Да, и статья должна отличать самооценку продуктивности от независимо измеренной результативности.
+D|Writer|That would keep the claim within the scope of the survey.|Это сохранило бы утверждение в пределах охвата опроса.
+P|A cautious headline can report an association without suggesting an unsupported benefit.|Осторожный заголовок может сообщить о связи без подразумеваемой неподтверждённой пользы.
+R|The writer notices that the fictional survey did not measure participants' productivity before they adopted the habit. The revised article therefore explains why the temporal order remains uncertain. It reports the difference between groups as an observation and identifies what a follow-up would need to investigate. Readers can distinguish the finding from a recommendation to change their own behaviour.
+Q|Why does the revised article discuss temporal order?|The survey did not establish which behaviour or outcome came first.|The survey proved the habit caused every improvement.|The editor intends to remove the reported association.
+E|Complete: The results appear ___ show a relationship.|to|Appear to + инфинитив выражает осторожное утверждение.
+E|Complete: The figures suggest ___ the groups reported different outcomes.|that|Suggest that вводит содержание наблюдения.
+E|Complete: The association should not be ___ (present) as proof of causation.|presented|Should not be + V3 — отрицательная рекомендация в пассиве.

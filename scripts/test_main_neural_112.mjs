@@ -1,0 +1,12 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
+const A='app/src/main/assets/',w={},ctx=vm.createContext({window:w,Date,Math,TextEncoder,console,document:{hidden:false},setInterval:()=>1,clearInterval:()=>{},setTimeout:()=>1,clearTimeout:()=>{}});
+for(const [,name] of fs.readFileSync(A+'index.html','utf8').matchAll(/<script src="([^"]+)" defer><\/script>/g)){if(['app.js','studio.js','teacher.js','local_tools.js'].includes(name))continue;vm.runInContext(fs.readFileSync(A+name,'utf8'),ctx,{filename:name});}
+const f=w.WOLFIE_FOUNDATIONS,p=f.lessons[0],packs=w.WOLFIE_CONTEXT.packs,old=w.WOLFIE_ROADMAP.build(),ci=f.cards([...w.WOLFIE_LESSONS.flatMap(u=>u.pairs),...w.WOLFIE_EXTRA_PHRASES,...w.WOLFIE_WORDS,...w.WOLFIE_EXTRA_WORDS,...w.WOLFIE_ROADMAP.grammarPairs(),...w.WOLFIE_CONTEXT.newCards]);
+class Node{constructor(tag){this.tagName=tag;this.children=[];this.attrs={};this.textContent='';this.value='';this.events={};this.ownerDocument=doc;}append(...x){this.children.push(...x);}replaceChildren(){this.children=[];}setAttribute(k,v){this.attrs[k]=v;}addEventListener(k,f){this.events[k]=f;}pause(){}querySelectorAll(tag){return desc(this).filter(n=>n.tagName===tag);}}
+const doc={createElement:t=>new Node(t)},desc=n=>n.children.flatMap(x=>[x,...desc(x)]),original=w.WOLFIE_MAIN_NEURAL;
+assert.equal(original.length,300);
+for(const [kind,records,expected] of [['current',original,'main_neural/'+p.id+'.mp3'],['stale',original.map(r=>r.id===p.id?{...r,transcript:r.transcript+' changed'}:r),'foundation_audio/'+p.id+'-dialogue.mp3'],['absent',[],'foundation_audio/'+p.id+'-dialogue.mp3']]){
+ w.WOLFIE_MAIN_NEURAL=records;w.WOLFIE_ACTIVE_TIME=null;const root=new Node('main'),store={};f.mount(root,{store,save:()=>{},score:()=>{},speak:()=>true,voiceAvailable:()=>true,onExit:()=>{},oldUnits:old,packs,openOld:()=>{},cardIndex:ci});
+ const button=s=>desc(root).find(n=>n.tagName==='button'&&n.textContent===s);button('1. Буквы и имя').onclick();button('Аудирование / диктант').onclick();const audio=desc(root).filter(n=>n.tagName==='audio');assert.equal(audio[1].src,expected);assert.equal(audio[0].src,'foundation_audio/'+p.id+'-dictation.mp3');assert(!store.foundations[p.id].audioRequested);console.log('PASS actual foundation renderer: '+kind+' audio; no fabricated listening completion');
+}
+console.log('Synthetic DOM integration only; no browser, Android or perception claim.');

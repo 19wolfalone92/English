@@ -1,0 +1,15 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';import {webcrypto} from 'node:crypto';
+function load(path){const w={};vm.runInNewContext(fs.readFileSync(path,'utf8'),{window:w,TextEncoder,crypto:webcrypto});return w.WOLFIE_PROGRESS;}
+const old=load(process.argv[2]+'/progress.js'),candidate=load(process.argv[3]+'/progress.js');
+const v={schemaVersion:2,items:{'mission-v2-062-w-1':{stage:2,due:12345}},finished:{'course-061':{done:true,best:9}},days:{'2026-11-28':4},xp:37,correct:8,attempts:10,settings:{theme:'dark'},study:{'course-062':{done:{review:true},answers:{},time:{review:30},assessment:{}}},contextLessons:{'mission-v2-062':{version:1,tab:'writing',answers:{g0:1},drafts:{w0:'My draft — русский'},checks:{g0:{ok:true}}}},studio:{saved:{'mission-v2-062-w-1':true},corrections:{},charts:{},draft:'Writing draft',versions:[],teacher:{draft:'My teacher draft',rules:{'did-base':{practice:'correct'}}}}};
+let count=0;async function test(n,fn){await fn();count++;console.log('PASS',n);}
+await test('old export imports into candidate, all user fields retained',async()=>{const out=await candidate.readBackup(await old.makeBackup(v));for(const [k,val] of Object.entries(v))assert.equal(JSON.stringify(out[k]),JSON.stringify(val));});
+const next=structuredClone(v);next.study['course-062'].activeTimeMsV1={review:1000};next.contextLessons['mission-v2-062'].activeTimeMsV1={writing:2400};next.studio.activeTimeMsV1={teacher:9000};
+await test('candidate export restores time, drafts and learning profile',async()=>{const out=await candidate.readBackup(await candidate.makeBackup(next));for(const [k,val] of Object.entries(next))assert.equal(JSON.stringify(out[k]),JSON.stringify(val));});
+await test('bad digest rejected',async()=>{const data=JSON.parse(await candidate.makeBackup(next));data.sha256='0'.repeat(64);await assert.rejects(()=>candidate.readBackup(JSON.stringify(data)));});
+await test('unsupported envelope schema rejected',async()=>{const data=JSON.parse(await candidate.makeBackup(next));data.schema=3;await assert.rejects(()=>candidate.readBackup(JSON.stringify(data)));});
+await test('unsupported payload schema rejected',async()=>{const data=structuredClone(next);data.schemaVersion=99;await assert.rejects(()=>candidate.makeBackup(data));});
+await test('negative active milliseconds rejected',async()=>{const data=structuredClone(next);data.contextLessons['mission-v2-062'].activeTimeMsV1.writing=-1;await assert.rejects(()=>candidate.makeBackup(data));});
+await test('unexpected active key rejected',async()=>{const data=structuredClone(next);data.studio.activeTimeMsV1.admin=1000;await assert.rejects(()=>candidate.makeBackup(data));});
+await test('legacy progress v1 normalized without losing draft',async()=>{const data=structuredClone(v);data.schemaVersion=1;const out=await candidate.readBackup(await old.makeBackup(data));assert.equal(out.schemaVersion,2);assert.equal(out.contextLessons['mission-v2-062'].drafts.w0,data.contextLessons['mission-v2-062'].drafts.w0);});
+console.log(`${count}/8 PASS; host JS payload codec, not Android cross-signature migration.`);

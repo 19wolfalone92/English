@@ -1,0 +1,349 @@
+191|Replacing a cancelled train connection|Отменённая пересадка на поезд|Уточнить доступные варианты поездки, передать актуальную информацию и предложить запасной маршрут.
+W|a cancelled service|отменённый рейс
+W|a replacement bus|замещающий автобус
+W|a connecting train|поезд для пересадки
+W|a ticket restriction|ограничение по билету
+W|an estimated departure|предполагаемое отправление
+W|a travel update|обновление информации о поездке
+D|Passenger|My connecting train has been cancelled. What are my options?|Мой поезд для пересадки отменён. Какие есть варианты?
+D|Clerk|There is a replacement bus, but its departure time hasn't been confirmed.|Есть замещающий автобус, но время отправления ещё не подтверждено.
+D|Passenger|Could you check whether my ticket is valid on the later train?|Можете проверить, действует ли мой билет на более позднем поезде?
+D|Clerk|I'll check the current notice before I advise you.|Я проверю актуальное уведомление, прежде чем дать совет.
+P|If the bus is delayed, I may need to change my plans.|Если автобус задержится, возможно, мне придётся изменить планы.
+R|Nora arrives at a railway station and discovers that her connecting train has been cancelled. The departure board mentions a replacement bus, but it does not display a confirmed time. Nora needs to reach a town before an evening appointment. She asks an employee whether her existing ticket can be used on a later train.
+R|The employee reads the latest notice and explains that some passengers can use an alternative service, depending on their tickets. Nora does not assume that the rule applies to her. She checks her ticket with the employee and sends her friend a message explaining that her arrival time is still uncertain.
+Q|What has been cancelled?|Nora's connecting train|Her appointment|Every bus in the town
+Q|What is missing from the departure board?|A confirmed bus departure time|The station name|The date of the appointment
+Q|Why does Nora check her ticket?|Alternative services may have ticket restrictions|She wants to buy two tickets|She has forgotten where she lives
+L|What will the clerk check first?|The current notice|The passenger's hotel|A weather forecast
+G|Embedded questions and conditionals|После whether/if в косвенном вопросе прямой порядок слов. If + Present Simple выражает условие для возможного будущего.|whether my ticket is valid; if the bus is delayed|Could you check whether my ticket is valid?|Не ставь is перед my ticket внутри whether.
+E|Could you tell me whether the train ___ still running?|is|is it|does it is|В косвенном вопросе прямой порядок слов.
+E|If the bus ___ late, I may miss the appointment.|arrives|will arrives|arriving|Present Simple in a future condition.
+E|Please tell me where the replacement bus ___.|leaves from|does leave from it|leaves it|Embedded question with statement order.
+T|Could you check whether the shop ___ open?|is|is it|does be|Whether + subject + verb.
+T|If the room ___ unavailable, we'll meet outside.|is|will be|being|Present Simple after if for a real condition.
+T|Which states uncertainty accurately?|The departure time has not been confirmed.|The bus is definitely leaving at six.|The bus always leaves at six.|Not confirmed does not imply a definite time.
+S|Ask a station employee about a replacement connection.
+S|Explain why the available departure time is not yet reliable.
+S|Describe two possible routes with one advantage each.
+S|Send a spoken update to a friend waiting for you.
+S|Role-play asking whether an existing ticket can be used on another service.
+Y|Write an update about a cancelled connection without promising an arrival time.
+Y|Draft a polite question about ticket restrictions on an alternative train.
+Y|Write a backup travel plan with two conditional actions.
+N|connection /kəˈnekʃən/; departure /dɪˈpɑːtʃə(r)/; use falling intonation in the embedded question.|Could you check whether my ticket is valid on the later train? The bus time has not been confirmed.
+===
+192|A delayed repair appointment|Задержка визита мастера|Запросить обновление и согласовать новый интервал, используя вежливые просьбы и сроки.
+W|a repair appointment|запись на ремонт
+W|an arrival window|интервал прибытия
+W|a service technician|сервисный специалист
+W|a delay notification|уведомление о задержке
+W|a revised appointment|перенесённая встреча
+W|a contact preference|предпочтительный способ связи
+D|Resident|The technician was due to arrive between ten and twelve.|Специалист должен был прийти между десятью и двенадцатью.
+D|Scheduler|I'm sorry; the previous appointment is taking longer than expected.|Извините, предыдущий визит занимает больше времени, чем ожидалось.
+D|Resident|Could you let me know by one whether today's visit is still possible?|Можете сообщить до часу, возможен ли ещё сегодняшний визит?
+D|Scheduler|Yes, I'll send an update by text.|Да, я отправлю обновление сообщением.
+P|I need to leave home at three, so an exact update would help.|Мне нужно уйти из дома в три, поэтому точная информация помогла бы.
+R|Oliver has booked a technician to look at a faulty household appliance. The company gave him an arrival window between ten and twelve, but nobody has arrived by midday. Oliver has another appointment later and does not want to wait without information. He contacts the scheduler, explains the agreed window and asks for an update.
+R|The scheduler says the previous job is taking longer than expected. She cannot guarantee the technician will arrive before three. Oliver asks her to send a message by one, so that he can decide whether to remain at home or arrange another day. They agree on the time for the update, not on a new arrival time.
+Q|Why does Oliver contact the scheduler?|The agreed window has passed|He wants to buy a new appliance|He has already cancelled the repair
+Q|What can't the scheduler guarantee?|Arrival before three|Sending a message|The original appointment was booked
+Q|What is agreed?|An update by one|A repair completed by one|A technician arriving at noon
+L|How will the scheduler contact Oliver?|By text|By letter|Through his neighbour
+G|By versus until|By + срок означает не позднее этого момента; until + время — продолжение действия до момента. Be due to + verb сообщает о запланированном событии.|by one; wait until one; was due to arrive|Please send an update by one.|Don't confuse by one with waiting until one.
+E|Please reply ___ five at the latest.|by|until|during of|By sets a deadline.
+E|I can stay at home ___ three.|until|by of|since tomorrow|Until describes duration up to a time.
+E|The technician was due ___ at eleven.|to arrive|arriving to|arrived|Be due to + base verb.
+T|Please return the key ___ Friday at the latest.|by|until of|during from|By marks a deadline.
+T|The office stays open ___ six.|until|by of|since six tomorrow|Until marks the end of a state.
+T|Which confirms only an update?|I will contact you by noon.|The repair will definitely finish by noon.|The technician has already repaired it.|The first promises communication, not completion.
+S|Explain a missed appointment window without assuming deliberate neglect.
+S|Ask for a reliable time for the next update.
+S|Distinguish a confirmed appointment from a proposed arrival time.
+S|Negotiate an alternative date if the delay continues.
+S|Use by and until in a conversation with a scheduler.
+Y|Write a message documenting the original window and asking for an update.
+Y|Write a polite request for rescheduling a repair.
+Y|Prepare a summary separating confirmed information from pending information.
+N|technician /tekˈnɪʃən/; appointment /əˈpɔɪntmənt/; contrast by and until.|Could you let me know by one whether today's visit is still possible? I can wait until three.
+===
+193|A missing item in a shared order|Недостающий товар в общем заказе|Проверить накладную, указать расхождение и согласовать дальнейшие действия.
+W|an order summary|сводка заказа
+W|a packing list|упаковочный лист
+W|a missing item|недостающий товар
+W|a quantity discrepancy|расхождение количества
+W|a partial shipment|частичная отправка
+W|a delivery confirmation|подтверждение доставки
+D|Ari|The packing list says there should be six notebooks.|В упаковочном листе указано, что должно быть шесть блокнотов.
+D|Beth|I've counted only five. Could the sixth be arriving separately?|Я насчитала только пять. Возможно, шестой придёт отдельно?
+D|Ari|The order summary doesn't mention a separate shipment.|В сводке заказа не указана отдельная отправка.
+D|Beth|Let's contact the supplier and ask them to clarify.|Давай свяжемся с поставщиком и попросим уточнить.
+P|We need to distinguish what was ordered from what was received.|Нужно различать заказанное и полученное.
+R|Ari and Beth placed a shared stationery order for their language club. When the box arrived, Beth counted five notebooks, although the packing list showed six. The other items matched the order. Ari suggested checking the confirmation email in case one notebook was due to arrive in a separate shipment.
+R|The email did not mention a partial delivery. They recorded the quantities ordered and received, kept the packing list and contacted the supplier with the order number. Instead of assuming that an employee had made a mistake, they asked whether another parcel was expected. They agreed not to change the club's records until the supplier replied.
+Q|How many notebooks were listed?|Six|Five|Four
+Q|What did the confirmation email not mention?|A partial delivery|The order number|Any stationery
+Q|What will they do before changing the records?|Wait for the supplier's clarification|Order six more immediately|Discard the packing list
+L|How many notebooks did Beth count?|Five|Six|Seven
+G|Should be, could be and factual counts|Should be выражает ожидаемое состояние; could be — возможное объяснение. Счёт фактических предметов сообщай отдельно от предположений.|There should be six; it could be separate|There should be six notebooks, but I counted five.|Could be не означает подтверждённый факт.
+E|There ___ be three boxes according to the list.|should|is should|should to|Should + base verb expresses expectation.
+E|The final parcel ___ be arriving tomorrow, but we don't know.|could|must to|could to|Could expresses possibility.
+E|The items ___ counted when the parcel arrived.|were|was|have count|Plural past passive: were + V3.
+T|According to the booking, there ___ be four chairs.|should|should to|is should|Expected arrangement, should + be.
+T|Which sentence expresses a possibility rather than a fact?|The missing part could be in another box.|The missing part is definitely in another box.|The missing part arrived yesterday.|Could indicates uncertainty.
+T|The documents ___ received on Monday.|were|was|have receive|Plural past passive.
+S|Report an order quantity discrepancy using numbers clearly.
+S|Ask about a partial shipment without accusing the supplier.
+S|Describe the evidence you would include with a support request.
+S|Explain why should be does not describe the actual count.
+S|Role-play a supplier who needs to verify a second package.
+Y|Write a factual order discrepancy report with ordered and received quantities.
+Y|Draft an email asking if an item will arrive separately.
+Y|Prepare a short record of the supplier's response and outstanding action.
+N|quantity /ˈkwɒntəti/; discrepancy /dɪˈskrepənsi/; stress the contrast between six and five.|There should be six notebooks, but I counted only five. Could the sixth be arriving separately?
+===
+194|Choosing a temporary workspace|Выбор временного рабочего места|Сравнить условия работы и договориться о временном решении при недоступности привычного места.
+W|a temporary desk|временное рабочее место
+W|a quiet area|тихая зона
+W|a shared connection|общее подключение
+W|a reservation slot|интервал бронирования
+W|a practical constraint|практическое ограничение
+W|a power socket|электрическая розетка
+D|Jo|My usual desk is unavailable while the room is being painted.|Моё обычное рабочее место недоступно, пока красят помещение.
+D|Marek|The library is quieter, but you can't make calls there.|В библиотеке тише, но там нельзя звонить.
+D|Jo|I need to speak to two clients this afternoon.|Сегодня днём мне нужно поговорить с двумя клиентами.
+D|Marek|Then the meeting room might be more suitable if it's free.|Тогда переговорная может подойти лучше, если она свободна.
+P|The quieter space is not necessarily the better option for every task.|Более тихое место не обязательно лучше для каждой задачи.
+R|Jo normally works at a desk in a community centre. The room is being painted this week, so she needs somewhere else to work for two days. The local library has a quiet study area and free desks, but visitors cannot make telephone calls there. A small meeting room at the centre may be available in the afternoon.
+R|Jo lists her tasks before choosing a location. She can read and write quietly in the morning, but she needs to speak with clients later. Marek suggests using the library for the first part of the day and checking whether the meeting room can be reserved for the calls.
+Q|Why is Jo's usual desk unavailable?|The room is being painted|The centre has moved|Her clients have cancelled
+Q|What is not permitted in the quiet area?|Telephone calls|Reading|Using a desk
+Q|What does Marek suggest for the afternoon?|Check meeting-room availability|Make calls in the quiet area|Stop working for two days
+L|What does Jo need to do in the afternoon?|Speak to two clients|Paint the room|Visit a museum
+G|Present Continuous Passive and modals|Is/are being + V3 описывает выполняемое действие над объектом. Might be + прилагательное выражает возможную оценку.|is being painted; might be more suitable|The room is being painted.|В пассивном Continuous нельзя пропускать being.
+E|The old office ___ cleaned at the moment.|is being|is been|has being|Present Continuous Passive.
+E|The library ___ be more convenient for reading.|might|might to|is might|Might + base verb.
+E|Calls are not ___ in the quiet area.|allowed|allowing to|allow|Are not + past participle.
+T|The bridge ___ repaired this week.|is being|is been|has being|An ongoing passive process.
+T|The small room ___ be suitable if it is free.|might|might to|is might|Possibility expressed with might.
+T|Which states a condition rather than a confirmed booking?|We can use it if the room is available.|The room is already booked for us.|We used the room yesterday.|If introduces an unresolved condition.
+S|Compare two workspaces for a fictional day of varied tasks.
+S|Explain an ongoing change using a passive sentence.
+S|Ask whether a meeting room can be booked for a particular time.
+S|Explain why the quietest option may not suit a telephone call.
+S|Make a split-day plan with a backup if the room is unavailable.
+Y|Write a request to reserve a meeting room for two calls.
+Y|Write a practical comparison of two temporary workspaces.
+Y|Send a message explaining where colleagues can reach you during the temporary change.
+N|temporary /ˈtempərəri/; suitable /ˈsuːtəbəl/; pronounce being as a separate syllable.|My usual desk is unavailable while the room is being painted. The meeting room might be suitable.
+===
+195|Reporting a noisy household appliance|Сообщение о шуме бытового прибора|Описать наблюдаемый дефект, отличить регулярность от единичного события и запросить проверку.
+W|an unusual noise|необычный шум
+W|a regular interval|регулярный интервал
+W|an operating cycle|рабочий цикл
+W|a fault description|описание неисправности
+W|a recording of the sound|запись звука
+W|an inspection request|запрос на осмотр
+D|Resident|The appliance has been making an unusual noise since Monday.|Прибор издаёт необычный шум с понедельника.
+D|Agent|Does it happen every time you use it?|Это происходит каждый раз, когда вы его используете?
+D|Resident|No, it happened twice during the last cycle.|Нет, это произошло дважды во время последнего цикла.
+D|Agent|Please describe when it starts and how long it lasts.|Пожалуйста, опишите, когда это начинается и сколько длится.
+P|I can describe the sound, but I cannot identify its cause.|Я могу описать звук, но не могу определить его причину.
+R|A resident notices a brief unusual sound from a household appliance. The sound has occurred several times since Monday, but it is not present throughout every operating cycle. The resident writes down when it happened and records the sound from a safe position, without opening the equipment or attempting repairs.
+R|When contacting customer support, the resident gives the model reference and describes the observations. The agent asks whether the sound occurs at a regular interval. The resident explains that there is not enough information to answer that confidently. They arrange for an authorised technician to inspect the appliance rather than guess which component is responsible.
+Q|What does the resident record?|When the noise happens and what it sounds like|An unconfirmed cause as fact|The technician's private details
+Q|Is the noise present throughout every cycle?|No|Yes, always|The appliance is never used
+Q|What is the next step?|An authorised inspection|Opening the equipment personally|Replacing every component immediately
+L|How often did it happen during the last cycle?|Twice|Every minute|Once
+G|Present Perfect Continuous versus Past Simple|Have/has been + -ing описывает повторяющийся или продолжающийся процесс, связанный с настоящим; Past Simple описывает отдельное завершённое событие.|has been making; happened twice|It has been making a noise since Monday.|Since требует точки начала, for — периода.
+E|The fan ___ an unusual sound since yesterday.|has been making|has been make|made since yesterday now|Present Perfect Continuous for an ongoing issue.
+E|It ___ twice during the last cycle.|happened|has happen|happening|Past Simple for a finished cycle.
+E|The noise has been occurring ___ three days.|for|since|at since|For + duration.
+T|The door ___ sticking since Tuesday.|has been|has be|was been|Have/has been + -ing.
+T|The screen ___ once yesterday evening.|flickered|has flicker|flickering|Past Simple with a finished time.
+T|Which separates observation and cause?|I heard a noise, but I don't know the cause.|The motor definitely failed.|A hidden fault must have caused it.|Observation does not establish cause.
+S|Describe an observed household defect with a start date and frequency.
+S|Answer a support agent's question without guessing the cause.
+S|Explain the difference between a continuing issue and a single occurrence.
+S|Ask for an authorised inspection in a fictional situation.
+S|Summarise the observed facts in chronological order.
+Y|Write a fault description distinguishing observation, time and unknown cause.
+Y|Write a support request including two details a technician may need.
+Y|Draft a follow-up message after an inspection has been arranged but not completed.
+N|unusual /ʌnˈjuːʒuəl/; occurrence /əˈkʌrəns/; stress twice and since Monday.|The appliance has been making an unusual noise since Monday, but it happened only twice during the last cycle.
+===
+196|Resolving an incorrect invoice|Исправление неверного счёта|Сверить сведения, запросить уточнение и предложить корректировку без необоснованного обвинения.
+W|an invoice number|номер счёта
+W|a line item|позиция счёта
+W|a duplicate charge|повторное начисление
+W|a supporting document|подтверждающий документ
+W|a revised invoice|исправленный счёт
+W|a payment deadline|срок оплаты
+D|Client|The invoice appears to include the same charge twice.|Похоже, счёт содержит одно и то же начисление дважды.
+D|Accounts|Could you tell me which line items you mean?|Можете уточнить, какие позиции вы имеете в виду?
+D|Client|The two entries refer to the same delivery date.|Обе записи относятся к одной дате доставки.
+D|Accounts|I'll compare them with the order record and send you an update.|Я сверю их с записью заказа и отправлю обновление.
+P|Please confirm whether a corrected invoice will be issued.|Пожалуйста, подтвердите, будет ли выставлен исправленный счёт.
+R|A small business receives an invoice containing two similar entries for delivery. The employee reviewing it remembers only one delivery, but she checks the order record before making a claim. Both entries show the same date and amount. She sends the accounts team the invoice number and identifies the two lines that appear to be duplicated.
+R|The accounts representative acknowledges the query and agrees to compare the invoice with the delivery records. He does not promise that a revised invoice will be issued until the check is complete. The employee asks for clarification about the payment deadline while the query is being reviewed. She records the response without treating the disputed charge as already removed.
+Q|What appears twice?|A delivery charge|The invoice number|The company address
+Q|What does the employee provide?|Invoice number and the two relevant lines|A password|A new payment card
+Q|What has not yet been confirmed?|A revised invoice|Receipt of the query|The date shown on the two lines
+L|What do the two entries refer to?|The same delivery date|Two different suppliers|An annual fee
+G|Hedging with appear and indirect requests|Appear to + verb смягчает вывод; Could you tell me + question word + прямой порядок слов. Whether используется для уточнения да/нет.|appears to include; whether it will be issued|The invoice appears to include a duplicate charge.|Appear to не равно подтверждённому факту.
+E|This statement appears ___ a duplicated entry.|to contain|containing to|contained to|Appear + to-infinitive.
+E|Could you tell me which line ___ to the delivery?|refers|does it refer|referring|Embedded question with subject-verb order.
+E|Please confirm whether a new invoice ___ be issued.|will|will to|is will|Whether introduces a yes/no question with statement order.
+T|The report appears ___ two different dates.|to show|showing to|showed|Appear + infinitive.
+T|Could you explain what the second charge ___ for?|is|is it|does it be|Embedded question, no inversion.
+T|Which wording avoids claiming an unverified error?|The total appears to be incorrect.|You deliberately charged me twice.|The invoice has certainly been falsified.|Appears to be signals uncertainty.
+S|Describe a possible duplicate charge in a fictional invoice.
+S|Ask two polite clarification questions using embedded order.
+S|Explain what evidence could establish a genuine discrepancy.
+S|Role-play an accounts representative who cannot confirm a correction yet.
+S|Summarise an unresolved invoice query with a next action.
+Y|Write a factual invoice query identifying two specific line items.
+Y|Write a short response acknowledging a query without promising a correction.
+Y|Draft a follow-up asking whether the payment deadline is affected by the review.
+N|invoice /ˈɪnvɔɪs/; duplicate noun/adjective /ˈdjuːplɪkət/ (UK); stress appears rather than asserting certainty.|The invoice appears to include the same charge twice. Could you tell me which entries you mean?
+===
+197|A room booking conflict|Конфликт бронирования помещения|Согласовать альтернативу при двух одновременных бронированиях и корректно передать условия.
+W|a double booking|двойное бронирование
+W|a room reservation|бронирование помещения
+W|an available room|свободное помещение
+W|a time change|изменение времени
+W|a meeting organiser|организатор встречи
+W|a written confirmation|письменное подтверждение
+D|Librarian|I'm afraid two groups have booked the same room.|Боюсь, две группы забронировали одно помещение.
+D|Organiser|Would it be possible to use the smaller room instead?|Можно ли вместо этого воспользоваться меньшим помещением?
+D|Librarian|It would be suitable if your group had fewer than twelve people.|Оно подошло бы, если бы в вашей группе было меньше двенадцати человек.
+D|Organiser|I'll confirm the number before we agree to the change.|Я уточню число участников, прежде чем мы согласимся на изменение.
+P|We could start later if the other room were unavailable.|Мы могли бы начать позже, если бы другое помещение оказалось недоступным.
+R|Two community groups arrive at a library for meetings scheduled at the same time. Both have a confirmation for the same room. The librarian checks the records and acknowledges that the booking system contains a conflict. She offers to investigate a smaller room, but it has a limited number of seats.
+R|One organiser considers moving their meeting to the smaller room if it can accommodate everyone. The other group has already arranged a guest speaker, so changing its start time would be difficult. The organisers agree to check their participant numbers and discuss a solution with the librarian. They ask for written confirmation once a replacement arrangement is agreed.
+Q|What problem does the librarian acknowledge?|Two groups have the same room booking|A speaker has lost a ticket|The library has no chairs
+Q|Why might the smaller room be unsuitable?|It has a limited number of seats|It is in another city|It is permanently closed
+Q|When will they request written confirmation?|After agreeing a replacement arrangement|Before checking participant numbers|After cancelling both groups
+L|What must the organiser confirm first?|The number of participants|The guest speaker's address|The library's opening hours
+G|Second conditional and polite possibilities|If + Past Simple, would/could + base verb описывает гипотетическую возможность; для реального условия возможно if + Present Simple.|if it were free, we could use it|It would be suitable if we had fewer participants.|В обычной второй условной конструкции не ставь would после if.
+E|If the room ___ free, we could move the meeting there.|were|would be|will be yesterday|Hypothetical if + past form.
+E|We would ___ later if the speaker agreed.|start|to start|started|Would + base verb.
+E|Would it be possible ___ another room?|to use|using to|used|Would it be possible to + infinitive.
+T|If I ___ more time, I would review the notes.|had|would have|has|Second conditional.
+T|She could ___ the session if the hall were free.|move|to move|moved|Could + base verb.
+T|Which asks about a possible change politely?|Would it be possible to start earlier?|You must start earlier.|I changed your booking already.|Polite hypothetical request.
+S|Explain a double booking to both organisers without assigning blame.
+S|Propose a hypothetical smaller-room solution with a clear condition.
+S|Ask whether a guest speaker can change the start time.
+S|Negotiate a written confirmation only after agreement.
+S|Summarise two alternatives and their practical limitations.
+Y|Write a brief message to participants about a possible venue change.
+Y|Draft a polite request for an alternative room after a booking conflict.
+Y|Write a confirmed arrangement showing time, room and participant limit.
+N|reservation /ˌrezəˈveɪʃən/; suitable /ˈsuːtəbəl/; use weak would in a polite question.|Would it be possible to use the smaller room instead if our group had fewer than twelve people?
+===
+198|Asking for a clearer manual|Запрос более понятного руководства|Объяснить, какая часть инструкции неясна, и запросить точное уточнение.
+W|a user manual|руководство пользователя
+W|an unclear instruction|неясная инструкция
+W|a labelled diagram|схема с обозначениями
+W|a document version|версия документа
+W|a clarification request|запрос уточнения
+W|an updated guide|обновлённое руководство
+D|Reader|I understand the first two steps, but the third one refers to an unlabelled button.|Я понимаю первые два шага, но в третьем упоминается кнопка без обозначения.
+D|Support|Which version of the manual are you using?|Какую версию руководства вы используете?
+D|Reader|The cover says version two. Could you clarify which button is meant?|На обложке указана версия два. Можете уточнить, какая кнопка имеется в виду?
+D|Support|I'll check the diagram and send the relevant page if there is an update.|Я проверю схему и отправлю нужную страницу, если есть обновление.
+P|I would prefer to wait for clarification rather than guess.|Я предпочёл бы дождаться уточнения, а не гадать.
+R|A customer is reading a manual for a portable audio recorder. The first two steps are clear, but the third refers to a button that is not labelled in the diagram. The customer checks the document version and the recorder model before contacting support. He does not want to follow an instruction intended for a different model.
+R|The support employee asks for the page number and a description of the diagram. She explains that several revisions of the guide exist. She agrees to check which revision applies to the recorder and send the relevant information. The customer saves the case reference and waits for clarification before trying the unclear step.
+Q|What is unclear in the third step?|The button is not labelled in the diagram|The customer cannot read any text|The manual has no cover
+Q|What does the employee ask for?|The page number and diagram description|The customer's password|A new order
+Q|Why does the customer wait?|The instruction may apply to another model|He wants to replace the recorder|He has already completed the step
+L|Which manual version does the reader have?|Version two|Version five|Version ten
+G|Indirect questions and relative clauses|Which/what в косвенном вопросе сохраняет прямой порядок слов. That/which может вводить определительное придаточное о предмете.|which button is meant; the button that is missing|Could you clarify which button is meant?|Не используй which is the button meant в косвенном вопросе.
+E|Could you tell me which page ___ the diagram?|contains|does it contain|containing to|Subject question inside an embedded question.
+E|The diagram shows a button ___ is not labelled.|that|who|what|Relative clause referring to a thing.
+E|I would prefer ___ for clarification.|to wait|waiting to|wait to|Would prefer + to-infinitive.
+T|Please clarify which version ___ to this product.|applies|does it apply|applying|Direct word order in embedded subject question.
+T|The file ___ contains the diagram is missing.|that|who|what|That can refer to a thing in a defining clause.
+T|Which requests clarification rather than guessing?|Could you identify the button in step three?|I will press any button.|The guide must be completely wrong.|A concrete clarification request.
+S|Describe one unclear instruction and identify its location.
+S|Ask a support employee which document revision applies to your model.
+S|Explain why checking the diagram is better than guessing.
+S|Role-play giving the page number and exact wording of an unclear instruction.
+S|Summarise what has been confirmed and what remains uncertain.
+Y|Write a support request about a missing label in a fictional manual.
+Y|Write a reply requesting the document version and model reference.
+Y|Draft a brief case record with the outstanding clarification and next step.
+N|diagram /ˈdaɪəɡræm/; clarify /ˈklærɪfaɪ/; practise stressing third step and version two.|Could you clarify which button is meant? I would prefer to wait rather than guess.
+===
+199|A volunteer event with poor weather|Волонтёрское мероприятие при плохой погоде|Предложить условный запасной план, предупредить участников и разделить ожидания и решения.
+W|a weather warning|предупреждение о погоде
+W|an indoor alternative|альтернатива в помещении
+W|a shelter|укрытие
+W|a cancellation message|сообщение об отмене
+W|a decision deadline|срок принятия решения
+W|a revised programme|изменённая программа
+D|Organiser|If the weather gets worse, we'll move the activity indoors.|Если погода ухудшится, перенесём занятие в помещение.
+D|Volunteer|Is the hall definitely available?|Зал точно доступен?
+D|Organiser|Not yet. We'll confirm the plan by Friday evening.|Пока нет. Подтвердим план до вечера пятницы.
+D|Volunteer|Then I'll tell the group that the outdoor plan may change.|Тогда сообщу группе, что план на улице может измениться.
+P|Unless we can confirm a suitable indoor space, we may need to postpone the event.|Если не сможем подтвердить подходящее помещение, возможно, придётся отложить мероприятие.
+R|A volunteer group is planning a small outdoor activity for families. The forecast suggests rain and strong winds, so the organiser considers moving the activity into a community hall. The hall manager has not yet confirmed availability. Some equipment can be used indoors, but the programme would need to be adapted for a smaller space.
+R|The organiser decides to give participants an update by Friday evening. She tells volunteers not to describe the indoor venue as confirmed until the hall manager responds. If no suitable space is available, the group may postpone the activity. They want participants to receive accurate information before travelling, even if the final decision is inconvenient.
+Q|Why is an indoor alternative considered?|Rain and strong winds are forecast|The families have asked for expensive equipment|The outdoor space has been sold
+Q|What is not confirmed?|The hall's availability|The existence of a volunteer group|The update deadline
+Q|What might happen if no suitable space is available?|The event may be postponed|Every participant must travel anyway|The hall will be taken without permission
+L|When will the organiser confirm the plan?|By Friday evening|On Monday morning|At the end of next month
+G|First conditional with unless and may|If + Present Simple выражает возможное условие; unless = if not; may + глагол сообщает о возможном результате.|If it rains, we will move; unless we find space, we may postpone|Unless we find a suitable room, we may postpone the event.|Не добавляй not после unless, если требуется обычное отрицательное условие.
+E|If the forecast ___ worse, we'll review the plan.|gets|will gets|getting|Real future condition uses Present Simple.
+E|Unless we ___ permission, we may postpone.|receive|will receive|don't receive|Unless already introduces a negative condition.
+E|We ___ need to change the programme if the hall is small.|may|may to|are may|May + base verb.
+T|If the bus ___ late, we will send an update.|is|will be|being|Present Simple after if.
+T|Unless the room ___ free, we may move the meeting.|is|is not|will be|Unless = if not in this context.
+T|Which accurately reports a possible change?|The activity may move indoors.|The indoor activity is definitely confirmed.|The outdoor event was cancelled yesterday.|May indicates possibility, not confirmation.
+S|Discuss a weather-dependent plan with a volunteer group.
+S|Explain what needs confirmation before announcing an alternative venue.
+S|Use unless to explain a condition for postponement.
+S|Role-play sending an accurate update to participants before they travel.
+S|Compare postponing with adapting an activity to a smaller space.
+Y|Write a notice warning participants that an outdoor plan may change.
+Y|Write a conditional backup programme for a fictional event.
+Y|Draft a final update after an indoor venue has actually been confirmed.
+N|warning /ˈwɔːnɪŋ/; postpone /pəˈspəʊn/; stress unless and confirmed.|Unless we can confirm an indoor space, we may need to postpone the event.
+===
+200|A monthly subscription you did not expect|Неожиданная подписка|Описать спорное начисление, задать вопросы о договоре и получить подтверждение отмены.
+W|a subscription renewal|продление подписки
+W|a billing period|расчётный период
+W|a cancellation request|запрос отмены
+W|an account statement|выписка по счёту
+W|a renewal reminder|напоминание о продлении
+W|a confirmation email|письмо-подтверждение
+D|Customer|I noticed a renewal charge that I wasn't expecting.|Я заметил начисление за продление, которого не ожидал.
+D|Agent|Have you checked the billing section of your account?|Вы проверили раздел оплаты в своём аккаунте?
+D|Customer|Yes. I'd like to know when the renewal was due and how to cancel.|Да. Я хотел бы узнать, когда должно было быть продление и как отменить подписку.
+D|Agent|I'll explain the account options and send confirmation if you cancel.|Я объясню доступные в аккаунте варианты и отправлю подтверждение, если вы отмените подписку.
+P|A cancellation request does not automatically confirm a refund.|Запрос отмены не означает автоматически подтверждение возврата денег.
+R|Dmitri notices a charge for a digital service on his account statement. He remembers starting a subscription some time ago, but he is unsure when it renewed. He checks the billing section and finds the date of the latest renewal. Before contacting the company, he saves the charge reference and reads the cancellation information shown in his account.
+R|He asks the support employee to explain the renewal and the available cancellation options. He also asks whether a refund is possible under the applicable conditions, without claiming that it is guaranteed. The employee explains the next steps. Dmitri requests a confirmation email after cancellation and keeps it with his account records.
+Q|What does Dmitri notice?|An unexpected renewal charge|A new password|A free gift
+Q|What does he save before contacting support?|The charge reference|The employee's private information|Another customer's receipt
+Q|What does he request after cancellation?|A confirmation email|Automatic approval of every future request|A new annual subscription
+L|What does the customer want to know?|When renewal was due and how to cancel|How to open a bank account|How to change the company's name
+G|Polite indirect requests with when and how|I'd like to know + when/how + прямой порядок слов; how to + глагол — способ выполнения действия.|when it was due; how to cancel|I'd like to know when the renewal was due.|Не говори when was it due внутри I'd like to know.
+E|I'd like to know when the payment ___ due.|was|was it|did it be|Indirect question uses statement order.
+E|Could you explain how ___ cancel the subscription?|to|for to|that to|How to + base verb.
+E|Please confirm whether the cancellation ___ complete.|is|is it|does be|Whether + statement order.
+T|Could you tell me when the office ___ open?|is|is it|does it is|Embedded question.
+T|I'd like to know how ___ download the receipt.|to|for|that to|How + to-infinitive.
+T|Which asks about a possibility without assuming approval?|Could you tell me whether a refund is possible?|You have already approved my refund.|All charges must be refunded immediately.|The first is a polite question about availability.
+S|Explain an unexpected fictional renewal without claiming fraud.
+S|Ask how to cancel and when the latest billing period began.
+S|Distinguish cancellation from a possible refund.
+S|Role-play a support employee who explains next steps but cannot promise approval.
+S|Summarise the documentation you would keep after cancellation.
+Y|Write a subscription query including a reference and two questions.
+Y|Draft a polite request for written confirmation of cancellation.
+Y|Write a brief record distinguishing cancellation status and refund status.
+N|subscription /səbˈskrɪpʃən/; renewal /rɪˈnjuːəl/; use weak to in how to cancel.|I'd like to know when the renewal was due and how to cancel the subscription.

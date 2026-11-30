@@ -1,13 +1,13 @@
 (()=>{'use strict';
 const stages=[
- {key:'review',label:'Интервальное повторение',minutes:8},
- {key:'vocab',label:'Новая лексика',minutes:10},
- {key:'grammar',label:'Грамматика · Use of English',minutes:10},
- {key:'listening',label:'Аудирование',minutes:12},
- {key:'reading',label:'Чтение',minutes:10},
- {key:'speaking',label:'Разговорная практика',minutes:10},
- {key:'writing',label:'Письмо',minutes:12},
- {key:'exam',label:'Итоговая проверка',minutes:5}
+ {key:'review',label:'Интервальное повторение',minutes:6},
+ {key:'vocab',label:'Новая лексика',minutes:8},
+ {key:'grammar',label:'Грамматика · Use of English',minutes:8},
+ {key:'listening',label:'Аудирование',minutes:10},
+ {key:'reading',label:'Чтение',minutes:8},
+ {key:'speaking',label:'Разговорная практика',minutes:8},
+ {key:'writing',label:'Письмо',minutes:8},
+ {key:'exam',label:'Итоговая проверка',minutes:4}
 ];
 const learningStages=stages.filter(x=>x.key!=='exam');
 const icons={
@@ -27,13 +27,18 @@ function mount(view,api){
  const log=store.study[unit.id]||(store.study[unit.id]={done:{},answers:{},time:{},assessment:{}});
  log.done=log.done||{};log.answers=log.answers||{};log.time=log.time||{};log.assessment=log.assessment||{};
  const pack=window.WOLFIE_CONTEXT?.get(unit);
+ log.activeTimeMsV1=log.activeTimeMsV1||{};
  let timer=null;
- const stop=()=>{if(timer)clearInterval(timer);timer=null;save();};
+ const stop=()=>{if(timer)timer.close();timer=null;save();};
+ const measured=key=>Number.isSafeInteger(log.activeTimeMsV1[key])&&log.activeTimeMsV1[key]>=0?log.activeTimeMsV1[key]:0;
+ const displayTime=ms=>Math.floor(ms/60000)+' мин ' + Math.floor(ms/1000)%60+' с';
  function panel(key,title,html){
   stop();if(key!=='speaking')window.WOLFIE_SPEECH_CALLBACK=null;
-  view.innerHTML='<div class="study-wrap"><button id="study-back" class="secondary" type="button">← План дня</button><h1>'+title+'</h1><div class="study-panel-content">'+html+'</div><p class="study-time">Время в этом блоке: <b id="study-clock">'+Math.floor((log.time[key]||0)/60)+' мин</b></p></div>';
+  view.innerHTML='<div class="study-wrap"><button id="study-back" class="secondary" type="button">← План дня</button><h1>'+title+'</h1><div class="study-panel-content">'+html+'</div><p class="study-time">Оценка активного времени: <b id="study-clock">'+displayTime(measured(key))+'</b></p></div>';
   view.querySelector('#study-back').onclick=home;
-  timer=setInterval(()=>{if(!document.hidden){log.time[key]=(log.time[key]||0)+1;const t=view.querySelector('#study-clock');if(t)t.textContent=Math.floor(log.time[key]/60)+' мин';if(log.time[key]%10===0)save();}},1000);
+  const marker=view.querySelector('#study-clock');
+  if(!window.WOLFIE_ACTIVE_TIME){marker.textContent='Метрика недоступна';return;}
+  timer=window.WOLFIE_ACTIVE_TIME.attach({root:view,marker,initialMs:measured(key),onChange:ms=>{log.activeTimeMsV1[key]=ms;marker.textContent=displayTime(ms);},onSave:save});
  }
  function complete(key){log.done[key]=true;log.completedAt=log.completedAt||{};log.completedAt[key]=Date.now();save();home();}
  function home(){
@@ -41,8 +46,8 @@ function mount(view,api){
   const done=learningStages.filter(x=>log.done[x.key]).length;
   const examEnabled=done===learningStages.length;
   const examDone=!!log.done.exam;
-  let html='<div class="study-wrap"><button class="secondary" id="study-exit" type="button">← К курсу</button><h1>Учебный день '+unit.day+'</h1><p>'+unit.level+' · 7 учебных блоков и итоговый тест · 77 минут. Дополнительно: 15 минут свободного погружения.</p><div class="bar" role="progressbar" aria-label="Прогресс учебного дня" aria-valuemin="0" aria-valuemax="7" aria-valuenow="'+done+'"><div style="width:'+Math.round(done/7*100)+'%"></div></div><p class="muted">Завершено учебных блоков: '+done+'/7. Итоговый тест открывается после всех семи блоков.</p>';
-  if(pack)html+='<section class="context-entry"><h2>'+esc(pack.ru)+'</h2><p>'+esc(pack.goal)+'</p><button class="primary" id="study-context">Тематическая миссия · открыть</button><small>Тематический маршрут с отдельным прогрессом. 77 минут — ориентир; незавершённые навыки не засчитываются. Прежние блоки сохранены ниже.</small></section>';
+  let html='<div class="study-wrap"><button class="secondary" id="study-exit" type="button">← К курсу</button><h1>Учебный день '+unit.day+'</h1><p>'+unit.level+' · 7 учебных блоков и итоговый тест · 60 минут расчётного плана (не норматив завершения). Активное время: '+displayTime(stages.reduce((sum,s)=>sum+measured(s.key),0))+'. Цель: около 60 минут содержательной практики. Дополнительно: свободное погружение.</p><div class="bar" role="progressbar" aria-label="Прогресс учебного дня" aria-valuemin="0" aria-valuemax="7" aria-valuenow="'+done+'"><div style="width:'+Math.round(done/7*100)+'%"></div></div><p class="muted">Завершено учебных блоков: '+done+'/7. Итоговый тест открывается после всех семи блоков.</p>';
+  if(pack)html+='<section class="context-entry"><h2>'+esc(pack.ru)+'</h2><p>'+esc(pack.goal)+'</p><button class="primary" id="study-context">Тематическая миссия · открыть</button><small>Тематический маршрут с отдельным прогрессом. 60 минут — ориентир; незавершённые навыки не засчитываются. Прежние блоки сохранены ниже.</small></section>';
   html+='<div class="study-stages">';
   for(const stage of stages){
    const enabled=stage.key!=='exam'||examEnabled;

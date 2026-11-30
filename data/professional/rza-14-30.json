@@ -1,0 +1,1090 @@
+[
+  {
+    "id": "RZA-14",
+    "title": "COMTRADE and file exchange",
+    "level": "B1–B2",
+    "grammar": "Indirect questions: Could you confirm which file belongs to this event?",
+    "vocabulary": [
+      [
+        "disturbance file",
+        "файл аварийной записи"
+      ],
+      [
+        "configuration file",
+        "файл конфигурации"
+      ],
+      [
+        "sample rate",
+        "частота дискретизации"
+      ],
+      [
+        "channel label",
+        "метка канала"
+      ],
+      [
+        "record identifier",
+        "идентификатор записи"
+      ],
+      [
+        "attachment",
+        "вложение"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "Could you send the original COMTRADE files?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "I have two files with the same event identifier."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Do the channel labels correspond to the report?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "I will confirm the labels and include the original files."
+      }
+    ],
+    "reading": "A manufacturer receives a disturbance report without its original files. The engineer requests the corresponding data and configuration files, their identifiers and a description of the recording device. The team keeps the original files unchanged and records which copy was used during the review. The event label alone does not establish a cause.",
+    "comprehension": {
+      "question": "What should accompany the event report?",
+      "modelAnswer": "Original files, identifiers and device description."
+    },
+    "speaking": "Ask for missing files without suggesting a cause.",
+    "writing": "Write an email listing missing attachments and their identifiers.",
+    "dictation": "Do the channel labels correspond to the report?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-15",
+    "title": "Testing and commissioning reports",
+    "level": "B1–B2",
+    "grammar": "Present Perfect vs Past Simple: The report has been reviewed; the review took place on Monday.",
+    "vocabulary": [
+      [
+        "test record",
+        "протокол испытаний"
+      ],
+      [
+        "acceptance criterion",
+        "критерий приёмки"
+      ],
+      [
+        "deviation",
+        "отклонение"
+      ],
+      [
+        "witness",
+        "свидетель испытаний"
+      ],
+      [
+        "test scope",
+        "объём испытаний"
+      ],
+      [
+        "pending item",
+        "открытый вопрос"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "Has the commissioning report been reviewed?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "The review took place on Monday."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Are any observations still open?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Yes, two items are awaiting clarification."
+      }
+    ],
+    "reading": "A fictional project team meets to discuss a commissioning record. The engineer separates completed observations from outstanding questions and identifies the document version used in the meeting. A colleague asks whether every criterion has supporting evidence. The report notes that a review is not the same as formal approval.",
+    "comprehension": {
+      "question": "What remains open?",
+      "modelAnswer": "Two items awaiting clarification."
+    },
+    "speaking": "Summarize what has been reviewed and what is pending.",
+    "writing": "Prepare a status update that distinguishes review from approval.",
+    "dictation": "Are any observations still open?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-16",
+    "title": "Fault diagnosis: observations and hypotheses",
+    "level": "B1–B2",
+    "grammar": "Modal verbs of uncertainty: may, might, could; use must only when evidence warrants it.",
+    "vocabulary": [
+      [
+        "symptom",
+        "признак неисправности"
+      ],
+      [
+        "hypothesis",
+        "гипотеза"
+      ],
+      [
+        "confirmed fact",
+        "подтверждённый факт"
+      ],
+      [
+        "alternative explanation",
+        "альтернативное объяснение"
+      ],
+      [
+        "intermittent",
+        "периодически возникающий"
+      ],
+      [
+        "root cause",
+        "первопричина"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "What did the team actually observe?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "The alarm appeared twice in the report."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Could there be another explanation?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Yes. The root cause has not been established."
+      }
+    ],
+    "reading": "A team discusses a fictional intermittent alarm. One person proposes a possible explanation, while another notes that the available records are incomplete. They write each hypothesis separately from the observations and request further documentation. Their English summary uses cautious language rather than presenting a possible cause as a confirmed finding.",
+    "comprehension": {
+      "question": "Is the root cause established?",
+      "modelAnswer": "No."
+    },
+    "speaking": "Explain two possible interpretations without choosing one.",
+    "writing": "Write a paragraph separating observation, hypothesis and unknowns.",
+    "dictation": "Could there be another explanation?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-17",
+    "title": "Disturbance records and chronology",
+    "level": "B1–B2",
+    "grammar": "Past Perfect: The indication had appeared before the report was opened.",
+    "vocabulary": [
+      [
+        "event sequence",
+        "последовательность событий"
+      ],
+      [
+        "recording start",
+        "начало записи"
+      ],
+      [
+        "time reference",
+        "отсчёт времени"
+      ],
+      [
+        "time zone",
+        "часовой пояс"
+      ],
+      [
+        "discrepancy",
+        "расхождение"
+      ],
+      [
+        "chronology",
+        "хронология"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "Which event was recorded first?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "The first displayed entry was an indication."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Were both records using the same clock?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "That has not been confirmed."
+      }
+    ],
+    "reading": "During a training review, two records show different time references. The engineer constructs a tentative chronology and labels the uncertainty in each time stamp. She avoids saying that the physical events happened in the same order as the displayed entries. The final discussion focuses on what the records establish and what they do not establish.",
+    "comprehension": {
+      "question": "Why is the chronology tentative?",
+      "modelAnswer": "The time references have not been confirmed."
+    },
+    "speaking": "Describe a sequence using before and after.",
+    "writing": "Write a chronology with one explicitly uncertain timestamp.",
+    "dictation": "Were both records using the same clock?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-18",
+    "title": "Oscillography: describing a graph",
+    "level": "B1–B2",
+    "grammar": "Comparatives and neutral descriptions: The second trace is higher; the interval is shorter.",
+    "vocabulary": [
+      [
+        "waveform",
+        "форма сигнала"
+      ],
+      [
+        "trace",
+        "кривая"
+      ],
+      [
+        "horizontal axis",
+        "горизонтальная ось"
+      ],
+      [
+        "vertical axis",
+        "вертикальная ось"
+      ],
+      [
+        "scale",
+        "масштаб"
+      ],
+      [
+        "legend",
+        "легенда графика"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "What does the horizontal axis represent?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "The label says time in milliseconds."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Do we know the unit on the vertical axis?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Not yet; the legend is missing."
+      }
+    ],
+    "reading": "A colleague shares a fictional graph without a complete legend. The engineer describes the visible changes but does not assign physical quantities to an unlabeled trace. She asks for the original plot, units and channel names. In a meeting, the team agrees to use neutral language until the metadata is available.",
+    "comprehension": {
+      "question": "What information is missing?",
+      "modelAnswer": "The legend and vertical-axis unit."
+    },
+    "speaking": "Describe a fictional graph without inferring an equipment condition.",
+    "writing": "Write a caption with axes, units if known and limitations.",
+    "dictation": "Do we know the unit on the vertical axis?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-19",
+    "title": "Electrical safety communication",
+    "level": "B1–B2",
+    "grammar": "Obligation and prohibition: must, must not, may only; report rules without inventing them.",
+    "vocabulary": [
+      [
+        "authorization",
+        "допуск, разрешение"
+      ],
+      [
+        "approved procedure",
+        "утверждённая процедура"
+      ],
+      [
+        "restricted area",
+        "зона ограниченного доступа"
+      ],
+      [
+        "responsible person",
+        "ответственное лицо"
+      ],
+      [
+        "safety briefing",
+        "инструктаж"
+      ],
+      [
+        "clarification",
+        "уточнение"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "Who is responsible for the briefing?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "The designated supervisor will confirm that."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "May we assume the authorization is valid?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "No, we need the approved confirmation."
+      }
+    ],
+    "reading": "An international visitor asks about a fictional maintenance visit. The engineer explains that the organization has approved safety procedures and designated responsible persons. He does not translate an informal conversation into permission to work. Any operational question is referred to the authorized personnel and the applicable documents. The exercise concerns clear communication, not electrical work instructions.",
+    "comprehension": {
+      "question": "Does the conversation authorize work?",
+      "modelAnswer": "No."
+    },
+    "speaking": "Politely ask for the approved procedure and responsible contact.",
+    "writing": "Write a message refusing to interpret an informal statement as authorization.",
+    "dictation": "May we assume the authorization is valid?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-20",
+    "title": "Maintenance planning and handover",
+    "level": "B1–B2",
+    "grammar": "Future arrangements: We are meeting on Tuesday; the report will be available later.",
+    "vocabulary": [
+      [
+        "maintenance window",
+        "период обслуживания"
+      ],
+      [
+        "handover",
+        "передача дел"
+      ],
+      [
+        "schedule",
+        "график"
+      ],
+      [
+        "outstanding action",
+        "незавершённое действие"
+      ],
+      [
+        "availability",
+        "доступность"
+      ],
+      [
+        "reschedule",
+        "перенести на другое время"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "When is the review meeting?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "We are meeting on Tuesday morning."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Will the documentation be available?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "I will confirm its availability tomorrow."
+      }
+    ],
+    "reading": "A team is planning a documentation review rather than an equipment operation. The coordinator shares a meeting schedule and asks colleagues to identify outstanding actions. The handover note records owners and expected dates. If a date changes, the coordinator informs the group and distinguishes a proposed arrangement from a confirmed one.",
+    "comprehension": {
+      "question": "What does the coordinator need to confirm?",
+      "modelAnswer": "Documentation availability."
+    },
+    "speaking": "Give a handover with owners and dates.",
+    "writing": "Draft a meeting update and mark tentative dates.",
+    "dictation": "Will the documentation be available?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-21",
+    "title": "Technical manuals and revisions",
+    "level": "B1–B2",
+    "grammar": "Relative clauses: the document that describes the interface; the revision which was approved.",
+    "vocabulary": [
+      [
+        "manual",
+        "руководство"
+      ],
+      [
+        "revision",
+        "редакция"
+      ],
+      [
+        "section",
+        "раздел"
+      ],
+      [
+        "reference number",
+        "номер ссылки"
+      ],
+      [
+        "applicability",
+        "применимость"
+      ],
+      [
+        "erratum",
+        "исправление к документу"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "Which manual are you referring to?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "The document that describes this model."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Is that the approved revision?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "I will check the reference number."
+      }
+    ],
+    "reading": "Two engineers discover that their copies of a manual have different revision dates. They identify the product designation, document number and relevant section before discussing the difference. They ask the supplier whether the document is applicable to their installed version. Neither person assumes that the latest publication is automatically the approved local document.",
+    "comprehension": {
+      "question": "Which identifiers are needed?",
+      "modelAnswer": "Product designation, document number, revision and section."
+    },
+    "speaking": "Explain how two document references differ.",
+    "writing": "Request an applicable manual and a clarification of its revision.",
+    "dictation": "Is that the approved revision?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-22",
+    "title": "Manufacturer correspondence",
+    "level": "B1–B2",
+    "grammar": "Polite requests and conditionals: We would appreciate it if you could confirm the revision.",
+    "vocabulary": [
+      [
+        "support ticket",
+        "обращение в поддержку"
+      ],
+      [
+        "serial number",
+        "серийный номер"
+      ],
+      [
+        "firmware version",
+        "версия прошивки"
+      ],
+      [
+        "technical clarification",
+        "техническое уточнение"
+      ],
+      [
+        "reproduction steps",
+        "описание воспроизведения"
+      ],
+      [
+        "response deadline",
+        "срок ответа"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "Could you confirm the firmware version?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "The version is listed in our inventory."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Please include the serial number in the ticket."
+      },
+      {
+        "speaker": "Colleague",
+        "text": "I will attach the relevant record."
+      }
+    ],
+    "reading": "An engineer prepares an English support request for a fictional device. The request describes an observed behavior, identifies the device and software version, and lists the documentation already reviewed. It asks a specific question without blaming the supplier. The sender avoids attaching confidential information unless authorized by the organization.",
+    "comprehension": {
+      "question": "What makes the request useful?",
+      "modelAnswer": "A clear observation, identifiers, version and a specific question."
+    },
+    "speaking": "Role-play a call to a supplier.",
+    "writing": "Write a concise support ticket with a clear request.",
+    "dictation": "Please include the serial number in the ticket.",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-23",
+    "title": "Troubleshooting discussion",
+    "level": "B1–B2",
+    "grammar": "First and second conditional for outcomes and hypothetical interpretations.",
+    "vocabulary": [
+      [
+        "reproducible",
+        "воспроизводимый"
+      ],
+      [
+        "workaround",
+        "временное решение"
+      ],
+      [
+        "known issue",
+        "известная проблема"
+      ],
+      [
+        "environment",
+        "среда"
+      ],
+      [
+        "comparison",
+        "сравнение"
+      ],
+      [
+        "open question",
+        "открытый вопрос"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "Can the issue be reproduced in the training environment?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Not with the information we have."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "What would help us clarify it?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "A complete record of the observation."
+      }
+    ],
+    "reading": "A fictional software issue is discussed in a remote meeting. One participant recalls a similar symptom, but the group does not assume the same cause. They agree on the information needed for a controlled review in an approved test environment. The meeting notes contain questions, evidence and owners rather than unapproved changes.",
+    "comprehension": {
+      "question": "Is the issue reproducible yet?",
+      "modelAnswer": "No, not with available information."
+    },
+    "speaking": "Discuss a hypothetical explanation using could and would.",
+    "writing": "Write minutes containing evidence, questions and owners.",
+    "dictation": "What would help us clarify it?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-24",
+    "title": "Technical interview: professional experience",
+    "level": "B1–B2",
+    "grammar": "Present Perfect for experience, Past Simple for a particular project.",
+    "vocabulary": [
+      [
+        "experience",
+        "опыт"
+      ],
+      [
+        "qualification",
+        "квалификация"
+      ],
+      [
+        "responsibility",
+        "ответственность"
+      ],
+      [
+        "achievement",
+        "достижение"
+      ],
+      [
+        "teamwork",
+        "командная работа"
+      ],
+      [
+        "training",
+        "обучение"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "Have you worked with protection documentation?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Yes, I have reviewed event records."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Can you describe one example?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Last year I helped prepare a fictional training report."
+      }
+    ],
+    "reading": "In a practice interview, an engineer explains the responsibilities of a relay protection team. She describes her experience without exaggerating her authority or qualifications. For a particular example, she uses the past simple and explains her individual contribution. She avoids sharing confidential details about real equipment.",
+    "comprehension": {
+      "question": "How does the engineer describe a specific example?",
+      "modelAnswer": "Using past simple and her own contribution."
+    },
+    "speaking": "Give a 60-second introduction and one project example.",
+    "writing": "Write a professional profile with accurate scope of responsibility.",
+    "dictation": "Can you describe one example?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-25",
+    "title": "Incident reports and evidence",
+    "level": "B1–B2",
+    "grammar": "Reported speech and passive voice: The operator reported that the indication had changed.",
+    "vocabulary": [
+      [
+        "incident report",
+        "отчёт об инциденте"
+      ],
+      [
+        "initial observation",
+        "первичное наблюдение"
+      ],
+      [
+        "impact",
+        "воздействие"
+      ],
+      [
+        "source record",
+        "исходная запись"
+      ],
+      [
+        "finding",
+        "вывод"
+      ],
+      [
+        "follow-up",
+        "последующее действие"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "What did the operator report?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "She reported that the indication had changed."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Has the impact been confirmed?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "The report does not yet establish it."
+      }
+    ],
+    "reading": "A fictional incident report is drafted from several records and interviews. The writer attributes each statement to its source and uses a separate section for confirmed findings. Possible impact is marked as unverified. The report is reviewed for clarity so that readers can distinguish a witness statement from an independently supported conclusion.",
+    "comprehension": {
+      "question": "Is the impact confirmed?",
+      "modelAnswer": "No."
+    },
+    "speaking": "Summarize a witness statement using reported speech.",
+    "writing": "Prepare an incident summary with facts, sources and limitations.",
+    "dictation": "Has the impact been confirmed?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-26",
+    "title": "Protection settings: document comparison",
+    "level": "B1–B2",
+    "grammar": "Quantifiers and contrast: both documents, neither value, whereas.",
+    "vocabulary": [
+      [
+        "setting sheet",
+        "лист уставок"
+      ],
+      [
+        "approved value",
+        "утверждённое значение"
+      ],
+      [
+        "comparison table",
+        "таблица сравнения"
+      ],
+      [
+        "difference",
+        "различие"
+      ],
+      [
+        "revision history",
+        "история редакций"
+      ],
+      [
+        "approval reference",
+        "ссылка на согласование"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "Do both documents have the same reference?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "They have different revision dates."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Has either value been approved for this case?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "We need the documented approval reference."
+      }
+    ],
+    "reading": "A fictional documentation audit identifies two different setting sheets. The engineers compare document identifiers and note differences without deciding which setting should be used. They request the approved reference from the designated person. Their English report uses both, neither and whereas to describe the comparison accurately.",
+    "comprehension": {
+      "question": "Does the comparison approve a setting?",
+      "modelAnswer": "No."
+    },
+    "speaking": "Describe two documents without recommending values.",
+    "writing": "Write a discrepancy report and an approval-reference request.",
+    "dictation": "Has either value been approved for this case?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-27",
+    "title": "Circuit breaker event communication",
+    "level": "B1–B2",
+    "grammar": "State vs action: was open describes state; opened describes a reported transition.",
+    "vocabulary": [
+      [
+        "status indication",
+        "индикация состояния"
+      ],
+      [
+        "auxiliary contact",
+        "вспомогательный контакт"
+      ],
+      [
+        "reported transition",
+        "зарегистрированный переход"
+      ],
+      [
+        "command record",
+        "запись команды"
+      ],
+      [
+        "event entry",
+        "запись события"
+      ],
+      [
+        "independent confirmation",
+        "независимое подтверждение"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "Did the log show a state or a transition?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "It contains a status indication."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Is the physical state independently confirmed?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Not from this record alone."
+      }
+    ],
+    "reading": "A colleague reads a fictional event entry aloud. Another engineer asks whether the language describes a recorded state or a change of state. They avoid confusing an indication with an independent confirmation of physical condition. The team requests relevant records and documents the uncertainty in the summary.",
+    "comprehension": {
+      "question": "Why is wording about state important?",
+      "modelAnswer": "An indication and confirmed physical state are different."
+    },
+    "speaking": "Explain the difference between was open and opened.",
+    "writing": "Write two accurate sentences about a recorded indication.",
+    "dictation": "Is the physical state independently confirmed?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-28",
+    "title": "Overcurrent and earth fault terminology",
+    "level": "B1–B2",
+    "grammar": "Contrast connectors: whereas, however, in contrast.",
+    "vocabulary": [
+      [
+        "overcurrent",
+        "сверхток"
+      ],
+      [
+        "earth fault",
+        "замыкание на землю"
+      ],
+      [
+        "phase current",
+        "фазный ток"
+      ],
+      [
+        "residual current",
+        "остаточный ток"
+      ],
+      [
+        "function name",
+        "название функции"
+      ],
+      [
+        "event classification",
+        "классификация события"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "Which function name appears in the record?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "The entry refers to an earth fault function."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Does that establish the actual cause?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "No, the classification requires further evidence."
+      }
+    ],
+    "reading": "In a language exercise, two fictional function labels are compared. The engineer explains their terminology and makes clear that a recorded function name does not establish the underlying fault. The report separates the label, the available evidence and the unresolved interpretation. No protection settings or test instructions are discussed.",
+    "comprehension": {
+      "question": "Does a function label establish the cause?",
+      "modelAnswer": "No."
+    },
+    "speaking": "Contrast two labels without diagnosing an event.",
+    "writing": "Write a terminology note and a question for the reviewer.",
+    "dictation": "Does that establish the actual cause?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-29",
+    "title": "Cross-team technical meeting",
+    "level": "B1–B2",
+    "grammar": "Discourse markers: first, however, to summarize, as far as we know.",
+    "vocabulary": [
+      [
+        "agenda",
+        "повестка"
+      ],
+      [
+        "meeting minutes",
+        "протокол совещания"
+      ],
+      [
+        "action owner",
+        "ответственный за действие"
+      ],
+      [
+        "agreement",
+        "согласие"
+      ],
+      [
+        "open issue",
+        "открытый вопрос"
+      ],
+      [
+        "next review",
+        "следующее рассмотрение"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "Can we summarize the confirmed observations?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "First, we have the original report."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "What remains unresolved?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "The time reference and the source of one statement."
+      }
+    ],
+    "reading": "A maintenance engineer leads a fictional meeting in English. He introduces the agenda, invites questions and summarizes agreed observations. Each open issue receives an owner and a review date. The minutes distinguish agreements from suggestions. The participants check that everyone understands the meaning of the recorded actions.",
+    "comprehension": {
+      "question": "What remains unresolved?",
+      "modelAnswer": "The time reference and the source of one statement."
+    },
+    "speaking": "Chair a two-minute meeting and summarize an open issue.",
+    "writing": "Write a meeting record with one confirmed fact and two open questions.",
+    "dictation": "What remains unresolved?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  },
+  {
+    "id": "RZA-30",
+    "title": "Final professional simulation: supplier handover",
+    "level": "B1–B2",
+    "grammar": "Integrated B1–B2 language: reported speech, indirect questions, hedging and polite requests.",
+    "vocabulary": [
+      [
+        "handover package",
+        "пакет передачи документации"
+      ],
+      [
+        "evidence summary",
+        "сводка доказательств"
+      ],
+      [
+        "unresolved discrepancy",
+        "неустранённое расхождение"
+      ],
+      [
+        "document register",
+        "реестр документов"
+      ],
+      [
+        "acknowledgement",
+        "подтверждение получения"
+      ],
+      [
+        "review milestone",
+        "этап рассмотрения"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Engineer",
+        "text": "Could you confirm receipt of the handover package?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "Yes, but one document is missing."
+      },
+      {
+        "speaker": "Engineer",
+        "text": "Which reference is missing, and what remains uncertain?"
+      },
+      {
+        "speaker": "Colleague",
+        "text": "The version record is missing; the cause remains unconfirmed."
+      }
+    ],
+    "reading": "A fictional supplier and local team conduct a handover review. The local engineer describes the evidence already collected, asks for a missing version record and summarizes an unresolved discrepancy. The supplier acknowledges receipt of the package but does not approve any operational action. The exercise assesses communication, accurate attribution and the distinction between evidence and inference.",
+    "comprehension": {
+      "question": "What is missing and what remains uncertain?",
+      "modelAnswer": "The version record; the cause."
+    },
+    "speaking": "Conduct the full supplier handover role-play.",
+    "writing": "Write a 120-word handover email with evidence, open questions and a polite request.",
+    "dictation": "Which reference is missing, and what remains uncertain?",
+    "reviewDays": [
+      1,
+      3,
+      7
+    ],
+    "status": "draft-not-independently-reviewed"
+  }
+]

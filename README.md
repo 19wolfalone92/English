@@ -23,3 +23,7 @@ See [PROJECT_STATE](docs/PROJECT_STATE.md), [REQUIREMENTS](docs/REQUIREMENTS.md)
 **Strict content gate remains failing.** No production release, external CEFR certificate or physical Samsung Galaxy S23 Ultra qualification is claimed. Research workflows remain manually controlled except the bounded one-time new-content research runs.
 
 Focused API35 same-disposable-key upgrade run 46073670043: SUCCESS, artifact 15233508478. Old v22 → new v23 in-place installation, seed/verify/restart 3/3 PASS, launch Status: ok. No owner key or physical device qualification.
+
+## Frozen main-route neural audio qualification
+
+The 0.10.12 local candidate can package actual Piper-generated speech for the existing 300 main-route dialogues. Import a verified generated package with `python3 scripts/import_main_neural.py /absolute/package/directory`. The importer verifies source texts, cues, hashes and decoding. Recordings and inference remain subject to pronunciation, full license-chain and Android qualification; see NEURAL_AUDIO_ATTRIBUTION.md. Generated resources are build inputs, not new lessons. Historical Kokoro resources remain separate.

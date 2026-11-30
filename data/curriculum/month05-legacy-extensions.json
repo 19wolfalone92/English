@@ -1,0 +1,2326 @@
+[
+  {
+    "pack": {
+      "id": "mission-v2-122",
+      "day": 122,
+      "level": "B1",
+      "title": "The handover that almost failed",
+      "ru": "Передача смены",
+      "goal": "Уточнить статус незавершённых задач и составить ясную передачу смены.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Past Perfect for earlier events",
+        "rule": "Past Perfect: had + V3. Показывает, какое действие завершилось раньше другой точки в прошлом. Past Simple обычно описывает последующее событие. В вопросах had ставится перед подлежащим: Had anyone contacted the team? В отрицании — had not + V3. Past Perfect нужен для связи с другой точкой в прошлом; он не обязателен, если последовательность уже ясна.",
+        "pattern": "earlier: had + V3; later: Past Simple",
+        "example": "When I arrived, the previous shift had already logged the fault.",
+        "pitfall": "Не используй had + V2 вместо V3.",
+        "exercises": [
+          [
+            "choice",
+            "By the time I arrived, the technician ___ the inspection.",
+            [
+              "completes",
+              "has complete",
+              "had completed"
+            ],
+            2,
+            "Had completed happened before the past arrival."
+          ],
+          [
+            "type",
+            "Complete: Before the meeting began, she ___ (send) the report. Use Past Perfect.",
+            [
+              "had sent"
+            ],
+            "Had + past participle sent."
+          ],
+          [
+            "order",
+            "Составь: Они уже проверили запись до того, как мы приехали.",
+            [
+              "had",
+              "arrived",
+              "They",
+              "record",
+              "checked",
+              "already",
+              "the",
+              "before",
+              "we"
+            ],
+            "They had already checked the record before we arrived",
+            "Past perfect marks the earlier action."
+          ],
+          [
+            "choice",
+            "At three o'clock the supervisor discovered that nobody ___ the form.",
+            [
+              "had signed",
+              "has signed",
+              "signing"
+            ],
+            0,
+            "Подпись относится к более раннему прошлому."
+          ],
+          [
+            "type",
+            "Use past perfect negative: We ___ (not receive) a reply when we left.",
+            [
+              "had not received",
+              "hadn't received"
+            ],
+            "Had not + V3."
+          ],
+          [
+            "order",
+            "Собери: К обеду группа уже записала результаты.",
+            [
+              "results",
+              "the",
+              "recorded",
+              "already",
+              "had",
+              "team",
+              "the",
+              "lunch",
+              "By"
+            ],
+            "By lunch the team had already recorded the results",
+            "By lunch задаёт границу в прошлом."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "an outstanding task",
+          "незавершённая задача"
+        ],
+        [
+          "a shift handover",
+          "передача смены"
+        ],
+        [
+          "a follow-up action",
+          "последующее действие"
+        ],
+        [
+          "a pending request",
+          "запрос на рассмотрении"
+        ],
+        [
+          "a status update",
+          "обновление статуса"
+        ],
+        [
+          "a point of contact",
+          "контактное лицо"
+        ],
+        [
+          "a shift-transfer checklist",
+          "контрольный список передачи смены"
+        ],
+        [
+          "an unresolved discrepancy",
+          "неустранённое расхождение"
+        ],
+        [
+          "an escalation contact",
+          "контакт для эскалации"
+        ],
+        [
+          "a documented decision",
+          "задокументированное решение"
+        ]
+      ],
+      "phrases": [
+        [
+          "Has anyone confirmed the current status?",
+          "Кто-нибудь подтвердил текущее состояние?"
+        ],
+        [
+          "The previous shift had recorded the issue.",
+          "Предыдущая смена зафиксировала проблему."
+        ],
+        [
+          "Let's distinguish completed tasks from pending ones.",
+          "Давайте разделим завершённые и ожидающие задачи."
+        ],
+        [
+          "Who is responsible for the follow-up?",
+          "Кто отвечает за дальнейшие действия?"
+        ],
+        [
+          "I'll clarify that point before updating the record.",
+          "Я уточню этот момент перед обновлением записи."
+        ],
+        [
+          "By noon, the team had already checked the records.",
+          "К полудню команда уже проверила записи."
+        ],
+        [
+          "The request was still awaiting approval.",
+          "Заявка всё ещё ожидала согласования."
+        ],
+        [
+          "We need to establish who made that decision.",
+          "Нужно установить, кто принял это решение."
+        ],
+        [
+          "Please record the outstanding discrepancy separately.",
+          "Пожалуйста, зафиксируйте оставшееся расхождение отдельно."
+        ],
+        [
+          "I will acknowledge receipt of the handover.",
+          "Я подтвержу получение информации о передаче смены."
+        ]
+      ],
+      "reading": {
+        "title": "The handover that almost failed",
+        "paragraphs": [
+          "At a maintenance office, Ben arrives for the afternoon shift and notices two different notes about a repair request. One says that a technician has inspected the equipment, while the other says that a follow-up visit is still pending. A colleague assumes the entire task is finished because the inspection has taken place.",
+          "Ben contacts the previous shift and discovers that the technician had completed the inspection before leaving, but a separate approval was still required. He updates the shared record with two clearly labelled statuses and names the person responsible for the next action. The team discusses why a completed inspection should not be confused with a completed repair. They agree to confirm uncertain information instead of guessing.",
+          "Before signing the handover, Ben compares the timestamps in both records. He finds that the inspection note had been entered an hour before the approval request. He adds a separate contact for the unresolved decision and asks the coordinator to acknowledge receipt. The record now shows the evidence for each status rather than a single vague label."
+        ],
+        "questions": [
+          [
+            "What caused the confusion?",
+            [
+              "Two notes described different stages",
+              "A technician never arrived",
+              "The equipment was missing"
+            ],
+            0
+          ],
+          [
+            "Which action remained pending?",
+            [
+              "Writing the first note",
+              "A separate approval",
+              "Starting the afternoon shift"
+            ],
+            1
+          ],
+          [
+            "What change does Ben make?",
+            [
+              "Deletes both notes",
+              "Marks everything complete",
+              "Separates statuses and names the responsible person"
+            ],
+            2
+          ],
+          [
+            "What helps Ben establish the order of events?",
+            [
+              "The recorded timestamps",
+              "A guess from the next shift",
+              "The name of the equipment"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Ben",
+          "Has the repair request been closed?",
+          "Заявка на ремонт закрыта?"
+        ],
+        [
+          "Colleague",
+          "The inspection was completed, but approval is still pending.",
+          "Диагностика завершена, но согласование ещё ожидается."
+        ],
+        [
+          "Ben",
+          "Who should we contact for confirmation?",
+          "К кому обратиться за подтверждением?"
+        ],
+        [
+          "Colleague",
+          "I'll send you the contact details and update the handover.",
+          "Я пришлю контакты и обновлю запись передачи смены."
+        ],
+        [
+          "Ben",
+          "Had anyone contacted the approval team before lunch?",
+          "Кто-нибудь связался с группой согласования до обеда?"
+        ],
+        [
+          "Colleague",
+          "Yes, but they had not replied when we left.",
+          "Да, но они не ответили к моменту нашего ухода."
+        ],
+        [
+          "Ben",
+          "Then I will keep the request open in the record.",
+          "Тогда я оставлю заявку открытой в журнале."
+        ],
+        [
+          "Colleague",
+          "Thanks. Please note that the inspection itself is complete.",
+          "Спасибо. Отметьте, что сама диагностика завершена."
+        ]
+      ],
+      "listening": [
+        "What has been completed?",
+        [
+          "The approval",
+          "The inspection",
+          "The entire repair"
+        ],
+        1
+      ],
+      "speaking": [
+        "Summarise the difference between the two recorded statuses.",
+        "Explain how a misunderstanding could affect the next shift.",
+        "Ask three questions that clarify responsibility for a pending task.",
+        "Describe an example of a handover you have experienced.",
+        "Give a short spoken handover separating confirmed facts from assumptions."
+      ],
+      "writing": [
+        "Write a handover note with one completed task, one pending task and a named follow-up role.",
+        "Write an email asking for clarification of two conflicting status updates.",
+        "Describe a workplace misunderstanding and explain how communication could prevent it."
+      ],
+      "model": "Inspection completed before the afternoon shift. Approval remains pending. The coordinator will confirm the next step. Please do not mark the request closed until confirmation is received.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Занятия A2 и предыдущие темы B1.",
+        "canDo": "Уточнить статус незавершённых задач и составить ясную передачу смены.",
+        "successCriteria": "Различать подтверждённое завершение, ожидание согласования и владельца следующего действия.",
+        "cefr": "B1-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      },
+      "pronunciation": "handover /ˈhændəʊvə/; discrepancy /dɪˈskrepənsi/",
+      "dictation_script": "By noon, the team had checked the records, but approval was still pending."
+    },
+    "checks": [
+      [
+        "choice",
+        "An inspection is complete but the approval is pending. What should the handover say?",
+        [
+          "Repair closed.",
+          "Inspection complete; approval pending.",
+          "No action or record needed."
+        ],
+        1,
+        "Separate the two statuses."
+      ],
+      [
+        "type",
+        "Complete with Past Perfect: By noon, the team ___ (receive) the inspection note.",
+        [
+          "had received"
+        ],
+        "Had + V3 locates the receipt before a past reference point."
+      ],
+      [
+        "choice",
+        "A colleague says 'done' without specifying the task. Which follow-up is most useful?",
+        [
+          "Who wrote the note? That's all I need.",
+          "Which stage is complete, and what remains pending?",
+          "Let's delete the record."
+        ],
+        1,
+        "Clarify scope and unresolved work."
+      ]
+    ],
+    "source_shard": "context_packs_a.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-123",
+      "day": 123,
+      "level": "B1",
+      "title": "An interview with a difficult question",
+      "ru": "Сложный вопрос на собеседовании",
+      "goal": "Описывать рабочий опыт через ситуацию, действия и результат.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Gerund after prepositions",
+        "rule": "После предлога (in, at, by, without, before и др.) глагол обычно принимает форму -ing. To как предлог: look forward to doing. После by, before, after, without и instead of, если далее следует действие, используется V-ing. Предлог to в be used to / look forward to также требует герундий, но infinitive to — другая конструкция.",
+        "pattern": "preposition + verb-ing",
+        "example": "I improved the process by checking the records first.",
+        "pitfall": "Не говори by check или without to ask.",
+        "exercises": [
+          [
+            "choice",
+            "We reduced delays by ___ responsibilities clearly.",
+            [
+              "define",
+              "defining",
+              "to define"
+            ],
+            1,
+            "By is a preposition; use -ing."
+          ],
+          [
+            "type",
+            "Complete: She left without ___ (check) the attachment.",
+            [
+              "checking"
+            ],
+            "Without + -ing."
+          ],
+          [
+            "order",
+            "Составь: Я учусь, задавая вопросы.",
+            [
+              "asking",
+              "I",
+              "questions",
+              "learn",
+              "by"
+            ],
+            "I learn by asking questions",
+            "By + gerund describes the means."
+          ],
+          [
+            "choice",
+            "She improved the process by ___ the figures.",
+            [
+              "checking",
+              "check",
+              "to check"
+            ],
+            0,
+            "После by нужен герундий."
+          ],
+          [
+            "type",
+            "Complete: He left without ___ (sign) the form.",
+            [
+              "signing"
+            ],
+            "Without + V-ing."
+          ],
+          [
+            "order",
+            "Собери: Я проверил файл перед отправкой отчёта.",
+            [
+              "report",
+              "the",
+              "sending",
+              "before",
+              "file",
+              "the",
+              "checked",
+              "I"
+            ],
+            "I checked the file before sending the report",
+            "Before + V-ing."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a job requirement",
+          "требование к должности"
+        ],
+        [
+          "a transferable skill",
+          "навык, применимый в другой работе"
+        ],
+        [
+          "a measurable outcome",
+          "измеримый результат"
+        ],
+        [
+          "a challenging situation",
+          "сложная ситуация"
+        ],
+        [
+          "a relevant example",
+          "подходящий пример"
+        ],
+        [
+          "a follow-up question",
+          "уточняющий вопрос"
+        ],
+        [
+          "a measurable improvement",
+          "измеримое улучшение"
+        ],
+        [
+          "a concrete illustration",
+          "конкретный пример"
+        ],
+        [
+          "a lessons-learned review",
+          "анализ извлечённых уроков"
+        ],
+        [
+          "a source-validation step",
+          "этап проверки"
+        ]
+      ],
+      "phrases": [
+        [
+          "Could you give me a moment to think?",
+          "Не могли бы вы дать мне минуту подумать?"
+        ],
+        [
+          "I dealt with the issue by gathering the relevant information.",
+          "Я справился с проблемой, собрав нужную информацию."
+        ],
+        [
+          "One outcome was a clearer division of responsibility.",
+          "Одним из результатов стало более чёткое распределение ответственности."
+        ],
+        [
+          "I would approach a similar situation differently now.",
+          "Сейчас я подошёл бы к похожей ситуации иначе."
+        ],
+        [
+          "I'm happy to explain the example in more detail.",
+          "Я готов подробнее объяснить этот пример."
+        ],
+        [
+          "I learned from reviewing my own work.",
+          "Я извлёк урок из проверки собственной работы."
+        ],
+        [
+          "Instead of blaming a colleague, I checked the original record.",
+          "Вместо обвинения коллеги я проверил исходную запись."
+        ],
+        [
+          "I am comfortable with receiving constructive feedback.",
+          "Я спокойно воспринимаю конструктивную обратную связь."
+        ],
+        [
+          "We reduced errors by checking the figures twice.",
+          "Мы сократили число ошибок, дважды проверяя цифры."
+        ],
+        [
+          "Thank you for asking about a specific example.",
+          "Спасибо за вопрос о конкретном примере."
+        ]
+      ],
+      "reading": {
+        "title": "An interview with a difficult question",
+        "paragraphs": [
+          "During a job interview, Mila is asked to describe a time when she made a mistake. She could choose a harmless story, but she decides to discuss a genuine problem with a report she once submitted. She explains the situation briefly, describes how she found the error and says how she corrected it.",
+          "The interviewer then asks what she changed afterwards. Mila explains that she began checking important figures against the original records before submitting reports. She does not claim that mistakes can always be avoided. Instead, she describes the practical steps that reduced the chance of repeating the same problem. The interviewer appreciates the specific example and asks how Mila would apply that lesson in the new role.",
+          "Mila prepares a second example before her next interview. She describes the situation, her responsibility, the action she took and the observed result. Instead of inventing a percentage, she explains exactly what changed in the checking process. She practises answering follow-up questions without memorising a complete script."
+        ],
+        "questions": [
+          [
+            "Why does Mila choose a genuine example?",
+            [
+              "To demonstrate how she responded and learned",
+              "To blame a colleague",
+              "To avoid the question"
+            ],
+            0
+          ],
+          [
+            "What did she change afterwards?",
+            [
+              "Stopped writing reports",
+              "Checked figures against original records",
+              "Asked others to do all her work"
+            ],
+            1
+          ],
+          [
+            "What does the interviewer ask next?",
+            [
+              "What her favourite film is",
+              "Whether she wants a holiday",
+              "How she would apply the lesson"
+            ],
+            2
+          ],
+          [
+            "Why does Mila avoid inventing a percentage?",
+            [
+              "She wants to report an observed result accurately",
+              "She cannot remember her employer’s name",
+              "She wants to avoid answering"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Interviewer",
+          "Can you describe a time when something went wrong?",
+          "Можете описать случай, когда что-то пошло не так?"
+        ],
+        [
+          "Mila",
+          "Yes. I once submitted a report with an incorrect figure.",
+          "Да. Однажды я отправила отчёт с неправильной цифрой."
+        ],
+        [
+          "Interviewer",
+          "What did you do afterwards?",
+          "Что вы сделали после этого?"
+        ],
+        [
+          "Mila",
+          "I corrected it and improved my checking routine.",
+          "Я исправила её и усовершенствовала порядок проверки."
+        ],
+        [
+          "Interviewer",
+          "What did you do after discovering the mistake?",
+          "Что вы сделали после обнаружения ошибки?"
+        ],
+        [
+          "Mila",
+          "I notified the coordinator before issuing a corrected report.",
+          "Я уведомила координатора до выпуска исправленного отчёта."
+        ],
+        [
+          "Interviewer",
+          "How do you prevent similar mistakes now?",
+          "Как вы сейчас предотвращаете похожие ошибки?"
+        ],
+        [
+          "Mila",
+          "By comparing important figures with the source record.",
+          "Сравнивая важные цифры с исходной записью."
+        ]
+      ],
+      "listening": [
+        "What error does Mila mention?",
+        [
+          "A missed interview",
+          "An incorrect figure in a report",
+          "A broken laptop"
+        ],
+        1
+      ],
+      "speaking": [
+        "Answer an interview question about a genuine mistake and what you learned.",
+        "Explain one transferable skill using a specific example.",
+        "Describe a situation where you asked for help before making a decision.",
+        "Ask an interviewer to clarify an unfamiliar job requirement.",
+        "Summarise how you changed a work habit after receiving feedback."
+      ],
+      "writing": [
+        "Write an interview preparation note with a situation, action, result and lesson.",
+        "Draft a follow-up email thanking an interviewer and clarifying one answer.",
+        "Write a short professional profile describing two transferable skills with examples."
+      ],
+      "model": "In my previous role, I noticed an incorrect figure after submitting a report. I corrected the document and began checking key figures against source records before submission. This improved the consistency of my reports.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Занятия A2 и предыдущие темы B1.",
+        "canDo": "Описывать рабочий опыт через ситуацию, действия и результат.",
+        "successCriteria": "Описать конкретный опыт без преувеличения, назвать проверяемый результат и действие.",
+        "cefr": "B1-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      },
+      "pronunciation": "constructive /kənˈstrʌktɪv/; measurable /ˈmeʒərəbl/",
+      "dictation_script": "I reduced the chance of an error by comparing the figures with the source record."
+    },
+    "checks": [
+      [
+        "choice",
+        "Which interview answer gives evidence of learning?",
+        [
+          "I'm perfect and never make mistakes.",
+          "I missed a deadline, reviewed the cause and introduced a reminder.",
+          "My colleagues are always to blame."
+        ],
+        1,
+        "A specific action and lesson support the claim."
+      ],
+      [
+        "type",
+        "Complete: We improved accuracy by ___ (compare) the two records.",
+        [
+          "comparing"
+        ],
+        "By + gerund describes the means."
+      ],
+      [
+        "choice",
+        "What is the strongest response to an unfamiliar job requirement?",
+        [
+          "Pretend you already know it.",
+          "Ask for clarification and explain any relevant transferable experience.",
+          "Ignore the question."
+        ],
+        1,
+        "Clarification and relevant evidence are more credible than a false claim."
+      ]
+    ],
+    "source_shard": "context_packs_b.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-124",
+      "day": 124,
+      "level": "B1",
+      "title": "The customer complaint",
+      "ru": "Жалоба клиента",
+      "goal": "Признать проблему, уточнить ожидаемый результат и предложить конкретный срок ответа.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Future with will for commitments",
+        "rule": "Will + base form выражает решение, обещание или прогноз. В профессиональном сообщении обещай только то, что можешь контролировать. Will + базовая форма подходит для обещания или решения, принятого сейчас. Уточняй, что именно обещано: I will investigate — обещание действия, не результата. В отрицании will not / won’t.",
+        "pattern": "I will check; I won't promise an outcome before verification.",
+        "example": "I'll send an update by Thursday.",
+        "pitfall": "Не используй will to send.",
+        "exercises": [
+          [
+            "choice",
+            "I ___ check the records and contact you tomorrow.",
+            [
+              "will",
+              "will to",
+              "am will"
+            ],
+            0,
+            "Will takes the base form."
+          ],
+          [
+            "type",
+            "Complete: We won't ___ (promise) a refund before checking.",
+            [
+              "promise"
+            ],
+            "Won't + base verb."
+          ],
+          [
+            "order",
+            "Составь: Я пришлю вам обновление к пятнице.",
+            [
+              "an",
+              "Friday",
+              "send",
+              "I",
+              "will",
+              "update",
+              "you",
+              "by"
+            ],
+            "I will send you an update by Friday",
+            "Use will for a commitment; by Friday sets the deadline."
+          ],
+          [
+            "choice",
+            "I ___ contact you by Friday, even if the issue is not resolved.",
+            [
+              "will",
+              "am",
+              "will to"
+            ],
+            0,
+            "Will + bare infinitive."
+          ],
+          [
+            "type",
+            "Complete the promise: We ___ (not / close) the case today.",
+            [
+              "will not close",
+              "won't close"
+            ],
+            "Отрицательное обещание."
+          ],
+          [
+            "order",
+            "Собери: Я сообщу вам о решении завтра.",
+            [
+              "tomorrow",
+              "decision",
+              "the",
+              "of",
+              "you",
+              "inform",
+              "will",
+              "I"
+            ],
+            "I will inform you of the decision tomorrow",
+            "Will + base form."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a complaint reference",
+          "номер жалобы"
+        ],
+        [
+          "a service issue",
+          "проблема с обслуживанием"
+        ],
+        [
+          "a proposed remedy",
+          "предлагаемый способ исправления"
+        ],
+        [
+          "a response deadline",
+          "срок ответа"
+        ],
+        [
+          "a refund request",
+          "запрос на возврат денег"
+        ],
+        [
+          "a customer expectation",
+          "ожидание клиента"
+        ],
+        [
+          "a complaint reference",
+          "номер обращения"
+        ],
+        [
+          "a replacement offer",
+          "предложение замены"
+        ],
+        [
+          "a service recovery",
+          "восстановление качества обслуживания"
+        ],
+        [
+          "a promised update",
+          "обещанное обновление статуса"
+        ]
+      ],
+      "phrases": [
+        [
+          "I'm sorry that the service did not meet your expectations.",
+          "Мне жаль, что обслуживание не оправдало ваших ожиданий."
+        ],
+        [
+          "Could you confirm the reference number?",
+          "Не могли бы вы подтвердить номер обращения?"
+        ],
+        [
+          "I'll investigate the issue and send an update by Thursday.",
+          "Я разберусь в проблеме и пришлю обновление к четвергу."
+        ],
+        [
+          "I can't confirm the outcome until we have checked the records.",
+          "Я не могу подтвердить результат, пока мы не проверим записи."
+        ],
+        [
+          "Thank you for giving us a chance to resolve this.",
+          "Спасибо, что дали нам возможность решить проблему."
+        ],
+        [
+          "I will acknowledge your complaint today.",
+          "Я подтвержу получение вашей жалобы сегодня."
+        ],
+        [
+          "We will not close the case without your confirmation.",
+          "Мы не закроем обращение без вашего подтверждения."
+        ],
+        [
+          "I can confirm receipt, but not the final decision.",
+          "Я могу подтвердить получение, но не окончательное решение."
+        ],
+        [
+          "You will receive an update even if the case is still open.",
+          "Вы получите информацию, даже если обращение ещё открыто."
+        ],
+        [
+          "Please keep your complaint reference for future messages.",
+          "Сохраните номер обращения для дальнейшей переписки."
+        ]
+      ],
+      "reading": {
+        "title": "The customer complaint",
+        "paragraphs": [
+          "Mila works in a small company that delivers office supplies. A customer complains that a delivery arrived two days later than expected and that one item is missing. The first employee who reads the complaint promises an immediate refund without checking the order. Mila notices that the refund decision belongs to another department.",
+          "She replies to the customer, acknowledging both problems and asking for the order reference. She promises to investigate and provide an update by Thursday, rather than promising a result she cannot authorise. After reviewing the records, the responsible department confirms the missing item and offers a replacement. Mila sends the agreed update on time. The customer appreciates the clear response, even though the issue took several days to resolve.",
+          "On Thursday Mila still does not have a final decision, so she sends a short update as promised. It confirms which details have been checked and explains that a replacement has to be authorised by another department. The customer is not asked to repeat information already supplied. A new review date is recorded."
+        ],
+        "questions": [
+          [
+            "What two problems does the customer report?",
+            [
+              "Wrong address and high price",
+              "Late delivery and missing item",
+              "Damaged phone and late payment"
+            ],
+            1
+          ],
+          [
+            "What does Mila promise?",
+            [
+              "An update by Thursday",
+              "An immediate refund",
+              "Free supplies for a year"
+            ],
+            0
+          ],
+          [
+            "Why does she avoid promising a refund?",
+            [
+              "The customer is not real",
+              "She dislikes the customer",
+              "Another department has authority"
+            ],
+            2
+          ],
+          [
+            "What does Mila do before a final decision is available?",
+            [
+              "Sends the promised update",
+              "Closes the complaint",
+              "Asks the customer to start a new case"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Customer",
+          "My order arrived late, and one item is missing.",
+          "Мой заказ пришёл поздно, и одного товара не хватает."
+        ],
+        [
+          "Mila",
+          "I'm sorry about that. Could you confirm the order reference?",
+          "Извините за это. Не могли бы вы подтвердить номер заказа?"
+        ],
+        [
+          "Customer",
+          "It's 418. Can you tell me what happens next?",
+          "Это 418. Можете сказать, что будет дальше?"
+        ],
+        [
+          "Mila",
+          "I'll check the records and send you an update by Thursday.",
+          "Я проверю записи и пришлю вам обновление к четвергу."
+        ],
+        [
+          "Customer",
+          "Will you let me know if the review takes longer?",
+          "Вы сообщите мне, если рассмотрение займёт больше времени?"
+        ],
+        [
+          "Mila",
+          "Yes, I will send an update on Thursday regardless.",
+          "Да, в любом случае я сообщу новости в четверг."
+        ],
+        [
+          "Customer",
+          "Do I need to contact you again first?",
+          "Мне нужно сначала связаться с вами ещё раз?"
+        ],
+        [
+          "Mila",
+          "No, we will contact you using the details you provided.",
+          "Нет, мы свяжемся с вами по предоставленным контактам."
+        ]
+      ],
+      "listening": [
+        "When will Mila provide an update?",
+        [
+          "Thursday",
+          "Immediately",
+          "Next month"
+        ],
+        0
+      ],
+      "speaking": [
+        "Respond to a complaint about a missing item without promising an unverified outcome.",
+        "Ask a customer for the information needed to identify an order.",
+        "Explain the difference between a response deadline and a resolution deadline.",
+        "Describe what makes an apology specific and credible.",
+        "Give a brief status update after a service problem has been reviewed."
+      ],
+      "writing": [
+        "Write an initial reply to a complaint about a late delivery and a missing item.",
+        "Write a follow-up email reporting a confirmed replacement and expected next step.",
+        "Write an internal note explaining what is confirmed, what is pending and who owns the decision."
+      ],
+      "model": "I'm sorry your order arrived late and an item was missing. Could you confirm the order reference? I'll investigate both issues and provide an update by Thursday. I can't confirm the remedy until the records have been checked.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Занятия A2 и предыдущие темы B1.",
+        "canDo": "Признать проблему, уточнить ожидаемый результат и предложить конкретный срок ответа.",
+        "successCriteria": "Сформулировать сочувствие, обещание действия, срок обновления и границы полномочий.",
+        "cefr": "B1-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      },
+      "pronunciation": "complaint /kəmˈpleɪnt/; regardless /rɪˈɡɑːdləs/",
+      "dictation_script": "I will send an update on Thursday, even if the case is still open."
+    },
+    "checks": [
+      [
+        "choice",
+        "A customer requests a refund that you cannot authorise. What is the appropriate commitment?",
+        [
+          "I'll guarantee the refund now.",
+          "I'll investigate and provide an update by Friday.",
+          "I won't record your complaint."
+        ],
+        1,
+        "Commit to the action you control, not an unverified outcome."
+      ],
+      [
+        "type",
+        "Complete: I will ___ (contact) you after reviewing the order.",
+        [
+          "contact"
+        ],
+        "Will takes the base form."
+      ],
+      [
+        "choice",
+        "Which message reports a confirmed result rather than a promise?",
+        [
+          "The missing item was confirmed and the responsible team approved a replacement.",
+          "We will definitely solve every future complaint.",
+          "The order must be perfect."
+        ],
+        0,
+        "Report verified findings and authorisation separately from future promises."
+      ]
+    ],
+    "source_shard": "context_packs_c.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-125",
+      "day": 125,
+      "level": "B1",
+      "title": "The deadline with a dependency",
+      "ru": "Срок и зависимость от коллег",
+      "goal": "Сообщить о риске задержки, обозначить зависимость и предложить реалистичный план.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "First conditional with unless",
+        "rule": "If + Present Simple, will + base verb выражает возможный будущий результат. Unless = if not. В придаточном условия обычно нет will. Unless означает if not: Unless we receive it = If we do not receive it. Не добавляй not, если не намерен изменить смысл. После if/unless в обычном будущем условии ставится Present Simple, в главной части — will или can.",
+        "pattern": "If we receive X, we will finish Y; unless X, Y will be delayed.",
+        "example": "Unless the supplier replies today, we will need more time.",
+        "pitfall": "Не говори unless the supplier will reply.",
+        "exercises": [
+          [
+            "choice",
+            "Unless the file arrives today, we ___ need more time.",
+            [
+              "will",
+              "would have",
+              "had"
+            ],
+            0,
+            "Possible future result uses will."
+          ],
+          [
+            "type",
+            "Complete: If the supplier ___ (reply) tomorrow, we will update the schedule.",
+            [
+              "replies"
+            ],
+            "Present Simple in the if-clause."
+          ],
+          [
+            "order",
+            "Составь: Если файл придёт, мы закончим проверку.",
+            [
+              "review",
+              "arrives",
+              "will",
+              "the",
+              "we",
+              "If",
+              "file",
+              "finish",
+              "the"
+            ],
+            "If the file arrives we will finish the review",
+            "Present Simple in condition, will in result."
+          ],
+          [
+            "choice",
+            "Unless the approval ___ today, we will revise the plan.",
+            [
+              "arrives",
+              "will arrive",
+              "arrived"
+            ],
+            0,
+            "Present Simple в условии."
+          ],
+          [
+            "type",
+            "Complete: If the file arrives, we ___ (send) the full report.",
+            [
+              "will send",
+              "'ll send"
+            ],
+            "Реальный будущий результат."
+          ],
+          [
+            "order",
+            "Собери: Если ответа не будет, мы перенесём встречу.",
+            [
+              "meeting",
+              "the",
+              "postpone",
+              "will",
+              "we",
+              "reply",
+              "a",
+              "receive",
+              "we",
+              "Unless"
+            ],
+            "Unless we receive a reply we will postpone the meeting",
+            "Unless + настоящее; will + глагол."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a project dependency",
+          "зависимость между задачами"
+        ],
+        [
+          "a revised deadline",
+          "пересмотренный срок"
+        ],
+        [
+          "a delivery commitment",
+          "обязательство по сроку поставки"
+        ],
+        [
+          "a contingency plan",
+          "резервный план"
+        ],
+        [
+          "a pending attachment",
+          "ожидаемое вложение"
+        ],
+        [
+          "a status briefing",
+          "краткое совещание о статусе"
+        ],
+        [
+          "a delivery dependency",
+          "зависимость от поставки"
+        ],
+        [
+          "a contingency plan",
+          "резервный план"
+        ],
+        [
+          "a revised milestone",
+          "пересмотренный этап"
+        ],
+        [
+          "an early warning",
+          "раннее предупреждение"
+        ]
+      ],
+      "phrases": [
+        [
+          "The deadline depends on a response from the supplier.",
+          "Срок зависит от ответа поставщика."
+        ],
+        [
+          "Unless we receive the attachment today, the review may be delayed.",
+          "Если мы не получим вложение сегодня, проверка может задержаться."
+        ],
+        [
+          "We can complete the independent sections in the meantime.",
+          "Тем временем мы можем завершить независимые разделы."
+        ],
+        [
+          "I'll flag the risk before the deadline is missed.",
+          "Я обозначу риск до того, как срок будет пропущен."
+        ],
+        [
+          "Could we agree on a revised delivery date?",
+          "Можем согласовать новый срок сдачи?"
+        ],
+        [
+          "If the attachment arrives by noon, we will include it.",
+          "Если вложение придёт к полудню, мы включим его."
+        ],
+        [
+          "Unless the supplier replies, the section will remain open.",
+          "Если поставщик не ответит, раздел останется открытым."
+        ],
+        [
+          "We can prepare a contingency plan in parallel.",
+          "Мы можем параллельно подготовить резервный план."
+        ],
+        [
+          "The revised milestone depends on confirmation.",
+          "Пересмотренный срок зависит от подтверждения."
+        ],
+        [
+          "I will flag the risk before it affects the delivery.",
+          "Я обозначу риск до того, как он повлияет на сдачу."
+        ]
+      ],
+      "reading": {
+        "title": "The deadline with a dependency",
+        "paragraphs": [
+          "Mila is preparing a report that must be submitted on Friday. Most sections are ready, but one section depends on an attachment from an external supplier. On Wednesday, the attachment has not arrived. A colleague suggests keeping quiet until Friday because the supplier might still respond.",
+          "Mila decides to inform the project coordinator immediately. She explains which work is complete, which section remains blocked and what the team can do independently. The coordinator agrees to send the finished sections first if the attachment is still missing on Thursday afternoon. They also agree to review the final deadline when the supplier responds. Mila learns that reporting a risk early is more useful than promising a result that depends on somebody else.",
+          "The coordinator writes two possible outcomes into the schedule. If the attachment arrives, the team can review it during the reserved time. Otherwise the completed sections will be delivered with a clear note about the dependency. The supplier is asked to confirm an expected date, not to promise an impossible deadline."
+        ],
+        "questions": [
+          [
+            "What prevents the last section from being completed?",
+            [
+              "A missing attachment",
+              "A broken printer",
+              "A cancelled project"
+            ],
+            0
+          ],
+          [
+            "When does Mila report the risk?",
+            [
+              "Friday evening",
+              "Wednesday",
+              "Next month"
+            ],
+            1
+          ],
+          [
+            "What is the contingency plan?",
+            [
+              "Delete the report",
+              "Wait without doing anything",
+              "Send the completed sections first if necessary"
+            ],
+            2
+          ],
+          [
+            "Why does the schedule contain two outcomes?",
+            [
+              "The attachment may or may not arrive",
+              "The whole report is already complete",
+              "The supplier has cancelled the project"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Mila",
+          "The final section depends on a missing attachment.",
+          "Последний раздел зависит от отсутствующего вложения."
+        ],
+        [
+          "Coordinator",
+          "Can you finish the other sections independently?",
+          "Можете завершить остальные разделы независимо?"
+        ],
+        [
+          "Mila",
+          "Yes. I'll send them first unless the attachment arrives today.",
+          "Да. Я отправлю их первыми, если вложение не придёт сегодня."
+        ],
+        [
+          "Coordinator",
+          "Good. Let's review the deadline tomorrow.",
+          "Хорошо. Давайте пересмотрим срок завтра."
+        ],
+        [
+          "Coordinator",
+          "What will happen if the file arrives tomorrow?",
+          "Что произойдёт, если файл придёт завтра?"
+        ],
+        [
+          "Mila",
+          "We will review the missing section in the morning.",
+          "Утром мы рассмотрим недостающий раздел."
+        ],
+        [
+          "Coordinator",
+          "And if it does not arrive?",
+          "А если он не придёт?"
+        ],
+        [
+          "Mila",
+          "Unless we receive it, we will deliver only the confirmed sections.",
+          "Если мы его не получим, сдадим только подтверждённые разделы."
+        ]
+      ],
+      "listening": [
+        "What can Mila do independently?",
+        [
+          "Finish the other sections",
+          "Make the supplier reply",
+          "Approve the attachment"
+        ],
+        0
+      ],
+      "speaking": [
+        "Explain a work dependency to a coordinator using a first conditional.",
+        "Describe what can continue when a required document is missing.",
+        "Propose a contingency plan without promising an uncontrolled outcome.",
+        "Ask a colleague for a revised deadline and explain the reason.",
+        "Give a short project update distinguishing completed work from blocked work."
+      ],
+      "writing": [
+        "Write a project status email identifying a missing dependency and a proposed contingency.",
+        "Write a request to a supplier for a missing attachment with a clear deadline.",
+        "Write a handover note showing which sections can continue independently."
+      ],
+      "model": "The main sections are complete. The final section depends on a supplier attachment that has not arrived. Unless we receive it today, I propose sending the completed sections first and reviewing the deadline tomorrow.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Занятия A2 и предыдущие темы B1.",
+        "canDo": "Сообщить о риске задержки, обозначить зависимость и предложить реалистичный план.",
+        "successCriteria": "Описать зависимость и две возможные реакции без ложного обещания.",
+        "cefr": "B1-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      },
+      "pronunciation": "dependency /dɪˈpendənsi/; contingency /kənˈtɪndʒənsi/",
+      "dictation_script": "Unless the supplier replies, we will deliver the confirmed sections first."
+    },
+    "checks": [
+      [
+        "choice",
+        "A task depends on a file that has not arrived. What is a useful status update?",
+        [
+          "Everything is complete.",
+          "The file is missing; the other sections can continue.",
+          "No information until the deadline passes."
+        ],
+        1,
+        "Distinguish the blocked dependency from available work."
+      ],
+      [
+        "type",
+        "Complete: Unless the client ___ (confirm) the date, we will keep the schedule provisional.",
+        [
+          "confirms"
+        ],
+        "Present Simple follows unless."
+      ],
+      [
+        "choice",
+        "Which commitment is within the team's control?",
+        [
+          "Guarantee an external reply by noon.",
+          "Send the completed sections by noon.",
+          "Promise approval from another department."
+        ],
+        1,
+        "Commit to work the team controls."
+      ]
+    ],
+    "source_shard": "context_packs_d.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-126",
+      "day": 126,
+      "level": "B1",
+      "title": "Feedback after a training session",
+      "ru": "Обратная связь после обучения",
+      "goal": "Принимать конкретную обратную связь, уточнять критерии и договариваться о дальнейшем развитии.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Used to / be used to",
+        "rule": "Used to + verb описывает прежнюю привычку, которая изменилась. Be used to + noun/-ing означает «быть привыкшим». Get used to — постепенно привыкать. Used to + начальная форма описывает прежнюю привычку. Be used to + noun/V-ing означает «быть привыкшим»; get used to — процесс привыкания. В вопросе Did you use to…? после did пишется use.",
+        "pattern": "used to explain; am used to explaining",
+        "example": "I used to speak too quickly, but now I'm used to checking understanding.",
+        "pitfall": "Не путай I used to speaking и I am used to speak.",
+        "exercises": [
+          [
+            "choice",
+            "I ___ speak too quickly, but I have changed.",
+            [
+              "am used to",
+              "used to",
+              "use to speaking"
+            ],
+            1,
+            "Used to + base verb describes a past habit."
+          ],
+          [
+            "type",
+            "Complete: She is used to ___ (teach) small groups.",
+            [
+              "teaching"
+            ],
+            "Be used to + -ing."
+          ],
+          [
+            "order",
+            "Составь: Я привык задавать вопросы.",
+            [
+              "used",
+              "questions",
+              "am",
+              "asking",
+              "I",
+              "to"
+            ],
+            "I am used to asking questions",
+            "Be used to + gerund."
+          ],
+          [
+            "choice",
+            "She is used to ___ small teams.",
+            [
+              "training",
+              "train",
+              "trained"
+            ],
+            0,
+            "Be used to + gerund."
+          ],
+          [
+            "type",
+            "Complete: Did you ___ (use to) work alone?",
+            [
+              "use to"
+            ],
+            "После did — use."
+          ],
+          [
+            "order",
+            "Собери: Я привыкаю к работе с новой программой.",
+            [
+              "software",
+              "new",
+              "the",
+              "with",
+              "working",
+              "to",
+              "used",
+              "getting",
+              "am",
+              "I"
+            ],
+            "I am getting used to working with the new software",
+            "Get used to + V-ing."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a feedback session",
+          "обсуждение обратной связи"
+        ],
+        [
+          "a learning objective",
+          "учебная цель"
+        ],
+        [
+          "an assessment criterion",
+          "критерий оценки"
+        ],
+        [
+          "a practical demonstration",
+          "практическая демонстрация"
+        ],
+        [
+          "a constructive comment",
+          "конструктивное замечание"
+        ],
+        [
+          "an improvement target",
+          "цель улучшения"
+        ],
+        [
+          "a feedback criterion",
+          "критерий обратной связи"
+        ],
+        [
+          "a practice segment",
+          "практический фрагмент"
+        ],
+        [
+          "a learner response",
+          "ответ учащегося"
+        ],
+        [
+          "a revised explanation",
+          "переработанное объяснение"
+        ]
+      ],
+      "phrases": [
+        [
+          "Could you give me a specific example?",
+          "Не могли бы вы привести конкретный пример?"
+        ],
+        [
+          "I used to explain everything at once.",
+          "Раньше я объяснял всё сразу."
+        ],
+        [
+          "I'm getting used to asking learners for feedback.",
+          "Я постепенно привыкаю спрашивать учеников об обратной связи."
+        ],
+        [
+          "The objective is clear, but the explanation needs more structure.",
+          "Цель ясна, но объяснение нужно лучше структурировать."
+        ],
+        [
+          "Let's review my next session against the same criteria.",
+          "Давайте оценим моё следующее занятие по тем же критериям."
+        ],
+        [
+          "I used to speak for too long without a pause.",
+          "Раньше я слишком долго говорил без паузы."
+        ],
+        [
+          "I am getting used to asking more questions.",
+          "Я привыкаю задавать больше вопросов."
+        ],
+        [
+          "The learners are used to short practical examples.",
+          "Учащиеся привыкли к коротким практическим примерам."
+        ],
+        [
+          "Could you comment on the clarity of this explanation?",
+          "Можете оценить ясность этого объяснения?"
+        ],
+        [
+          "We will review the same criterion next time.",
+          "В следующий раз проверим тот же критерий."
+        ]
+      ],
+      "reading": {
+        "title": "Feedback after a training session",
+        "paragraphs": [
+          "Ben delivers a short workplace training session for new employees. He knows the topic well and explains several procedures, but his colleague notices that the learners have few chances to ask questions. After the session, she gives him feedback: the examples are relevant, yet the order of information is difficult to follow.",
+          "Ben asks for a specific example instead of defending every detail. His colleague suggests dividing the explanation into smaller steps and checking understanding after each one. Ben used to think that a good trainer should speak without interruption. He now recognises that questions can reveal misunderstandings. They agree to review his next session against the same criteria, including clarity, relevance and opportunities for practice.",
+          "At the next session Ben gives the group a brief example, then asks each learner to explain one part in their own words. He notes which questions are difficult and adjusts the next example. Afterwards his colleague uses the same feedback criteria as before. Ben treats the comparison as evidence rather than a personal judgement."
+        ],
+        "questions": [
+          [
+            "What does the colleague criticise?",
+            [
+              "The order of information and limited questions",
+              "The room temperature",
+              "Ben's attendance"
+            ],
+            0
+          ],
+          [
+            "What does Ben ask for?",
+            [
+              "An immediate promotion",
+              "A specific example",
+              "A different trainer"
+            ],
+            1
+          ],
+          [
+            "How will they review the next session?",
+            [
+              "Without any criteria",
+              "Only by counting minutes",
+              "Against the same criteria"
+            ],
+            2
+          ],
+          [
+            "What makes the second feedback session comparable?",
+            [
+              "The same criteria are used",
+              "The colleague asks no questions",
+              "The lesson is cancelled"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Colleague",
+          "Your examples were useful, but the learners needed more time to ask questions.",
+          "Примеры были полезными, но ученикам требовалось больше времени для вопросов."
+        ],
+        [
+          "Ben",
+          "Could you give me a specific example?",
+          "Не могли бы вы привести конкретный пример?"
+        ],
+        [
+          "Colleague",
+          "After the second explanation, two people looked confused.",
+          "После второго объяснения двое выглядели растерянными."
+        ],
+        [
+          "Ben",
+          "I'll add a short practice task at that point next time.",
+          "В следующий раз я добавлю в этом месте короткое практическое задание."
+        ],
+        [
+          "Colleague",
+          "Are you used to teaching small groups?",
+          "Вы привыкли обучать небольшие группы?"
+        ],
+        [
+          "Ben",
+          "Yes, but I used to give them too much information at once.",
+          "Да, но раньше я давал им слишком много информации сразу."
+        ],
+        [
+          "Colleague",
+          "How are you changing the next session?",
+          "Как вы меняете следующее занятие?"
+        ],
+        [
+          "Ben",
+          "I am getting used to leaving time for a learner response.",
+          "Я привыкаю оставлять время для ответа учащегося."
+        ]
+      ],
+      "listening": [
+        "What will Ben add?",
+        [
+          "A longer introduction",
+          "A short practice task",
+          "A new room"
+        ],
+        1
+      ],
+      "speaking": [
+        "Ask a trainer for feedback on a particular part of a lesson.",
+        "Describe a work habit you used to have and how it changed.",
+        "Explain why a specific example is more useful than a vague criticism.",
+        "Role-play receiving feedback that you only partly agree with.",
+        "Set one measurable target for improving a future explanation."
+      ],
+      "writing": [
+        "Write a reflection on a fictional training session using used to and be used to.",
+        "Write an email requesting focused feedback on a presentation.",
+        "Draft a short improvement plan with a criterion and a review date."
+      ],
+      "model": "I used to give long explanations without checking understanding. During the next session, I will divide the material into smaller steps and include a practice task. I would like feedback on whether the learners can explain the main idea afterwards.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Занятия A2 и предыдущие темы B1.",
+        "canDo": "Принимать конкретную обратную связь, уточнять критерии и договариваться о дальнейшем развитии.",
+        "successCriteria": "Различить прежнюю привычку, привычное действие сейчас и процесс привыкания.",
+        "cefr": "B1-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      },
+      "pronunciation": "criterion /kraɪˈtɪəriən/; feedback /ˈfiːdbæk/",
+      "dictation_script": "I used to give long explanations, but now I am getting used to asking more questions."
+    },
+    "checks": [
+      [
+        "choice",
+        "Which sentence describes a past habit that has changed?",
+        [
+          "I am used to speaking slowly.",
+          "I used to speak quickly.",
+          "I use speaking quickly."
+        ],
+        1,
+        "Used to + base form describes a past habit."
+      ],
+      [
+        "type",
+        "Complete: He is used to ___ (work) with beginners.",
+        [
+          "working"
+        ],
+        "Be used to + -ing."
+      ],
+      [
+        "choice",
+        "Which feedback is actionable?",
+        [
+          "You are bad at explaining.",
+          "Pause after the second example and ask learners to summarise it.",
+          "Just be better."
+        ],
+        1,
+        "It identifies a specific action and context."
+      ]
+    ],
+    "source_shard": "context_packs_e.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-127",
+      "day": 127,
+      "level": "B1",
+      "title": "The meeting with a changing agenda",
+      "ru": "Совещание с изменённой повесткой",
+      "goal": "Согласовать приоритеты, зафиксировать перенос и уточнить ожидаемый результат.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Future arrangements and intentions",
+        "rule": "Present Continuous — согласованная будущая договорённость; be going to — намерение. Will подходит для решения в момент речи. Контекст важнее формального ключевого слова. Present Continuous выражает согласованную будущую договорённость с конкретным временем: We are meeting on Thursday. Be going to — намерение. Will — решение или обещание сейчас. Все формы могут пересекаться по смыслу, выбор зависит от контекста.",
+        "pattern": "We're meeting at ten; I'm going to review it; I'll send it now.",
+        "example": "We're moving the budget discussion to Thursday.",
+        "pitfall": "Не используй am going to с окончанием -ing после to.",
+        "exercises": [
+          [
+            "choice",
+            "The room is booked and everyone has confirmed. We ___ at ten tomorrow.",
+            [
+              "are meeting",
+              "meet yesterday",
+              "are meet"
+            ],
+            0,
+            "A confirmed arrangement uses present continuous."
+          ],
+          [
+            "type",
+            "Complete: I am going to ___ (review) the agenda tonight.",
+            [
+              "review"
+            ],
+            "Going to + base verb."
+          ],
+          [
+            "order",
+            "Составь: Я пришлю обновлённую повестку сейчас.",
+            [
+              "now",
+              "agenda",
+              "updated",
+              "the",
+              "send",
+              "will",
+              "I"
+            ],
+            "I will send the updated agenda now",
+            "Will + base verb for an immediate decision."
+          ],
+          [
+            "choice",
+            "We have booked the room: we ___ the supplier at ten.",
+            [
+              "are meeting",
+              "met",
+              "have meet"
+            ],
+            0,
+            "Подтверждённая договорённость."
+          ],
+          [
+            "type",
+            "Complete the intention: I am ___ (going to / revise) the agenda.",
+            [
+              "going to revise"
+            ],
+            "Be going to + base verb."
+          ],
+          [
+            "order",
+            "Собери: Я отправлю приглашение сейчас.",
+            [
+              "now",
+              "invitation",
+              "the",
+              "send",
+              "will",
+              "I"
+            ],
+            "I will send the invitation now",
+            "Решение принято в момент речи."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "an agenda item",
+          "пункт повестки"
+        ],
+        [
+          "a time allocation",
+          "выделенное время"
+        ],
+        [
+          "a decision owner",
+          "ответственный за решение"
+        ],
+        [
+          "a revised invitation",
+          "обновлённое приглашение"
+        ],
+        [
+          "a discussion slot",
+          "время для обсуждения"
+        ],
+        [
+          "an outstanding question",
+          "нерешённый вопрос"
+        ],
+        [
+          "a revised invitation",
+          "обновлённое приглашение"
+        ],
+        [
+          "an agenda item",
+          "пункт повестки"
+        ],
+        [
+          "a decision deadline",
+          "срок принятия решения"
+        ],
+        [
+          "a scheduling conflict",
+          "конфликт расписания"
+        ]
+      ],
+      "phrases": [
+        [
+          "Can we move this item to the next meeting?",
+          "Можем перенести этот пункт на следующее совещание?"
+        ],
+        [
+          "What decision are we expected to make today?",
+          "Какое решение мы должны принять сегодня?"
+        ],
+        [
+          "We have twenty minutes allocated to this topic.",
+          "На эту тему выделено двадцать минут."
+        ],
+        [
+          "I'll circulate the revised agenda.",
+          "Я разошлю обновлённую повестку."
+        ],
+        [
+          "Let's record who will follow up.",
+          "Давайте запишем, кто займётся дальнейшими действиями."
+        ],
+        [
+          "We are meeting the design team on Thursday.",
+          "В четверг мы встречаемся с проектной группой."
+        ],
+        [
+          "I am going to circulate the revised agenda.",
+          "Я собираюсь разослать обновлённую повестку."
+        ],
+        [
+          "We have not confirmed the budget decision yet.",
+          "Мы ещё не подтвердили решение по бюджету."
+        ],
+        [
+          "Could you flag any scheduling conflicts?",
+          "Можете указать возможные конфликты расписания?"
+        ],
+        [
+          "I will send the updated invitation now.",
+          "Я сейчас отправлю обновлённое приглашение."
+        ]
+      ],
+      "reading": {
+        "title": "The meeting with a changing agenda",
+        "paragraphs": [
+          "A small project team is preparing for its weekly meeting when the finance specialist reports that the latest figures will not be ready until Thursday. The original agenda includes a budget decision, but the team cannot make an informed choice without those figures. Rather than cancel the whole meeting, the coordinator proposes using the available time to resolve two outstanding design questions.",
+          "She sends a revised invitation, explains why the budget item has moved and asks each participant to confirm whether the new agenda is useful. During the meeting, the team agrees on the design priorities and assigns a decision owner for the budget discussion. The coordinator records the new deadline and makes clear that no budget decision has been made yet.",
+          "Before the meeting, the coordinator compares the available documents with the revised agenda. Two design items are ready for discussion, but the figures required for the budget item are missing. She sends a short message describing the confirmed arrangement for Thursday and requests any conflicts before updating the shared calendar."
+        ],
+        "questions": [
+          [
+            "Why is the budget item moved?",
+            [
+              "The room is too small",
+              "The latest figures are unavailable",
+              "Nobody likes the subject"
+            ],
+            1
+          ],
+          [
+            "What will the team discuss instead?",
+            [
+              "Two design questions",
+              "A holiday schedule",
+              "The building lease"
+            ],
+            0
+          ],
+          [
+            "What does the coordinator record?",
+            [
+              "A final budget approval",
+              "A cancellation of the project",
+              "The new deadline"
+            ],
+            2
+          ],
+          [
+            "Why is the budget item postponed?",
+            [
+              "The required figures are missing",
+              "The design team has already approved the budget",
+              "The meeting has no agenda"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Coordinator",
+          "The figures won't be ready until Thursday. Shall we move the budget item?",
+          "Данные будут готовы только в четверг. Перенесём бюджетный вопрос?"
+        ],
+        [
+          "Sam",
+          "Yes. We're meeting anyway, so let's resolve the design questions.",
+          "Да. Мы всё равно встречаемся, давайте решим вопросы проектирования."
+        ],
+        [
+          "Coordinator",
+          "I'll circulate the revised agenda now.",
+          "Сейчас разошлю обновлённую повестку."
+        ],
+        [
+          "Sam",
+          "Please include the decision owner and the new deadline.",
+          "Укажи ответственного за решение и новый срок."
+        ],
+        [
+          "Participant",
+          "Are we discussing the figures this afternoon?",
+          "Мы обсуждаем цифры сегодня днём?"
+        ],
+        [
+          "Coordinator",
+          "No, we are meeting the finance team on Thursday.",
+          "Нет, мы встречаемся с финансовой группой в четверг."
+        ],
+        [
+          "Participant",
+          "What are you going to include in the new agenda?",
+          "Что вы собираетесь включить в новую повестку?"
+        ],
+        [
+          "Coordinator",
+          "The decision deadline and the documents to review.",
+          "Срок принятия решения и документы для рассмотрения."
+        ]
+      ],
+      "listening": [
+        "What two details does Sam request?",
+        [
+          "A room and a lunch menu",
+          "An owner and a deadline",
+          "A report and a map"
+        ],
+        1
+      ],
+      "speaking": [
+        "Explain why an agenda item depends on missing information.",
+        "Suggest using the remaining meeting time productively.",
+        "Distinguish a decision already made from a decision still pending.",
+        "Summarise the new arrangements in one minute.",
+        "Ask colleagues to confirm their availability without demanding an immediate answer."
+      ],
+      "writing": [
+        "Write a revised meeting invitation with a reason for the change.",
+        "Write a brief action note with an owner and deadline.",
+        "Write a neutral summary of a meeting that could not decide one item."
+      ],
+      "model": "Today's meeting will focus on the design questions. The budget discussion is moving to Thursday because the latest figures are not available. I will send the new invitation and confirm the decision owner.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Занятия A2 и предыдущие темы B1.",
+        "canDo": "Согласовать приоритеты, зафиксировать перенос и уточнить ожидаемый результат.",
+        "successCriteria": "Отделить согласованное расписание, намерение и ещё не принятое решение.",
+        "cefr": "B1-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      },
+      "pronunciation": "agenda /əˈdʒendə/; circulate /ˈsɜːkjəleɪt/",
+      "dictation_script": "We are meeting on Thursday. I will send the revised invitation now."
+    },
+    "checks": [
+      [
+        "choice",
+        "A meeting is agreed and in everyone's calendar. Which sentence best describes that arrangement?",
+        [
+          "We're meeting at nine on Monday.",
+          "We meeting at nine.",
+          "We met next Monday."
+        ],
+        0,
+        "Present continuous expresses an arrangement."
+      ],
+      [
+        "type",
+        "Complete: I'll ___ (circulate) the notes now.",
+        [
+          "circulate"
+        ],
+        "Will + base verb."
+      ],
+      [
+        "choice",
+        "A decision needs missing evidence. What should the minutes say?",
+        [
+          "Decision approved.",
+          "Decision pending; evidence expected Thursday.",
+          "Decision was never discussed, even though it was."
+        ],
+        1,
+        "Separate pending decisions from approvals."
+      ]
+    ],
+    "source_shard": "context_packs_f.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-128",
+      "day": 128,
+      "level": "B1",
+      "title": "Instructions that need an example",
+      "ru": "Инструкция, которой не хватает примера",
+      "goal": "Уточнить неоднозначное требование, запросить образец и пересказать согласованный формат.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Indirect questions with question words",
+        "rule": "В косвенном вопросе после Could you explain / tell me порядок слов утвердительный: where the file is, а не where is the file. Вопросительный знак относится к внешней просьбе. В косвенном вопросе сохраняй порядок подлежащее + сказуемое: Could you tell me where the form is? В вопросах без вопросительного слова используй if или whether. Не вставляй do/does/did внутрь придаточного.",
+        "pattern": "Could you tell me what the final file should contain?",
+        "example": "Could you explain how the columns are arranged?",
+        "pitfall": "Не используй инверсию внутри embedded question.",
+        "exercises": [
+          [
+            "choice",
+            "Could you explain where ___ the file?",
+            [
+              "I should save",
+              "should I save",
+              "should save I"
+            ],
+            0,
+            "Embedded questions use statement word order."
+          ],
+          [
+            "type",
+            "Complete: Could you tell me ___ (what / the heading / means)?",
+            [
+              "what the heading means"
+            ],
+            "Subject precedes the verb in the embedded question."
+          ],
+          [
+            "order",
+            "Составь: Не могли бы вы объяснить как работает шаблон?",
+            [
+              "works",
+              "template",
+              "the",
+              "how",
+              "explain",
+              "you",
+              "Could"
+            ],
+            "Could you explain how the template works",
+            "Indirect question uses statement order."
+          ],
+          [
+            "choice",
+            "Could you tell me where ___?",
+            [
+              "the form is",
+              "is the form",
+              "does the form"
+            ],
+            0,
+            "Повествовательный порядок."
+          ],
+          [
+            "type",
+            "Complete: Do you know ___ (whether / the field / is / required)?",
+            [
+              "whether the field is required"
+            ],
+            "Whether + subject + verb."
+          ],
+          [
+            "order",
+            "Собери: Вы знаете, когда начинается совещание?",
+            [
+              "starts",
+              "meeting",
+              "the",
+              "when",
+              "know",
+              "you",
+              "Do"
+            ],
+            "Do you know when the meeting starts",
+            "Не используется does внутри косвенного вопроса."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a worked example",
+          "разобранный пример"
+        ],
+        [
+          "a template field",
+          "поле шаблона"
+        ],
+        [
+          "an ambiguous requirement",
+          "неоднозначное требование"
+        ],
+        [
+          "a naming convention",
+          "правило именования"
+        ],
+        [
+          "a sample entry",
+          "пример записи"
+        ],
+        [
+          "an agreed format",
+          "согласованный формат"
+        ],
+        [
+          "a sample entry",
+          "пример заполнения"
+        ],
+        [
+          "a required field",
+          "обязательное поле"
+        ],
+        [
+          "a concise description",
+          "краткое описание"
+        ],
+        [
+          "a clarification request",
+          "запрос на уточнение"
+        ]
+      ],
+      "phrases": [
+        [
+          "Could you show me a completed example?",
+          "Не могли бы вы показать заполненный пример?"
+        ],
+        [
+          "I'm not sure what this field is meant to contain.",
+          "Не уверен, что должно быть в этом поле."
+        ],
+        [
+          "Could you clarify how the files should be named?",
+          "Не могли бы вы уточнить, как называть файлы?"
+        ],
+        [
+          "Let me repeat the agreed format to check my understanding.",
+          "Повторю согласованный формат, чтобы проверить понимание."
+        ],
+        [
+          "I'll use that example as a reference.",
+          "Буду использовать этот пример как образец."
+        ],
+        [
+          "Could you explain what this field is for?",
+          "Не могли бы вы объяснить, для чего это поле?"
+        ],
+        [
+          "Do you know whether the reference is mandatory?",
+          "Вы знаете, обязателен ли номер ссылки?"
+        ],
+        [
+          "I would like to know where the example is stored.",
+          "Я хотел бы узнать, где хранится пример."
+        ],
+        [
+          "Can you confirm how the date should be written?",
+          "Можете подтвердить, как следует записывать дату?"
+        ],
+        [
+          "Let me repeat the requirement in my own words.",
+          "Позвольте повторить требование своими словами."
+        ]
+      ],
+      "reading": {
+        "title": "Instructions that need an example",
+        "paragraphs": [
+          "A new employee receives written instructions for preparing a weekly summary. The instructions list several required fields, but one heading can be interpreted in two ways. The employee does not want to produce a report that looks complete while containing the wrong information. She sends the coordinator a short question and asks for a completed example with fictional data.",
+          "The coordinator realises that the template is not as clear as expected. He provides a sample entry and explains what belongs in the disputed field. The employee repeats the requirement in her own words to confirm that she has understood it. The coordinator updates the shared instructions so future employees can use the same agreed format.",
+          "The employee tries the sample with a fictional case and notices that one label can still be interpreted in two ways. She asks what the label refers to instead of guessing. The coordinator explains the difference and adds a second example. The completed template is then reviewed by another colleague who has not used it before."
+        ],
+        "questions": [
+          [
+            "What is unclear?",
+            [
+              "A heading in the template",
+              "The employee's name",
+              "The office address"
+            ],
+            0
+          ],
+          [
+            "What does the employee request?",
+            [
+              "A new contract",
+              "A completed example with fictional data",
+              "A holiday schedule"
+            ],
+            1
+          ],
+          [
+            "What does the coordinator update?",
+            [
+              "The building",
+              "The employee's password",
+              "The shared instructions"
+            ],
+            2
+          ],
+          [
+            "Why is a second example added?",
+            [
+              "One label has two possible interpretations",
+              "The original document is missing",
+              "The employee has already submitted the report"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Employee",
+          "Could you explain what this field should contain?",
+          "Не могли бы вы объяснить, что должно быть в этом поле?"
+        ],
+        [
+          "Coordinator",
+          "It needs a short description, not the full report.",
+          "Нужно краткое описание, а не полный отчёт."
+        ],
+        [
+          "Employee",
+          "Could you show me a sample entry?",
+          "Не могли бы вы показать пример записи?"
+        ],
+        [
+          "Coordinator",
+          "Of course. I'll update the instructions as well.",
+          "Конечно. Заодно обновлю инструкцию."
+        ],
+        [
+          "Employee",
+          "Could you tell me what the last field should contain?",
+          "Не могли бы вы сказать, что должно быть в последнем поле?"
+        ],
+        [
+          "Coordinator",
+          "It needs a short description, not a complete report.",
+          "Нужно краткое описание, а не полный отчёт."
+        ],
+        [
+          "Employee",
+          "Do you know whether we should include the reference number?",
+          "Вы знаете, нужно ли включать номер обращения?"
+        ],
+        [
+          "Coordinator",
+          "Yes. I will add a sample entry with fictional data.",
+          "Да. Я добавлю пример с вымышленными данными."
+        ]
+      ],
+      "listening": [
+        "What should the field contain?",
+        [
+          "The full report",
+          "A short description",
+          "A password"
+        ],
+        1
+      ],
+      "speaking": [
+        "Ask a colleague three indirect questions about a fictional template.",
+        "Explain why a completed example can prevent inconsistent reports.",
+        "Summarise an agreed naming convention in your own words.",
+        "Role-play pointing out an unclear instruction without criticising its author.",
+        "Describe a difference between a requirement and an optional suggestion."
+      ],
+      "writing": [
+        "Write a professional clarification request for an ambiguous template field.",
+        "Write an updated instruction containing a fictional sample entry.",
+        "Write a short confirmation of the format you have understood."
+      ],
+      "model": "Could you clarify what the final field should contain? A completed example with fictional data would help. My understanding is that it requires a short description rather than the full report. Please confirm whether that is correct.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Занятия A2 и предыдущие темы B1.",
+        "canDo": "Уточнить неоднозначное требование, запросить образец и пересказать согласованный формат.",
+        "successCriteria": "Уточнить непонятное поле, запросить пример и подтвердить понимание своими словами.",
+        "cefr": "B1-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      },
+      "pronunciation": "clarification /ˌklærɪfɪˈkeɪʃən/; mandatory /ˈmændətəri/",
+      "dictation_script": "Could you tell me where the example is stored and whether the reference is required?"
+    },
+    "checks": [
+      [
+        "choice",
+        "Which indirect question is grammatical?",
+        [
+          "Could you tell me where the report is?",
+          "Could you tell me where is the report?",
+          "Could you tell me where report be?"
+        ],
+        0,
+        "Embedded questions use statement word order."
+      ],
+      [
+        "type",
+        "Complete: Could you explain ___ (how / this field / works)?",
+        [
+          "how this field works"
+        ],
+        "How + subject + verb."
+      ],
+      [
+        "choice",
+        "Two interpretations of an instruction are possible. Which action reduces ambiguity?",
+        [
+          "Choose one silently.",
+          "Ask for a sample and confirm the agreed interpretation.",
+          "Mark the work complete before reading the instruction."
+        ],
+        1,
+        "Confirm the requirement with evidence."
+      ]
+    ],
+    "source_shard": "context_packs_g.js"
+  }
+]

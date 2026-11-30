@@ -1,0 +1,503 @@
+211|A library without late fees|Библиотека без штрафов|Аргументировать гипотетическую реформу и оценивать возможные последствия.
+W|overdue fines~штрафы за просрочку;an incentive~стимул;an exemption~освобождение от правила;circulation~книговыдача;a deterrent~сдерживающий фактор;an unintended consequence~непредвиденное последствие
+D|Mira~What if we abolished late fees?~Что, если мы отменим штрафы за просрочку?
+D|Jon~We might lose some books, but more people could return.~Возможно, мы потеряем несколько книг, но больше людей смогут вернуться.
+D|Mira~Could we retain a charge for books that are never returned?~Можем ли мы сохранить плату за книги, которые так и не вернули?
+D|Jon~That would distinguish an overdue loan from a lost book.~Это позволило бы отличить просроченную выдачу от потерянной книги.
+P|If fines were abolished, we would still need a clear return policy.~Если бы штрафы отменили, нам всё равно потребовались бы ясные правила возврата.
+R|A town library is considering abolishing daily fines on overdue books. Its director argues that small debts discourage some readers from returning at all. The proposed reform would remove daily charges but retain replacement charges for books that are genuinely lost. A reminder would be sent shortly before the due date and again if the loan became overdue.
+R|Not everyone supports the idea. Some staff fear that popular books would become harder to borrow if readers had less incentive to return them promptly. Rather than settle the debate on assumptions, the director proposes a six-month trial. The library would compare late returns, borrowing patterns and the number of readers who come back after a long absence.
+Q|Which charge would remain?~Replacement of lost books~A daily late fee~An entrance charge
+Q|What concern do staff raise?~Reduced availability of popular books~Shorter opening hours~A shortage of staff uniforms
+Q|What would the trial measure?~Returns, borrowing and returning readers~Only total income~The number of new shelves
+L|What distinction does Jon want to preserve?~An overdue loan versus a lost book~A magazine versus a newspaper~A child versus an adult borrower
+G|Second conditional~Для гипотетического настоящего или будущего используем if + Past Simple, would/could/might + инфинитив.~if + past, would + base form~If the fee disappeared, more readers might return.~Не ставь would в обычную if-часть.
+E|If overdue charges ___ removed, access might improve.~were~would be~are being~Гипотетическое условие: were.
+E|The library would ___ reminders more often.~send~sent~sending~После would — инфинитив без to.
+E|If every book came back on time, there ___ no need for reminders.~would be~would have~will have~Гипотетический результат: would be.
+T|If the museum ___ admission free, who would benefit?~made~would make~makes yesterday~If + Past Simple.
+T|Without the grant, the club ___ have to reduce its hours.~would~would to~would had~Would + have to.
+T|If a bus pass cost less, demand ___ rise.~might~might to~might rose~Might + инфинитив.
+S|Defend the proposed library trial.~Explain the difference between debt and loss.~Respond to a reader worried about waiting lists.~Suggest a fair reminder policy.~Identify evidence that would change your mind.
+Y|Write a balanced recommendation to the library board.~Draft a notice distinguishing overdue and lost items.~Summarise how you would evaluate the trial.
+N|overdue /ˌəʊvəˈdjuː/; deterrent /dɪˈterənt/; stress the conditional contrast.~If daily fines were removed, the library would still charge for lost books.
+===
+221|The consultation that missed shift workers|Обсуждение без сменных работников|Оценивать репрезентативность общественных консультаций и формулировать оговорки.
+W|a consultation~общественное обсуждение;under-representation~недостаточная представленность;a respondent~респондент;a time slot~временной интервал;a sampling bias~смещение выборки;an outreach effort~работа по привлечению участников
+D|Asha~Most respondents backed the proposal.~Большинство ответивших поддержало предложение.
+D|Lee~How many people on night shifts were consulted?~Сколько людей из ночных смен участвовало в обсуждении?
+D|Asha~The survey did not record working hours.~В опросе не учитывался рабочий график.
+D|Lee~Then we should qualify our conclusion.~Тогда нужно сделать оговорку к нашему выводу.
+P|The result may not reflect the views of people who could not attend.~Результат может не отражать мнение тех, кто не смог присутствовать.
+R|A council invited residents to discuss a new bus route at two evening meetings. The written report described the response as overwhelmingly positive. A hospital employee noticed that both meetings coincided with the start of the night shift, when many staff were travelling to work. A separate online form had closed before the second meeting began.
+R|The council had received useful feedback, but its report did not explain who was missing. A revised consultation offered a morning session, a recorded presentation and an extended online deadline. It also asked participants which times they usually travelled. The aim was not to dismiss the first responses but to avoid treating them as the views of the entire neighbourhood.
+Q|Why were some staff absent?~The meetings coincided with night-shift travel~They opposed every bus route~They had received free cars
+Q|What did the report omit?~Who was missing from consultation~The price of the hospital~The names of bus drivers
+Q|What changed in the revised consultation?~More ways and times to participate~Only the location of the bus depot~The consultation was cancelled
+L|What information was not recorded?~Working hours~Ticket prices~The route number
+G|Modal verbs of cautious inference~May/might/could + инфинитив выражают вероятность, а не установленный факт.~subject + may/might + base form~The sample may be biased.~Не заменяй осторожное предположение категоричным must.
+E|The timing ___ have discouraged hospital staff.~may~may to~may had~May have + V3 для возможного прошлого.
+E|The conclusions might ___ incomplete.~be~being~been~После might — инфинитив.
+E|The responses ___ not represent everyone.~may~are may~may to~May not + глагол.
+T|A poll of commuters ___ overlook people who work remotely.~could~could to~could overlooks~Could + инфинитив.
+T|A high response rate does not ___ eliminate selection bias.~necessarily~necessary~necessity~Наречие характеризует степень уверенности.
+T|Which is a cautious statement about a missing group?~The omission may have affected the result.~The omission proves everyone disagreed.~The omission might affected the result.~May have affected — возможность, не доказательство.
+S|Explain why the consultation sample was incomplete.~Suggest ways to reach carers.~Defend retaining the original feedback.~Present a cautious conclusion at a council meeting.~Distinguish low attendance from opposition.
+Y|Write a corrected paragraph for the consultation report.~Draft an invitation aimed at shift workers.~Describe the limitations of a survey you might conduct.
+N|consultation /ˌkɒnsəlˈteɪʃən/; respondent /rɪˈspɒndənt/; contrast may and must.~The survey may have overlooked people whose shifts coincided with the meetings.
+===
+222|A complaint that became constructive|Конструктивная жалоба|Составлять формальную жалобу с конкретными доказательствами и соразмерным требованием.
+W|a discrepancy~несоответствие;a remedy~способ устранения;an acknowledgement~подтверждение получения;an itemised invoice~детализированный счёт;an unresolved issue~нерешённый вопрос;to rectify~устранить
+D|Eva~The invoice includes a service we declined.~В счёт включена услуга, от которой мы отказались.
+D|Sam~Do you have the written quotation?~У вас есть письменное коммерческое предложение?
+D|Eva~Yes, and I have attached the relevant email.~Да, я приложила соответствующее письмо.
+D|Sam~We will review the discrepancy before collecting the balance.~Мы рассмотрим несоответствие до взыскания остатка.
+P|I would appreciate a revised invoice reflecting the agreed scope.~Буду признательна за исправленный счёт, отражающий согласованный объём работ.
+R|Eva hired a company to repair a damaged window. The written quotation excluded repainting, because she intended to do that herself. When the invoice arrived, it included repainting as a separate charge. Eva initially drafted an angry message, but then replaced accusations with a timeline and references to the original quotation.
+R|Her final letter described the disputed item, attached the agreement and asked for a revised invoice within a reasonable period. She did not refuse to pay for work that had actually been agreed. The company acknowledged her message and temporarily paused collection of the disputed balance. A clear request gave both parties a practical way to resolve the problem without escalating the disagreement.
+Q|Which item was disputed?~Repainting~Replacement of the window~Delivery of the quotation
+Q|What evidence did Eva attach?~The original agreement~A photograph of the street~A new contract with another company
+Q|How did the company respond?~It paused collection of the disputed balance~It cancelled all repair work~It doubled every charge
+L|What did Sam ask for?~The written quotation~A passport~A paint sample
+G|Polite formal requests~Would appreciate + существительное или if + past; could + инфинитив смягчает просьбу.~I would appreciate it if you could + verb~I would appreciate it if you could review the charge.~Не употребляй would appreciate you will.
+E|I would appreciate it if you ___ review the attached invoice.~could~can to~will to~Could смягчает просьбу.
+E|Could you ___ receipt of the complaint?~acknowledge~acknowledged~acknowledging~Could + инфинитив.
+E|We would be grateful ___ a revised statement.~for~to of~at a~Grateful for + предмет благодарности.
+T|I would appreciate ___ of the appointment.~confirmation~confirming to~to confirmed~После appreciate допустимо существительное.
+T|Could the supplier ___ the missing delivery note?~provide~provided~provides~Could + инфинитив.
+T|Which request is appropriately formal?~I would be grateful if you could clarify the cancellation fee.~I would grateful if you clarify it.~You will to explain the fee.~Be grateful if you could — вежливая конструкция.
+S|Describe the disputed charge without accusing anyone.~Request the original quotation from a contractor.~Offer to pay the undisputed amount.~Explain when escalation might be justified.~Role-play a representative who needs more evidence.
+Y|Write a formal complaint about a service not agreed.~Draft a short acknowledgement from the supplier.~Rewrite an aggressive demand as a specific courteous request.
+N|discrepancy /dɪˈskrepənsi/; rectify /ˈrektɪfaɪ/; practise polite falling intonation.~I would appreciate a revised invoice reflecting the scope we agreed.
+===
+223|A grant with two competing proposals|Два проекта на один грант|Сравнивать альтернативы с разными преимуществами и ограничениями.
+W|a funding allocation~распределение финансирования;an opportunity cost~альтернативные издержки;long-term viability~долгосрочная жизнеспособность;a measurable outcome~измеримый результат;an upfront cost~первоначальная стоимость;a trade-off~компромисс
+D|Lena~The garden proposal has lower running costs.~У проекта сада ниже текущие расходы.
+D|Ivo~Whereas the workshop could serve more people in winter.~А мастерская могла бы обслуживать больше людей зимой.
+D|Lena~We should compare benefits over several years.~Нужно сравнить выгоды за несколько лет.
+D|Ivo~Agreed, provided that we include maintenance.~Согласен, при условии, что учтём обслуживание.
+P|The cheaper option is not necessarily the better investment.~Более дешёвый вариант не обязательно является более удачным вложением.
+R|A neighbourhood association has enough funding for either a community garden or an indoor repair workshop. The garden would be relatively inexpensive to maintain, although its activities would depend heavily on the weather. The workshop requires a higher initial payment for equipment and premises but could remain open throughout the year.
+R|The committee decides not to compare the proposals by their initial costs alone. It asks both teams to estimate participation, ongoing maintenance and the skills volunteers would need. It also considers what the neighbourhood would lose by rejecting each proposal. A decision will be made after a public demonstration, when residents can see how the two projects might complement existing services.
+Q|Why does the workshop cost more initially?~Equipment and premises~It must buy agricultural land~It has already hired hundreds of people
+Q|What limits garden activities?~Weather~The lack of indoor machinery~A ban on volunteers
+Q|What will happen before the decision?~A public demonstration~The funding will be returned~Both projects will be built
+L|What must be included in the comparison?~Maintenance~The weather forecast alone~Volunteer names only
+G|Whereas and although~Whereas сопоставляет два факта; although вводит уступку.~clause, whereas clause; although + clause~Although it costs more, it opens all year.~Не добавляй but после although в той же конструкции.
+E|The garden costs less, ___ the workshop opens all year.~whereas~despite of~unless of~Whereas противопоставляет факты.
+E|___ the workshop is expensive, it has practical benefits.~Although~Despite of~However of~Although + предложение.
+E|Despite ___ limited space, the team can run classes.~having~have~it have~Despite + герундий.
+T|___ the first design is compact, the second is easier to repair.~Whereas~In spite~Despite of~Whereas сопоставляет два предложения.
+T|Even though the hall was small, attendance ___ high.~was~were~being~Attendance — неисчисляемое, was.
+T|Which sentence expresses concession correctly?~Despite the delay, the course opened.~Despite of the delay, the course opened.~Although the delay, but the course opened.~Despite + именная группа.
+S|Compare the garden and workshop as a committee member.~Explain opportunity cost using this case.~Suggest a third option involving both groups.~Identify a measurable long-term benefit.~Defend the more expensive proposal conditionally.
+Y|Prepare a recommendation comparing the two proposals.~Write a question to ask each project team.~Summarise a trade-off without dismissing either option.
+N|allocation /ˌæləˈkeɪʃən/; viable /ˈvaɪəbəl/; contrastive stress on garden and workshop.~Although the workshop costs more initially, it could operate throughout the year.
+===
+224|An interview with a cautious expert|Интервью с осторожным экспертом|Передавать аргументы собеседника, не превращая предположение в факт.
+W|a preliminary finding~предварительный вывод;a caveat~оговорка;an assumption~допущение;corroboration~подтверждение независимыми данными;a quotation~цитата;to overstate~преувеличить
+D|Ruth~Can I say that the trial has proved the method works?~Могу ли я сказать, что испытание доказало эффективность метода?
+D|Omar~No, we said it looked promising under limited conditions.~Нет, мы сказали, что метод выглядит перспективным в ограниченных условиях.
+D|Ruth~Would this wording be more accurate?~Будет ли такая формулировка точнее?
+D|Omar~Yes, provided you mention the need for further evidence.~Да, если вы упомянете необходимость дальнейших доказательств.
+P|The researcher cautioned that the findings should not be generalised yet.~Исследователь предупредил, что выводы пока не следует обобщать.
+R|A local journalist interviews a researcher about a new method for reducing food waste in school kitchens. The researcher explains that three kitchens tried it successfully, but their staff received unusually intensive training. The journalist writes a draft headline claiming that the method will solve food waste in every school.
+R|Before publication, the researcher asks to check the quotations for accuracy. She suggests wording that distinguishes what happened in the trial from what might happen elsewhere. The journalist retains the interesting result but adds the limitation and asks whether independent teams have attempted the same procedure. The revised article is less dramatic, yet it gives readers a more reliable account of the research.
+Q|What made the trial unusual?~Intensive staff training~Every school participated~The researchers bought no food
+Q|What did the researcher request?~Accurate quotation and qualification~Removal of the whole article~A more sensational headline
+Q|What improves the revised article?~Distinguishing results from wider claims~Adding an unrelated advertisement~Omitting the trial conditions
+L|Under what conditions did the method look promising?~Limited conditions~Every possible condition~Conditions that were never tested
+G|Reported statements and reporting verbs~После said/ explained that можно передать исходную модальность; caution/ warn that передают предупреждение.~reported that + clause~She explained that more evidence was needed.~Не превращай might в will при пересказе.
+E|The researcher cautioned ___ the sample was small.~that~to~for~Cautioned that + предложение.
+E|He said the result ___ be difficult to reproduce.~might~might to~might was~Сохраняем неопределённость.
+E|The editor asked whether the figures ___ verified.~had been~had be~have being~Reported question: утверждительный порядок и past perfect passive.
+T|The witness explained that visibility ___ limited at the time.~was~were~be~Согласование с visibility.
+T|The analyst warned readers not ___ confuse forecasts with results.~to~for~that~Warn someone not to do something.
+T|Which preserves uncertainty in 'It may rain'?~She said it might rain.~She said it would definitely rain.~She said might it rain.~Reported may может перейти в might.
+S|Summarise the researcher's position accurately.~Suggest a responsible headline.~Role-play an editor questioning a strong claim.~Explain the difference between evidence and prediction.~Give a caveated recommendation based on a small trial.
+Y|Write a short report retaining two important caveats.~Rewrite a sensational headline in neutral language.~Draft questions for an independent replication team.
+N|preliminary /prɪˈlɪmɪnəri/; generalise /ˈdʒenərəlaɪz/; stress might rather than will.~The researcher explained that the trial looked promising but further evidence was needed.
+===
+225|A lease with an escape clause|Договор аренды с условием выхода|Обсуждать условия и исключения, различая обязательства и возможности.
+W|a break clause~условие досрочного расторжения;a notice period~срок уведомления;a tenant~арендатор;a binding agreement~обязательное соглашение;an exception~исключение;mutual consent~взаимное согласие
+D|Ben~We can leave early provided that we give notice.~Мы можем уйти досрочно при условии уведомления.
+D|Nora~Does that apply if the landlord sells the property?~Это действует, если собственник продаст объект?
+D|Ben~The draft does not address that situation.~В проекте такая ситуация не предусмотрена.
+D|Nora~Let's request clarification before we sign.~Давай запросим разъяснение до подписания.
+P|Unless both parties agree otherwise, the written notice period applies.~Если стороны не договорятся иначе, применяется письменный срок уведомления.
+R|Two friends are considering renting a small studio for their design business. They expect their work to grow, but cannot predict whether they will need larger premises. The proposed lease offers a break clause after the first year, provided that the tenants give sufficient written notice. It does not specify what would happen if the owner sold the building during the lease.
+R|Rather than assume that verbal assurances are binding, the friends ask for a revised draft. They also request an example showing how the notice period would be calculated. Their aim is not to avoid every responsibility, but to understand which decisions remain flexible. The example is a language-learning scenario, not advice about actual tenancy law.
+Q|Why do the friends want flexibility?~Their business may need more space~They plan to abandon design work immediately~They have already purchased the studio
+Q|What situation is unclear?~Sale of the building during the lease~The colour of the walls~The name of their business
+Q|What do they request?~A revised draft and a calculation example~A verbal promise only~A new design portfolio
+L|What should happen before signing?~Request clarification~Move out immediately~Sell the building
+G|Provided that and unless~Provided that вводит необходимое условие; unless означает if not.~provided that + clause; unless + clause~We can leave provided that we give notice.~Не добавляй not после unless, если оно меняет смысл.
+E|The studio may be shared ___ the owner agrees.~provided that~despite of~unless not~Provided that — при условии согласия.
+E|The contract remains in force ___ it is terminated.~unless~although of~despite~Unless = if not.
+E|We will sign once the revised wording ___ received.~is~will be~be~В придаточном времени — Present Simple.
+T|Access is permitted as long as visitors ___ registered.~are~will be are~being~Present Simple passive.
+T|Unless the venue ___ available, we will postpone the event (meaning: postpone only if it is unavailable).~is~is not~will be~Unless = если не доступна.
+T|Which means approval is a condition?~You may proceed provided that approval is granted.~You may proceed although approval is required never.~You may proceed unless approval is granted.~Provided that вводит условие.
+S|Explain the break clause to a business partner.~Ask what happens if the property changes ownership.~Discuss the risk of a verbal assurance.~Negotiate a more flexible notice period in this fictional case.~Summarise the conditions before agreeing.
+Y|Draft a clarification request about the lease.~Write a plain-language explanation of the exception.~Compare two fictional notice arrangements without giving legal advice.
+N|clause /klɔːz/; tenant /ˈtenənt/; distinguish unless and as long as.~Unless both parties agree otherwise, the written notice period remains in force.
+===
+226|A museum returning a disputed object|Возвращение спорного музейного предмета|Излагать сложную этическую дискуссию и разделять факты, ценности и предположения.
+W|provenance~происхождение предмета;restitution~возвращение культурных ценностей;custodianship~ответственное хранение;an acquisition record~запись о приобретении;cultural significance~культурное значение;a competing claim~конкурирующее требование
+D|Hana~The acquisition record contains a substantial gap.~В записи о приобретении есть существенный пробел.
+D|Paul~Does that establish that the object was taken unlawfully?~Доказывает ли это, что предмет был изъят незаконно?
+D|Hana~Not by itself, but it justifies further research.~Само по себе нет, но это основание для дальнейшего исследования.
+D|Paul~We should involve the community in that process.~Нужно привлечь к этому процессу сообщество.
+P|The absence of a record is not conclusive evidence of how the object was acquired.~Отсутствие записи не является окончательным доказательством того, как предмет был приобретён.
+R|A small museum receives a request to return a ceremonial object whose acquisition records are incomplete. Its curators value public access and preservation, while representatives of the originating community emphasise the object's cultural role. Both groups agree that a missing document cannot establish exactly what happened a century ago.
+R|The museum proposes publishing its available records, inviting community researchers to examine them and discussing temporary arrangements while the investigation continues. One trustee argues that returning every object with an incomplete record would be premature. Another says that demanding certainty before any dialogue could unfairly burden communities with little access to archives. The disagreement concerns both historical evidence and present responsibilities, so the museum separates these questions in its public statement.
+Q|What is incomplete?~Acquisition records~The museum roof~The catalogue of modern paintings only
+Q|What is agreed by both groups?~A missing document cannot settle the historical question~The object should be destroyed~The museum has no duty to investigate
+Q|How does the museum propose proceeding?~Publish records and invite community researchers~Close the archive~Decide without consultation
+L|What does Hana say the gap justifies?~Further research~An immediate legal verdict~A higher admission fee
+G|Concession and evidential limits~While может противопоставлять позиции; cannot by itself означает недостаточность доказательства.~while + clause; cannot by itself + verb~While both claims deserve attention, the record is incomplete.~Не смешивай lack of evidence и proof of absence.
+E|___ the community stresses cultural significance, curators discuss preservation.~While~Despite of~Unless of~While сопоставляет позиции.
+E|A missing receipt cannot by itself ___ theft.~prove~proves~proved~После cannot — инфинитив.
+E|The records are incomplete; ___, they should be published.~nevertheless~although of~despite that of~Nevertheless связывает противопоставленные утверждения.
+T|___ the witness remembers the event, some details remain uncertain.~Although~Despite~In spite~Although + предложение.
+T|A gap in the file does not ___ establish misconduct.~necessarily~necessary~necessity~Наречие ограничивает вывод.
+T|Which separates evidence from a value judgement?~The date is unknown, but we believe consultation is important.~The date is unknown, so the claim is certainly false.~The date is unknown, so nobody has any interests.~Первое различает факт и позицию.
+S|Represent the curator's concerns fairly.~Explain the community's interest without speculation.~Suggest a transparent research process.~Identify what evidence would clarify provenance.~Summarise a possible temporary agreement.
+Y|Draft a balanced museum statement.~Write a respectful invitation to community researchers.~Describe the difference between historical uncertainty and ethical responsibility.
+N|provenance /ˈprɒvənəns/; restitution /ˌrestɪˈtjuːʃən/; stress not by itself.~The absence of an acquisition record does not by itself establish what happened.
+===
+227|A negotiation over shared premises|Переговоры о совместном помещении|Предлагать взаимовыгодный компромисс с условными уступками.
+W|a concession~уступка;a counteroffer~встречное предложение;exclusive access~исключительный доступ;a booking conflict~конфликт бронирований;an enforceable commitment~обязательство, подлежащее исполнению;to accommodate~учесть потребности
+D|Iris~We could accept fewer evenings if we had exclusive access on Fridays.~Мы могли бы согласиться на меньшее число вечеров при исключительном доступе по пятницам.
+D|Max~Friday is our busiest day as well.~Пятница — и наш самый загруженный день.
+D|Iris~Would alternating Fridays work for you?~Вас устроило бы чередование пятниц?
+D|Max~That might work, provided we confirm dates in advance.~Это может подойти, если мы заранее подтвердим даты.
+P|We are willing to compromise on hours, but not on reliable access.~Мы готовы уступить по часам, но не по надёжности доступа.
+R|Two voluntary organisations share a meeting room. One teaches evening classes, while the other rehearses plays. Both groups have advertised events on the same Fridays. Their representatives realise that simply dividing the available hours equally would not account for the different lengths of their sessions. They each prepare a list of essential requirements and negotiable preferences.
+R|During the meeting, they propose alternating Fridays and reserving the room for longer sessions on selected weekends. They agree to publish a shared calendar and review the arrangement after two months. Neither group receives everything it originally requested, but both can plan events with greater confidence.
+Q|What causes the conflict?~Both advertised Friday events~They need different buildings~One refuses all evening meetings
+Q|What does equal division overlook?~Different session lengths~The colour of the calendar~The address of the building
+Q|How will the groups reduce uncertainty?~Publish a shared calendar~Cancel all weekend sessions~Keep bookings secret
+L|What compromise does Iris propose?~Alternating Fridays~Every Friday for herself~Closing the room
+G|Conditional offers~Could/would в переговорах помогают предложить уступку при определённом условии.~could + verb if + past~We could reduce the price if you ordered more.~Не обещай безусловно то, что зависит от условия.
+E|We could extend access if the other group ___ earlier.~finished~would finish~finishing~If + Past Simple.
+E|Would you consider ___ the booking system?~changing~to changing~changed~Consider + -ing.
+E|We are prepared ___ the opening hours.~to discuss~discussing to~discussed~Prepared to + инфинитив.
+T|The venue could offer a discount if payment ___ made in advance.~were~would be~being~Гипотетическое условие в пассиве.
+T|Our team is willing ___ the schedule.~to revise~revise to~revising to~Willing to + глагол.
+T|Which is a conditional counteroffer?~We could lend the equipment if you returned it by Monday.~We lent it last Monday.~We refuse every condition.~Уступка зависит от возврата.
+S|Negotiate alternating Friday access.~State two non-negotiable requirements for a drama group.~Ask about the length of a rehearsal.~Propose a review date for the arrangement.~Explain why equal hours may not be fair.
+Y|Write a shared-room agreement in plain English.~Draft a counteroffer including one condition.~Summarise the interests of both organisations.
+N|concession /kənˈseʃən/; accommodate /əˈkɒmədeɪt/; use rising intonation for offers.~We could alternate Fridays if both groups confirmed the dates in advance.
+===
+228|The train announcement that caused confusion|Неясное объявление на вокзале|Извлекать детали из объявления и запрашивать подтверждение неоднозначной информации.
+W|a replacement service~замещающий транспорт;a platform alteration~смена платформы;an onward connection~следующая пересадка;a revised timetable~изменённое расписание;an announcement~объявление;disruption~нарушение движения
+D|Ali~Did the announcement say the whole route was suspended?~В объявлении сказали, что весь маршрут приостановлен?
+D|Beth~Only the section beyond North Junction, I think.~Кажется, только участок после Северного узла.
+D|Ali~Could you confirm where we change to the bus?~Не могли бы вы подтвердить, где пересаживаться на автобус?
+D|Beth~The display says the replacement bus leaves from the main entrance.~На табло написано, что автобус отправляется от главного входа.
+P|I would rather confirm the connection than risk missing the last service.~Я лучше уточню пересадку, чем рискую пропустить последний рейс.
+R|A train operator announces engineering work on a section of a regional railway. Passengers can still travel to North Junction, but a replacement bus serves the stations beyond it. The first announcement is difficult to hear because another train arrives at the same time. Several passengers assume that all trains have been cancelled and start looking for taxis.
+R|Beth checks the written notice, which specifies that the rail section before the junction remains open. She also notices that the final bus departs shortly after the connecting train arrives. She asks a member of staff whether the bus will wait for delayed passengers. The answer helps her plan an alternative without treating an unclear announcement as a confirmed cancellation.
+Q|Where does rail travel remain available?~As far as North Junction~Only beyond the junction~Nowhere on the route
+Q|Why was the announcement hard to hear?~Another train arrived~The operator spoke only in writing~Passengers had left the station
+Q|What does Beth ask staff about?~Whether the bus will wait~The name of the engineer~A refund for a taxi already taken
+L|Where does the replacement bus leave from?~The main entrance~Platform six~The ticket office upstairs
+G|Indirect questions~В косвенном вопросе сохраняется порядок подлежащее + сказуемое.~Could you tell me where + subject + verb?~Do you know when the bus leaves?~Не инвертируй подлежащее после where/when.
+E|Could you confirm where the replacement bus ___?~leaves~does leave it~leave does~Косвенный вопрос: subject + verb.
+E|Do you know whether the connection ___ guaranteed?~is~is it~does is~Whether + обычный порядок слов.
+E|Could you tell me what time ___?~the last train departs~does the last train depart~departs the last train does~После what time — утверждительный порядок.
+T|Please clarify how much the fare ___.~costs~does it cost~cost does~Косвенный вопрос без do.
+T|I wonder whether the office ___ open tomorrow.~will be~will it be~be will~Whether + subject + will be.
+T|Which politely asks for the gate number?~Could you tell me which gate we need?~Could you tell me which gate do we need?~Could you tell me which gate need we do?~Утвердительный порядок.
+S|Repeat the disrupted route accurately.~Ask a station worker about the last connection.~Explain why a written notice is useful.~Offer a plan to a confused traveller.~State what information remains uncertain.
+Y|Write a clear replacement-service announcement.~Draft a message explaining a delayed arrival.~List three indirect questions for a travel enquiry.
+N|alteration /ˌɔːltəˈreɪʃən/; disruption /dɪsˈrʌpʃən/; chunk long announcements.~Could you tell me whether the replacement bus will wait for the connecting train?
+===
+229|A reference letter with specific evidence|Рекомендательное письмо с доказательствами|Описывать компетенции конкретными примерами вместо общих похвал.
+W|a referee~рекомендатель;a testimonial~отзыв;a transferable skill~переносимый навык;an accomplishment~достижение;dependability~надёжность;to substantiate~подкрепить доказательствами
+D|Ned~Can you mention that I coordinated the volunteer rota?~Можете упомянуть, что я координировал график волонтёров?
+D|June~Of course; that is something I observed directly.~Конечно, это я наблюдала непосредственно.
+D|Ned~Please avoid claiming that I managed the whole organisation.~Пожалуйста, не утверждайте, что я руководил всей организацией.
+D|June~I'll focus on what you actually did.~Я сосредоточусь на том, что вы действительно делали.
+P|Her ability to organise competing priorities was demonstrated during the festival.~Её способность организовывать конкурирующие задачи проявилась во время фестиваля.
+R|June is asked to provide a reference for a former volunteer applying for a training position. She could write that he is excellent at everything, but such a claim would offer little useful evidence. Instead, she describes a festival during which he rearranged the volunteer rota after two people became ill. She explains how he informed the team and kept the essential activities covered.
+R|June also distinguishes his responsibilities from those of the festival manager. The letter presents him as dependable without attributing another person's achievements to him. She concludes by identifying the skills relevant to the advertised position and offers to clarify the examples if requested.
+Q|What happened during the festival?~Two volunteers became ill~The event was cancelled entirely~Ned bought the venue
+Q|Why does June avoid general praise?~It gives little specific evidence~She has never met Ned~Praise is forbidden in references
+Q|What does she distinguish?~Ned's duties and the manager's responsibilities~Two festival locations~The volunteers' ages
+L|Which task did Ned coordinate?~The volunteer rota~The whole organisation~The training provider
+G|Relative clauses and evidence~Who/which/that вводят уточнение; where может обозначать ситуацию или место.~a situation in which + clause~She led a team that met the deadline.~Не добавляй лишнее местоимение в defining relative clause.
+E|The colleague ___ coordinated the rota deserves credit.~who~which~where~Who относится к человеку.
+E|It was a situation in ___ several priorities competed.~which~that~who~После предлога in употребляем which.
+E|The report describes a task ___ she completed independently.~that~where she~which it~That связывает определение с существительным.
+T|The candidate, ___ worked with us for a year, was reliable.~who~that~where~В non-defining clause — who, не that.
+T|We value skills ___ can transfer to other roles.~that~who~where~Skills — неодушевлённое существительное.
+T|Which sentence attributes achievement precisely?~He organised the rota that covered the weekend shifts.~He was responsible for all work, though we cannot know.~He organised the rota which it covered the shifts.~That вводит определительное придаточное без it.
+S|Describe an achievement you personally observed.~Distinguish a team result from an individual contribution.~Explain why vague praise is weak evidence.~Role-play a request for a reference.~Give a relevant example of dependability.
+Y|Write a reference paragraph based on a real skill.~Draft a request for a professional recommendation.~Edit an exaggerated testimonial into an evidence-based statement.
+N|referee /ˌrefəˈriː/; substantiate /səbˈstænʃieɪt/; pause around non-defining clauses.~The volunteer reorganised the rota that covered the essential festival activities.
+===
+230|A neighbourhood facing a heatwave|Район в период жары|Сопоставлять краткосрочные и долгосрочные решения общественной проблемы.
+W|urban shade~городская тень;a cooling centre~центр охлаждения;heat exposure~воздействие жары;a vulnerable resident~уязвимый житель;a mitigation measure~мера смягчения;long-term resilience~долгосрочная устойчивость
+D|Ana~Planting trees will take years to make a difference.~Посадка деревьев даст эффект через годы.
+D|Rex~In the meantime, the library could offer a cool place to rest.~Тем временем библиотека могла бы предложить прохладное место для отдыха.
+D|Ana~We need both immediate relief and lasting protection.~Нам нужна и немедленная помощь, и долговременная защита.
+D|Rex~Let's make sure the people most at risk can reach it.~Убедимся, что люди в группе наибольшего риска смогут туда добраться.
+P|Short-term assistance should complement rather than replace long-term planning.~Краткосрочная помощь должна дополнять, а не заменять долгосрочное планирование.
+R|During a period of exceptionally hot weather, a district considers how to support residents who cannot keep their homes comfortably cool. One proposal involves planting trees along exposed streets. Another would extend opening hours at a public building where people can rest. The two measures operate on different timescales and should not be treated as direct substitutes.
+R|The council also asks whether residents with limited mobility can reach the building. A notice advertising the service would have little value if transport were unavailable. The final discussion therefore covers access, operating hours and the long-term design of streets, rather than choosing a single intervention solely because it is easy to announce.
+Q|Why are the two proposals not direct substitutes?~They work on different timescales~They use identical equipment~Both are already complete
+Q|What access concern is raised?~Limited mobility and transport~The library's book collection~The number of tree species only
+Q|What does the final discussion include?~Immediate access and long-term street design~A choice based solely on publicity~Closing every public building
+L|What does Rex suggest in the meantime?~A cool place at the library~Planting only indoor flowers~Cancelling all public transport
+G|Both...and / rather than~Both A and B объединяет равноправные элементы; rather than выражает предпочтение или противопоставление.~both + noun + and + noun; rather than + parallel form~We need both access and resilience.~Сохраняй параллельность частей.
+E|The plan addresses both transport ___ opening hours.~and~or~than~Both ... and.
+E|We should improve access rather than ___ publicity alone.~seek~seeking to~sought~Параллельные инфинитивы после should.
+E|Neither proposal ___ sufficient on its own.~is~are being~be~Neither proposal — единственное число.
+T|The scheme supports both tenants and ___.~homeowners~homeowner to~homeowners are~Обе части — именные группы.
+T|We prefer repairing the path rather than ___ it entirely.~replacing~replace to~replaced~Параллельные -ing формы.
+T|Which sentence combines two aims?~The project improves both safety and accessibility.~The project improves both safety or accessibility.~The project improves both safety than accessibility.~Both ... and объединяет цели.
+S|Compare immediate and long-term heat measures.~Explain why transport matters for access.~Propose a way to reach isolated residents.~Argue against choosing only visible projects.~Summarise a two-stage response in your own words.
+Y|Write a memo recommending complementary measures.~Draft a plain-language notice for a cooling centre.~Discuss how to evaluate equitable access.
+N|vulnerable /ˈvʌlnərəbəl/; resilience /rɪˈzɪliəns/; stress both and rather than.~Immediate relief should complement long-term planning rather than replace it.
+===
+231|A decision reversed after feedback|Решение, изменённое после обратной связи|Объяснять, как новая информация меняет решение, и признавать прежние допущения.
+W|a reversal~изменение решения;an initial assumption~первоначальное допущение;first-hand feedback~отзывы из первых рук;to reconsider~пересмотреть;an adjustment~корректировка;accountability~ответственность за решения
+D|Kim~We assumed the new opening hours would suit parents.~Мы предполагали, что новые часы работы устроят родителей.
+D|Vic~The feedback suggests the opposite for some families.~Отзывы свидетельствуют об обратном для части семей.
+D|Kim~Had we consulted them earlier, we might have chosen differently.~Если бы мы посоветовались с ними раньше, возможно, выбрали бы иначе.
+D|Vic~We can still revise the decision and explain why.~Мы ещё можем пересмотреть решение и объяснить причину.
+P|Changing a decision in response to evidence is not necessarily a failure.~Изменение решения на основе данных не обязательно является неудачей.
+R|A community centre moves its evening activities to an earlier time to reduce staffing costs. The manager expects families with children to welcome the change. After two weeks, participation falls because some parents cannot arrive before finishing work. A volunteer gathers accounts from families who stopped attending and presents them to the manager.
+R|The manager acknowledges that the original decision relied on an untested assumption. Rather than defend it simply because it has already been announced, she offers a revised schedule with a mixture of early and late sessions. She explains publicly what the centre learned and how it will monitor participation. The revised approach treats feedback as information, not as a personal attack.
+Q|What happened after the change?~Participation fell~All families arrived earlier~Staffing costs tripled
+Q|What was the original decision based on?~An untested assumption~A complete survey of every family~A legal ruling
+Q|How does the revised schedule differ?~It combines early and late sessions~It closes the centre~It keeps only early sessions
+L|What does Vic say the centre can still do?~Revise the decision and explain it~Ignore all feedback~Make the old decision irreversible
+G|Third conditional with inversion~Had + подлежащее + V3 заменяет If + subject + had + V3; результат would/might have + V3.~Had we known, we might have changed it.~Had they asked, we would have answered.~Не используй would have в условной части.
+E|Had we surveyed parents, we might ___ the conflict.~have avoided~avoid have~had avoided~Might have + V3.
+E|If the timetable had been clearer, more people ___ attended.~might have~might had~might to have~Гипотетический результат в прошлом.
+E|Had the manager ___ earlier, she could have adjusted the hours.~known~knew~knows~Had + V3.
+T|Had the driver checked the map, he ___ have taken a different route.~could~could to~could had~Could have + V3.
+T|If the team had recorded the request, it would not have ___ it.~forgotten~forgot~forget~Would have + V3.
+T|Which expresses past regret through inversion?~Had I known about the delay, I would have called.~Had I knew about it, I called.~Had I would know, I call.~Had I known — условная инверсия.
+S|Explain the initial assumption and its consequences.~Present the revised schedule to affected parents.~Use a third conditional to describe a missed opportunity.~Discuss when reversing a decision shows accountability.~Suggest evidence for the next review.
+Y|Write a public explanation of the schedule change.~Draft a short reflection on an incorrect assumption.~Propose a feedback process that includes absent users.
+N|reconsider /ˌriːkənˈsɪdə(r)/; accountability /əˌkaʊntəˈbɪləti/; practise had we known.~Had we consulted families earlier, we might have chosen a different timetable.
+===
+232|A workplace rule with unequal effects|Правило с неодинаковыми последствиями|Анализировать правило с точки зрения справедливости и различать намерение и эффект.
+W|a blanket policy~единое правило без исключений;an accommodation~адаптация условий;disproportionate impact~несоразмерное влияние;an eligibility criterion~критерий допуска;an exemption request~запрос исключения;procedural fairness~процедурная справедливость
+D|Dina~Everyone follows the same rule, so isn't it fair?~Все соблюдают одно правило, разве это несправедливо?
+D|Pete~Equal treatment can still produce unequal effects.~Одинаковое обращение всё же может приводить к разным последствиям.
+D|Dina~What exception would address the problem?~Какое исключение решило бы проблему?
+D|Pete~An individual assessment would be more appropriate than a blanket refusal.~Индивидуальная оценка была бы уместнее безусловного отказа.
+P|The policy was intended to simplify administration, not to exclude people.~Правило предназначалось для упрощения администрирования, а не для исключения людей.
+R|An office introduces a rule requiring all training sessions to take place before normal working hours. The intention is to prevent interruptions during the day. However, several employees who rely on public transport cannot arrive in time, and some carers have responsibilities that make early attendance difficult. The rule applies equally on paper but affects employees differently in practice.
+R|A staff representative asks the organisation to distinguish the purpose of the rule from its consequences. She proposes offering equivalent sessions at different times and documenting any necessary exceptions. The manager agrees to assess the change against both operational needs and access to training. This fictional case concerns communication and policy reasoning rather than a statement of employment law.
+Q|Why was the rule introduced?~To avoid daytime interruptions~To replace all training~To increase travel costs
+Q|Who may face difficulty?~Employees with transport or caring constraints~Only the training instructor~All employees who drive cars
+Q|What alternative is proposed?~Equivalent sessions at different times~No training at all~A refusal to consider exceptions
+L|What does Pete prefer to blanket refusal?~Individual assessment~A shorter lunch~An identical penalty
+G|Passive infinitives and purpose~Was intended to + verb обозначает замысел; be intended to не доказывает результат.~be intended to + base form~The system was designed to save time.~Не путай intended to и succeeded in.
+E|The rule was introduced ___ interruptions.~to reduce~reducing to~reduced~Инфинитив цели.
+E|The sessions are intended ___ accessible to everyone.~to be~being to~been~Intended to be.
+E|The policy has not necessarily ___ its aim.~achieved~achieve~achieving~Has + V3.
+T|The form is designed ___ unnecessary paperwork.~to eliminate~eliminated~eliminate to~Designed to + глагол.
+T|The procedure was revised so that applicants ___ apply online.~could~could to~could applying~Could + инфинитив.
+T|Which distinguishes intent from outcome?~The rule was meant to help, but some users faced difficulties.~The rule helped because it was intended to help.~The rule was meant helping to users.~Meant to обозначает намерение, but — наблюдаемый эффект.
+S|Explain the difference between identical treatment and equal access.~Represent the manager's operational concern.~Suggest a fair exception process.~Discuss evidence for evaluating the rule.~State a concern without giving legal advice.
+Y|Draft a respectful proposal for flexible training times.~Write a comparison of intent and impact.~Create a plain-language explanation of a fictional exemption.
+N|disproportionate /ˌdɪsprəˈpɔːʃənət/; eligibility /ˌelɪdʒəˈbɪləti/; stress intended versus achieved.~The rule was intended to reduce interruptions, but its impact varied among employees.
+===
+233|A shared purchase with hidden costs|Общая покупка со скрытыми расходами|Объяснять полную стоимость решения и оспаривать неполные сравнения.
+W|a recurring expense~регулярный расход;total cost of ownership~полная стоимость владения;depreciation~амортизация;a service charge~плата за обслуживание;a contingency budget~резервный бюджет;an estimate~оценка
+D|Sara~The second machine is cheaper to buy.~Второй аппарат дешевле при покупке.
+D|Mo~But what about servicing and replacement parts?~А как насчёт обслуживания и запчастей?
+D|Sara~Those figures are not included in the quotation.~Эти цифры не включены в предложение.
+D|Mo~We should compare the overall cost over its expected life.~Нужно сравнить полную стоимость за ожидаемый срок службы.
+P|The initial price accounts for only part of the expenditure.~Первоначальная цена составляет лишь часть расходов.
+R|A small cooperative wants to purchase a shared printing machine. One supplier offers a low purchase price, while another includes several years of maintenance in a more expensive package. Some members favour the cheaper machine because they have already collected enough money to buy it. Others worry that frequent repairs could make the saving disappear.
+R|The group requests written estimates for replacement parts, servicing and expected usage. It prepares scenarios for low and high demand instead of relying on a single prediction. The committee also reserves a small contingency budget for unexpected costs. Its decision will reflect how the machine is likely to be used, rather than a comparison of advertised prices alone.
+Q|What does the expensive package include?~Several years of maintenance~A second building~Unlimited unrelated supplies
+Q|Why might the cheaper machine be costly later?~Repairs and parts~It prints no documents~It is never used
+Q|Why are demand scenarios prepared?~Actual usage is uncertain~The purchase is already made~The prices must be identical
+L|Which figures are missing from the quotation?~Servicing and replacement parts~The date of the meeting~The supplier's address
+G|Comparative structures and quantities~Less/fewer различаются по исчисляемости; more expensive to buy не обязательно означает выше total cost.~less + uncountable; fewer + plural~It requires fewer repairs and less maintenance.~Не говори less repairs в формальном сравнении.
+E|The revised design requires ___ maintenance.~less~fewer~few~Maintenance неисчисляемое.
+E|The newer machine may need ___ replacement parts.~fewer~less of~little~Parts исчисляемое множественное.
+E|The package is more expensive ___ purchase.~to~for to~at to~Expensive to purchase.
+T|A digital archive can require ___ physical space.~less~fewer~few of~Space неисчисляемое.
+T|The shorter process involves ___ separate checks.~fewer~less of~much less of~Checks исчисляемое.
+T|Which compares overall expense accurately?~The cheaper item may cost more to maintain.~The cheaper item may costs more to maintain.~The cheaper item may more expensive maintenance.~May + cost, to maintain.
+S|Explain why the lowest purchase price may mislead.~Request missing ownership-cost estimates.~Compare high- and low-usage scenarios.~Describe the purpose of a contingency budget.~Give a conditional purchase recommendation.
+Y|Write a cost-comparison memo for the cooperative.~Draft a supplier enquiry about recurring costs.~Summarise the limitations of a single cost estimate.
+N|depreciation /dɪˌpriːʃiˈeɪʃən/; expenditure /ɪkˈspendɪtʃə(r)/; contrast fewer and less.~The initial price accounts for only part of the total cost of ownership.
+===
+234|Disagreeing without dismissing a colleague|Несогласие без обесценивания коллеги|Выражать уважительное несогласие и уточнять область согласия.
+W|a reservation~оговорка;a point of agreement~точка согласия;a counterargument~контраргумент;constructive disagreement~конструктивное несогласие;an underlying concern~основное опасение;to acknowledge~признать
+D|Eli~I agree that the deadline matters, but I have reservations about the method.~Согласен, что срок важен, но у меня есть сомнения по поводу метода.
+D|Fran~Which part of the method concerns you?~Какая часть метода тебя беспокоит?
+D|Eli~It leaves no time for an independent check.~Она не оставляет времени на независимую проверку.
+D|Fran~That's a fair point; perhaps we can change the sequence.~Это справедливое замечание, возможно, изменим последовательность.
+P|I share your objective, although I would approach it differently.~Я разделяю твою цель, хотя подошёл бы к ней иначе.
+R|A design team is preparing a presentation for a client. Fran suggests skipping a final review because the deadline is close. Eli agrees that the team must deliver on time but worries that an unchecked figure could undermine the entire presentation. Instead of describing Fran's proposal as careless, he acknowledges the pressure and identifies the particular risk.
+R|Fran asks whether a shorter review would be enough. They decide to check the figures first and postpone minor formatting changes. The disagreement becomes useful because the team separates its shared objective from the disputed method. Eli does not need to agree with every detail to show respect, and Fran does not need to defend the original sequence once a better option appears.
+Q|What objective do both colleagues share?~Delivering on time~Cancelling the presentation~Avoiding all numerical information
+Q|What risk does Eli identify?~An unchecked figure~A missing client address~A lack of formatting colours
+Q|What compromise is chosen?~Check figures before minor formatting~Remove every check~Extend the deadline without asking
+L|What does Fran suggest changing?~The sequence~The client~The team's name
+G|Hedged disagreement~I agree that..., but...; although...; I would argue that... смягчают несогласие без потери смысла.~I agree that + clause, but + clause~I agree with the aim, but not the method.~Agree with + person/idea, agree that + clause.
+E|I agree ___ the need for accuracy.~with~to of~at~Agree with + именная группа.
+E|I agree ___ the deadline is important.~that~with that of~for~Agree that + предложение.
+E|I have reservations ___ the proposed sequence.~about~of to~at to~Reservations about.
+T|I would argue ___ a shorter review is feasible.~that~with to~for to~Argue that + clause.
+T|Although I understand the concern, I ___ question the conclusion.~would~would to~would have to of~Would + инфинитив.
+T|Which acknowledges a point before disagreeing?~I see your concern, but I interpret the evidence differently.~Your concern is irrelevant and you are wrong.~I see your concern but I am agree differently.~Первое формулирует предмет несогласия.
+S|Disagree with a colleague about a fictional deadline.~Acknowledge the pressure before proposing a change.~Ask for clarification instead of criticising a person.~State an underlying concern about accuracy.~Summarise the compromise both colleagues accept.
+Y|Rewrite a dismissive workplace comment respectfully.~Draft a brief counterargument to skipping a review.~Write a meeting summary separating agreement and disagreement.
+N|reservation /ˌrezəˈveɪʃən/; acknowledge /əkˈnɒlɪdʒ/; avoid aggressive stress on you.~I share your objective, although I would approach the review differently.
+===
+235|A radio interview about remote education|Радиоинтервью о дистанционном обучении|Выделять тезис, возражение и ограничение в разговорном аргументе.
+W|a digital divide~цифровое неравенство;asynchronous learning~асинхронное обучение;peer interaction~взаимодействие со сверстниками;self-paced study~обучение в собственном темпе;an engagement gap~разрыв вовлечённости;a blended approach~смешанный подход
+D|Host~Do you believe remote learning is preferable for every student?~Вы считаете дистанционное обучение предпочтительным для каждого учащегося?
+D|Guest~Not necessarily; flexibility helps some learners more than others.~Не обязательно, гибкость помогает одним учащимся больше, чем другим.
+D|Host~What would you say to families with unreliable internet?~Что вы скажете семьям с ненадёжным интернетом?
+D|Guest~A blended approach should include materials that work offline.~Смешанный подход должен включать материалы, работающие офлайн.
+P|Flexibility is an advantage only when learners can actually make use of it.~Гибкость является преимуществом только тогда, когда учащиеся действительно могут ею воспользоваться.
+R|In a radio discussion, an education researcher is asked whether online lessons should replace classroom teaching. She argues that recorded materials can help learners who need more time to review difficult concepts. Nevertheless, some students lack a quiet place to study or a stable internet connection. Others benefit from regular interaction with teachers and peers.
+R|The interviewer presses her to choose one approach. She instead describes a blended model in which essential materials can be downloaded and face-to-face sessions are used for collaboration and feedback. Her point is not that every lesson should be identical, but that different delivery methods serve different educational needs. Any evaluation should consider participation as well as examination scores.
+Q|Who may benefit from recordings?~Learners needing more review time~Only teachers without students~People who never study
+Q|What limits online access?~Unreliable internet and unsuitable study spaces~Too many classroom chairs~A lack of radio stations
+Q|What should evaluation include?~Participation and examination scores~Only download totals~Only the number of buildings
+L|What should blended materials allow?~Offline use~Compulsory live video~Automatic certification
+G|Not necessarily / only when~Not necessarily ограничивает обобщение; only when вводит необходимое условие.~not necessarily + predicate; only when + clause~Online study is not necessarily easier.~Не путай only when с whenever.
+E|Flexibility does not ___ improve outcomes.~necessarily~necessary~necessity~Наречие ограничивает вывод.
+E|A recording is useful only when learners ___ access it.~can~can to~can accessing~Can + инфинитив.
+E|___ some learners enjoy online study, others need more support.~While~Despite~In spite~While + clause.
+T|A lower fee does not ___ make a service accessible.~necessarily~necessary~necessity~Not necessarily — не обязательно.
+T|The form can be submitted only when all fields ___ complete.~are~will be are~being~Условие в Present Simple.
+T|Which avoids an unsupported generalisation?~Remote work can help some staff, but its benefits vary.~Remote work is always better for everyone.~Remote work necessarily improves every outcome.~Ограниченный вывод сохраняет различия.
+S|Summarise the guest's main argument.~Identify one access barrier discussed in the interview.~Compare recorded lessons with classroom collaboration.~Ask a follow-up question about offline materials.~Explain why examination scores alone are incomplete.
+Y|Write a balanced article paragraph about blended learning.~Draft questions for a learner survey.~Summarise the interview using two cautious expressions.
+N|asynchronous /eɪˈsɪŋkrənəs/; necessarily /ˈnesəsərəli/; mark the stress of not necessarily.~Flexibility does not necessarily improve outcomes unless learners can access the materials.
+===
+236|A proposal for a repair café|Предложение об открытии ремонтного кафе|Писать убедительное проектное предложение с ограничениями и критериями результата.
+W|a pilot scheme~пилотный проект;a feasibility assessment~оценка осуществимости;volunteer capacity~ресурс волонтёров;a liability concern~опасение по поводу ответственности;a target audience~целевая аудитория;a success indicator~показатель успеха
+D|Mae~The proposal needs more than an attractive idea.~Предложению нужно нечто большее, чем привлекательная идея.
+D|Sol~We have listed volunteers and a possible venue.~Мы перечислили волонтёров и возможное помещение.
+D|Mae~What will you measure during the pilot?~Что вы будете измерять в пилотном проекте?
+D|Sol~Attendance, successful repairs and items we must decline.~Посещаемость, успешные ремонты и вещи, которые мы не можем принять.
+P|The pilot would establish whether demand justifies a permanent service.~Пилотный проект показал бы, оправдывает ли спрос постоянную услугу.
+R|A group of residents wants to start a repair café where visitors can receive help with simple household items. Their initial proposal explains the environmental benefits but says little about practical delivery. The funding committee asks for a more detailed plan covering volunteer availability, premises, suitable items and situations that should be referred to qualified professionals.
+R|The group suggests a limited pilot rather than promising a permanent service immediately. It would record attendance, items accepted, successful repairs and requests that could not safely be handled. The proposal also explains how the organisers would collect visitor feedback. The committee can then decide whether the evidence supports continuing the project, modifying its scope or ending it responsibly.
+Q|What is missing from the first proposal?~Practical delivery details~Any environmental aim~The idea of repairing items
+Q|What does the group propose instead of immediate permanence?~A limited pilot~Buying a large factory~A permanent commitment without evidence
+Q|What will the group record?~Attendance and repair outcomes, including declined requests~Only the names of visitors~Only successful repairs
+L|What does Sol include among indicators?~Items they must decline~Every resident's income~The number of advertisements only
+G|Purpose clauses~In order to и so that показывают цель; so that + subject + modal позволяет обозначить другого исполнителя.~in order to + verb; so that + clause~We record outcomes so that the committee can decide.~Не используй so that to.
+E|The group will run a pilot in order ___ demand.~to assess~assessing~assess to~In order to + глагол.
+E|They record declined requests so that organisers ___ revise the scope.~can~can to~can revised~So that + подлежащее + модальный глагол.
+E|The plan includes a budget ___ avoid unrealistic promises.~to~that to~for to~Инфинитив цели.
+T|We publish a timetable so that volunteers ___ plan their shifts.~can~can to~can planned~Can + инфинитив.
+T|The team interviewed users in order to ___ their needs.~understand~understanding~understood~In order to + инфинитив.
+T|Which clearly states purpose?~We collect feedback so that we can improve the service.~We collect feedback so that to improve.~We collect feedback in order improving.~So that + полное предложение.
+S|Pitch the repair café to a funding committee.~Explain why some requests must be declined.~Identify measurable outcomes beyond attendance.~Discuss volunteer capacity and practical constraints.~Describe conditions for continuing the pilot.
+Y|Write a project proposal including purpose and scope.~Draft a paragraph explaining how outcomes will be measured.~Compose a concise funding request with realistic limits.
+N|feasibility /ˌfiːzəˈbɪləti/; liability /ˌlaɪəˈbɪləti/; group purpose clauses into chunks.~We will run a limited pilot in order to assess demand and collect reliable feedback.
+===
+237|A news report and its missing denominator|Новость без знаменателя|Критически интерпретировать относительные показатели и объяснять недостающие данные.
+W|a denominator~знаменатель;a relative increase~относительное увеличение;an absolute change~абсолютное изменение;a baseline~исходное значение;a proportion~доля;contextual information~контекстная информация
+D|Tess~The headline says complaints doubled.~Заголовок сообщает, что число жалоб удвоилось.
+D|Hal~From how many to how many?~С какого числа до какого?
+D|Tess~It went from three to six in this fictional report.~В этом вымышленном отчёте с трёх до шести.
+D|Hal~Then we should report both the absolute and relative change.~Тогда нужно сообщить и абсолютное, и относительное изменение.
+P|A percentage without its baseline can create a misleading impression.~Процент без исходного значения может создать вводящее в заблуждение впечатление.
+R|A newsletter about a fictional community service claims that complaints doubled during a recent month. The figure sounds alarming, but the article later reveals that the count rose from three to six. It does not say how many people used the service during either period. The percentage is mathematically correct, yet it is incomplete as an account of service quality.
+R|An editor proposes reporting the two counts, the number of users if available and any relevant changes in reporting procedures. She also recommends avoiding a strong conclusion from a small number of cases. Readers should be able to distinguish the scale of a change from its possible significance, and to identify what information is still needed.
+Q|What were the complaint counts?~Three and six~Thirty and sixty~Six and three in that order
+Q|What important figure is missing?~The number of service users~The newsletter's font size~The editor's age
+Q|What does the editor recommend?~Report counts and relevant context~Hide the original counts~Describe the service as certainly worse
+L|What does Hal want reported?~Absolute and relative change~Only a dramatic percentage~Only the date
+G|Quantifiers and prepositions of change~Rise from A to B обозначает начальное и конечное значение; rise by X — величину изменения.~rose from ... to ...; increased by ...~It rose from three to six.~Не путай by и to.
+E|The count rose ___ three to six.~from~by to~of~From — исходное значение.
+E|It increased ___ three cases, from three to six.~by~to of~at~By — величина изменения.
+E|The proportion depends ___ the denominator.~on~of~at~Depend on.
+T|In a fictional trial, attendance rose from ten ___ fifteen.~to~by of~on~To — конечное значение.
+T|The price fell ___ five units, from twenty to fifteen.~by~to~from of~By обозначает разницу.
+T|Which reports both endpoints?~The number rose from eight to twelve.~The number rose by twelve from eight to twelve.~The number rose to eight from twelve upward.~From ... to обозначает оба значения.
+S|Explain why doubled may sound more dramatic than three extra cases.~Ask a journalist for the missing denominator.~Compare absolute and relative change without exaggeration.~Identify a reason reporting procedures could affect counts.~Give a cautious interpretation of the fictional headline.
+Y|Rewrite the headline with both counts.~Draft a short paragraph identifying missing context.~Prepare three questions to assess a numerical news claim.
+N|denominator /dɪˈnɒmɪneɪtə(r)/; proportion /prəˈpɔːʃən/; stress from and to.~The count rose from three to six, but the number of service users was not reported.
+===
+238|A public apology that names the problem|Публичное извинение с конкретной проблемой|Формулировать признание ошибки, ответственность и меры исправления.
+W|an oversight~упущение;a misleading statement~вводящее в заблуждение утверждение;an apology~извинение;corrective action~корректирующее действие;a commitment~обязательство;to acknowledge responsibility~признать ответственность
+D|Ria~The notice gave visitors the wrong opening date.~Объявление сообщало посетителям неверную дату открытия.
+D|Tom~We need to acknowledge our mistake directly.~Нам нужно прямо признать свою ошибку.
+D|Ria~Should we explain how the mistake occurred?~Стоит ли объяснить, как произошла ошибка?
+D|Tom~Yes, but the explanation must not replace the apology.~Да, но объяснение не должно заменять извинение.
+P|We apologise for the inconvenience and have corrected the published information.~Приносим извинения за неудобство и исправили опубликованную информацию.
+R|An arts venue publishes an incorrect opening date for a temporary exhibition. Several visitors travel to the venue before it opens. The communications team initially drafts a statement saying that some people may have misunderstood the notice. A colleague points out that the notice itself contained the wrong date, so the wording shifts responsibility away from the organisation.
+R|The revised statement identifies the error, apologises to affected visitors and provides the correct information. It also explains that future notices will be checked against the confirmed schedule before publication. The team avoids making an unsupported promise that errors will never happen again. Its goal is to rebuild trust through a specific correction and a credible change in procedure.
+Q|What was wrong with the notice?~The opening date~The exhibition's location~The ticket currency
+Q|Why was the first statement criticised?~It shifted responsibility to visitors~It admitted too much evidence~It contained the correct apology already
+Q|What procedural change is proposed?~Check notices against the confirmed schedule~Stop publishing notices~Let visitors choose the dates
+L|What must the explanation not replace?~The apology~The exhibition~The entrance
+G|Apologise for / acknowledge that~Apologise for + noun/-ing; acknowledge that + clause.~apologise for + -ing~We apologise for publishing the wrong date.~Не говори apologise for to publish.
+E|We apologise for ___ the incorrect schedule.~publishing~to publish~published to~For + герундий.
+E|The organisation acknowledged ___ the notice was wrong.~that~for that of~to of~Acknowledge that + clause.
+E|We are sorry ___ the inconvenience.~for~of to~at to~Sorry for + noun.
+T|The team apologised for ___ to inform the participants.~failing~to fail~failed to~For + -ing.
+T|The editor acknowledged that she ___ overlooked the change.~had~has have~having~Past Perfect для более раннего события.
+T|Which accepts responsibility directly?~We apologise for sending the wrong information.~We apologise if you understood what we never wrote.~We apologise for to send the notice.~Первое называет свою ошибку.
+S|Explain the difference between an excuse and an apology.~Offer a specific apology to an affected visitor.~Describe a credible change in procedure.~Respond to a request for clarification.~Identify why a promise of zero future errors is unsupported.
+Y|Write a public correction for the venue.~Rewrite the responsibility-shifting draft.~Prepare a short explanation of a preventive check.
+N|oversight /ˈəʊvəsaɪt/; apologise /əˈpɒlədʒaɪz/; use a calm falling tone.~We apologise for publishing the incorrect date and have updated the notice.
+===
+239|A panel assessing a controversial proposal|Комиссия оценивает спорное предложение|Обобщать аргументы сторон и выносить обоснованную рекомендацию.
+W|a panel hearing~слушание комиссии;a stakeholder~заинтересованная сторона;an objection~возражение;an implementation risk~риск внедрения;an evaluation criterion~критерий оценки;a conditional endorsement~условное одобрение
+D|Chair~What is the strongest argument against the proposal?~Каков самый сильный аргумент против предложения?
+D|Member~The benefits are plausible, but implementation remains uncertain.~Преимущества правдоподобны, но внедрение остаётся неопределённым.
+D|Chair~Would a limited trial address that concern?~Помогло бы ограниченное испытание решить это опасение?
+D|Member~Only if we agree on the criteria before it begins.~Только если мы согласуем критерии до его начала.
+P|I support proceeding on the condition that outcomes are reviewed independently.~Я поддерживаю начало работы при условии независимой проверки результатов.
+R|A town panel considers replacing a little-used parking area with a public square. Supporters describe potential benefits for local events and pedestrian access. Opponents worry that businesses needing short deliveries may struggle. Both sides present examples, but neither can predict every consequence of the change. The chair asks the panel to identify which uncertainties can be reduced through a reversible trial.
+R|The panel proposes temporary arrangements for the square and designated delivery periods. Before any work begins, it would agree on indicators of access, business disruption and public use. The recommendation is conditional rather than an unconditional endorsement. It shows how disagreement can lead to a more informative decision when criteria are defined in advance.
+Q|What do opponents worry about?~Business deliveries~A complete absence of shops~The price of an unrelated project
+Q|What could reduce uncertainty?~A reversible trial~A permanent decision with no evidence~A ban on public discussion
+Q|When should criteria be agreed?~Before the trial~Only after the outcome is known~Never
+L|What condition does the member specify?~Agree on criteria before the trial~Choose the winner first~Ignore implementation risk
+G|Conditional endorsement~On condition that, provided that и only if выражают необходимое условие.~endorse + noun on condition that + clause~We support it provided that results are reviewed.~Не путай only if и if only.
+E|The panel supports the trial only ___ criteria are agreed.~if~of~that of~Only if — необходимое условие.
+E|Approval is conditional ___ a review of the outcome.~on~at~of to~Conditional on + noun.
+E|The trial could be extended provided that the results ___ satisfactory.~are~will be are~being~В условии Present Simple.
+T|The board will approve funding on condition ___ costs are documented.~that~to~for that of~On condition that.
+T|A pilot is acceptable only if participants ___ informed.~are~will be are~be~Present Simple passive.
+T|Which states conditional support?~I support the change provided that access is maintained.~I support the change although access must never matter.~I support the change unless access is maintained.~Provided that вводит условие поддержки.
+S|Summarise the strongest argument from each side.~Propose a reversible trial for the square.~State your conditional endorsement.~Explain why evaluation criteria must precede the trial.~Role-play the chair inviting a final objection.
+Y|Write a balanced panel recommendation.~Draft an evaluation criterion for delivery access.~Prepare a short minority opinion that fairly represents the majority.
+N|stakeholder /ˈsteɪkhəʊldə(r)/; endorsement /ɪnˈdɔːsmənt/; pause before conditional clauses.~The panel supports the trial on condition that the outcomes are reviewed independently.
+===
+240|A final argument with a changed assumption|Итоговый аргумент с изменившимся допущением|Составлять связное аргументированное заключение и пересматривать его при новых данных.
+W|a premise~посылка;a rebuttal~опровержение;a qualified conclusion~вывод с оговоркой;a competing priority~конкурирующий приоритет;a counterexample~контрпример;consistency~последовательность
+D|Luz~Your conclusion assumes that the funding is guaranteed.~Твой вывод предполагает, что финансирование гарантировано.
+D|Dan~You're right; without that assumption, the recommendation changes.~Ты прав, без этого допущения рекомендация меняется.
+D|Luz~Can you retain the parts that the evidence still supports?~Можешь сохранить те части, которые данные всё ещё подтверждают?
+D|Dan~Yes, I'll distinguish the immediate action from the long-term proposal.~Да, я отделю немедленные действия от долгосрочного предложения.
+P|My conclusion is provisional because one of its premises remains uncertain.~Мой вывод предварительный, потому что одна из его посылок остаётся неопределённой.
+R|A group of students must recommend a fictional community project. Their first argument assumes that external funding will be available for several years. Shortly before the presentation, they learn that only one year of funding has been confirmed. One member suggests abandoning the entire proposal, while another argues that its smaller first phase is still affordable.
+R|The group identifies which claims depend on the unconfirmed funding and which do not. It revises its conclusion, proposes a first phase and states the evidence needed before committing to the second. The exercise demonstrates that a strong argument is not simply a fixed opinion defended at all costs. It is a coherent connection between evidence, assumptions and a conclusion that can be reconsidered.
+Q|Which assumption changed?~Several years of funding~The project's location~The number of students
+Q|What remains potentially affordable?~The smaller first phase~Every future phase automatically~A different city project
+Q|How is the conclusion revised?~Separate supported action and conditional later plans~Keep all claims unchanged~Remove all evidence
+L|What does Dan distinguish?~Immediate action and long-term proposal~The participants' names~Two unrelated projects
+G|Linking premises and conclusions~Therefore, consequently и because связывают вывод с причиной; if ... then обозначает зависимость.~because + clause; therefore + independent clause~Funding is uncertain; therefore, the plan is provisional.~Не используй therefore как доказательство истинности посылки.
+E|The grant is not confirmed; ___, we cannot commit to phase two.~therefore~although of~despite of~Therefore вводит следствие.
+E|The proposal changed because its main premise ___ uncertain.~was~were~being~Premise — единственное число.
+E|If more evidence becomes available, we ___ review our conclusion.~will~will to~will reviewed~First conditional: will + инфинитив.
+T|The venue is unavailable; ___, the meeting must move.~consequently~despite of~although of~Consequently — следствие.
+T|Because the delivery date is uncertain, the plan ___ provisional.~remains~remain to~remaining~The plan — единственное число.
+T|Which correctly revises a claim?~If the estimate proves wrong, we will reconsider the budget.~If the estimate will proves wrong, we reconsider.~The estimate is uncertain therefore it is certainly correct.~If + Present Simple, will + base.
+S|Present the original argument and identify its premise.~Explain the new information without exaggeration.~Defend the first phase with evidence.~Answer a counterargument to continuing the project.~Give a qualified final conclusion.
+Y|Write a 150-word recommendation revised after new evidence.~Draft a rebuttal that addresses the strongest opposing argument.~Summarise which assumptions remain uncertain and how to test them.
+N|premise /ˈpremɪs/; rebuttal /rɪˈbʌtəl/; separate the reason and conclusion with a pause.~My conclusion remains provisional because one of its premises is uncertain.

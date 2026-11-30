@@ -1,0 +1,575 @@
+166
+W|a choir conductor|дирижёр хора
+W|a warm-up exercise|распевка
+W|a regular attendee|постоянный участник
+W|a practice recording|запись для репетиции
+D|Leah|Do beginners need to bring any music?|Начинающим нужно приносить ноты?
+D|Mark|No, we'll give you a practice recording and a copy of the score.|Нет, мы дадим тебе запись для репетиции и копию партитуры.
+D|Leah|How much is the fee if I decide to stay?|Сколько стоит взнос, если я решу остаться?
+D|Mark|I'll explain the costs after rehearsal, before you decide.|Я объясню расходы после репетиции, прежде чем ты примешь решение.
+P|I have practised at home, but I have not sung with a group.|Я занималась дома, но не пела в коллективе.
+R|At the trial session, Leah will take part in warm-up exercises before singing a short piece. Mark has promised to introduce her to another beginner. He has not assigned her a permanent voice part, because the conductor first needs to hear her sing.
+Q|Why has Mark not assigned a permanent voice part?|The conductor needs to hear Leah sing first|There is no conductor|Leah has paid the fee
+E|Complete: Leah has never ___ (perform) with a choir.|performed|Present Perfect: have/has + past participle.
+E|Complete: They ___ (meet) the conductor last Thursday.|met|Past Simple for a finished time.
+E|Собери: Я ещё не заплатила взнос.|I have not paid the fee yet|Yet usually follows a negative present perfect clause.
+===
+167
+W|a moving checklist|список дел при переезде
+W|a rental viewing|осмотр арендуемого жилья
+W|a booked flight|забронированный рейс
+W|a regular call|регулярный звонок
+D|Owen|Have you fixed a date for the farewell gathering?|Вы уже назначили дату прощальной встречи?
+D|Nina|Yes, we're meeting at the café on the twentieth.|Да, мы встречаемся в кафе двадцатого числа.
+D|Owen|What about our video calls after you arrive?|А как насчёт видеозвонков после твоего приезда?
+D|Nina|I'll confirm a time when I know my work schedule.|Подтвержу время, когда узнаю свой рабочий график.
+P|I am going to visit several flats before signing anything.|Я собираюсь осмотреть несколько квартир, прежде чем что-либо подписывать.
+R|Nina adds a few practical tasks to her moving checklist. She will keep copies of important documents and send her family an update after landing. The farewell date is fixed, but some of the first week's activities remain flexible.
+Q|Which arrangement is fixed?|The farewell date|Every rental viewing|The regular call time
+E|Complete: I've bought the tickets. We ___ (leave) at eight tomorrow. Use Present Continuous.|are leaving|An arranged future event.
+E|Complete: I will call you as soon as I ___ (land).|land|Present Simple in future time clauses.
+E|Собери: Я собираюсь осмотреть несколько квартир.|I am going to view several flats|Going to introduces an intention.
+===
+168
+W|lemon peel|лимонная цедра
+W|an old notebook|старая записная книжка
+W|an approximate quantity|приблизительное количество
+W|a trial batch|пробная порция
+D|Sofia|I remember her adding a little vanilla.|Я помню, как она добавляла немного ванили.
+D|Pavel|I remember lemon peel instead. Shall we ask Uncle Sergei?|А я помню лимонную цедру. Спросим дядю Сергея?
+D|Sofia|Good idea. He may still have her old notebook.|Хорошая идея. Возможно, у него ещё есть её старая записная книжка.
+D|Pavel|If the amounts are unclear, we'll record what we use today.|Если количества неясны, запишем, сколько используем сегодня.
+P|She used to make the cake without looking at the instructions.|Она раньше пекла пирог, не глядя в инструкцию.
+R|After reading the notebook, Sofia notices that the recipe does not mention the exact size of the tray. Pavel suggests making a note of the tray they actually use. They decide to label the result as their own version of the family recipe.
+Q|How will they describe the finished recipe?|As their own version of the family recipe|As an exact copy of every original detail|As a restaurant's secret recipe
+E|Complete: Grandma used to ___ (bake) on Sundays.|bake|Used to + base verb.
+E|Complete: I am used to ___ (check) the quantities.|checking|Be used to + -ing.
+E|Собери: Она раньше готовила без рецепта.|She used to cook without a recipe|Used to describes a past habit.
+===
+169
+W|an induction checklist|перечень вводного обучения
+W|a support channel|канал поддержки
+W|an introductory document|вводный документ
+W|a training session|учебное занятие
+D|Mia|The introductory guide is available without a login.|Вводное руководство доступно без входа в аккаунт.
+D|Jon|I'll read that while the support team checks my request.|Я почитаю его, пока служба поддержки проверяет запрос.
+D|Mia|Would you like me to introduce you to the rest of the team?|Хочешь, я представлю тебя остальным членам команды?
+D|Jon|Yes, please. That would be very helpful.|Да, пожалуйста. Это было бы очень полезно.
+P|You should contact the support team through the normal channel.|Тебе стоит обратиться в поддержку через обычный канал.
+R|At the follow-up meeting, Jon wants to ask about two unfamiliar abbreviations in the guide. Mia encourages him to keep a list of questions rather than pretend that everything is clear. She explains that induction is a process, not a single test.
+Q|Why does Mia encourage a list of questions?|Induction continues beyond one meeting|The guide must be memorised immediately|Questions are forbidden at work
+E|Complete: Would you like me ___ (introduce) you to the team?|to introduce|An offer to act for someone.
+E|Complete: He should ___ (contact) the help desk.|contact|Modal + base verb.
+E|Собери: Тебе не обязательно ждать здесь.|You do not have to wait here|Do not have to means there is no obligation.
+===
+170
+W|a handover note|запись при передаче смены
+W|a sorting table|стол для сортировки
+W|a time slot|временной интервал
+W|a task preference|предпочтение по заданию
+D|Coordinator|There is a sorting task as well, but it involves lifting bags.|Есть также сортировка, но там нужно поднимать сумки.
+D|Alex|I'd prefer to stay at the desk this time.|На этот раз я предпочёл бы остаться у стойки.
+D|Coordinator|That's fine. Priya will take over when you leave.|Хорошо. Прия сменит тебя, когда ты уйдёшь.
+D|Alex|I'll leave her a note about any unfinished tasks.|Я оставлю ей записку о незавершённых задачах.
+P|I'd rather give a clear finishing time than leave the rota uncertain.|Я предпочёл бы назвать точное время окончания, а не оставлять график неопределённым.
+R|The coordinator sends Alex a message confirming the agreed shift. She also asks him to report any unfinished work to Priya at handover. This gives both volunteers a clear responsibility without requiring either person to stay beyond the agreed time.
+Q|What should Alex report to Priya?|Unfinished work at handover|Private details about families|His entire medical history
+E|Complete: He would rather ___ (sort) the smaller items.|sort|Would rather + base verb.
+E|Complete: I would prefer ___ (work) near the entrance.|to work|Would prefer + to-infinitive.
+E|Собери: Я предпочёл бы спросить сначала.|I would rather ask first|Rather followed by base verb.
+===
+171
+W|an audience setting|настройка аудитории
+W|a separate folder|отдельная папка
+W|a landscape picture|фотография пейзажа
+W|a sharing restriction|ограничение на распространение
+D|Emma|Would you mind checking the audience setting with me?|Ты не против проверить со мной настройку аудитории?
+D|Leo|Of course not. The invitation should go only to our group.|Конечно нет. Приглашение должно получить только наше сообщество.
+D|Emma|I'll create a separate folder for the landscape pictures.|Я создам отдельную папку для фотографий пейзажей.
+D|Leo|Thanks for asking rather than posting first.|Спасибо, что спросила, а не опубликовала сначала.
+P|Would you mind if I removed that picture from the shared folder?|Ты не против, если я уберу ту фотографию из общей папки?
+R|Before sending the invitation, Emma checks the audience setting and asks a friend to confirm that the link is restricted. She explains that anyone who changes their mind can contact her. Permission to share one photograph is not treated as permission to publish every photograph.
+Q|What can a person do if they change their mind?|Contact Emma about their photograph|Change everyone else's account|Publish all private pictures
+E|Complete: Would you mind if I ___ (remove) this picture?|removed|Past Simple expresses a polite permission request.
+E|Complete: Would you mind ___ (check) the link?|checking|Mind + gerund for a request.
+E|Собери: Пожалуйста, не публикуй эту фотографию.|Please do not publish this photograph|Negative imperative.
+===
+172
+W|a workshop participant|участник практикума
+W|peer feedback|обратная связь от других участников
+W|a practice opportunity|возможность попрактиковаться
+W|a useful technique|полезный приём
+D|Tutor|Would a ten-minute presentation have helped?|Помогло бы десятиминутное выступление?
+D|Ben|Yes. I wish I'd had a chance to try the techniques myself.|Да. Жаль, что у меня не было возможности попробовать приёмы самому.
+D|Tutor|I'll consider that when planning the next workshop.|Я учту это при планировании следующего практикума.
+D|Ben|Thanks. The slide examples were helpful, and I'd keep those.|Спасибо. Примеры слайдов были полезны, и я бы их оставил.
+P|I wish I had asked for a practice opportunity during the course.|Жаль, что я не попросил о возможности попрактиковаться во время курса.
+R|Ben's suggestion is concrete enough for the tutor to evaluate. It identifies a missing activity and explains why it would help. He does not claim that everyone disliked the course. His feedback describes his own experience and offers an achievable change.
+Q|What makes Ben's feedback useful?|It identifies a specific missing activity and its purpose|It demands that every other course be cancelled|It assumes every participant agrees
+E|Complete: I wish I ___ (bring) my presentation notes yesterday. Use Past Perfect.|had brought|Past regret uses wish + had + V3.
+E|Complete: If I could change one thing, I ___ (keep) the demonstration. Use would.|would keep|Would + base verb for the hypothetical result.
+E|Собери: Жаль, что я не спросил раньше.|I wish I had asked earlier|Wish + past perfect for a past regret.
+===
+173
+W|a textual detail|деталь текста
+W|a plausible reading|правдоподобная трактовка
+W|a counterargument|контраргумент
+W|an unresolved question|нерешённый вопрос
+D|Lena|The second conversation seems different from the first.|Второй разговор кажется отличным от первого.
+D|Sam|That's true. However, we don't know what she does next.|Это правда. Однако мы не знаем, что она делает дальше.
+D|Lena|So the scene supports my interpretation without proving it.|Значит, сцена поддерживает мою трактовку, не доказывая её.
+D|Sam|Exactly. I'd call both readings plausible.|Именно. Я бы назвал обе трактовки правдоподобными.
+P|Despite the unresolved ending, the contrast between the scenes is worth discussing.|Несмотря на открытый финал, контраст между сценами стоит обсудить.
+R|Before ending the meeting, the club members each select one textual detail that supports a view different from their own. This activity helps them notice assumptions they had made while reading. They leave the discussion with questions rather than a single agreed interpretation.
+Q|Why do members select evidence for a different view?|To notice their own assumptions|To prove no interpretation is possible|To rewrite the novel
+E|Complete: ___ the evidence was limited, she defended a cautious interpretation.|Although|Although introduces a clause.
+E|Complete: ___ the open ending, we enjoyed the discussion.|Despite|Despite introduces a noun phrase.
+E|Собери: Однако мотив персонажа остаётся неясным.|However the character's motive remains unclear|However introduces a contrasting statement; add a comma in prose.
+===
+174
+W|a headcount|число участников
+W|a refundable payment|возвратный платёж
+W|a price comparison|сравнение цен
+W|a final booking|окончательное бронирование
+D|Tom|There are a few cheaper rooms on the list.|В списке есть несколько более дешёвых помещений.
+D|Irina|Do any of them offer a refundable deposit?|Есть ли среди них варианты с возвратным задатком?
+D|Tom|The community room does, but we need to check the deadline.|В общественном зале да, но нужно уточнить срок.
+D|Irina|Let's wait for the final headcount before confirming anything.|Давай дождёмся окончательного числа участников, прежде чем что-либо подтверждать.
+P|We have a little time to compare the cancellation terms.|У нас есть немного времени, чтобы сравнить условия отмены.
+R|The organisers include a short explanation of each cost in the comparison. They invite people to raise concerns privately if a contribution would be difficult. A cheaper choice may involve more work for the group, so they also ask whether guests can help with arrangements.
+Q|What else do they consider besides the price?|How much work the group would need to do|The restaurant owner's private finances|The number of restaurants in the country
+E|Complete: We have only ___ (a little / a few) replies so far.|a few|Replies is countable plural.
+E|Complete: We need ___ (enough / many) time to compare the terms.|enough|Enough expresses sufficient time.
+E|Собери: У нас осталось немного денег.|We have a little money left|A little + uncountable noun.
+===
+175
+W|a revised location|изменённое место встречи
+W|a full address|полный адрес
+W|a confirmed detail|подтверждённая деталь
+W|an unclear notification|неясное уведомление
+D|Dana|Does the meeting still start at two?|Встреча всё ещё начинается в два?
+D|Eric|Yes. I should have made that clear in my first message.|Да. Мне следовало ясно указать это в первом сообщении.
+D|Dana|Could you tell me which floor the new room is on?|Можешь сказать, на каком этаже новое помещение?
+D|Eric|It's on the second floor. I'll include that in the update.|На втором этаже. Я укажу это в уточнении.
+P|She told me that the time was unchanged.|Она сказала мне, что время не изменилось.
+R|Eric sends a revised notification to everyone who received the earlier message. It states the date, the unchanged starting time and the full new location. Dana reads the update and confirms that she now understands where to go. The pair treat the incident as a communication problem they can prevent.
+Q|Who receives the revised notification?|Everyone who received the earlier message|Only the building manager|Nobody outside Eric's team
+E|Complete: Could you tell me which floor the office ___ (be) on?|is|Use statement word order in an embedded question.
+E|Complete: She said the location ___ (change) before we arrived. Use Past Perfect.|had changed|The change preceded arrival.
+E|Собери: Она сказала мне, что встреча состоится.|She told me that the meeting was on|Tell takes a direct personal object.
+===
+176
+W|a fold line|линия сгиба
+W|a spare sheet|запасной лист
+W|a sequence of steps|последовательность действий
+W|a finished card|готовая открытка
+D|Ivy|Check that both edges meet before pressing the fold.|Проверь, совпадают ли оба края, прежде чем прижимать сгиб.
+D|Noah|One edge is slightly higher than the other.|Один край немного выше другого.
+D|Ivy|Open the paper and adjust it while the fold is still light.|Разверни бумагу и поправь её, пока сгиб ещё слабый.
+D|Noah|Now I can explain how I found the middle.|Теперь я могу объяснить, как нашёл середину.
+P|Keep the practice sample so that you can check the steps later.|Сохрани тренировочный образец, чтобы позже проверить шаги.
+R|Noah's first fold is slightly uneven. Ivy asks him to compare the edges and decide what to adjust. Instead of completing the card for him, she gives him time to correct the fold. He repeats the procedure without help on a fresh sheet.
+Q|How does Ivy help Noah correct the fold?|She asks him to compare the edges and adjust it|She throws away all his paper|She completes the card without explaining
+E|Complete: ___ (check) the edges before pressing the fold.|Check|An imperative uses a base verb.
+E|Complete: Mark the middle so that you ___ (can) fold accurately.|can|So that introduces a clause with subject and verb.
+E|Собери: Не используй цветную бумагу пока.|Do not use the coloured paper yet|Negative imperative.
+===
+177
+W|an admission queue|очередь на вход
+W|a directional sign|указатель направления
+W|a live music set|музыкальный сет вживую
+W|a reasonable price|разумная цена
+D|Hana|The smaller stage was quieter than the main one.|На маленькой сцене было тише, чем на главной.
+D|Elliot|And the signs near that stage were much clearer.|И указатели рядом с той сценой были намного понятнее.
+D|Hana|Shall we mention the time we arrived in our review?|Укажем в отзыве, во сколько мы приехали?
+D|Elliot|Yes. Other visitors may have had a different experience.|Да. У других посетителей мог быть другой опыт.
+P|The smaller stage was not as crowded as the main entrance.|У маленькой сцены было не так многолюдно, как у главного входа.
+R|They write the review together and include the approximate time of their visit. They distinguish a specific observation from a general claim about the whole event. Hana adds that visitors who prefer quieter performances might enjoy the smaller stage.
+Q|Why do they include the approximate time of their visit?|To give context for the observations|To prove that every visitor waited equally long|To calculate the band's wages
+E|Complete: The second entrance was much ___ (wide) than the first.|wider|Use a comparative after much.
+E|Complete: The meal was not as expensive ___ the tickets.|as|Use as ... as for this comparison.
+E|Собери: Маленькая сцена была намного тише.|The smaller stage was much quieter|Much intensifies quieter.
+===
+178
+W|a comfortable pace|комфортный темп
+W|a flexible routine|гибкий распорядок
+W|an outdoor activity|активность на свежем воздухе
+W|a weekly review|еженедельный пересмотр
+D|Tess|I've been keeping a short record of my walks.|Я веду короткий журнал своих прогулок.
+D|Rob|Has it helped you see which times suit you?|Помогло ли это понять, какое время тебе подходит?
+D|Tess|Yes. Evenings are easier than mornings on workdays.|Да. В рабочие дни вечером удобнее, чем утром.
+D|Rob|Then let's adjust next week's plan rather than repeat a difficult schedule.|Тогда давай изменим план на следующую неделю, а не будем повторять неудобное расписание.
+P|We have been meeting in the park since the beginning of the month.|Мы встречаемся в парке с начала месяца.
+R|On Sunday, Tess notices that she has completed two walks without needing to rush. She and Rob decide to keep the same route for another week. They focus on a routine that feels manageable rather than increasing the distance automatically.
+Q|What do they decide after the weekly review?|Keep the same route for another week|Double the distance immediately|Stop meeting permanently
+E|Complete: Tess has been ___ (keep) a record of her walks.|keeping|Present Perfect Continuous.
+E|Complete: We have been meeting here ___ (since / for) May.|since|Since introduces a starting point.
+E|Собери: Мы гуляем вместе уже две недели.|We have been walking together for two weeks|For introduces duration.
+===
+179
+W|a tentative arrangement|предварительная договорённость
+W|a confirmed appointment|подтверждённая встреча
+W|a prompt reply|быстрый ответ
+W|a calendar reminder|напоминание в календаре
+D|Asha|Please don't feel you have to change your earlier plans.|Пожалуйста, не думай, что обязан менять прежние планы.
+D|Max|Thanks. I really appreciate the invitation.|Спасибо. Я очень ценю приглашение.
+D|Asha|I'll keep Sunday morning free until we confirm the time.|Оставлю воскресное утро свободным, пока не подтвердим время.
+D|Max|I'll let you know by tomorrow evening.|Сообщу тебе до завтрашнего вечера.
+P|Could we arrange a short call instead if Sunday is difficult?|Можем вместо этого договориться о коротком звонке, если в воскресенье неудобно?
+R|Max sets a calendar reminder to reply the following evening. He knows that a suggested date is not yet a final arrangement. Asha appreciates having a clear time by which she can expect an answer, and they avoid leaving the plan indefinite.
+Q|Why does Max set a reminder?|To reply by the promised time|To cancel both arrangements automatically|To remind Asha of her birthday
+E|Complete: I'd love ___ (join) you another time.|to join|Would love + to-infinitive.
+E|Complete: I have already ___ (make) another arrangement.|made|Have + V3.
+E|Собери: Можем встретиться во вторник вместо этого?|Could we meet on Tuesday instead|Could + base verb suggests an alternative.
+===
+180
+W|an achieved outcome|достигнутый результат
+W|a realistic priority|реалистичный приоритет
+W|a revised timetable|пересмотренный график
+W|an unexpected interruption|неожиданное прерывание
+D|Yuri|I managed to finish the course, even though my timetable changed.|Мне удалось закончить курс, хотя график изменился.
+D|Rose|Which part of your plan was too ambitious?|Какая часть твоего плана была слишком амбициозной?
+D|Yuri|I left no spare time between the appointments.|Я не оставил свободного времени между встречами.
+D|Rose|Then choose a smaller number of goals and review them weekly.|Тогда выбери меньше целей и пересматривай их каждую неделю.
+P|An unexpected interruption prevented me from finishing the repair.|Неожиданное прерывание помешало мне закончить ремонт.
+R|Yuri writes two columns headed completed and postponed. He records one useful lesson beside each goal, including the unfinished repair. Rose asks him to choose an action he can complete next week rather than simply write a more ambitious monthly list.
+Q|What does Rose ask Yuri to choose?|An action he can complete next week|A longer list with no dates|A reason to blame someone else
+E|Complete: I managed ___ (finish) the report on Tuesday.|to finish|Manage + to-infinitive.
+E|Complete: The extra appointment prevented me from ___ (repair) the bicycle.|repairing|Prevent + object + from + gerund.
+E|Собери: Мне удалось закончить курс.|I managed to finish the course|Manage to describes a result achieved.
+===
+181
+W|the outer packaging|внешняя упаковка
+W|an inspection result|результат осмотра
+W|a pending claim|нерассмотренная претензия
+W|a written confirmation|письменное подтверждение
+D|Customer|Should I keep the damaged packaging for now?|Мне пока сохранить повреждённую упаковку?
+D|Agent|Yes, please keep it until we have reviewed the photographs.|Да, пожалуйста, сохраните её, пока мы не рассмотрим фотографии.
+D|Customer|Will I receive written confirmation of the case?|Я получу письменное подтверждение обращения?
+D|Agent|Yes. The confirmation will include your case reference, not a decision yet.|Да. В подтверждении будет номер обращения, а не решение.
+P|The inspection results have not been confirmed yet.|Результаты осмотра ещё не подтверждены.
+R|After the call, the customer receives an email acknowledging his report. It lists the case reference and the photographs requested. He saves the email and retains the packaging while awaiting a response. He understands that acknowledging a report is different from accepting a refund request.
+Q|What does the email acknowledge?|The customer's report|A completed refund|The cause of the damage
+E|Complete: The photographs have ___ (be) received.|been|Perfect passive: have been + V3.
+E|Complete: The box ___ (be) inspected yesterday. Use Past Simple Passive.|was|Was + past participle inspected.
+E|Собери: Результат ещё не подтверждён.|The result has not been confirmed yet|Present Perfect Passive negative.
+===
+191
+W|a valid ticket|действительный билет
+W|an alternative connection|альтернативная пересадка
+W|a departure board|табло отправлений
+W|a revised journey plan|уточнённый план поездки
+D|Passenger|Does the notice cover tickets issued by another operator?|Это уведомление распространяется на билеты другого перевозчика?
+D|Clerk|That depends on the ticket type. May I see your ticket?|Это зависит от типа билета. Могу посмотреть ваш билет?
+D|Passenger|Of course. I'd like to avoid missing my next connection.|Конечно. Я хотел бы не пропустить следующую пересадку.
+D|Clerk|Let's confirm the route and then check the departure information.|Давайте подтвердим маршрут, а затем проверим информацию об отправлении.
+P|Could you tell me when the next suitable train leaves?|Можете сказать, когда отправляется следующий подходящий поезд?
+R|Nora writes down the alternative route only after the employee has checked her ticket. She also asks where the replacement bus would depart. If neither option is confirmed in time, she will contact the person expecting her and rearrange the appointment.
+Q|When does Nora write down the alternative route?|After the employee checks her ticket|Before she knows which ticket she has|After the appointment takes place
+E|Complete: Could you tell me when the bus ___ (leave)?|leaves|Use statement order in an embedded question.
+E|Complete: If the connection ___ (be) unavailable, I may need to rearrange the appointment.|is|Present Simple for a future condition.
+E|Собери: Можете уточнить, действует ли мой билет?|Could you check whether my ticket is valid|Whether + subject + verb.
+===
+192
+W|an outstanding visit|ещё не состоявшийся визит
+W|a scheduled window|запланированный интервал
+W|a rescheduling option|вариант переноса
+W|a latest arrival|самое позднее прибытие
+D|Resident|I can wait until three, but not any later.|Я могу ждать до трёх, но не дольше.
+D|Scheduler|If we can't arrange that, would tomorrow morning suit you?|Если не сможем это организовать, вам подойдёт завтрашнее утро?
+D|Resident|Possibly. Please confirm the available window before I change my plans.|Возможно. Пожалуйста, подтвердите доступный интервал, прежде чем я изменю планы.
+D|Scheduler|Understood. I'll include the options in the update.|Поняла. Я включу варианты в обновление.
+P|The revised appointment has not been agreed yet.|Новая дата визита ещё не согласована.
+R|Oliver keeps the original appointment reference and the time of the promised update. When one o'clock approaches, he checks for the message rather than assume that silence means confirmation. If the proposed time is unsuitable, he will ask for an alternative.
+Q|What does Oliver avoid assuming?|That silence confirms the appointment|That the original appointment had a reference|That he has another commitment
+E|Complete: I need the revised estimate ___ noon at the latest.|by|By specifies the latest acceptable time.
+E|Complete: I will remain in the office ___ four.|until|Until describes duration up to a time.
+E|Собери: Мастер должен был прийти утром.|The technician was due to arrive in the morning|Be due to + infinitive.
+===
+193
+W|an ordered quantity|заказанное количество
+W|a received quantity|полученное количество
+W|a stock record|запись об остатках
+W|a dispatch confirmation|подтверждение отправки
+D|Ari|The order confirmation also shows six notebooks.|В подтверждении заказа тоже указано шесть блокнотов.
+D|Beth|Let's write down the number we actually received.|Давай запишем фактически полученное количество.
+D|Ari|Should I ask whether another parcel has been dispatched?|Мне спросить, отправлена ли ещё одна посылка?
+D|Beth|Yes. We can update the record once we have the supplier's reply.|Да. Обновим запись, когда получим ответ поставщика.
+P|There should be six items according to the order record.|Согласно записи заказа должно быть шесть предметов.
+R|Beth prepares a brief table with one column for ordered quantities and another for received quantities. She also notes that the supplier's explanation is pending. This makes the club's records useful even before the discrepancy is resolved.
+Q|Why does Beth use two quantity columns?|To separate ordered and received items|To double every item count|To hide the discrepancy
+E|Complete: There should ___ (be) six notebooks in the order.|be|Should + base verb.
+E|Complete: The sixth item might ___ arriving separately.|be|Might + be + -ing describes a possibility.
+E|Собери: Мы получили пять блокнотов.|We received five notebooks|Use Past Simple for the actual delivery count.
+===
+194
+W|a call-friendly space|место, подходящее для звонков
+W|a desk availability check|проверка наличия рабочего места
+W|a room capacity|вместимость помещения
+W|an access condition|условие доступа
+D|Jo|I can finish the written work in the library.|Я могу закончить письменную работу в библиотеке.
+D|Marek|And you could reserve the meeting room for the calls.|А переговорную можно забронировать для звонков.
+D|Jo|I'll ask whether the room is available from two to four.|Спрошу, доступно ли помещение с двух до четырёх.
+D|Marek|Good. Don't confirm the calls until you have a place.|Хорошо. Не подтверждай звонки, пока у тебя нет места.
+P|The smaller room is being used until lunchtime.|Меньшее помещение занято до обеда.
+R|Jo checks whether the meeting room has a power socket and a reliable connection. The library remains a useful alternative for written work, even if the room cannot be booked. She plans a separate response for each task rather than looking for one perfect location.
+Q|Why does Jo plan separate responses?|Different tasks need different conditions|Every workspace is identical|She wants to cancel all her tasks
+E|Complete: The meeting room is being ___ (use) until lunch.|used|Being + past participle in the ongoing passive.
+E|Complete: The smaller room might ___ more suitable for calls.|be|Might + base verb.
+E|Собери: Помещение сейчас убирают.|The room is being cleaned now|Present Continuous Passive.
+===
+195
+W|an intermittent sound|периодически возникающий звук
+W|a model reference|обозначение модели
+W|a recorded observation|зафиксированное наблюдение
+W|an authorised inspection|осмотр уполномоченным специалистом
+D|Agent|Have you noticed whether it happens at the same stage of the cycle?|Вы заметили, происходит ли это на одном и том же этапе цикла?
+D|Resident|I'm not sure. I've written down the times of the last two occurrences.|Не уверен. Я записал время последних двух случаев.
+D|Agent|That information may help the technician understand the issue.|Эта информация может помочь специалисту разобраться с проблемой.
+D|Resident|I'll keep the record and wait for the inspection.|Я сохраню запись и дождусь осмотра.
+P|The sound occurred briefly during yesterday's operating cycle.|Звук кратковременно возник во время вчерашнего рабочего цикла.
+R|The resident sends the model reference and a short description of the sound. The support agent records both as observations, not as a diagnosis. She explains that the technician will need to inspect the appliance before a cause can be confirmed.
+Q|How does the support agent classify the information?|As observations, not a diagnosis|As proof of a particular failed component|As confirmation that repairs are complete
+E|Complete: The machine has been ___ (make) this sound since Monday.|making|Have/has been + -ing.
+E|Complete: The sound ___ (stop) at noon yesterday.|stopped|Past Simple with a finished time.
+E|Собери: Мы пока не знаем причину.|We do not know the cause yet|Do not + base verb; yet signals unresolved information.
+===
+196
+W|an account query|запрос по расчётам
+W|a delivery record|запись о доставке
+W|a disputed entry|оспариваемая позиция
+W|an acknowledgement|подтверждение получения
+D|Accounts|Have you received two separate deliveries this month?|Вы получили две отдельные доставки в этом месяце?
+D|Client|Our records show only one on that date.|В наших записях указана только одна в эту дату.
+D|Accounts|I'll ask our colleague to check the dispatch records as well.|Попрошу коллегу также проверить записи об отправках.
+D|Client|Thank you. Please let me know when the review is complete.|Спасибо. Сообщите, когда проверка будет завершена.
+P|The entries appear to refer to the same order.|Похоже, записи относятся к одному заказу.
+R|The accounts representative sends an acknowledgement containing the reference of the query. The employee adds it to the invoice record and notes that the investigation is still open. She does not record a financial adjustment before the company confirms it.
+Q|What does the employee record after the acknowledgement?|That the investigation is still open|That a financial adjustment is complete|That the company admitted fraud
+E|Complete: The second entry appears ___ (refer) to the same order.|to refer|Appear + to-infinitive.
+E|Complete: Could you explain why the date ___ (be) different?|is|Use direct subject-verb order in the embedded question.
+E|Собери: Пожалуйста, подтвердите, завершена ли проверка.|Please confirm whether the review is complete|Whether introduces an indirect yes/no question.
+===
+197
+W|a seating limit|ограничение по числу мест
+W|a guest speaker|приглашённый докладчик
+W|a replacement venue|замена помещения
+W|a mutually acceptable solution|взаимоприемлемое решение
+D|Organiser|If we moved to the smaller room, would we still have a projector?|Если бы мы перешли в меньший зал, у нас остался бы проектор?
+D|Librarian|Yes, but we would need to check the seating limit.|Да, но нужно было бы проверить число мест.
+D|Organiser|Our final list has ten people, including the speaker.|В окончательном списке десять человек, включая выступающего.
+D|Librarian|I'll check the room and issue a new confirmation if we agree.|Я проверю помещение и выдам новое подтверждение, если согласуем.
+P|If both groups agreed, we could change the starting time instead.|Если бы обе группы согласились, можно было бы вместо этого изменить время начала.
+R|One organiser finds that their group has fewer participants than expected. This makes the smaller room a realistic option, provided its equipment is suitable. The librarian verifies those details before issuing a revised booking, so the proposed solution becomes a confirmed one.
+Q|What changes the smaller room from a proposal into a confirmed arrangement?|Verification followed by a revised booking|A guess about the seating capacity|The presence of a second group alone
+E|Complete: If we ___ (move) to a smaller room, we could start on time.|moved|Second conditional: if + past form.
+E|Complete: We would need ___ (check) the seating limit.|to check|Need + to-infinitive.
+E|Собери: Мы могли бы начать позже.|We could start later|Could + base verb expresses a possible option.
+===
+198
+W|a model identifier|идентификатор модели
+W|a page reference|ссылка на страницу
+W|a revised illustration|обновлённая иллюстрация
+W|a documented clarification|документированное уточнение
+D|Reader|The unclear instruction is on page twelve, beside the diagram.|Неясная инструкция на двенадцатой странице, рядом со схемой.
+D|Support|Thank you. Is the model identifier printed on the cover?|Спасибо. Идентификатор модели напечатан на обложке?
+D|Reader|Yes. I'll include it in my message with the document version.|Да. Укажу его в сообщении вместе с версией документа.
+D|Support|That will help us identify the correct illustration.|Это поможет нам определить нужную иллюстрацию.
+P|The diagram that accompanies step three needs a clearer label.|Схеме, сопровождающей третий шаг, нужно более понятное обозначение.
+R|The reader sends the document version, page reference and model identifier. Support confirms receipt but has not yet supplied the revised illustration. The reader keeps the request open and does not treat the acknowledgement as permission to guess the meaning of the instruction.
+Q|What has support confirmed so far?|Receipt of the request|The exact meaning of the unclear button|That every model uses the same manual
+E|Complete: Could you tell me which file ___ (contain) the revised illustration?|contains|Embedded subject question.
+E|Complete: The manual ___ (that / who) came with the recorder is version two.|that|That refers to a thing in a defining relative clause.
+E|Собери: Я предпочёл бы дождаться уточнения.|I would prefer to wait for clarification|Would prefer + to-infinitive.
+===
+199
+W|a weather-dependent plan|план, зависящий от погоды
+W|a suitable venue|подходящее место
+W|a postponement|перенос на более поздний срок
+W|a participant notice|уведомление участников
+D|Volunteer|Should I tell families to bring different equipment?|Мне сказать семьям взять другое оборудование?
+D|Organiser|Not until we know which venue we can use.|Не раньше, чем узнаем, какое место можем использовать.
+D|Volunteer|I'll prepare two versions of the notice in advance.|Я заранее подготовлю два варианта уведомления.
+D|Organiser|Good. We'll send only the version that matches the final decision.|Хорошо. Отправим только вариант, соответствующий окончательному решению.
+P|If the hall is confirmed, we can adapt the programme to the smaller space.|Если зал подтвердят, сможем адаптировать программу к меньшему помещению.
+R|The volunteer drafts one notice for an indoor activity and another for postponement. Neither is sent before the decision. The organiser checks that the chosen notice contains the confirmed location or the revised plan, so participants do not receive conflicting instructions.
+Q|Why are two notices prepared but not sent immediately?|The final decision has not been made|Both events are already confirmed|The organiser wants families to attend both venues
+E|Complete: If the hall ___ (be) available, we can adapt the programme.|is|Present Simple in a future condition.
+E|Complete: Unless we ___ (find) a suitable room, we may postpone.|find|Unless means if not here.
+E|Собери: Возможно, нам придётся отложить мероприятие.|We may need to postpone the event|May + need to expresses a possible necessity.
+===
+200
+W|a transaction reference|номер операции
+W|a renewal date|дата продления
+W|a cancellation status|статус отмены
+W|a refund decision|решение о возврате средств
+D|Customer|Can you confirm when the current billing period began?|Можете подтвердить, когда начался текущий расчётный период?
+D|Agent|That information is displayed beside the transaction reference.|Эта информация показана рядом с номером операции.
+D|Customer|I'll save the reference. Could you also explain the refund process?|Сохраню номер. Можете также объяснить процедуру возврата?
+D|Agent|I'll explain the available process, but I cannot confirm the outcome yet.|Я объясню доступную процедуру, но пока не могу подтвердить результат.
+P|Please send written confirmation once the cancellation is complete.|Пожалуйста, отправьте письменное подтверждение после завершения отмены.
+R|Dmitri keeps separate notes about the cancellation request and the refund question. He checks the account status after following the cancellation procedure and saves the confirmation when it arrives. The refund question remains open until the company communicates a decision.
+Q|Why does Dmitri keep separate notes?|Cancellation and refund decisions are different matters|He wants to create two accounts|The billing date is always unknown
+E|Complete: I'd like to know when the billing period ___ (begin). Use Past Simple.|began|Embedded question with past tense and direct word order.
+E|Complete: Could you explain how ___ (cancel) the service?|to cancel|How + to-infinitive.
+E|Собери: Можете подтвердить, завершена ли отмена?|Could you confirm whether the cancellation is complete|Whether + subject + verb.
+===
+201
+W|a current invitation|актуальное приглашение
+W|a previous meeting|предыдущая встреча
+W|an error message|сообщение об ошибке
+W|a confirmed connection|подтверждённое подключение
+D|Host|Have you received the invitation sent this afternoon?|Вы получили приглашение, отправленное сегодня днём?
+D|Guest|Yes, I've found it now. The earlier message was from last week.|Да, теперь нашёл. Предыдущее сообщение было с прошлой недели.
+D|Host|Please try the current invitation and tell me whether it works.|Попробуйте актуальное приглашение и сообщите, работает ли оно.
+D|Guest|I've joined successfully. There is no need for the backup call.|Я успешно подключился. Резервный звонок не нужен.
+P|The group has not started the discussion yet.|Группа ещё не начала обсуждение.
+R|After the guest joins, the host checks with the remaining participants. She records the backup call as unnecessary for this meeting, not as a solution that was tested. The group begins its discussion using the confirmed connection.
+Q|Why is the backup call not used?|The current invitation worked|The host forgot the scheduled time|The participants asked to share passwords
+E|Complete: I have ___ (find) the current invitation.|found|Have + V3.
+E|Complete: We have not started the discussion ___.|yet|Yet with a negative present perfect sentence.
+E|Собери: Я всё ещё не могу подключиться.|I still cannot join|Still before a negative modal.
+===
+202
+W|a traffic update|обновление дорожной обстановки
+W|a northern route|северный маршрут
+W|a customer notification|уведомление клиента
+W|a journey estimate|оценка времени поездки
+D|Dispatcher|Do you have a new estimate now that you're on the diversion?|Есть новая оценка теперь, когда ты на объезде?
+D|Driver|Traffic is moving, but I can't confirm the exact arrival time.|Движение есть, но не могу подтвердить точное время прибытия.
+D|Dispatcher|I'll explain that to the customer and update the window if necessary.|Я объясню это клиенту и уточню интервал, если потребуется.
+D|Driver|I'll contact you again when I reach the next checkpoint.|Свяжусь с тобой снова, когда достигну следующей контрольной точки.
+P|The delivery remains scheduled despite the route change.|Доставка остаётся запланированной, несмотря на изменение маршрута.
+R|The dispatcher records both the reason for the delay and the time of the latest estimate. She keeps earlier estimates available rather than silently replace them. The customer understands that the delivery is still planned and that the time window may change.
+Q|Why does the dispatcher keep earlier estimates?|To maintain a clear record of changes|To guarantee every estimate is correct|To cancel the delivery automatically
+E|Complete: The road is closed because ___ (of / that) roadworks.|of|Because of + noun phrase.
+E|Complete: We are taking a diversion ___ the main road is closed.|because|Because + clause.
+E|Собери: Мы можем прибыть позже, чем ожидалось.|We may arrive later than expected|May indicates uncertainty.
+===
+203
+W|a household agreement|домашняя договорённость
+W|a daily responsibility|ежедневная обязанность
+W|a weekly discussion|еженедельное обсуждение
+W|a practical routine|практичный распорядок
+D|Resident|Who was supposed to wash the dishes after breakfast?|Кто должен был помыть посуду после завтрака?
+D|Housemate|The old rota doesn't say. We need a clearer agreement.|В старом графике не сказано. Нужна более ясная договорённость.
+D|Resident|Let's agree that each person clears their own dishes.|Давайте договоримся, что каждый убирает свою посуду.
+D|Housemate|That seems fair. We can review it next week.|Это кажется справедливым. Можем пересмотреть через неделю.
+P|The evening rota will still cover the other cleaning tasks.|Вечерний график по-прежнему будет охватывать остальные задачи уборки.
+R|The residents write the agreed routine on a shared noticeboard. It distinguishes the tasks after meals from the evening cleaning rota. At the next meeting, they will discuss whether the routine works in practice rather than rely only on the written agreement.
+Q|What does the written notice distinguish?|Tasks after meals and the evening rota|Residents who can and cannot use the kitchen|Two different kitchens in separate houses
+E|Complete: We are supposed ___ (clear) our own dishes.|to clear|Be supposed to + infinitive.
+E|Complete: She ___ (be) supposed to clean the room yesterday.|was|Past Simple of be with she.
+E|Собери: Давайте обсудим новый распорядок.|Let us discuss the new routine|Let us + base verb.
+===
+204
+W|an approximate travel time|приблизительное время поездки
+W|a wooden handle|деревянная ручка
+W|a blue strap|синий ремешок
+W|a possible match|возможное совпадение
+D|Officer|Do you remember which route you took?|Вы помните, каким маршрутом ехали?
+D|Visitor|I took the number eight bus around four.|Я ехал на автобусе номер восемь около четырёх.
+D|Officer|We'll compare those details with the items handed in.|Мы сверим эти сведения со сданными вещами.
+D|Visitor|Thank you. I'll wait for confirmation before travelling to collect it.|Спасибо. Дождусь подтверждения, прежде чем ехать за ним.
+P|It might have been left at the café instead.|Возможно, он был оставлен в кафе.
+R|The officer later finds an umbrella with a similar handle, but its strap is not visible in the photograph. She asks another employee to check the item directly. The visitor does not travel to collect it until the distinguishing feature has been verified.
+Q|Why does the officer request a direct check?|The strap is not visible in the photograph|The route number is missing from every record|The umbrella has already been returned
+E|Complete: I might have ___ (leave) the umbrella beside my seat.|left|Might have + past participle.
+E|Complete: It may have been ___ (hand) in at the café.|handed|May have been + V3 in the passive.
+E|Собери: Я не уверен, где его оставил.|I am not sure where I left it|Embedded question, no inversion.
+===
+205
+W|a modal verb|модальный глагол
+W|a mandatory activity|обязательное занятие
+W|a meaning-preserving revision|исправление с сохранением смысла
+W|a second review|повторная проверка
+D|Reviewer|Can you show me the revised sentence before we publish it?|Можешь показать исправленное предложение перед публикацией?
+D|Translator|Certainly. It now says learners may complete the task if they wish.|Конечно. Теперь сказано, что учащиеся могут выполнить задание по желанию.
+D|Reviewer|That preserves the choice. Let's check the other modal verbs too.|Это сохраняет выбор. Давай также проверим другие модальные глаголы.
+D|Translator|I'll compare each instruction with the source text.|Я сверю каждую инструкцию с оригиналом.
+P|A fluent translation is not enough if the original obligation changes.|Одной беглости перевода недостаточно, если изменяется исходное обязательство.
+R|The reviewer compares the revised sentence with the source and confirms that the optional meaning is preserved. The team then examines other instructions containing modal verbs. They want to identify any similar changes before distributing the document.
+Q|What do they check after correcting the sentence?|Other instructions containing modal verbs|The price of the translation service|Whether every optional task can become mandatory
+E|Complete: Learners ___ (can / must) try the optional activity if they wish.|can|Can expresses the choice here.
+E|Complete: Participants do not have ___ (complete) the extra task.|to complete|Do not have to expresses no obligation.
+E|Собери: Посетители не должны входить сюда (запрет).|Visitors must not enter here|Must not expresses prohibition.
+===
+206
+W|an original invitation|первоначальное приглашение
+W|a calendar entry|запись календаря
+W|a verified correction|подтверждённое исправление
+W|a chronological record|хронологическая запись
+D|Author|I've found the original invitation and a later update.|Я нашёл первоначальное приглашение и более позднее обновление.
+D|Editor|Does the update confirm the revised date?|Обновление подтверждает изменённую дату?
+D|Author|Yes. The visit had been moved to the thirteenth before it took place.|Да. Визит перенесли на тринадцатое до того, как он состоялся.
+D|Editor|Then record the source and reason when you correct the report.|Тогда укажи источник и причину при исправлении отчёта.
+P|The date was corrected only after the source record had been checked.|Дату исправили только после проверки исходной записи.
+R|The later confirmation shows that the visit was rescheduled. The author also checks the attendance note and finds the same revised date. He updates the report and records the sources used, allowing a later reader to understand why the original date was changed.
+Q|What supports the revised date?|The later confirmation and attendance note|Only the author's memory|The price of the visit
+E|Complete: The visit had been ___ (move) before the report was written.|moved|Past Perfect Passive.
+E|Complete: The author had ___ (find) the confirmation before making the change.|found|Past Perfect active.
+E|Собери: Запись была проверена до исправления отчёта.|The record had been checked before the report was corrected|Past perfect passive establishes earlier action.
+===
+207
+W|a handover checklist|перечень при передаче смены
+W|a recorded quantity|зафиксированное количество
+W|a response deadline|срок ответа
+W|a status update|обновление статуса
+D|Incoming|Has the latest quantity been entered in the register?|Последнее количество внесено в журнал?
+D|Outgoing|Yes, the figures have been recorded and checked.|Да, цифры внесены и проверены.
+D|Incoming|I'll leave the supplier question open until the response arrives.|Оставлю вопрос поставщику открытым, пока не поступит ответ.
+D|Outgoing|Thank you. Please include the reply time in the record.|Спасибо. Укажи в записи время ответа.
+P|The quantities have been checked, but the delivery date remains uncertain.|Количества проверены, но дата доставки остаётся неопределённой.
+R|The incoming employee repeats the agreed action and its deadline before starting the shift. This gives the outgoing employee a chance to correct a misunderstanding. The handover record is updated only when new information is received, leaving earlier completed checks intact.
+Q|Why does the incoming employee repeat the action?|To confirm mutual understanding|To change the stock quantities|To mark the supplier question resolved without a reply
+E|Complete: The quantities have been ___ (record).|recorded|Present Perfect Passive.
+E|Complete: Keep the request open until the supplier ___ (reply).|replies|Until + Present Simple in a future time clause.
+E|Собери: Поставщик ещё не ответил.|The supplier has not replied yet|Negative Present Perfect with yet.
+===
+208
+W|a spare device|запасное устройство
+W|a repair estimate|оценка стоимости ремонта
+W|a replacement option|вариант замены
+W|an included service|включённая услуга
+D|Owner|The quotation says labour is included, but I need to check the parts.|В предложении указано, что работа включена, но нужно проверить детали.
+D|Adviser|Ask whether the price includes the spare part as well.|Спроси, входит ли запасная деталь в цену.
+D|Owner|If it does, repairing the speaker may be the better choice.|Если входит, ремонт колонки может быть лучшим выбором.
+D|Adviser|Yes, provided the waiting time still suits your plans.|Да, при условии, что срок ожидания подходит твоим планам.
+P|The repair estimate needs confirmation before a final decision.|Оценку ремонта необходимо подтвердить до окончательного решения.
+R|Liam sends the shop two questions about the quotation and the expected repair date. He notes that the borrowed speaker makes waiting possible but does not reduce the repair cost itself. His final decision will depend on the confirmed quotation and timing.
+Q|What does borrowing a speaker change?|Liam can wait for the repair|The shop's repair price automatically falls|The faulty speaker is already repaired
+E|Complete: The repair is ___ (cheap) than the replacement.|cheaper|Comparative with than.
+E|Complete: The cheapest quotation is not necessarily the ___ (good).|best|Good → better → best.
+E|Собери: Мы можем подождать, если есть запасное устройство.|We can wait if there is a spare device|Can + verb and a real condition.
+===
+209
+W|a checkable hypothesis|проверяемая гипотеза
+W|a document comparison|сравнение документов
+W|an investigation owner|ответственный за расследование
+W|a pending finding|ожидаемый вывод
+D|Member|One explanation is that the documents were stored in another folder.|Одно объяснение — документы сохранили в другой папке.
+D|Facilitator|Is there any evidence for that yet?|Уже есть подтверждение этому?
+D|Member|Not yet. I'll compare the original documents with the register.|Пока нет. Сравню исходные документы с журналом.
+D|Facilitator|Please record the result separately from the initial hypothesis.|Пожалуйста, запиши результат отдельно от первоначальной гипотезы.
+P|We cannot call a hypothesis a finding until evidence supports it.|Нельзя называть гипотезу выводом, пока её не подтверждают доказательства.
+R|The facilitator sends the meeting note to the participants and asks them to check the assigned action. At the next review, the group will examine the comparison result. If it does not explain the gap, the investigation will remain open and another check may be needed.
+Q|What will happen if the comparison does not explain the gap?|The investigation remains open|The initial hypothesis becomes proven|The team deletes the note
+E|Complete: The missing documents may have been ___ (store) elsewhere.|stored|May have been + past participle.
+E|Complete: We have not ___ (establish) the cause yet.|established|Present Perfect: have + V3.
+E|Собери: Мы можем проверить исходные записи.|We can check the original records|Can + base verb proposes a check.
+===
+210
+W|a resolution record|запись о решении вопроса
+W|an outstanding query|неразрешённый запрос
+W|a supporting confirmation|подтверждающий документ
+W|a next review|следующая проверка
+D|Coach|What makes the first case different from the second?|Чем первый случай отличается от второго?
+D|Learner|The new room booking was confirmed, but the supplier has not replied.|Новое бронирование помещения подтвердили, но поставщик ещё не ответил.
+D|Coach|Good. Can you summarise the next action without predicting the result?|Хорошо. Можешь обобщить следующее действие, не предсказывая результат?
+D|Learner|We'll check for a reply tomorrow and update the status if we receive one.|Завтра проверим ответ и обновим статус, если получим его.
+P|The next review will establish whether further action is needed.|Следующая проверка установит, требуются ли дальнейшие действия.
+R|The coach asks learners to exchange their summaries and underline statements of fact, hypotheses and future actions in different colours. They compare how the choice of tense and modal verbs changes each statement. This practice prepares them for more complex argumentation at the next level.
+Q|Why do learners mark different types of statement?|To distinguish facts, hypotheses and future actions|To count colours instead of reading meaning|To declare every unresolved case complete
+E|Complete: The team ___ (receive) the new booking confirmation yesterday.|received|Past Simple with yesterday.
+E|Complete: The supplier has not ___ (reply) yet.|replied|Present Perfect: has not + V3.
+E|Собери: Мы проверим ответ завтра.|We will check for a reply tomorrow|Will + base verb for the next action.

@@ -1,0 +1,961 @@
+# Each lesson: title|goal, pronunciation, grammar, words, phrases, reading, dialogue, question, grammar check, dictation, speaking, writing, transfer.
+@01|Буквы и имя|Назвать своё имя и продиктовать его по буквам.
+P|Английские названия букв отличаются от звуков в словах. A /eɪ/, B /biː/, C /siː/, D /diː/, E /iː/, F /ef/, G /dʒiː/. Для имён в этом уроке также нужны I /aɪ/, L /el/, M /em/, N /en/, V /viː/. Остальные буквы изучим далее. Послушай названия букв, затем сравни A в name /neɪm/ и cat /kæt/.
+G|My name is + имя. What's your name? — готовый вопрос; what's = what is. Имя начинается с заглавной буквы.
+V|name=имя;letter=буква;first=первый;last=последний;spell=произносить по буквам;hello=привет;alphabet=алфавит;card=карточка
+F|My name is Ben.=Меня зовут Бен.;What's your name?=Как тебя зовут?;B-E-N.=Б-Е-Н (по буквам).;Thank you.=Спасибо.
+R|Hello! My name is Ben. This is my name card. B-E-N. Her name is Eva. E-V-A.
+R2|Eva has a new card. The card says E-V-A. Ben checks his card. It says B-E-N. The teacher asks Eva to spell her name.
+D|Tutor:Hello! What's your name?~Ben:My name is Ben.~Tutor:Can you spell Ben?~Ben:B-E-N.
+Q|What is on Ben's card?|Ben;Eva;Tom|0|Имя Ben указано на карточке.
+Q2|Whose card says E-V-A?|Ben's;The teacher's;Eva's|2|E-V-A — имя Eva.
+Q3|What does the teacher ask Eva to do?|Find a pen;Spell her name;Write Ben's name|1|Учитель просит назвать буквы имени.
+X|My name ___ Ben.|am;is;are|1|С существительным name в единственном числе употребляется is.
+T|My name is Eva.
+S|Назови своё имя и продиктуй его по буквам. Повтори B-E-N и E-V-A, затем попроси собеседника назвать имя.
+W|Сделай две именные карточки: своё имя и вымышленное имя; подпиши My name is ... и буквы через дефис.
+N|Ты записываешься в разговорный клуб. Сотрудник перепутал одну букву. Продиктуй имя ещё раз.
+@02|Алфавит H–P и простые знаки|Узнать буквы H–P и назвать знакомую надпись.
+P|H /eɪtʃ/, I /aɪ/, J /dʒeɪ/, K /keɪ/, L /el/, M /em/, N /en/, O /əʊ/ (US /oʊ/), P /piː/. Сравни I как букву и i в pin /pɪn/.
+G|This is + предмет. A перед словом с согласным начальным звуком, an перед гласным: a pen, an icon. Не ориентируйся только на букву.
+V|pen=ручка;map=карта;key=ключ;icon=значок;label=этикетка;hotel=отель;pin=булавка;note=записка
+F|This is a pen.=Это ручка.;This is a map.=Это карта.;It's an icon.=Это значок.;Is this a key?=Это ключ?
+R|At the hotel, Kim has a map and a key. On the key is a label: H. On the map is an icon. Kim has a pen, too.
+R2|Kim puts the map on the desk. A pen is next to it. The clerk says, “This is an icon. It shows the hotel.” Kim takes the key.
+D|Kim:Is this a map?~Lee:Yes, it is.~Kim:And this?~Lee:It's a key.
+Q|What is on the key?|A map;A label;A pen|1|На ключе есть этикетка.
+Q2|Where is the pen?|On the key;Next to the map;In the hotel room|1|Ручка рядом с картой.
+Q3|What does the icon show?|The hotel;A pen;A key|0|Значок обозначает гостиницу.
+X|This is ___ icon.|a;an;two|1|Icon начинается с гласного звука /aɪ/.
+T|This is a map.
+S|Назови H–P, затем покажи или представь три предмета и назови их через This is.
+W|Подпиши рисунок ключа, карты и значка тремя английскими фразами.
+N|В гостинице тебе дали непонятный предмет. Спроси Is this a key? и проверь ответ.
+@03|Алфавит Q–Z и весь порядок|Продиктовать короткий код и распознать похожие названия букв.
+P|Q /kjuː/, R /ɑː/ (US /ɑr/), S /es/, T /tiː/, U /juː/, V /viː/, W /ˈdʌbəljuː/, X /eks/, Y /waɪ/, Z /zed/ (US /ziː/). Различай E и I, G и J, B и V. Повтори A–Z по порядку и в обратных группах.
+G|What is ...? — Что такое ...? What is the code? It is ... . The указывает на конкретный известный код.
+V|code=код;ticket=билет;box=коробка;room=комната;sign=знак;right=правильный;wrong=неправильный;again=ещё раз
+F|What is the code?=Какой код?;It's Q-T-X.=Это Q-T-X.;Say it again, please.=Повтори, пожалуйста.;That's right.=Верно.
+R|Rita has a ticket for room V. The code is Q-T-X. The sign on the door says V. Rita checks the ticket again.
+R2|The staff member reads Q-P-X. Rita says, “No, Q-T-X.” He reads Q-T-X again. Rita says, “That's right.”
+D|Staff:What's the code?~Rita:Q-T-X.~Staff:Q-P-X?~Rita:No, Q-T-X.
+Q|What is the correct code?|Q-P-X;Q-T-X;V-T-X|1|Rita исправляет P на T.
+Q2|Which letter is on the door?|V;T;Q|0|На двери буква V.
+Q3|Which letter does Rita correct?|X;Q;P|2|Сотрудник заменяет ошибочную P на T.
+X|What ___ the code?|is;am;are|0|Code — единственное число.
+T|The code is Q-T-X.
+S|Назови пять случайных букв, попроси повторить код; потренируй Z в британском и американском вариантах.
+W|Придумай два кода из четырёх букв и запиши вопрос и ответ к каждому.
+N|На стойке выдачи перепутали V и B. Исправь код вежливо.
+@04|Звуки коротких гласных|Различить короткие звуки в знакомых односложных словах.
+P|cat /kæt/, bed /bed/, sit /sɪt/, hot /hɒt/ (US /hɑt/), cup /kʌp/. Русские буквы не дают точной транскрипции. Слушай и сравни bed/bad, sit/seat; не растягивай /ɪ/.
+G|I see + a/an + предмет. I see a cat. Отрицание пока изучаем как готовую фразу I don't see it.
+V|cat=кот;bed=кровать;sit=сидеть;hot=горячий;cup=чашка;bag=сумка;fish=рыба;dog=собака
+F|I see a cat.=Я вижу кота.;I see a cup.=Я вижу чашку.;It's hot.=Горячо.;Sit here.=Сядь здесь.
+R|A cat is on the bed. A dog is in the room. A cup is on a mat. The cup is hot. I see a bag.
+R2|The dog sits on the mat. The cat is still on the bed. The bag is next to the bed. I see the bag and the hot cup.
+D|Jo:I see a cat.~Max:Is it on the bed?~Jo:Yes. I see a cup, too.~Max:It's hot.
+Q|Where is the cat?|On the bed;In the bag;On the cup|0|Кот на кровати.
+Q2|What is hot?|The bag;The bed;The cup|2|Горячая чашка.
+Q3|Where is the bag?|In the cup;Next to the bed;On the dog|1|Сумка рядом с кроватью.
+X|I see ___ cat.|an;a;am|1|Перед /k/ употребляется a.
+T|I see a cup.
+S|Произнеси cat, bed, sit, hot, cup; затем составь три фразы I see ... . Не считай сходство текста оценкой произношения.
+W|Запиши пять слов по памяти, обведи гласную и подпиши русский перевод.
+N|На картинке чашка и собака, но нет кота. Назови то, что видишь.
+@05|Чтение: длинные гласные и сочетания|Распознать распространённые модели ee, ea, sh, ch и немое e.
+P|she /ʃiː/, shop /ʃɒp/, chair /tʃeə/ (US /tʃer/), tea /tiː/, name /neɪm/, bike /baɪk/. EE часто /iː/, но EA имеет исключения, например bread. Сравни kit/kite и ship/sheep.
+G|It is / It's для одного предмета. It's a bike. Is it a chair? Yes, it is. В кратком утвердительном ответе не сокращай it is до it's.
+V|tea=чай;chair=стул;ship=корабль;sheep=овца;bike=велосипед;shop=магазин;bread=хлеб;seat=место для сидения
+F|It's a chair.=Это стул.;Is it tea?=Это чай?;Yes, it is.=Да.;No, it isn't.=Нет.
+R|In a small shop, I see tea and bread. A chair is by the door. A bike is outside. The shop has a picture of a ship.
+R2|A boy comes into the shop. He buys tea, not bread. He sits on the chair. His bike is outside by the door.
+D|May:Is it tea?~Sam:Yes, it is.~May:Is this a picture of a sheep?~Sam:No, it's a ship.
+Q|What is outside?|A bike;A chair;A ship|0|Велосипед снаружи.
+Q2|What is in the picture?|A bike;A ship;A chair|1|На картинке корабль.
+Q3|What does the boy buy?|Tea;Bread;A bike|0|Мальчик покупает чай.
+X|Is it a chair? Yes, ___.|it's;it is;it are|1|В кратком ответе оставляем полную форму it is.
+T|It's a bike.
+S|Читай kit/kite, ship/sheep, then tea/chair. Задай два вопроса Is it ...?
+W|Выпиши слова с sh, ch, ee и ea; напиши два вопроса с Is it.
+N|Собеседник сказал ship, а ты услышал sheep. Попроси повторить слово.
+@06|Приветствия и прощание|Поздороваться и попрощаться в подходящей ситуации.
+P|hello /həˈləʊ/, hi /haɪ/, goodbye /ɡʊdˈbaɪ/. Начальное h — лёгкий выдох, не русский х. Ударение hello на втором слоге.
+G|Готовые выражения Good morning, Good afternoon, Good evening. Good night — обычно прощание вечером или перед сном, не приветствие при встрече.
+V|morning=утро;afternoon=день;evening=вечер;night=ночь;friend=друг;hello=здравствуйте;goodbye=до свидания;welcome=добро пожаловать
+F|Good morning!=Доброе утро!;Nice to meet you.=Приятно познакомиться.;See you later.=До встречи.;Good night!=Спокойной ночи!
+R|It is morning. Anna meets Tom at the door. She says, Good morning! Tom says, Hello, Anna. In the evening, they say goodbye.
+R2|Tom is back at the door at noon. He says, “Hello!” Anna says, “Good afternoon.” At night, Anna is at home. She says, “Good night.”
+D|Anna:Good morning!~Tom:Hello, Anna. Nice to see you.~Anna:See you later.~Tom:Bye!
+Q|When does Anna meet Tom?|In the morning;At night;In the afternoon|0|В начале текста указано morning.
+Q2|What do they say in the evening?|Goodbye;Good morning;Good afternoon|0|Вечером они прощаются.
+Q3|What does Anna say at noon?|Good night;Goodbye;Good afternoon|2|В полдень уместно Good afternoon.
+X|Ты уходишь спать. Что сказать?|Good afternoon;Good night;Good morning|1|Good night — прощание перед сном.
+T|Nice to meet you.
+S|Разыграй три встречи: утром на работе, вечером с другом, прощание перед сном.
+W|Напиши короткий обмен приветствием и прощанием для нового коллеги.
+N|Ты впервые встречаешь человека вечером. Поздоровайся и скажи, что рад познакомиться.
+@07|I, you, he, she|Назвать себя и двух других людей с to be.
+P|I /aɪ/, you /juː/, he /hiː/, she /ʃiː/. Сравни he и she: /h/ и /ʃ/. В I'm произнеси /m/ в конце.
+G|I am; you are; he is; she is. Сокращения I'm, you're, he's, she's. Местоимение I всегда заглавное.
+V|I=я;you=ты, вы;he=он;she=она;student=учащийся;teacher=учитель;engineer=инженер;ready=готовый
+F|I am a student.=Я ученик.;You are ready.=Ты готов.;He is an engineer.=Он инженер.;She is a teacher.=Она учитель.
+R|I am Dan. I am a student. Mia is my teacher. She is kind. Leo is an engineer. He is here today.
+R2|I am at school now. Mia says, “You are early, Dan.” Leo is at work. He is not a student. Mia and I are in the classroom.
+D|Mia:Hi! I'm Mia. I'm a teacher.~Dan:I'm Dan. I'm a student.~Mia:And Leo?~Dan:He's an engineer.
+Q|Who is a teacher?|Dan;Leo;Mia|2|Mia is my teacher.
+Q2|What is Leo's job?|Teacher;Student;Engineer|2|Лео — инженер.
+Q3|Where is Dan now?|At home;At school;At work|1|Дэн находится в школе.
+X|He ___ an engineer.|am;are;is|2|С he используем is.
+T|She is a teacher.
+S|Представь себя и двух вымышленных людей. Используй I am, he is, she is.
+W|Напиши четыре короткие фразы, по одной с I, you, he, she.
+N|В клубе нужно представить нового участника. Назови имя и профессию.
+@08|We, they, it и отрицание|Описать группу и сообщить, что не так.
+P|we /wiː/, they /ðeɪ/, it /ɪt/. В they язык слегка между зубами; не заменяй /ð/ на /z/. Практикуй it/is.
+G|We are, they are, it is. Отрицание: I'm not, we aren't, they aren't, it isn't. Not ставится после формы be.
+V|we=мы;they=они;it=оно, это;here=здесь;there=там;busy=занятый;free=свободный;open=открытый
+F|We are here.=Мы здесь.;They are busy.=Они заняты.;It isn't open.=Это не открыто.;I'm not busy.=Я не занят.
+R|We are at a small café. It isn't open. Two people are inside, but they are busy. We are free until noon.
+R2|A woman comes to the door. She says, “We aren't open now. We open at noon.” The two friends say, “We aren't late. We can wait.”
+D|Eli:Are we late?~Nora:No, we aren't.~Eli:Is the café open?~Nora:No, it isn't.
+Q|Is the café open?|Yes;No;The text doesn't say|1|It isn't open.
+Q2|Who is busy?|Nobody;Two people inside;The two friends|1|Люди внутри кафе заняты.
+Q3|When does the café open?|At noon;In the evening;At nine|0|Женщина сообщает, что кафе открывается в полдень.
+X|They ___ busy.|isn't;am not;aren't|2|С they — are/aren't.
+T|We aren't late.
+S|Опиши, где вы сейчас, и скажи две отрицательные фразы о группе и предмете.
+W|Преобразуй We are busy, It is open, They are here в отрицания.
+N|Ты ждёшь друзей у закрытого кафе. Сообщи, что кафе закрыто, а вы не опоздали.
+@09|Вопросы с to be|Задать вопрос о состоянии и дать короткий ответ.
+P|Are /ɑː/ (US /ɑr/), is /ɪz/, am /æm/. Подними тон в нейтральном вопросе Are you ready? Ответ произноси с нисходящим тоном.
+G|Вопрос: форма be + подлежащее. You are ready → Are you ready? Yes, I am. No, I'm not. He is here → Is he here?
+V|late=опоздавший;early=ранний;tired=уставший;happy=счастливый;okay=в порядке;ready=готовый;today=сегодня;now=сейчас
+F|Are you ready?=Ты готов?;Yes, I am.=Да.;Is he here?=Он здесь?;No, he isn't.=Нет.
+R|Marta is early. Paul is late. Marta is ready for class. Paul is tired, but he is okay. The teacher is here now.
+R2|The teacher asks Marta, “Are you ready?” She says yes. Paul asks, “Am I late?” The teacher says, “Yes, but come in.”
+D|Marta:Are you okay, Paul?~Paul:Yes, I am. I'm tired.~Marta:Is the teacher here?~Paul:Yes, she is.
+Q|Who is late?|Marta;Paul;The teacher|1|Paul is late.
+Q2|Who is tired?|Paul;Marta;The teacher|0|Пол устал.
+Q3|Can Paul come in?|No;The text does not say;Yes|2|Учитель приглашает Пола войти.
+X|___ you ready?|Is;Am;Are|2|Are ставится перед you.
+T|Are you ready now?
+S|Спроси собеседника, готов ли он, устал ли, на месте ли учитель. Ответь на свои вопросы.
+W|Составь три пары вопрос–краткий ответ с am/is/are.
+N|Перед началом занятия проверь, все ли готовы, и сообщи один отрицательный ответ.
+@10|Числа 0–20|Назвать небольшое количество и номер телефона по цифрам.
+P|zero, one, two, three, four, five, six, seven, eight, nine, ten; eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty. В three /θriː/ язык между зубами. thirteen имеет ударение на -teen в изоляции.
+G|Число + существительное: one book, two books. Нулевой номер можно произнести zero; при диктовке телефона часто oh.
+V|zero=ноль;one=один;two=два;three=три;five=пять;ten=десять;twelve=двенадцать;twenty=двадцать
+F|Two books, please.=Две книги, пожалуйста.;My number is two, five, nine.=Мой номер — 2, 5, 9.;How many?=Сколько?;Ten tickets.=Десять билетов.
+R|There are ten tickets on the desk. Tom needs two. Eva needs three. The desk number is twelve.
+R2|Eva takes three tickets. Tom takes two. A woman needs four tickets. She takes four. There is one ticket left. It is ticket number twenty.
+D|Clerk:How many tickets?~Tom:Two, please.~Clerk:Here you are.~Tom:Thank you.
+Q|How many tickets does Eva need?|Two;Three;Five|1|Eva needs three.
+Q2|How many tickets does Tom need?|Three;Ten;Two|2|Тому нужны два билета.
+Q3|How many tickets are left after the woman takes four?|Five;One;Four|1|Из пяти оставшихся билетов она берёт четыре.
+X|Two ___.|book;books;bookes|1|К обычному множественному числу book добавляется -s.
+T|My number is two, five, nine.
+S|Посчитай от 0 до 20, затем продиктуй вымышленный номер по цифрам.
+W|Запиши числа 3, 8, 11, 14, 20 словами и составь два заказа билетов.
+N|Тебе выдали три билета вместо двух. Назови нужное количество.
+@11|Числа 21–100 и цены|Спросить цену и различить десятки.
+P|twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. Сравни THIRty и thirTEEN, FORty и fourTEEN. Forty пишется без u.
+G|How much is it? для одного предмета; How much are they? для нескольких. Twenty-one через дефис при записи словами.
+V|thirty=тридцать;forty=сорок;fifty=пятьдесят;hundred=сто;price=цена;cost=стоить;pound=фунт;euro=евро
+F|How much is it?=Сколько это стоит?;It's forty euros.=Это стоит сорок евро.;How much are they?=Сколько они стоят?;That's fine.=Подходит.
+R|A bag is thirty euros. A small key ring is five euros. The price of a coat is eighty euros. Nina buys the bag, not the coat.
+R2|The shop assistant shows Nina a small black bag. It costs twenty euros. Nina wants the thirty-euro bag. She pays thirty euros and takes her bag.
+D|Nina:How much is the bag?~Seller:Thirty euros.~Nina:Thirteen?~Seller:No, thirty.
+Q|What does Nina buy?|A coat;A bag;A key ring|1|Nina buys the bag.
+Q2|How much is the coat?|Five euros;Eighty euros;Thirty euros|1|Пальто стоит восемьдесят евро.
+Q3|Is the black bag cheaper?|Yes;No;The text does not say|0|Чёрная сумка стоит 20 евро, выбранная — 30.
+X|Как пишется 40?|fourty;fourteen;forty|2|Forty — нормативное написание.
+T|It's forty euros.
+S|Назови 13/30, 14/40, 15/50 и спроси цену двух вещей.
+W|Запиши цены 27, 46, 99 словами; напиши два вопроса о цене.
+N|Ты услышал thirteen вместо thirty. Уточни сумму до оплаты.
+@12|Предметы и множественное число|Назвать предметы на столе и их количество.
+P|Plural -s: books /s/, pens /z/, boxes /ɪz/. Не добавляй гласную после каждого -s. Сравни desk/desks.
+G|One pen, two pens; a box, three boxes; a child, two children (исключение). These are + множественное число.
+V|book=книга;desk=письменный стол;box=коробка;phone=телефон;glass=стакан;child=ребёнок;door=дверь;window=окно
+F|These are books.=Это книги.;One box, two boxes.=Одна коробка, две коробки.;Three children.=Трое детей.;This is my phone.=Это мой телефон.
+R|On my desk are two books, three pens and a phone. Under the desk are two boxes. The window is open. My phone is on a book.
+R2|I put one pen in a box. Two pens are still on the desk. The phone is still on the book. I close the window.
+D|Ali:Are these your books?~Bea:Yes, they are.~Ali:And the boxes?~Bea:They are mine, too.
+Q|Where are the boxes?|On the desk;Under the desk;By the window|1|Under the desk — под столом.
+Q2|How many books are on the desk?|Two;Three;One|0|На столе две книги.
+Q3|How many pens are on the desk now?|Three;One;Two|2|Одну из трёх ручек убрали в коробку.
+X|Two ___.|box;boxs;boxes|2|После x обычно добавляется -es.
+T|These are my books.
+S|Назови четыре предмета дома, по одному и во множественном числе.
+W|Составь список из пяти предметов с количеством, включая boxes и children.
+N|При сборе вещей перечисли два предмета, которые лежат на столе, и два под ним.
+@13|Цвета и простые описания|Описать цвет предмета и выбрать подходящий.
+P|red /red/, green /ɡriːn/, blue /bluː/, black /blæk/, white /waɪt/. Сравни blue и black: /uː/ и /æ/.
+G|Прилагательное перед существительным: a blue bag. После be: The bag is blue. Прилагательное не получает -s во множественном числе.
+V|red=красный;green=зелёный;blue=синий;black=чёрный;white=белый;yellow=жёлтый;brown=коричневый;grey=серый
+F|A blue bag.=Синяя сумка.;The key is red.=Ключ красный.;Two green pens.=Две зелёные ручки.;What colour is it?=Какого это цвета?
+R|Lena has two bags. One is black and one is blue. Her red pen is in the blue bag. A white notebook is in the black bag.
+R2|Lena opens the blue bag. There is a red pen and a yellow card inside. She takes the card. The white notebook stays in the black bag.
+D|Lena:Where is my red pen?~Mark:In the blue bag.~Lena:And my notebook?~Mark:In the black bag.
+Q|Which bag has the notebook?|The blue bag;The black bag;The red bag|1|A white notebook is in the black bag.
+Q2|What colour is Lena's pen?|Black;White;Red|2|Ручка красного цвета.
+Q3|What does Lena take from the blue bag?|A black pen;A yellow card;A white notebook|1|Лена берёт жёлтую карточку.
+X|Две синие сумки:|two blues bags;two blue bags;two bag blue|1|Прилагательное не изменяется и стоит перед существительным.
+T|The key is red.
+S|Опиши цвет трёх вещей вокруг себя, затем спроси цвет ещё одной.
+W|Нарисуй или представь три предмета разных цветов и подпиши каждый двумя способами: a ... и The ... is ... .
+N|На выдаче багажа опиши свою сумку по цвету, не называя личные данные.
+@14|Семья и my/your|Назвать членов семьи и указать принадлежность.
+P|mother /ˈmʌðə/, father /ˈfɑːðə/, sister /ˈsɪstə/, brother /ˈbrʌðə/. В mother и brother — /ð/, не /d/.
+G|My, your, his, her перед существительным: my sister, her father. Не добавляй артикль: my mother, не a my mother.
+V|mother=мама;father=папа;sister=сестра;brother=брат;daughter=дочь;son=сын;family=семья;parents=родители
+F|This is my sister.=Это моя сестра.;Her name is Kate.=Её зовут Кейт.;His brother is here.=Его брат здесь.;Is this your family?=Это твоя семья?
+R|This is Ben's family. His mother is Kate. His father is Alex. Ben has a sister, Lucy. Her bag is blue. Their parents are here.
+R2|Lucy has a brother, Ben. Kate is their mother. Alex has a green bag. Lucy says, “This is my bag. That is Dad's bag.”
+D|Ben:This is my sister, Lucy.~Sam:Hello, Lucy. Nice to meet you.~Lucy:Hi! Is that your brother?~Sam:Yes, his name is Ed.
+Q|Who is Lucy?|Ben's mother;Ben's sister;Sam's brother|1|Ben has a sister, Lucy.
+Q2|Who is Ben's father?|Lucy;Alex;Kate|1|Отец Бена — Алекс.
+Q3|What colour is Dad's bag?|Green;Blue;Red|0|Сумка Алекса зелёная.
+X|Это моя мама:|This is a my mother;This is my mother;This is I mother|1|Перед my артикль не ставится.
+T|Her name is Lucy.
+S|Представь трёх членов вымышленной семьи, используя my, his и her.
+W|Напиши мини-профиль вымышленной семьи из пяти предложений.
+N|Ты показываешь семейную фотографию. Ответь на Is this your sister? без раскрытия личных данных.
+@15|Контроль Pre-A1: знакомство|Представиться, распознать код и задать простой вопрос.
+P|Повтори /ɪ/ и /iː/ (sit/seat), /θ/ и /ð/ (three/they), названия E/I и B/V. Сравни свои записи только на слух, не выставляй себе фонетический балл.
+G|Собери известные конструкции: I am, she is, we are; Is she ...? Are they ...? My name is ...; a/an; множественное -s.
+V|class=занятие;name card=именная карточка;number=номер;partner=партнёр;question=вопрос;answer=ответ;again=ещё раз;correct=верный
+F|I'm in room three.=Я в комнате три.;Can you repeat that?=Можешь повторить?;Are you a student?=Ты ученик?;My card is green.=Моя карточка зелёная.
+R|Welcome to class. I'm Jill, the teacher. Our room is number twelve. Sam is a student. His card is green. Mia is a student, too. Her card is blue.
+R2|Jill asks Sam to spell his name. He says S-A-M. Mia says, “My name is Mia.” A new student has a red card. His name is Leo.
+D|Jill:What's your name?~Sam:Sam. S-A-M.~Jill:Are you in room twelve?~Sam:Yes, I am.
+Q|What colour is Mia's card?|Green;Blue;Red|1|Her card is blue.
+Q2|What is the room number?|Twelve;Twenty;Two|0|Номер аудитории 12.
+Q3|Who has a red card?|Sam;Mia;Leo|2|Красная карточка у Лео.
+X|___ they students?|Am;Are;Is|1|They сочетается с are.
+T|I'm in room twelve.
+S|Без подсказки представься, продиктуй имя, назови номер комнаты и задай вопрос о готовности.
+W|Заполни вымышленную карточку: имя, номер, цвет и два предложения о себе. Проверь заглавные буквы.
+N|Ты пришёл на первый урок, но не уверен в номере комнаты. Спроси и повтори услышанный номер.
+@16|Страны и языки|Сказать, откуда ты и на каком языке говоришь.
+P|country /ˈkʌntri/, English /ˈɪŋɡlɪʃ/, Polish /ˈpəʊlɪʃ/. В English первый слог ударный; /ŋ/ не русский нг в конце слога.
+G|I'm from + страна. I speak + язык. Названия стран и языков пишутся с заглавной буквы. Where are you from? — вопрос с be.
+V|country=страна;city=город;language=язык;English=английский;Russian=русский;Poland=Польша;Belarus=Беларусь;from=из
+F|I'm from Belarus.=Я из Беларуси.;I speak Russian.=Я говорю по-русски.;Where are you from?=Откуда ты?;I speak a little English.=Я немного говорю по-английски.
+R|Alex is from Belarus and lives in a small city. He speaks Russian and a little English. His classmate Ola is from Poland. They speak English in class. Ola helps Alex with new words.
+R2|Ola speaks Polish at home. Alex speaks Russian with his family. In class, the teacher asks them to work together. Alex asks, “What does this word mean?” Ola explains it in simple English.
+D|Ola:Where are you from?~Alex:I'm from Belarus. And you?~Ola:I'm from Poland.~Alex:Do you speak English?~Ola:Yes, a little.~Alex:Great! Let's practise.
+Q|What language do they use in class?|Polish;English;Russian|1|They speak English in class.
+Q2|Where is Ola from?|Belarus;England;Poland|2|Оля из Польши.
+Q3|What language does Ola use to explain the word?|Polish;English;Russian|1|Она объясняет слово на простом английском.
+X|I speak ___.|english;English;the English language is|1|Названия языков пишутся с заглавной буквы.
+T|I speak a little English.
+S|Представься новому участнику клуба, назови страну, язык и спроси, откуда он.
+W|Напиши четыре предложения о вымышленном участнике международной группы.
+N|Тебя не поняли на русском. Объясни, что немного говоришь по-английски, и попроси повторить.
+@17|Профессии и место работы|Описать профессию и рабочее место.
+P|engineer /ˌendʒɪˈnɪə/, doctor /ˈdɒktə/, nurse /nɜːs/. У engineer главное ударение на последнем слоге.
+G|I work in + место; I work as + профессия. I am an engineer. He works — у he/she/it в Present Simple добавляется -s.
+V|engineer=инженер;doctor=врач;nurse=медсестра;driver=водитель;office=офис;hospital=больница;factory=завод;work=работать
+F|I work in an office.=Я работаю в офисе.;She is a nurse.=Она медсестра.;He works in a factory.=Он работает на заводе.;What do you do?=Кем ты работаешь?
+R|Nina works in a hospital. She is a nurse. Her brother Ivan is a driver. He works for a small company. Their friend Tim is an engineer. Tim works in a factory and studies English after work.
+R2|Nina starts work at seven. Ivan starts at eight. Tim studies with Nina on Mondays. He asks her about her work. She says she helps people in the hospital.
+D|Nina:What do you do, Tim?~Tim:I'm an engineer.~Nina:Where do you work?~Tim:In a factory.~Nina:I work in a hospital.~Tim:Are you a doctor?~Nina:No, I'm a nurse.
+Q|Where does Tim work?|In a hospital;In a factory;In a school|1|Tim works in a factory.
+Q2|What is Ivan's job?|An engineer;A driver;A nurse|1|Иван водитель.
+Q3|Who starts work at seven?|Nina;Ivan;Tim|0|Нина начинает в семь.
+X|She ___ in an office.|work;works;working|1|He/she/it + глагол с -s в утверждении.
+T|He works in a factory.
+S|Назови свою или вымышленную профессию; спроси, кем работает собеседник и где.
+W|Напиши мини-анкету трёх коллег: имя, профессия, место работы.
+N|На знакомстве с иностранным инженером объясни свою профессию простыми словами без технических подробностей.
+@18|Дни недели и даты|Назвать день, дату и договориться о встрече.
+P|Monday, Tuesday, Wednesday /ˈwenzdeɪ/, Thursday /ˈθɜːzdeɪ/, Friday, Saturday, Sunday. First, second, third, fourth, fifth. Wednesday произносится без отдельного d перед n.
+G|On Monday, on 5 May; in May. В британском английском 5 May можно читать the fifth of May; в американском May fifth.
+V|Monday=понедельник;Tuesday=вторник;Wednesday=среда;Thursday=четверг;Friday=пятница;Saturday=суббота;Sunday=воскресенье;date=дата
+F|See you on Monday.=До встречи в понедельник.;It's the fifth of May.=Сегодня пятое мая.;What day is it?=Какой сегодня день?;I'm free on Friday.=Я свободен в пятницу.
+R|Our English class is on Tuesday and Thursday. This week the teacher is busy on Thursday. The next class is on Friday, 5 June. The students write the new date in their notebooks.
+R2|The teacher sends a short message on Monday. It says the Tuesday class is at the usual time. Only Thursday's class moves. The students keep Tuesday in their calendars and add Friday.
+D|Teacher:Can you come on Friday?~Ira:Yes, I'm free on Friday.~Teacher:The fifth of June, not the fourth.~Ira:Okay. See you then.
+Q|When is the changed class?|Tuesday;Thursday;Friday|2|The next class is on Friday.
+Q2|Why is Thursday's class changed?|The teacher is busy;The students are away;The room is closed|0|В четверг учитель занят.
+Q3|Is Tuesday's class changed?|Yes;The text does not say;No|2|Во вторник занятие в обычное время.
+X|See you ___ Monday.|in;on;at|1|С днями недели употребляется on.
+T|I'm free on Friday.
+S|Назови дни недели и договорись о двух встречах с вымышленными датами.
+W|Запиши неделю занятий: три дня с датами, затем перенеси одну встречу на другой день.
+N|Ты услышал Thursday, но встреча Friday. Уточни день и дату.
+@19|Время и расписание|Спросить время и понять простой график.
+P|clock /klɒk/, o'clock /əˈklɒk/, half /hɑːf/ (US /hæf/), quarter /ˈkwɔːtə/. В half буква l не произносится.
+G|At + время: at six, at half past seven. What time is it? — текущее время; What time is the class? — время события.
+V|clock=часы;hour=час;minute=минута;noon=полдень;midnight=полночь;half=половина;quarter=четверть;time=время
+F|It's seven o'clock.=Сейчас семь часов.;Half past eight.=Половина девятого.;The class is at nine.=Занятие в девять.;What time is it?=Который час?
+R|The library opens at nine. Lena arrives at half past eight, so she waits outside. Her English class is at ten. At noon she meets a friend for lunch.
+R2|Lena returns to the library at nine fifteen. She has forty-five minutes before class. She reads a short book and leaves at nine fifty. The classroom is next to the library.
+D|Lena:What time is the class?~Ben:At ten o'clock.~Lena:Is the library open now?~Ben:No, it opens at nine.
+Q|When does the library open?|At eight thirty;At nine;At ten|1|The library opens at nine.
+Q2|Why does Lena wait outside?|She has no book;Her friend is late;The library is closed|2|Библиотека ещё закрыта.
+Q3|When does Lena leave the library?|At noon;At nine fifty;At nine fifteen|1|Она уходит в 9:50.
+X|The class is ___ ten.|on;in;at|2|С конкретным временем используем at.
+T|The class is at ten.
+S|Назови 7:00, 8:30, 9:15, 11:45 двумя возможными способами, где знаешь.
+W|Составь расписание из четырёх событий и напиши вопросы к двум из них.
+N|Ты пришёл раньше открытия. Уточни, во сколько откроется библиотека.
+@20|Режим дня: Present Simple|Рассказать о своих повседневных привычках.
+P|get up /ɡet ʌp/, breakfast /ˈbrekfəst/, usually /ˈjuːʒuəli/. Ударение breakfast на первом слоге.
+G|I/you/we/they + базовый глагол. He/she + -s/-es. I get up at six; she gets up at seven. Go → goes, have → has.
+V|get up=вставать;breakfast=завтрак;start=начинать;finish=заканчивать;walk=ходить пешком;study=учиться;usually=обычно;every day=каждый день
+F|I get up at six.=Я встаю в шесть.;She starts at eight.=Она начинает в восемь.;I study after work.=Я учусь после работы.;We walk home.=Мы идём домой пешком.
+R|Mark gets up at six on weekdays. He has breakfast at half past six and starts work at eight. His sister Jo starts at nine. They study English together in the evening, but Jo goes to bed earlier.
+R2|On Saturday Mark gets up at eight. Jo does not work on Saturday. They have breakfast together at nine. In the afternoon, Mark reads and Jo goes for a walk.
+D|Jo:What time do you get up?~Mark:At six. And you?~Jo:At seven.~Mark:We can study at eight tonight.~Jo:Good idea.
+Q|Who starts work at nine?|Mark;Jo;Both|1|His sister Jo starts at nine.
+Q2|When does Mark have breakfast on weekdays?|At nine;At half past six;At eight|1|В будни он завтракает в 6:30.
+Q3|Who goes for a walk on Saturday?|Jo;Mark;Both of them|0|Джо идёт гулять, Марк читает.
+X|Mark ___ breakfast at six thirty.|have;has;haves|1|Have → has с he/she/it.
+T|She starts work at nine.
+S|Опиши пять привычек, затем перескажи две от третьего лица.
+W|Напиши свой обычный распорядок из шести предложений с временем.
+N|Договорись о совместном изучении английского после работы с учётом разных графиков.
+@21|Do/does и отрицания|Узнать о привычках и сообщить, чего не делаешь.
+P|do /duː/, does /dʌz/, don't /dəʊnt/, doesn't /ˈdʌzənt/. Does и doesn't имеют /ʌ/, не /uː/.
+G|Do you work? Does she work? I don't work; she doesn't work. После do/does глагол без -s. Be не требует do: Are you ready?
+V|cook=готовить;drive=водить;read=читать;listen=слушать;play=играть;weekend=выходные;often=часто;never=никогда
+F|Do you drive?=Ты водишь машину?;I don't drive.=Я не вожу.;Does she cook?=Она готовит?;He doesn't work on Sundays.=Он не работает по воскресеньям.
+R|Leo works in town, but he doesn't drive. He takes a bus. His wife Sara drives to work. At weekends they cook together. Leo reads in the evening and Sara often listens to music.
+R2|On Monday, Sara's car is at the garage. She takes the bus with Leo. On Tuesday she drives again. Leo still takes the bus because he likes reading on the way.
+D|Sara:Do you cook on weekdays?~Leo:No, I don't.~Sara:Does your brother cook?~Leo:Yes, he does. He likes it.
+Q|How does Leo get to work?|By car;By bus;On foot|1|He takes a bus.
+Q2|Does Leo drive to work?|No;Yes;Only at weekends|0|Лео ездит на автобусе.
+Q3|Why does Leo like the bus?|He can cook;He can drive it;He can read on the way|2|Он любит читать по дороге.
+X|Does Sara ___ to work?|drives;drive;driving|1|После does используется базовая форма drive.
+T|He doesn't drive to work.
+S|Задай четыре вопроса о привычках; ответь двумя утверждениями и двумя отрицаниями.
+W|Преобразуй He reads, She drives, They cook в вопросы и отрицания.
+N|Подбираешь партнёра для поездки. Выясни, водит ли он машину по выходным.
+@22|Дом и there is/are|Описать комнату и наличие предметов.
+P|there /ðeə/ (US /ðer/), room /ruːm/, floor /flɔː/. Сравни there и their: звучат одинаково в распространённых акцентах.
+G|There is + один предмет или неисчисляемое; there are + несколько. Is there ...? Are there ...? There isn't/aren't.
+V|kitchen=кухня;bedroom=спальня;bathroom=ванная;table=стол;sofa=диван;lamp=лампа;floor=пол;flat=квартира
+F|There is a lamp.=Есть лампа.;There are two rooms.=Есть две комнаты.;Is there a kitchen?=Есть кухня?;There isn't a sofa.=Дивана нет.
+R|Our flat is small. There is a kitchen and a bedroom. In the bedroom there are two lamps and a desk. There is no sofa, but there are two chairs in the kitchen. The flat is bright.
+R2|We put a small table in the kitchen. There are two cups on it. In the bedroom, one lamp is next to the bed. The other lamp is on the desk.
+D|Visitor:Is there a desk?~Host:Yes, in the bedroom.~Visitor:Are there two chairs?~Host:Yes, in the kitchen.
+Q|Where is the desk?|In the kitchen;In the bedroom;In the bathroom|1|In the bedroom ... a desk.
+Q2|How many lamps are in the bedroom?|One;Three;Two|2|В спальне две лампы.
+Q3|Where are the cups?|On the desk;On the kitchen table;On the bed|1|Чашки на кухонном столе.
+X|There ___ two lamps.|is;are;am|1|С несколькими предметами there are.
+T|There are two chairs.
+S|Опиши свою или вымышленную комнату, используя three there is/are statements and two questions.
+W|Напиши объявление о маленькой квартире из пяти предложений, включая один отсутствующий предмет.
+N|Перед бронированием жилья спроси, есть ли стол и сколько стульев.
+@23|Предлоги места|Объяснить, где находится потерянная вещь.
+P|under /ˈʌndə/, behind /bɪˈhaɪnd/, between /bɪˈtwiːn/. У behind и between ударение на втором слоге.
+G|In — внутри, on — на поверхности, under — под, next to — рядом, between — между двумя предметами, behind — позади. Where is ...? It is ... .
+V|in=в;on=на;under=под;behind=за;between=между;next to=рядом с;near=возле;opposite=напротив
+F|It's under the table.=Это под столом.;It's next to the lamp.=Это рядом с лампой.;Where are my keys?=Где мои ключи?;They're in the bag.=Они в сумке.
+R|Before work, Lily looks for her keys. Her phone is on the table. The bag is next to the door. The keys are inside the bag, under a notebook. Lily finds them and leaves.
+R2|Lily puts the keys in her coat pocket. She takes her phone from the table. Then she closes the bag and goes out. The notebook stays in the bag.
+D|Lily:Where are my keys?~Pat:Are they on the table?~Lily:No. My phone is there.~Pat:Look in your bag.~Lily:Here they are!
+Q|Where are the keys?|On the table;In the bag;Behind the door|1|Inside the bag.
+Q2|Where is the bag at first?|Under the table;Next to the door;On the phone|1|Сумка рядом с дверью.
+Q3|Where are the keys when Lily leaves?|In her coat pocket;On the table;In the notebook|0|Перед выходом она кладёт ключи в карман пальто.
+X|The book is ___ the table. (лежит на поверхности)|in;on;between|1|On обозначает поверхность.
+T|They're in the bag.
+S|Спрячь мысленно три предмета; объясни партнёру их положение, используя разные предлоги.
+W|Опиши расположение пяти предметов на рисунке или в воображаемой комнате.
+N|Коллега потерял блокнот. Дай две подсказки о месте, не показывая предмет.
+@24|Have/has и вещи|Сообщить, какие вещи у тебя есть, и чего не хватает.
+P|have /hæv/, has /hæz/, bag /bæɡ/, charger /ˈtʃɑːdʒə/. В have конечный /v/, не /f/.
+G|I have; she has. Do you have ...? Does he have ...? I don't have; she doesn't have. Не смешивай has и does.
+V|charger=зарядное устройство;wallet=кошелёк;umbrella=зонт;notebook=блокнот;passport=паспорт;bottle=бутылка;headphones=наушники;have=иметь
+F|I have a charger.=У меня есть зарядка.;She has an umbrella.=У неё есть зонт.;Do you have a pen?=У тебя есть ручка?;I don't have a bottle.=У меня нет бутылки.
+R|It is a rainy day. Kim has an umbrella and a bottle of water. Her friend Rob has a wallet but no umbrella. Kim has a spare umbrella at home. They share it on the way to the station.
+R2|Kim gives Rob the spare umbrella. At the station, Rob buys a bottle of water. Kim still has her own bottle. They wait for the train under their umbrellas.
+D|Rob:Do you have an umbrella?~Kim:Yes, I have two.~Rob:Can I borrow one?~Kim:Of course.
+Q|What does Rob not have?|A wallet;An umbrella;A bottle|1|Rob has ... no umbrella.
+Q2|What does Kim have at home?|A spare umbrella;A wallet;A train ticket|0|Дома у Ким запасной зонт.
+Q3|What does Rob buy at the station?|An umbrella;A bag;Water|2|Роб покупает воду.
+X|Does Kim ___ a bottle?|has;have;having|1|После does — have.
+T|I don't have a charger.
+S|Назови пять вещей в сумке и две, которых нет. Попроси одолжить одну вещь.
+W|Составь список подготовки к поездке: I have ... / I don't have ... .
+N|Ты забыл зарядку в поездке. Узнай, есть ли она у собеседника, и вежливо попроси одолжить.
+@25|Еда и напитки|Заказать простую еду и напиток.
+P|food /fuːd/, coffee /ˈkɒfi/, water /ˈwɔːtə/, sandwich /ˈsænwɪdʒ/ или /ˈsænwɪtʃ/. Слушай естественное произношение обоих вариантов.
+G|I'd like + существительное или to + глагол: I'd like tea; I'd like to order. Please делает запрос вежливее. Some water, a sandwich.
+V|sandwich=бутерброд;soup=суп;salad=салат;coffee=кофе;water=вода;juice=сок;menu=меню;bill=счёт
+F|I'd like a sandwich.=Я хотел бы бутерброд.;Some water, please.=Воды, пожалуйста.;Can I see the menu?=Можно меню?;The bill, please.=Счёт, пожалуйста.
+R|At lunch, Mark visits a café. He orders a sandwich and water. His friend orders soup and orange juice. They don't order coffee because they are in a hurry. Mark asks for the bill.
+R2|The waiter brings the bill. Mark pays for the sandwich and water. His friend pays for the soup and juice. They leave the café together and go back to work.
+D|Waiter:What would you like?~Mark:I'd like a sandwich, please.~Waiter:Anything to drink?~Mark:Some water, please.~Waiter:Still or sparkling?~Mark:Still, please.
+Q|What does Mark drink?|Coffee;Juice;Water|2|He orders a sandwich and water.
+Q2|What does Mark's friend order to eat?|A sandwich;Coffee;Soup|2|Друг заказывает суп.
+Q3|Who pays for the juice?|The waiter;Mark's friend;Mark|1|Друг оплачивает суп и сок.
+X|I'd like ___ water.|a;some;two|1|Water неисчисляемое в этом значении.
+T|I'd like a sandwich, please.
+S|Разыграй заказ обеда: спроси меню, выбери блюдо, уточни напиток и попроси счёт.
+W|Напиши два разных заказа и короткую записку о предпочтениях в еде.
+N|В кафе нет заказанного супа. Выбери другое блюдо и вежливо измени заказ.
+@26|Some/any и количество еды|Спросить, что есть дома, и составить список покупок.
+P|some /sʌm/ (без ударения /səm/), any /ˈeni/, bread /bred/, rice /raɪs/. Bread не читается как bead.
+G|Some обычно в утверждениях; any обычно в отрицаниях и нейтральных вопросах. В предложениях и просьбах часто some: Would you like some tea? Many с исчисляемыми, much с неисчисляемыми.
+V|milk=молоко;rice=рис;bread=хлеб;egg=яйцо;apple=яблоко;cheese=сыр;tomato=помидор;shopping list=список покупок
+F|We have some rice.=У нас есть рис.;Do we have any eggs?=У нас есть яйца?;We don't have any milk.=У нас нет молока.;How many apples?=Сколько яблок?
+R|Before dinner, Ana checks the kitchen. There is some rice and cheese. There are three tomatoes, but there aren't any eggs. She writes milk and eggs on the shopping list. Her brother buys them after work.
+R2|Ana's brother comes home with six eggs and a bottle of milk. Ana puts two eggs on the table. She leaves four eggs in the kitchen. There is enough rice for dinner.
+D|Ana:Do we have any milk?~Dan:No, we don't.~Ana:And eggs?~Dan:There aren't any eggs.~Ana:I'll put them on the list.
+Q|What is already in the kitchen?|Eggs;Milk;Rice|2|There is some rice and cheese.
+Q2|What does Ana put on the shopping list?|Tomatoes and rice;Milk and eggs;Rice and cheese|1|В списке молоко и яйца.
+Q3|How many eggs stay in the kitchen?|Four;Two;Six|0|Из шести яиц два кладут на стол, четыре остаются.
+X|We don't have ___ eggs.|any;a;an|0|В обычном отрицании используется any.
+T|Do we have any eggs?
+S|Проверь воображаемый холодильник: три утверждения, три вопроса, два отрицания.
+W|Напиши список покупок с количеством исчисляемых предметов и some для неисчисляемых.
+N|Гость хочет чай. Спроси, есть ли молоко, и предложи воду, если его нет.
+@27|Can/can't: умения|Сообщить, что умеешь, и попросить помощи.
+P|Can в слабой форме /kən/, ударное /kæn/; can't в UK /kɑːnt/, US /kænt/. Слушай контекст, ударение и конечный согласный.
+G|Can + базовый глагол, без to и -s: She can swim. Can you ...? I can't ... . Can выражает умение или просьбу.
+V|swim=плавать;ride=ездить верхом или на велосипеде;dance=танцевать;draw=рисовать;sing=петь;help=помогать;use=использовать;understand=понимать
+F|I can swim.=Я умею плавать.;She can't drive.=Она не умеет водить.;Can you help me?=Можешь мне помочь?;Can you say that again?=Можешь повторить?
+R|Mila can ride a bike and swim. Her brother can play the guitar, but he can't swim. Their friend Sam can speak English. They help each other at the sports club and in English class.
+R2|At the club, Mila helps her brother with swimming. He shows Sam how to play a simple song. Sam helps Mila with English words. They all learn something new.
+D|Mila:Can you swim, Sam?~Sam:Yes, I can. Can you play the guitar?~Mila:No, I can't.~Sam:I can teach you a little.
+Q|What can't Mila's brother do?|Swim;Play the guitar;Speak|0|He can't swim.
+Q2|Who can play the guitar?|Mila's brother;Mila;Sam|0|На гитаре играет брат Милы.
+Q3|Who helps Mila with English?|Her brother;The swimming teacher;Sam|2|Сэм помогает Миле с английским.
+X|She can ___ a bike.|rides;to ride;ride|2|После can базовая форма без to.
+T|Can you help me?
+S|Назови три своих умения и два ограничения; задай партнёру вопросы Can you ...?
+W|Напиши объявление о поиске партнёра по языковой практике с can/can't.
+N|Ты не понимаешь инструкцию на английском. Попроси повторить и объяснить проще.
+@28|Present Continuous: сейчас|Описать действие, происходящее в момент речи.
+P|reading /ˈriːdɪŋ/, working /ˈwɜːkɪŋ/. Окончание -ing /ɪŋ/ без отдельного /g/ в стандартном произношении. Сравни read/reading.
+G|Am/is/are + глагол-ing. I am reading. They are waiting. Is she working? Не пропускай be. Make → making, sit → sitting.
+V|wait=ждать;talk=разговаривать;read=читать;write=писать;make=делать;watch=смотреть;sit=сидеть;stand=стоять
+F|I'm reading now.=Я сейчас читаю.;She's writing a message.=Она пишет сообщение.;They're waiting outside.=Они ждут снаружи.;What are you doing?=Что ты сейчас делаешь?
+R|It is lunchtime at the office. Nina is writing a message. Tom is making coffee. Two colleagues are talking near the window. Their manager is waiting in the meeting room. Nobody is working on the report now.
+R2|The manager opens the meeting room door. Tom brings the coffee. Nina finishes her message and walks into the room. The two colleagues are still talking by the window.
+D|Tom:What are you doing?~Nina:I'm writing a message.~Tom:Is the manager waiting?~Nina:Yes, he's in the meeting room.
+Q|Who is making coffee?|Nina;Tom;The manager|1|Tom is making coffee.
+Q2|Where is the manager waiting at first?|By the window;In the kitchen;In the meeting room|2|Руководитель ждёт в переговорной.
+Q3|What does Nina do after finishing the message?|She leaves the office;She enters the meeting room;She makes coffee|1|Нина идёт в переговорную.
+X|They ___ waiting outside.|is;are;do|1|They are + -ing.
+T|She's writing a message.
+S|Опиши пять действий на воображаемой фотографии офиса; задай два вопроса о происходящем.
+W|Напиши четыре сообщения о том, что люди делают прямо сейчас.
+N|Коллега спрашивает, готов ли отчёт. Объясни, что ты ещё пишешь его.
+@29|Одежда и покупка|Спросить размер, примерить и выбрать одежду.
+P|shirt /ʃɜːt/, skirt /skɜːt/, shoes /ʃuːz/, size /saɪz/. Сравни shirt и short по гласной.
+G|This/that для одного предмета; these/those для нескольких. This shirt, these shoes. How much are these shoes? Can I try them on?
+V|shirt=рубашка;coat=пальто;shoes=обувь;trousers=брюки;size=размер;small=маленький;large=большой;fit=подходить по размеру
+F|Do you have a larger size?=Есть размер побольше?;Can I try it on?=Можно примерить?;These shoes are too small.=Эта обувь слишком мала.;I'll take this one.=Я возьму этот вариант.
+R|Rosa needs a shirt for work. She tries on a small white shirt. It is too small, so the assistant brings a medium blue one. The blue shirt fits well. Rosa buys it and leaves the white one.
+R2|At the desk, Rosa asks how much the blue shirt costs. It is twenty euros. The assistant puts it in a bag. Rosa pays and takes the receipt.
+D|Rosa:Can I try this shirt on?~Assistant:Sure. The fitting room is over there.~Rosa:It's too small. Do you have a larger size?~Assistant:Yes, here is a medium.~Rosa:This one fits. I'll take it.
+Q|Which shirt does Rosa buy?|The small white one;The medium blue one;A large black one|1|The blue shirt fits well.
+Q2|Why doesn't Rosa buy the white shirt?|It is dirty;It is too small;It is too expensive|1|Белая рубашка слишком мала.
+Q3|How much is the blue shirt?|Twenty euros;Thirty euros;Ten euros|0|Синяя рубашка стоит 20 евро.
+X|___ shoes are too small. (эти)|This;These;That|1|These — множественное число, близкие предметы.
+T|Can I try it on?
+S|Попроси два размера, скажи, что один мал, а другой подходит, уточни цену.
+W|Напиши короткое сообщение в магазин: нужная вещь, цвет, размер и вопрос о наличии.
+N|Тебе принесли неправильный размер. Вежливо попроси другой.
+@30|Контроль A1: первые ситуации|Связать знакомство, распорядок, покупки и просьбы.
+P|Повтори three/tree, ship/sheep, thirteen/thirty и окончания -s/-ing. Прочитай диалог с естественными паузами; не оценивай фонемы по тексту.
+G|Повтори be, have/has, do/does, can, Present Continuous, there is/are. Выбирай по смыслу: привычка, состояние, умение, действие сейчас.
+V|appointment=встреча по записи;address=адрес;available=доступный;change=менять;need=нуждаться;nearby=поблизости;practice=практика;message=сообщение
+F|Do you have a minute?=У тебя есть минутка?;I'm waiting for a friend.=Я жду друга.;Is there a café nearby?=Есть кафе поблизости?;I can come at ten.=Я могу прийти в десять.
+R|On Friday, Sam has English class at nine. He is at the station at eight thirty. His friend is late and sends a message. Sam buys a bottle of water and waits near the café. He calls the teacher and says he can still arrive on time.
+R2|Sam takes the eight forty bus alone. His friend takes a later bus. Sam arrives at the school at eight fifty-five. He sends his friend the classroom number.
+D|Teacher:Hello, Sam. Are you on your way?~Sam:Yes, I'm at the station.~Teacher:Can you arrive at nine?~Sam:Yes, I can. Is there a café near the school?~Teacher:Yes, next to the entrance.~Sam:Thank you. See you soon.
+Q|Where is Sam at eight thirty?|At school;At the station;At home|1|He is at the station at eight thirty.
+Q2|What does Sam buy at the station?|A bottle of water;A book;A bus map|0|Сэм покупает бутылку воды.
+Q3|Does Sam arrive before class starts?|No;At exactly nine;Yes|2|Он приходит в 8:55, занятие в девять.
+X|I'm ___ for a friend now.|wait;waiting;waits|1|Am + -ing для текущего действия.
+T|I can come at ten.
+S|Без подсказок представься, договорись о времени, попроси помощи и объясни, что делаешь сейчас.
+W|Напиши сообщение преподавателю: причина задержки, текущее место и новое время встречи. Не придумывай обещание, которого не можешь выполнить.
+N|Ты в незнакомом месте и немного опаздываешь. Уточни адрес и спроси, можно ли прийти позже.
+@31|Город и ориентиры|Спросить дорогу до ближайшего места.
+P|street /striːt/, station /ˈsteɪʃən/, straight /streɪt/. В straight начальная группа /str/ без дополнительной гласной.
+G|Повелительное наклонение: Go straight, Turn left. Excuse me, where is ...? Near и next to описывают положение.
+V|street=улица;station=станция;bank=банк;corner=угол;left=налево;right=направо;straight=прямо;entrance=вход
+F|Excuse me, where is the bank?=Извините, где банк?;Go straight.=Идите прямо.;Turn left at the corner.=Поверните налево на углу.;It's next to the station.=Это рядом со станцией.
+R|The town map shows a bank next to the station. A café is opposite the bank. To reach the café from the station, walk to the corner and cross the street at the crossing. The library is behind the café.
+R2|At the crossing, a sign shows the way to the library. Anna crosses the street, passes the café and sees the library door. She meets her friend there.
+D|Visitor:Excuse me, where is the bank?~Local:Next to the station.~Visitor:Is it far?~Local:No, it's just around the corner.
+Q|What is opposite the bank?|The library;The café;The station|1|A café is opposite the bank.
+Q2|What is next to the station?|A library;A café;A bank|2|Банк рядом со станцией.
+Q3|Which place does Anna pass before the library?|The bank;The café;The station|1|Она проходит мимо кафе.
+X|___ left at the corner.|Turning;Turns;Turn|2|В инструкции используется базовая форма.
+T|It's next to the station.
+S|Объясни путь по вымышленной карте, используя три ориентира. Попроси повторить сложный участок.
+W|Нарисуй схему двух улиц и напиши четыре простые инструкции.
+N|Ты ищешь библиотеку, но знаешь только станцию. Спроси, рядом ли библиотека.
+@32|Транспорт и билеты|Купить билет и уточнить платформу.
+P|train /treɪn/, bus /bʌs/, ticket /ˈtɪkɪt/, platform /ˈplætfɔːm/. Ударение platform на первом слоге.
+G|A ticket to + место, a ticket for + событие/время. How long does it take? — длительность. Which platform? — выбор из нескольких.
+V|train=поезд;bus=автобус;return=обратный билет;single=билет в одну сторону;platform=платформа;departure=отправление;arrival=прибытие;fare=стоимость проезда
+F|A return ticket, please.=Билет туда и обратно, пожалуйста.;Which platform is it?=Какая платформа?;How long does it take?=Сколько времени займёт дорога?;The train leaves at ten.=Поезд отправляется в десять.
+R|Ella buys a return ticket to a nearby town. The first train leaves at ten from platform four. Her return train arrives at six in the evening. She checks the board before going to the platform.
+R2|Ella arrives at the platform at nine fifty. The board now shows platform six. She asks a member of staff, who confirms the change. Ella walks to platform six.
+D|Ella:A return ticket to York, please.~Clerk:Here you are. The train leaves at ten.~Ella:Which platform?~Clerk:Platform four.
+Q|Which platform does Ella need?|Two;Four;Six|1|The first train ... platform four.
+Q2|What type of ticket does Ella buy?|A bus pass;A return ticket;A single ticket|1|Она покупает билет туда и обратно.
+Q3|Which platform does Ella go to after checking the new board?|Six;Four;Ten|0|Платформа изменена на шестую.
+X|A ticket ___ York, please.|to;at;on|0|Направление — to.
+T|The train leaves at ten.
+S|Купи два билета с разными направлениями; уточни время, платформу и длительность.
+W|Запиши вымышленный маршрут туда и обратно, используя leaves и arrives.
+N|На табло изменился номер платформы. Уточни его у сотрудника.
+@33|Погода и сезон|Описать погоду и выбрать одежду.
+P|weather /ˈweðə/, windy /ˈwɪndi/, rain /reɪn/, snow /snəʊ/. Weather имеет /ð/, не /d/.
+G|It is cold/sunny; It is raining/snowing. Для погоды английский использует формальное it.
+V|sunny=солнечный;cloudy=облачный;windy=ветреный;cold=холодный;warm=тёплый;rain=дождь;snow=снег;season=сезон
+F|It's cold today.=Сегодня холодно.;It's raining.=Идёт дождь.;Take an umbrella.=Возьми зонт.;What's the weather like?=Какая погода?
+R|It is warm in the morning, but the sky is cloudy. At lunchtime it starts raining. Emma has a light jacket and an umbrella. Her friend has no umbrella, so they wait in a shop until the rain stops.
+R2|After twenty minutes, the rain stops. Emma and her friend leave the shop. It is still cloudy, but the street is dry near the shop door. They walk home together.
+D|Emma:What's the weather like?~Jo:It's raining now.~Emma:Do you have an umbrella?~Jo:No, I don't. Let's wait here.
+Q|Why do they wait?|The shop is closed;It is raining;They are hungry|1|Они ждут, пока дождь прекратится.
+Q2|What does Emma have?|An umbrella;A heavy coat;No jacket|0|У Эммы есть зонт.
+Q3|When do they leave the shop?|Before lunch;When it starts raining;After the rain stops|2|Они выходят после дождя.
+X|___ is snowing.|There;It;He|1|Погода требует формального it.
+T|It's cloudy today.
+S|Опиши погоду в трёх вымышленных городах и предложи подходящую одежду.
+W|Напиши прогноз на три дня простыми фразами, обозначив его как вымышленный.
+N|Вы планировали прогулку, но начался дождь. Предложи другое занятие.
+@34|Свободное время и like|Рассказать о предпочтениях и найти общее хобби.
+P|music /ˈmjuːzɪk/, hobby /ˈhɒbi/, hiking /ˈhaɪkɪŋ/. В music /z/, не /s/.
+G|Like/love/enjoy + существительное или -ing; enjoy не употребляется с to-infinitive. I like reading; I enjoy cooking.
+V|hobby=хобби;music=музыка;film=фильм;hiking=пеший туризм;photography=фотография;gardening=садоводство;reading=чтение;enjoy=получать удовольствие
+F|I like reading.=Я люблю читать.;I enjoy cooking.=Мне нравится готовить.;What do you like doing?=Что тебе нравится делать?;I'm not interested in football.=Я не интересуюсь футболом.
+R|Oleg likes reading and hiking. His friend Max enjoys taking photos. On Saturdays they walk in the park together. Oleg brings a book and Max brings a camera. They both enjoy being outside.
+R2|On Sunday, Max sends Oleg three photos from the park. Oleg sends Max the name of a good book. They plan another walk for the next Saturday.
+D|Max:What do you like doing at weekends?~Oleg:I like hiking.~Max:I enjoy photography. Shall we walk in the park?~Oleg:Yes, great idea.
+Q|What does Max bring?|A book;A camera;A football|1|Max brings a camera.
+Q2|What does Oleg like?|Cooking and swimming;Taking photos only;Reading and hiking|2|Олег любит чтение и походы.
+Q3|What does Max send on Sunday?|A ticket;Three photos;A book|1|Макс отправляет три фотографии.
+X|I enjoy ___ photos.|take;to take;taking|2|После enjoy глагол в форме -ing.
+T|I enjoy taking photos.
+S|Сравни три хобби, спроси о предпочтениях и предложи одно совместное занятие.
+W|Напиши пять предложений о свободном времени, используя like и enjoy.
+N|Друг не любит спорт. Предложи альтернативу и уточни, нравится ли она ему.
+@35|Предложения и приглашения|Пригласить человека и принять или отклонить приглашение.
+P|would /wʊd/, like /laɪk/, shall /ʃæl/. В would не произносится l. Сокращение I'd /aɪd/.
+G|Would you like to + глагол? Let's + глагол. Yes, I'd love to. Sorry, I can't. Не требуется выдумывать причину отказа.
+V|invite=приглашать;join=присоединяться;meet=встречаться;cinema=кинотеатр;concert=концерт;busy=занятый;instead=вместо этого;tomorrow=завтра
+F|Would you like to join us?=Хочешь присоединиться?;I'd love to.=С удовольствием.;Sorry, I can't tonight.=Извини, сегодня вечером не могу.;Let's meet tomorrow.=Давай встретимся завтра.
+R|Jade invites Tom to a film on Tuesday. Tom has an English class that evening. He cannot go, but he is free on Wednesday. Jade checks the cinema schedule and they agree to meet on Wednesday.
+R2|The Wednesday film starts at seven. Jade buys two tickets online. Tom sends a message to confirm he can arrive at half past six. They plan to meet outside the cinema.
+D|Jade:Would you like to see a film tonight?~Tom:I'd love to, but I'm busy.~Jade:How about tomorrow?~Tom:Yes, let's meet at seven.
+Q|When do they agree to meet?|Tuesday;Wednesday;Friday|1|They agree to meet on Wednesday.
+Q2|Why can't Tom go on Tuesday?|He is away;He has an English class;The cinema is closed|1|Во вторник у него английский.
+Q3|Where do they plan to meet?|Outside the cinema;At school;At the station|0|Они договариваются встретиться у кинотеатра.
+X|Let's ___ at seven.|to meet;meeting;meet|2|После let's базовая форма.
+T|Would you like to join us?
+S|Пригласи собеседника на две разные встречи; один раз откажись и предложи другое время.
+W|Напиши приглашение и ответ с переносом встречи на другой день.
+N|Тебя пригласили на мероприятие во время работы. Откажись вежливо и предложи время.
+@36|Past Simple: was/were|Рассказать, где ты был вчера.
+P|was /wɒz/ или слабое /wəz/, were /wɜː/ или /wə/. Сравни where/were; они различаются по гласной в большинстве акцентов.
+G|I/he/she/it was; you/we/they were. Wasn't, weren't. Were you at home? Yes, I was. Yesterday указывает на прошлое.
+V|yesterday=вчера;last night=вчера вечером;at home=дома;at work=на работе;away=в отъезде;ill=больной;quiet=тихий;meeting=совещание
+F|I was at home.=Я был дома.;We were at work.=Мы были на работе.;Were you busy?=Ты был занят?;She wasn't there.=Её там не было.
+R|Yesterday the office was quiet. Three people were away. Nina was at a meeting in town. Mark was at his desk all morning. The manager was not in the office until two.
+R2|At three, Nina was back at the office. The manager was there, too. Mark was in the kitchen for a short break. The three people who were away did not return.
+D|Nina:Were you at work yesterday?~Mark:Yes, I was.~Nina:Was the manager there?~Mark:Not until two.
+Q|Where was Nina?|At home;At a meeting;At her desk|1|Nina was at a meeting in town.
+Q2|Who was at his desk all morning?|Mark;The manager;Nina|0|Марк был за столом всё утро.
+Q3|Was Nina back at three?|No;The text does not say;Yes|2|В три Нина вернулась.
+X|They ___ away yesterday.|was;were;are|1|Прошедшая форма для they — were.
+T|We were at work yesterday.
+S|Расскажи о вчерашнем дне с was/were, задай два вопроса о местонахождении.
+W|Запиши пять предложений о вчерашнем вечере, включая отрицание.
+N|Коллега ищет участника вчерашнего совещания. Сообщи, кто был на месте.
+@37|Past Simple: правильные глаголы|Рассказать о завершённых действиях.
+P|worked /wɜːkt/, played /pleɪd/, wanted /ˈwɒntɪd/. -ed звучит /t/, /d/ или /ɪd/ по последнему звуку основы.
+G|Для регулярного Past Simple добавляем -ed, после e — -d: work→worked, live→lived. Study→studied. Did + базовая форма для вопросов и отрицаний.
+V|visit=посещать;finish=заканчивать;call=звонить;clean=чистить;open=открывать;close=закрывать;study=учиться;arrive=прибывать
+F|I called her yesterday.=Я позвонил ей вчера.;We finished at six.=Мы закончили в шесть.;Did you visit the museum?=Ты посетил музей?;I didn't call him.=Я ему не звонил.
+R|On Saturday, Lena visited her friend. They cooked lunch, watched a film and talked for two hours. Lena arrived home at seven. She studied English for twenty minutes before bed.
+R2|On Sunday morning Lena called her friend again. They planned another visit. In the afternoon, Lena cleaned her room and listened to music. She did not watch another film.
+D|Friend:Did you visit Mia yesterday?~Lena:Yes, I did.~Friend:What did you do?~Lena:We cooked and watched a film.
+Q|What did Lena do before bed?|Called Mia;Studied English;Cleaned the house|1|She studied English ... before bed.
+Q2|When did Lena arrive home on Saturday?|At six;At nine;At seven|2|В субботу она вернулась в семь.
+Q3|What did Lena clean on Sunday?|The kitchen at work;Her room;Her friend's room|1|В воскресенье она убрала свою комнату.
+X|Did you ___ the film?|watched;watch;watching|1|После did базовая форма.
+T|We finished at six.
+S|Расскажи о четырёх завершённых действиях; произнеси три варианта -ed.
+W|Напиши мини-дневник из шести предложений и два вопроса к нему.
+N|Друг спрашивает, чем ты занимался в выходные. Ответь последовательно и спроси о его дне.
+@38|Past Simple: неправильные глаголы|Рассказать о поездке и покупках в прошлом.
+P|went /went/, bought /bɔːt/, saw /sɔː/, took /tʊk/. Не добавляй -ed к этим формам.
+G|Go→went, buy→bought, see→saw, take→took, eat→ate, come→came. Did you go? I didn't go. Только утверждение имеет неправильную прошедшую форму.
+V|go=идти;buy=покупать;see=видеть;take=брать;eat=есть;come=приходить;find=находить;leave=уходить
+F|I went to town.=Я ездил в город.;We bought tickets.=Мы купили билеты.;She saw a friend.=Она увидела друга.;Did you take a bus?=Ты поехал на автобусе?
+R|Last Sunday, Kai went to town by bus. He bought a book and saw an old friend. They ate lunch together. Kai took the bus home at four and found his keys in his coat pocket.
+R2|At home, Kai put the book on a shelf. He called his friend and thanked him for lunch. Then he made tea and read the first two pages.
+D|Friend:Did you go to town?~Kai:Yes, I took the bus.~Friend:What did you buy?~Kai:A book for my English class.
+Q|What did Kai buy?|A coat;A book;A bag|1|He bought a book.
+Q2|How did Kai go to town?|On foot;By bus;By train|1|Он ехал автобусом.
+Q3|How many pages did Kai read at home?|Two;Four;Ten|0|Он прочитал первые две страницы.
+X|I ___ to town yesterday.|goed;went;go|1|Go → went.
+T|We bought tickets yesterday.
+S|Перескажи поездку Кая своими словами, затем расскажи о своей вымышленной поездке.
+W|Напиши восемь пар base/past и четыре предложения с ними.
+N|Попроси друга рассказать, что он купил и как добрался домой.
+@39|Планы: going to|Объяснить намерения на ближайшие дни.
+P|going /ˈɡəʊɪŋ/, tomorrow /təˈmɒrəʊ/, weekend /ˌwiːkˈend/. В going не произноси отдельный /g/ после /ŋ/.
+G|Be going to + базовый глагол для намерений. I am going to visit; She is going to cook. Согласуй be с подлежащим.
+V|plan=план;visit=посещать;travel=путешествовать;prepare=готовиться;repair=ремонтировать;learn=учить;next week=на следующей неделе;tonight=сегодня вечером
+F|I'm going to study tonight.=Я собираюсь учиться вечером.;She's going to travel.=Она собирается путешествовать.;Are you going to cook?=Ты собираешься готовить?;We're going to meet on Friday.=Мы собираемся встретиться в пятницу.
+R|Marta has a plan for the weekend. On Saturday she is going to visit her sister. On Sunday she is going to prepare food for the week. Her friend is going to join her for a walk if the weather is good.
+R2|On Friday Marta checks the weather. It is going to rain on Sunday. She calls her friend and they plan an indoor visit instead of a walk. She keeps her Saturday plan.
+D|Friend:What are you going to do on Sunday?~Marta:I'm going to prepare some food.~Friend:Are you free in the afternoon?~Marta:Yes, let's go for a walk.
+Q|When is Marta going to visit her sister?|Saturday;Sunday;Monday|0|On Saturday she is going to visit her sister.
+Q2|What is Marta going to do on Sunday?|Prepare food;Visit her sister;Go to work|0|В воскресенье она готовит еду на неделю.
+Q3|What do they plan instead of a walk?|A long train journey;A Saturday class;An indoor visit|2|Они выбирают встречу в помещении.
+X|She ___ going to cook.|are;is;am|1|She is going to ... .
+T|I'm going to study tonight.
+S|Расскажи о четырёх планах на неделю; спроси о двух планах собеседника.
+W|Составь короткий план на выходные с тремя намерениями и одним отрицанием.
+N|Один из планов изменился. Объясни, что собираешься делать вместо него.
+@40|Will: решение и предложение помощи|Предложить помощь в момент разговора.
+P|will /wɪl/, I'll /aɪl/, won't /wəʊnt/ (US /woʊnt/). Различай won't и want.
+G|Will + базовая форма. Для решения в момент речи: I'll help. Won't = will not. Не смешивай с заранее намеченным going to.
+V|carry=нести;bring=приносить;send=отправлять;check=проверять;help=помогать;later=позже;soon=скоро;promise=обещание
+F|I'll help you.=Я помогу тебе.;I'll send a message.=Я отправлю сообщение.;I won't be late.=Я не опоздаю.;Will you call me?=Ты позвонишь мне?
+R|At the club, Dan has two heavy boxes. Mia sees him and offers to help. She carries one box. Dan says he will bring the chairs later. They agree to finish the room before the lesson.
+R2|Mia sees that the room needs more tables. Dan says, “I'll ask the club manager.” The manager offers two tables. Mia and Dan put the chairs next to them.
+D|Dan:These boxes are heavy.~Mia:I'll carry one.~Dan:Thanks. I'll bring the chairs later.~Mia:Great. I'll open the door.
+Q|What will Dan bring later?|Chairs;A table;A bag|0|Dan says he will bring the chairs later.
+Q2|Who carries one of the boxes?|Dan;The manager;Mia|2|Миа несёт одну коробку.
+Q3|How many tables does the manager offer?|Three;Two;One|1|Руководитель предлагает два стола.
+X|I'll ___ the door.|opens;open;to open|1|После will базовая форма.
+T|I'll send a message later.
+S|Отреагируй на три просьбы о помощи; предложи только то, что можешь выполнить.
+W|Напиши короткий диалог, где один план заранее, а одно решение принято в момент речи.
+N|Друг не может донести сумку. Предложи помощь и уточни, куда её нести.
+@41|Сравнение: comparative|Сравнить два варианта покупки.
+P|cheap /tʃiːp/, cheaper /ˈtʃiːpə/, better /ˈbetə/. Не смешивай cheap и chip.
+G|Короткие прилагательные: small→smaller, big→bigger. Длинные: more expensive. Good→better. Используем than, не then.
+V|cheap=дешёвый;expensive=дорогой;small=маленький;large=большой;light=лёгкий;heavy=тяжёлый;better=лучше;worse=хуже
+F|This bag is cheaper.=Эта сумка дешевле.;The blue one is larger.=Синяя больше.;It's more expensive than that one.=Это дороже того варианта.;Which is better?=Какой лучше?
+R|Nora compares two bags. The red bag is cheaper but smaller. The blue bag is larger and lighter. Nora needs space for books, so she buys the blue bag even though it costs more.
+R2|The shop assistant shows Nora a third bag. It is larger than the red one, but heavier than the blue one. Nora keeps her first choice and pays for the blue bag.
+D|Nora:Which bag is lighter?~Seller:The blue one.~Nora:Is it more expensive?~Seller:Yes, but it's larger, too.
+Q|Why does Nora choose the blue bag?|It is cheaper;It is larger;It is red|1|She needs space for books.
+Q2|Which bag is cheaper at first?|Both cost the same;The red bag;The blue bag|1|Красная сумка дешевле.
+Q3|Is the third bag lighter than the blue one?|No;Yes;They have the same weight|0|Третья сумка тяжелее синей.
+X|This bag is ___ than that one.|more cheap;cheaper;cheapest|1|Cheap — короткое прилагательное: cheaper.
+T|The blue one is larger.
+S|Сравни два предмета по цене, размеру и весу; объясни выбор.
+W|Сделай таблицу двух вымышленных товаров и напиши пять сравнений.
+N|Более дешёвый вариант не подходит по размеру. Объясни продавцу причину выбора.
+@42|Superlative и выбор|Выбрать один вариант из трёх и объяснить критерий.
+P|best /best/, worst /wɜːst/, fastest /ˈfɑːstɪst/. Произноси конечный /st/ в best.
+G|The + -est: the smallest. The most + длинное прилагательное: the most comfortable. Good→best, bad→worst.
+V|fast=быстрый;slow=медленный;comfortable=удобный;best=лучший;worst=худший;choice=выбор;option=вариант;route=маршрут
+F|This is the fastest route.=Это самый быстрый маршрут.;It's the most comfortable seat.=Это самое удобное место.;Which is the cheapest?=Какой самый дешёвый?;That's the best option for me.=Это лучший вариант для меня.
+R|Three buses go to the town centre. Bus 5 is the fastest but the most expensive. Bus 8 is the cheapest. Bus 9 stops near Mia's home, so it is the best option for her.
+R2|Mia checks the timetable for Sunday. Bus 9 does not run on Sunday. Bus 8 stops farther from her home, but it is cheap. She chooses bus 8 for Sunday.
+D|Mia:Which bus is the cheapest?~Clerk:Bus 8.~Mia:Which stops near Park Road?~Clerk:Bus 9.~Mia:That's the best option for me.
+Q|Which bus is the best for Mia?|5;8;9|2|Bus 9 stops near Mia's home.
+Q2|Which bus is the fastest?|Bus 5;Bus 8;Bus 9|0|Автобус 5 самый быстрый.
+Q3|Why does Mia choose bus 8 on Sunday?|Bus 8 is the fastest;Bus 5 stops at her home;Bus 9 does not run|2|Автобус 9 по воскресеньям не ходит.
+X|It is the ___ expensive option.|more;most;much|1|The most + длинное прилагательное.
+T|This is the fastest route.
+S|Сравни три маршрута и обоснуй лучший выбор для разных людей.
+W|Напиши четыре предложения с superlative, включая best и most comfortable.
+N|Самый быстрый маршрут дороже твоего бюджета. Выбери другой и объясни компромисс.
+@43|Здоровье: простое описание самочувствия|Описать симптомы без постановки диагноза.
+P|headache /ˈhedeɪk/, throat /θrəʊt/, cough /kɒf/ (US /kɔf/). В cough gh звучит /f/.
+G|I have a headache/a cough; My throat hurts; I feel tired. How long ...? пока как готовый вопрос о длительности.
+V|headache=головная боль;cough=кашель;throat=горло;temperature=температура;tired=уставший;feel=чувствовать;hurt=болеть;appointment=запись на приём
+F|I have a headache.=У меня болит голова.;My throat hurts.=У меня болит горло.;I feel tired.=Я чувствую усталость.;I'd like an appointment.=Я хотел бы записаться на приём.
+R|Eva feels tired and has a sore throat. She calls a clinic and asks for an appointment. The receptionist asks for her name and offers a time in the afternoon. Eva writes down the time.
+R2|The receptionist repeats the appointment time slowly. Eva asks where the clinic is. She writes the street name next to the time and says thank you. She plans to arrive early.
+D|Receptionist:How can I help?~Eva:I'd like an appointment, please.~Receptionist:Can you come at three?~Eva:Yes, thank you.
+Q|What time is offered?|Two;Three;Four|1|Can you come at three?
+Q2|What symptom does Eva describe?|A broken phone;A sore foot;A sore throat|2|Ева сообщает о боли в горле.
+Q3|What does Eva write next to the time?|A bus price;The street name;A doctor's name|1|Ева записывает название улицы.
+X|I ___ a headache.|am;have;is|1|Have a headache — устойчивое выражение.
+T|I'd like an appointment, please.
+S|Разыграй запись на приём: назови имя, кратко опиши самочувствие, подтверди время.
+W|Напиши вымышленное сообщение о переносе встречи из-за плохого самочувствия.
+N|Ты не расслышал время приёма. Попроси повторить и подтверди дату.
+@44|Should и простые советы|Предложить бытовой совет и отличить его от обязательства.
+P|should /ʃʊd/, shouldn't /ˈʃʊdənt/, must /mʌst/. L в should не произносится.
+G|Should + базовая форма — совет, must — необходимость. Shouldn't — совет не делать. Mustn't — запрет, не то же самое, что don't have to.
+V|rest=отдыхать;early=рано;advice=совет;check=проверять;remember=помнить;forget=забывать;rule=правило;careful=осторожный
+F|You should check the time.=Тебе стоит проверить время.;You shouldn't forget your ticket.=Не стоит забывать билет.;You must show your ticket.=Ты должен показать билет.;You don't have to hurry.=Тебе не нужно спешить.
+R|Ben is planning a train trip. His friend suggests checking the departure time and arriving early. The ticket says passengers must show a valid ticket. Ben does not need to print it because a digital ticket is accepted in this fictional example.
+R2|Ben checks his ticket again. His train leaves at nine thirty. He plans to be at the station at nine. He also saves the ticket on his phone before leaving home.
+D|Ben:Should I print the ticket?~Friend:The notice says a digital ticket is fine.~Ben:Should I arrive early?~Friend:Yes, that's a good idea.
+Q|What must passengers show in this story?|A valid ticket;A printed map;A bag|0|The ticket says passengers must show a valid ticket.
+Q2|What does Ben's friend suggest checking?|The weather at home;The departure time;The café menu|1|Друг советует проверить время отправления.
+Q3|When does Ben plan to arrive at the station?|At nine;At nine thirty;At ten|0|Он планирует прийти в девять.
+X|You should ___ the time.|checking;checks;check|2|После should базовая форма.
+T|You should check the time.
+S|Дай три совета по подготовке к языковому занятию, отличи совет от правила.
+W|Напиши памятку из четырёх советов и двух вымышленных правил клуба.
+N|Друг думает, что совет обязателен. Уточни разницу между should и must.
+@45|Нужды и обязанности: have to|Объяснить, почему не можешь прийти.
+P|have to часто /hæf tə/, has to /hæs tə/. Need /niːd/, don't need to. Слушай связную речь.
+G|I have to work; she has to work; Do you have to work? I don't have to work означает отсутствие необходимости, не запрет.
+V|have to=быть вынужденным;need to=нужно;shift=смена;deadline=срок;task=задание;free=свободный;necessary=необходимый;optional=необязательный
+F|I have to work tonight.=Мне нужно работать вечером.;She has to leave early.=Ей нужно уйти рано.;Do you have to go?=Тебе нужно идти?;I don't have to stay.=Мне не нужно оставаться.
+R|Liam has to finish a task before five. His English class starts at four, so he cannot attend today. He sends a message to the teacher. Tomorrow he does not have to work late and can join the group.
+R2|The teacher replies that Liam can read the class notes later. Liam finishes work at five and opens the notes at home. He writes two questions for tomorrow's lesson.
+D|Teacher:Can you come today?~Liam:Sorry, I have to finish a task.~Teacher:How about tomorrow?~Liam:Tomorrow is fine. I don't have to work late.
+Q|Why can't Liam attend today?|He has a task;He is ill;He lost his ticket|0|He has to finish a task before five.
+Q2|When does Liam's English class start?|At four;At five;At six|0|Урок начинается в четыре.
+Q3|What does Liam write for tomorrow?|A work report;A new timetable;Two questions|2|Он пишет два вопроса к следующему уроку.
+X|She ___ to leave early.|have;has;having|1|She has to.
+T|I don't have to stay late.
+S|Объясни три обязательства и два случая, когда обязанности нет; договорись о времени.
+W|Напиши преподавателю краткое сообщение о невозможности прийти и альтернативной дате.
+N|Тебя спрашивают, обязательно ли делать дополнительное упражнение. Объясни, что оно необязательно.
+@46|Объекты me/him/her/us/them|Передать просьбу или сообщение нужному человеку.
+P|me /miː/, him /hɪm/, her /hɜː/, them /ðem/. В связной речи him/her часто ослабляются; учи полную форму сначала.
+G|После глагола/предлога: me, you, him, her, it, us, them. He calls me; I call him. Не используй he как объект.
+V|call=звонить;email=писать по электронной почте;show=показывать;give=давать;ask=спрашивать;tell=сообщать;meet=встречать;wait for=ждать
+F|Please call me.=Пожалуйста, позвони мне.;Show her the map.=Покажи ей карту.;I'll wait for them.=Я буду ждать их.;Can you help us?=Можешь нам помочь?
+R|Ola has a message for her colleagues. She calls Ben and tells him the new meeting time. Ben sends it to Mia. Mia waits for them at the entrance. Nobody shares personal information outside the group.
+R2|Ben asks Mia to tell the others that the meeting is in room twelve. Mia sends them a short message. Ola checks the message and thanks Mia for her help.
+D|Ola:Can you call Ben?~Mia:Yes, I'll call him now.~Ola:Please tell him the new time.~Mia:Okay. I'll wait for you at the entrance.
+Q|Who does Ola call?|Ben;Mia;Nobody|0|She calls Ben.
+Q2|Who sends the message to Mia?|Ola;The other colleagues;Ben|2|Бен пересылает сообщение Миа.
+Q3|Which room is the meeting in?|Room twenty;Room twelve;Room two|1|Совещание в аудитории 12.
+X|Please call ___. (ей)|she;her;hers|1|Her — объектная форма she.
+T|Can you help us?
+S|Переформулируй пять просьб, заменяя имена объектными местоимениями.
+W|Напиши короткую цепочку передачи сообщения между тремя вымышленными людьми.
+N|Сотрудник не знает, кому передать записку. Укажи получателя и попроси сообщить тебе результат.
+@47|Частотность и порядок слов|Сравнить привычки и частоту действий.
+P|always /ˈɔːlweɪz/, often /ˈɒfən/ или /ˈɒftən/, usually /ˈjuːʒuəli/. Оба распространённых варианта often допустимы.
+G|Наречие частотности перед обычным глаголом: I often read. После be: She is always early. Never уже отрицательно по смыслу: I never drive.
+V|always=всегда;usually=обычно;often=часто;sometimes=иногда;rarely=редко;never=никогда;twice=дважды;once=один раз
+F|I usually walk to work.=Обычно я хожу на работу пешком.;She's always early.=Она всегда приходит рано.;I rarely watch TV.=Я редко смотрю телевизор.;I study twice a week.=Я учусь два раза в неделю.
+R|Tom usually studies English after dinner. He sometimes studies before breakfast. His friend always studies in the morning and rarely studies at night. They meet online twice a week to practise together.
+R2|This week Tom is busy on Tuesday. He asks his friend to meet online on Wednesday and Saturday instead. His friend agrees. They still practise two times that week.
+D|Tom:How often do you study?~Friend:Every morning. And you?~Tom:Usually after dinner.~Friend:Let's practise twice a week.
+Q|How often do they meet online?|Every day;Twice a week;Once a month|1|They meet online twice a week.
+Q2|When does Tom usually study?|Only at weekends;After dinner;Before lunch|1|Обычно он занимается после ужина.
+Q3|On which days do they meet this week?|Wednesday and Saturday;Tuesday and Thursday;Monday and Friday|0|Они встречаются в среду и субботу.
+X|She ___ late. (никогда)|never is;is never;does never|1|После be: is never.
+T|I usually study after dinner.
+S|Составь пять ответов на How often ...? и сравни свои привычки с вымышленным партнёром.
+W|Запиши недельный график повторения с always, usually, sometimes и twice.
+N|Тебе предлагают практику каждый вечер, но ты свободен дважды в неделю. Предложи реальный график.
+@48|Наречия образа действия|Попросить говорить медленнее и объяснить способ действия.
+P|slowly /ˈsləʊli/, clearly /ˈklɪəli/, carefully /ˈkeəfəli/. Good /ɡʊd/ — прилагательное, well /wel/ — наречие.
+G|Adjective описывает предмет: a slow speaker. Adverb описывает действие: speak slowly. Good→well; fast может быть и наречием: speak fast.
+V|slowly=медленно;quickly=быстро;clearly=ясно;carefully=внимательно;well=хорошо;fast=быстро;quietly=тихо;loudly=громко
+F|Please speak slowly.=Говорите медленнее, пожалуйста.;She speaks clearly.=Она говорит ясно.;He writes well.=Он хорошо пишет.;Read the message carefully.=Прочитай сообщение внимательно.
+R|At the language club, Jo speaks very fast. Her partner cannot understand every word. Jo slows down and speaks clearly. The partner understands the question and answers in English. They agree to practise short conversations.
+R2|The partner asks Jo to repeat a new word slowly. Jo repeats it twice and gives a short example. Then the partner uses the word in a sentence. Jo understands it.
+D|Partner:Could you speak more slowly?~Jo:Of course. Is that better?~Partner:Yes, I can understand you now.~Jo:Great. Let's try again.
+Q|What helps the partner?|Jo speaks faster;Jo speaks clearly;Jo writes a report|1|Jo slows down and speaks clearly.
+Q2|Why does the partner have difficulty at first?|Jo speaks too fast;Jo is absent;The partner has no book|0|Джо говорит слишком быстро.
+Q3|How many times does Jo repeat the new word?|Once;Three times;Twice|2|Она повторяет слово дважды.
+X|He speaks English ___.|good;well;goodly|1|Для действия speak используется well.
+T|Please speak more slowly.
+S|Попроси говорить медленнее, громче или яснее в трёх разных ситуациях.
+W|Напиши четыре инструкции для языковой практики с наречиями и два примера good/well.
+N|В телефонном разговоре плохой звук. Попроси повторить медленно и подтвердить ключевое слово.
+@49|Повелительные формы и простая инструкция|Объяснить безопасную последовательность действий в приложении.
+P|first /fɜːst/, next /nekst/, then /ðen/, finally /ˈfaɪnəli/. Then отличается от than по гласной.
+G|Базовый глагол в инструкции: Open the app. Отрицание: Don't close the page. First, next, then, finally обозначают порядок.
+V|open=открывать;close=закрывать;tap=нажимать;choose=выбирать;save=сохранять;type=вводить;first=сначала;finally=наконец
+F|First, open the app.=Сначала открой приложение.;Tap the button.=Нажми кнопку.;Don't close the page.=Не закрывай страницу.;Finally, save your answer.=Наконец сохрани ответ.
+R|A learner opens an English exercise. First, she reads the question. Next, she types an answer. She checks the spelling before saving it. Finally, she opens the next exercise. She keeps her draft if she needs more time.
+R2|In the next exercise, the learner does not know one word. She writes a short note and saves her draft. Later she checks the word and returns to finish the exercise.
+D|Learner:What do I do first?~Tutor:Read the question.~Learner:And then?~Tutor:Type your answer and check it before you save.
+Q|What does she do before saving?|Checks spelling;Closes the app;Opens a new exercise|0|She checks the spelling before saving it.
+Q2|What does the learner do first?|Saves the answer;Opens the next exercise;Reads the question|2|Сначала она читает вопрос.
+Q3|What does she save when she needs more time?|A new password;Her draft;The next question|1|Она сохраняет черновик.
+X|___ close the page before saving.|Not;Don't;Doesn't|1|Отрицательная инструкция: Don't + глагол.
+T|Finally, save your answer.
+S|Объясни партнёру, как сохранить учебный черновик, не предполагая конкретное устройство.
+W|Напиши пять последовательных инструкций для простого языкового упражнения.
+N|Партнёр собирается закрыть несохранённый черновик. Предупреди и предложи следующий шаг.
+@50|Простые связки: and, but, because, so|Соединить факты, причины и результат.
+P|because /bɪˈkɒz/, so /səʊ/, but /bʌt/ (слабое /bət/). Выделяй голосом важный факт.
+G|And добавляет, but противопоставляет, because вводит причину, so — следствие. I stayed home because it rained. It rained, so I stayed home.
+V|and=и;but=но;because=потому что;so=поэтому;reason=причина;result=результат;late=поздно;change=изменение
+F|I'm tired but happy.=Я устал, но доволен.;I stayed home because it rained.=Я остался дома, потому что шёл дождь.;It rained, so I stayed home.=Шёл дождь, поэтому я остался дома.;I bought tea and bread.=Я купил чай и хлеб.
+R|Nina wants to go to the park, but it is raining. She stays at home because the weather is bad. She makes tea and reads a book. Her friend is free, so they practise English online.
+R2|Later the rain stops, so Nina opens the window. Her friend has to work, but they agree to speak again tomorrow. Nina writes three new English sentences before dinner.
+D|Friend:Why are you at home?~Nina:Because it's raining.~Friend:I'm free, so we can study together.~Nina:Great! Let's call at six.
+Q|Why does Nina stay home?|Because it is raining;Because she is ill;Because the park is closed|0|She stays at home because the weather is bad.
+Q2|What does Nina make at home?|Soup;Tea;Coffee|1|Нина делает чай.
+Q3|Why do they stop practising together?|Her friend has to work;Nina loses her book;The weather gets worse|0|Другу нужно работать.
+X|It is raining, ___ we are staying home.|because;so;but|1|So вводит следствие.
+T|I'm tired but happy.
+S|Объясни три причины и три следствия; переформулируй одно предложение с because в вариант с so.
+W|Напиши связный рассказ из шести предложений об изменении плана, используя все четыре связки.
+N|Ты пропустил занятие из-за поездки. Объясни причину и предложи решение.
+@51|Гостиница: регистрация|Сообщить данные вымышленной брони и уточнить условия.
+P|reservation /ˌrezəˈveɪʃən/, reception /rɪˈsepʃən/, guest /ɡest/. У reservation основное ударение на -va-.
+G|I have a reservation under the name ... . Is breakfast included? — готовая конструкция пассива. Could I ...? — вежливый запрос.
+V|reservation=бронирование;reception=стойка регистрации;guest=гость;key card=ключ-карта;breakfast=завтрак;included=включённый;check in=зарегистрироваться;check out=выехать
+F|I have a reservation.=У меня есть бронь.;Is breakfast included?=Завтрак включён?;What time is check-out?=Во сколько выезд?;Could I have the Wi-Fi password?=Можно пароль от Wi-Fi?
+R|Alex arrives at a hotel. He has a reservation for two nights. Breakfast is included and check-out is at eleven. The receptionist gives him a key card for room 204 and explains where the lift is.
+R2|Alex goes to room 204 and checks the key card. Later he asks when breakfast starts. The receptionist says it starts at seven. Alex writes the time on his phone.
+D|Alex:Hello, I have a reservation.~Receptionist:May I have your name?~Alex:Alex Reed. Is breakfast included?~Receptionist:Yes, it is. Check-out is at eleven.~Alex:Thank you.
+Q|When is check-out?|Ten;Eleven;Twelve|1|Check-out is at eleven.
+Q2|How long is Alex staying?|Two nights;One night;Three nights|0|Бронь на две ночи.
+Q3|When does breakfast start?|At eleven;At nine;At seven|2|Завтрак начинается в семь.
+X|Is breakfast ___?|include;included;including|1|Included — причастие в данной конструкции.
+T|I have a reservation for two nights.
+S|Разыграй регистрацию с вымышленным именем, спроси время завтрака и выезда.
+W|Составь короткое письмо в отель с тремя вопросами, не вводя реальные личные данные.
+N|В номере нет обещанной вещи. Спроси на стойке, могут ли её предоставить.
+@52|Телефон и сообщение|Оставить ясное сообщение и уточнить обратный звонок.
+P|message /ˈmesɪdʒ/, phone /fəʊn/, number /ˈnʌmbə/. В phone ph передаёт /f/.
+G|Can I speak to ...? Could you ask him to call me? Ask + объект + to + глагол. Tell him the time — без to перед существительным.
+V|message=сообщение;caller=звонящий;answer=отвечать;leave a message=оставить сообщение;call back=перезвонить;line=линия;available=доступный;repeat=повторять
+F|Can I speak to Mia?=Можно поговорить с Мией?;Can I leave a message?=Можно оставить сообщение?;Could you ask her to call me?=Не могли бы вы попросить её перезвонить?;I'll call back later.=Я перезвоню позже.
+R|Ben calls a language school, but the teacher is in class. The receptionist asks him to leave a message. Ben gives a fictional contact number and says he is free after four. The receptionist repeats the message.
+R2|The teacher reads the message after class. She calls Ben at half past four. He asks about the next lesson. They agree to meet on Thursday at five.
+D|Ben:Can I speak to the teacher?~Receptionist:She's in class. Can I take a message?~Ben:Please ask her to call me after four.~Receptionist:After four. Okay.
+Q|When is Ben free?|Before four;After four;At noon|1|He is free after four.
+Q2|Why can't Ben speak to the teacher at first?|She is at home;She is on holiday;She is in class|2|Учитель ведёт занятие.
+Q3|When does the teacher call Ben?|At noon;At half past four;At five on Thursday|1|Она звонит в 4:30.
+X|Please ask her ___ me.|call;to call;calling|1|Ask + объект + to-infinitive.
+T|Can I leave a message?
+S|Оставь три коротких голосовых сообщения с вымышленными контактами и временем звонка.
+W|Запиши сообщение по схеме: кто звонит, кому, зачем, когда удобно ответить.
+N|Ты не уверен, что номер записали правильно. Попроси повторить цифры.
+@53|Покупка и возврат товара|Описать простую проблему с покупкой.
+P|receipt /rɪˈsiːt/, return /rɪˈtɜːn/, refund /ˈriːfʌnd/ (существительное). В receipt p не произносится.
+G|I bought ... yesterday; It doesn't work; I'd like to return it. Вопрос Do I need ...? не обещает право на возврат.
+V|receipt=чек;return=возвращать;refund=возврат денег;exchange=обмен;broken=сломанный;wrong=неправильный;customer=покупатель;shop assistant=продавец-консультант
+F|I'd like to return this.=Я хотел бы это вернуть.;It doesn't work.=Это не работает.;Do I need the receipt?=Нужен ли чек?;Can I exchange it?=Можно это обменять?
+R|Tina bought headphones yesterday, but one side does not work. She takes them to the shop with the receipt. The assistant checks the item and explains the shop's return process. Tina asks whether she can exchange them.
+R2|The assistant offers a new pair of headphones. Tina asks to check them before leaving. Both sides work in the shop. She accepts the exchange and keeps the new receipt.
+D|Tina:I'd like to return these headphones.~Assistant:What's the problem?~Tina:One side doesn't work.~Assistant:Do you have the receipt?~Tina:Yes, here it is.
+Q|What is wrong with the headphones?|One side doesn't work;They are too large;They are the wrong colour|0|One side does not work.
+Q2|What does Tina bring to the shop?|A bank card only;The headphones and receipt;A new phone|1|Тина приносит наушники и чек.
+Q3|What does Tina check before leaving?|That both sides work;The shop timetable;The price of a phone|0|Она проверяет оба канала наушников.
+X|It doesn't ___.|works;work;working|1|После doesn't базовая форма.
+T|Do I need the receipt?
+S|Разыграй обращение о возврате: дата покупки, проблема, вопрос о возможном решении.
+W|Напиши короткое сообщение в поддержку с описанием неисправности без необоснованных обвинений.
+N|Ты не знаешь правила возврата магазина. Спроси, а не утверждай, что возврат гарантирован.
+@54|Прилагательные чувств и причин|Описать эмоции и их источник.
+P|bored /bɔːd/, boring /ˈbɔːrɪŋ/, interested /ˈɪntrəstɪd/, interesting /ˈɪntrəstɪŋ/. Ударение на первом слоге.
+G|-ed часто описывает переживание человека, -ing — то, что вызывает чувство. I'm bored. The film is boring. I'm interested in ... .
+V|bored=скучающий;boring=скучный;interested=заинтересованный;interesting=интересный;excited=взволнованный;exciting=увлекательный;tired=уставший;tiring=утомительный
+F|I'm interested in English.=Я интересуюсь английским.;The book is interesting.=Книга интересная.;I'm tired after work.=Я устал после работы.;The trip was exciting.=Поездка была увлекательной.
+R|Jo starts an online English course. The first video is interesting, but the long exercise is tiring. Jo feels tired after work and takes a short break. She returns to the lesson because she is interested in the topic.
+R2|After the break, Jo finishes a shorter exercise. She feels pleased because she gets most answers right. She decides to continue tomorrow rather than study when she is very tired.
+D|Friend:How was the lesson?~Jo:Interesting, but a little tiring.~Friend:Are you bored with English?~Jo:No, I'm interested. I just need a break.
+Q|How does Jo feel after work?|Tired;Bored with English;Angry|0|Jo feels tired after work.
+Q2|Why does Jo return to the lesson?|She is interested in the topic;The video is boring;She has no break|0|Ей интересна тема.
+Q3|How does she feel after the shorter exercise?|Angry;Bored;Pleased|2|Она довольна результатом.
+X|The film was ___. I enjoyed it.|interested;interesting;interest|1|Фильм вызывает интерес: interesting.
+T|I'm interested in English.
+S|Опиши три чувства и три причины, сравнив пары -ed/-ing.
+W|Напиши отзыв о вымышленном занятии с двумя парами прилагательных.
+N|Друг считает, что ты потерял интерес, но ты просто устал. Объясни различие.
+@55|Possessive 's и принадлежность|Уточнить владельца найденной вещи.
+P|whose /huːz/, who's /huːz/ — одинаковое звучание, разное написание. Ben's /benz/, Kate's /keɪts/.
+G|Ben's bag — сумка Бена. The students' books — книги нескольких студентов. Whose bag is this? It's mine/yours/hers. Не путай whose и who's.
+V|owner=владелец;lost=потерянный;found=найденный;whose=чей;mine=мой;yours=твой;hers=её;theirs=их
+F|Whose bag is this?=Чья это сумка?;It's Ben's.=Она Бена.;This notebook is mine.=Этот блокнот мой.;These keys are hers.=Эти ключи её.
+R|After class, a blue notebook is on a chair. The teacher asks whose notebook it is. Eva checks her bag. Her notebook is there. Ben notices his name inside the blue notebook and takes it.
+R2|Ben thanks the teacher and puts the notebook in his bag. Eva sees a pen next to the chair. It is the teacher's pen. She returns it to the teacher.
+D|Teacher:Whose notebook is this?~Eva:It isn't mine.~Ben:Can I see it?~Teacher:Of course.~Ben:That's mine. My name is inside.
+Q|Whose notebook is on the chair?|Eva's;Ben's;The teacher's|1|Ben notices his name inside.
+Q2|Where is Eva's notebook?|On the chair;On the teacher's desk;In her bag|2|Тетрадь Евы в её сумке.
+Q3|Whose pen is next to the chair?|Eva's;The teacher's;Ben's|1|Ручка принадлежит учителю.
+X|Чья это сумка?|Who's bag is this?;Whose bag is this?;Who bag is this?|1|Whose спрашивает о принадлежности.
+T|This notebook is mine.
+S|Разыграй поиск владельца трёх предметов; используй mine, yours и possessive 's.
+W|Составь пять вопросов и ответов о принадлежности вещей.
+N|Ты нашёл чужие ключи. Спроси, чьи они, не называя незнакомого человека владельцем без проверки.
+@56|Present Simple или Continuous|Различить привычку и временное действие.
+P|usually /ˈjuːʒuəli/, today /təˈdeɪ/, now /naʊ/. Ударение на слове today помогает показать контраст.
+G|I usually work at home (привычка). Today I'm working in the office (временно). Know, like, need обычно не употребляются в Continuous в своих обычных значениях.
+V|normally=обычно;today=сегодня;at the moment=в данный момент;temporary=временный;routine=распорядок;work from home=работать из дома;office=офис;stay=оставаться
+F|I usually work at home.=Обычно я работаю дома.;Today I'm working in the office.=Сегодня я работаю в офисе.;What are you doing now?=Что делаешь сейчас?;I know the answer.=Я знаю ответ.
+R|Mia normally works from home. This week she is working in the office because her team has a project. She usually takes lunch at noon, but today she is having lunch at one. She likes both routines.
+R2|On Friday, Mia is having lunch with her team in the office. Next week she is going to work at home again. She normally starts at eight, and this week she starts at eight too.
+D|Friend:Do you usually work at home?~Mia:Yes, but this week I'm working in the office.~Friend:Are you free at noon?~Mia:Not today. I'm having lunch at one.
+Q|Where is Mia working this week?|At home;In the office;In a café|1|This week she is working in the office.
+Q2|What time does Mia usually have lunch?|At eight;At noon;At one|1|Обычно она обедает в полдень.
+Q3|Where is she going to work next week?|At home;In the office;At a café|0|На следующей неделе Миа снова работает дома.
+X|I ___ the answer.|am knowing;know;knowing|1|Know в этом значении обычно Simple.
+T|Today I'm working in the office.
+S|Сравни свой обычный день и вымышленный необычный день четырьмя парами предложений.
+W|Напиши сообщение коллеге о временном изменении расписания и двух привычках.
+N|Друг звонит в обычное время обеда, но сегодня график другой. Объясни контраст.
+@57|Простой рассказ о прошлом|Расположить события по порядку и дать краткий пересказ.
+P|before /bɪˈfɔː/, after /ˈɑːftə/, then /ðen/, ago /əˈɡəʊ/. After имеет начальное ударение.
+G|Past Simple для завершённых событий: I left, I arrived. Two days ago — два дня назад. Before/after + событие или время, then — следующая стадия.
+V|before=до;after=после;then=затем;ago=назад;journey=поездка;miss=пропускать;catch=успевать на транспорт;finally=наконец
+F|I left two hours ago.=Я ушёл два часа назад.;Then I caught a bus.=Затем я сел на автобус.;After lunch, we went home.=После обеда мы пошли домой.;Finally, we arrived.=Наконец мы прибыли.
+R|Last Friday, Ali left home early. He missed the first bus but caught the next one. After the class, he met a friend for lunch. Then they walked to the station. Ali arrived home before six.
+R2|At home, Ali found a message from his friend. He replied and told him he enjoyed the day. He made dinner and checked the bus times for the next class.
+D|Friend:How was your day?~Ali:I missed the first bus.~Friend:Were you late for class?~Ali:No. I caught the next bus and arrived on time.
+Q|What happened after class?|He went home immediately;He met a friend;He missed a bus|1|After the class, he met a friend.
+Q2|Which bus did Ali catch?|The next bus;The first bus;No bus|0|Он успел на следующий автобус.
+Q3|What did Ali check at home?|The lunch bill;The classroom door;Bus times|2|Али проверил время автобусов.
+X|I left two hours ___.|before;ago;after|1|Ago отсчитывает время назад от настоящего.
+T|I left two hours ago.
+S|Перескажи историю в пяти предложениях без чтения; задай вопрос о пропущенном автобусе.
+W|Напиши короткий рассказ о вымышленной поездке с before, after, then и finally.
+N|Объясни другу, почему ты думал, что опоздаешь, и что произошло на самом деле.
+@58|Вежливые просьбы: can/could|Уточнить информацию без резкости.
+P|could /kʊd/, please /pliːz/, excuse /ɪkˈskjuːz/ (глагол). Could произносится без l.
+G|Can you ...? и Could you ...? — просьбы; could часто мягче. Could I ...? — просьба о разрешении. После can/could нет to.
+V|repeat=повторять;explain=объяснять;show=показывать;borrow=одалживать;lend=давать взаймы;move=передвигать;seat=место;permission=разрешение
+F|Could you repeat that, please?=Не могли бы вы повторить?;Could I borrow your pen?=Можно одолжить вашу ручку?;Can you show me?=Можете показать?;Would you mind moving your bag?=Не могли бы вы убрать сумку?
+R|In a class, Dan cannot see the board because a bag is on the desk in front of him. He politely asks the owner to move it. The owner agrees. Later Dan borrows a pen and returns it after class.
+R2|After class, Dan sees the owner of the bag at the door. He says thank you again. The owner asks if Dan can help with a book. Dan carries the book to the teacher's desk.
+D|Dan:Excuse me, could you move your bag, please?~Owner:Of course. Sorry about that.~Dan:Thank you. Could I borrow a pen, too?~Owner:Sure. Here you are.
+Q|Why does Dan ask the owner to move the bag?|He cannot see the board;He wants the bag;The bag is broken|0|The bag blocks his view of the board.
+Q2|What does Dan borrow later?|A bag;A book;A pen|2|Позже Дэн одалживает ручку.
+Q3|Where does Dan carry the book?|To the café;To the teacher's desk;To the door|1|Он относит книгу на стол учителя.
+X|Could you ___ that, please?|to repeat;repeat;repeating|1|После could базовая форма.
+T|Could I borrow your pen?
+S|Попроси повторить, одолжить предмет, показать дорогу и освободить место; в одном случае прими отказ.
+W|Перепиши четыре резкие команды как вежливые просьбы.
+N|Собеседник не может выполнить просьбу. Поблагодари и предложи другое решение.
+@59|Подготовка к A2: настоящее, прошлое и планы|Различать временные формы в связном сообщении.
+P|Повтори -s, -ed, -ing; произнеси works/worked/working с различными окончаниями. Сравни yesterday и tomorrow по ударным слогам.
+G|Present Simple для привычки, Continuous для текущего процесса, Past Simple для завершённого, going to для намерения. Временные слова помогают, но выбирай форму по смыслу.
+V|routine=распорядок;experience=опыт;plan=план;last week=на прошлой неделе;next week=на следующей неделе;currently=в настоящее время;improve=улучшать;practise=практиковаться
+F|I usually practise at home.=Обычно я практикуюсь дома.;I'm studying now.=Я сейчас учусь.;I visited a friend yesterday.=Вчера я навестил друга.;I'm going to join a class.=Я собираюсь записаться на занятие.
+R|Eva usually studies English at home. Last week she visited a language club and met two new people. Now she is writing a message to one of them. Next week she is going to attend another meeting and practise speaking.
+R2|Eva sends the message and asks her new friend about Saturday. The friend says the next meeting is at eleven. Eva writes the time in her calendar and plans to bring a notebook.
+D|Friend:Did you enjoy the club?~Eva:Yes, I met two new people.~Friend:What are you doing now?~Eva:I'm writing to one of them.~Friend:Are you going to return next week?~Eva:Yes, I am.
+Q|What is Eva doing now?|Meeting people;Writing a message;Travelling|1|Now she is writing a message.
+Q2|What did Eva do last week?|Wrote the message;Visited a language club;Stayed at home|1|На прошлой неделе она посетила разговорный клуб.
+Q3|What is the time of the next meeting?|Eleven;Ten;Nine|0|Следующая встреча в одиннадцать.
+X|Last week she ___ a club.|visits;visited;is visiting|1|Last week — завершённый период в данном рассказе.
+T|I'm going to attend another meeting.
+S|Расскажи о привычке, вчерашнем событии, текущем действии и плане; партнёр задаёт по одному вопросу к каждой части.
+W|Напиши восемь связанных предложений об обучении, используя четыре временные формы. Проверь согласование и did.
+N|Договорись о следующей встрече, рассказав сначала, что произошло на предыдущей.
+@60|Итог A1: самостоятельная коммуникация|Применить изученное в новой бытовой ситуации.
+P|Выбери пять трудных слов из предыдущих занятий, сравни их с TTS и произнеси в контексте. Самооценка не заменяет фонетическую экспертизу.
+G|Повтори вопросы с be/do/did/can, настоящее и прошедшее, планы, количество, принадлежность, предлоги, связки. Это тренировочный итог, не независимый экзамен A1.
+V|schedule=расписание;address=адрес;detail=деталь;confirm=подтверждать;available=доступный;change=изменение;journey=поездка;contact=контакт
+F|Could you confirm the time?=Можете подтвердить время?;I bought a ticket yesterday.=Я купил билет вчера.;I'm going to meet a friend.=Я собираюсь встретиться с другом.;I'll send you the details.=Я пришлю подробности.
+R|A new language club is open on Saturdays. Tom wants to join. He bought a bus ticket yesterday, but the timetable has changed. He calls the club, checks the address and asks about the starting time. The receptionist confirms ten o'clock. Tom sends the details to a friend who is going to join him.
+R2|Tom checks the new timetable. The bus leaves at nine fifteen. His friend can meet him at the station at nine. They agree to travel together and arrive before the club opens.
+D|Tom:Hello. Could you confirm the time of the club?~Receptionist:It starts at ten on Saturday.~Tom:Is it near the bus station?~Receptionist:Yes, next to the library.~Tom:Great. I'll send the details to my friend.~Receptionist:See you on Saturday.
+Q|What time does the club start?|Nine;Ten;Eleven|1|It starts at ten on Saturday.
+Q2|What does Tom check on the phone?|The address and starting time;The ticket price;The teacher's name only|0|Он уточняет адрес и время начала.
+Q3|When do the friends agree to meet?|At nine fifteen;At ten;At nine|2|Они встречаются в девять до отправления автобуса.
+X|Could you ___ the address?|confirmed;confirm;to confirm|1|Could + базовый глагол.
+T|I'll send you the details.
+S|Без эталонного диалога разыграй звонок в клуб: представься, объясни изменение маршрута, уточни время и адрес, подтверди договорённость.
+W|Напиши сообщение другу из 60–80 слов с новой датой, временем, местом и причиной изменения. Проверь, что не добавил неподтверждённых фактов.
+N|Друг не сможет приехать к десяти. Предложи уточнить, можно ли прийти позже, и не обещай ответ от имени клуба.

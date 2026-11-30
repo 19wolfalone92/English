@@ -1,0 +1,335 @@
+271
+W|a non-standard case|нестандартный случай
+W|a booking exception|исключение при записи
+W|an unresolved request|нерешённый запрос
+W|an administrative saving|экономия административных ресурсов
+D|Nell|Only after reviewing the exceptions can we estimate the full benefit.|Лишь после рассмотрения исключений мы можем оценить полную выгоду.
+D|Ash|How would a student contact us if none of the categories applied?|Как студент свяжется с нами, если ни одна категория не подходит?
+D|Nell|The form should provide a route to an individual review.|В форме должен быть предусмотрен путь к индивидуальному рассмотрению.
+D|Ash|Then we can measure both routine bookings and unresolved cases.|Тогда мы сможем измерить и обычные записи, и нерешённые случаи.
+P|Efficiency should be assessed across the entire service, including exceptions.|Эффективность следует оценивать по всей услуге, включая исключения.
+R|The team compares two fictional records. One describes routine bookings completed quickly, while the other lists requests that needed further attention. A reduction in administrative time would be less convincing if unresolved requests accumulated elsewhere. The revised assessment includes both records and defines a separate measure for exceptions. This approach makes the possible advantages of the automatic form visible without concealing the work it leaves behind.
+Q|Why does the assessment include unresolved requests?|A quick routine process might shift work to another part of the service.|Exceptions are guaranteed to disappear.|Routine booking time is irrelevant in every situation.
+E|Complete: Only after analysing the exceptions ___ we assess the full benefit. Use can.|can|Only after в начале требует инверсии главной части.
+E|Complete: Not only did the form save time, but it also ___ (reduce) paperwork.|reduced|Did вызывает инверсию первой части; во второй используется Past Simple.
+E|Complete: Rarely ___ a single metric describe every case. Use does.|does|После Rarely в начале требуется вспомогательный глагол перед подлежащим.
+===
+281
+W|a regional variety|региональный вариант языка
+W|a language register|языковой регистр
+W|an intergenerational recording|межпоколенческая запись
+W|a formal context|официальный контекст
+D|Host|Would recording the dialect oblige young speakers to use it everywhere?|Обяжет ли запись диалекта молодых носителей использовать его везде?
+D|Guest|No, they need not choose between preserving it and learning other varieties.|Нет, им не нужно выбирать между его сохранением и изучением других вариантов языка.
+D|Host|Could the recordings help explain when particular expressions are used?|Могут ли записи помочь объяснить, когда употребляются определённые выражения?
+D|Guest|Yes, the examples would show how language changes with context.|Да, примеры показали бы, как язык меняется в зависимости от контекста.
+P|Recognising a language variety does not require exclusive use of it.|Признание варианта языка не требует его исключительного использования.
+R|One guest recalls switching naturally between a regional expression at home and a more widely understood expression when travelling. The podcast includes both examples without describing either speaker as less intelligent or less authentic. Younger listeners are invited to ask about the expressions and their contexts. The discussion presents linguistic choice as a practical skill while leaving room for personal attachment to a community's speech.
+Q|How does the podcast present switching between varieties?|As a practical response to different contexts.|As proof that one speaker is less intelligent.|As a requirement to abandon the regional variety.
+E|Complete: Learners need not ___ (abandon) their dialect.|abandon|После модального need not используется инфинитив без to.
+E|Complete: Speakers do not have ___ use one variety in every situation.|to|Do not have to означает отсутствие необходимости.
+E|Complete: Recognition does not ___ (require) exclusive use.|require|Does not + инфинитив.
+===
+282
+W|an access enquiry|запрос об условиях доступности
+W|a registration notice|уведомление о регистрации
+W|a participation option|вариант участия
+W|a feasible accommodation|осуществимое приспособление условий
+D|Bea|I would welcome information about any accessible alternative.|Я была бы признательна за информацию о доступной альтернативе.
+D|Ron|Would you also ask for a reply before registration closes?|Попросишь ли ты также ответить до закрытия регистрации?
+D|Bea|Yes, so that participants can decide whether they can attend.|Да, чтобы участники могли решить, смогут ли они присутствовать.
+D|Ron|That is a specific request rather than an assumption about the organiser's intentions.|Это конкретная просьба, а не предположение о намерениях организатора.
+P|A formal objection can identify a barrier while leaving room for a practical solution.|Формальное возражение может указать барьер и оставить пространство для практического решения.
+R|The organiser replies that an accessible room may be available on a different date. Bea asks whether moving the discussion would affect other participants and whether an equivalent remote arrangement could be offered. She does not assume either option has already been approved. The correspondence now concerns specific alternatives, their feasibility and the information participants need before making a decision about registration.
+Q|What does Bea ask after the organiser responds?|Whether the possible arrangements would work for the participants.|For a guarantee that every venue is accessible.|For the event to be cancelled without discussion.
+E|Complete: I would welcome ___ (receive) a written response.|receiving|Welcome + герундий выражает положительное отношение к действию.
+E|Complete: We request that the organiser ___ (provide) access information. Use the base form.|provide|После request that возможна сослагательная конструкция с базовой формой.
+E|Complete: Please confirm ___ an alternative room is available.|whether|Whether вводит косвенный вопрос о возможности.
+===
+283
+W|a supervised placement|практика под руководством
+W|a skills inventory|перечень навыков
+W|a gradual transition|постепенный переход
+W|a teaching portfolio|портфолио преподавателя
+D|Ola|Were I to teach a short session, I could ask an experienced instructor to observe it.|Если бы я провела короткое занятие, могла бы попросить опытного преподавателя понаблюдать за ним.
+D|Wes|That would give you feedback on teaching rather than only on technical accuracy.|Это дало бы обратную связь о преподавании, а не только о технической точности.
+D|Ola|I could use the feedback to identify which skills still need development.|Я могла бы использовать отзывы, чтобы определить, какие навыки ещё нужно развить.
+D|Wes|Then your next career decision would be based on experience as well as interest.|Тогда твоё следующее карьерное решение основывалось бы на опыте, а не только интересе.
+P|A supervised trial can clarify a career choice without requiring an immediate commitment.|Проба под руководством может прояснить карьерный выбор без немедленного обязательства.
+R|After helping with a fictional training session, the technician discovers that explaining a familiar concept to an experienced colleague differs from introducing it to a beginner. She revises her plan to include observation of an introductory class and practice designing questions. The trial has not settled every career question, but it has revealed a specific development need that would not have been apparent from technical experience alone.
+Q|What does the trial reveal?|A need to practise teaching concepts to beginners.|That technical expertise is irrelevant to teaching.|That a career change must occur immediately.
+E|Complete with inversion: Were I ___ try teaching, I would begin with a supervised session.|to|Were + подлежащее + to-infinitive — формальная гипотеза.
+E|Complete: If I gained teaching experience, I ___ be able to make a better decision. Use would.|would|Second conditional связывает гипотетическое условие и следствие.
+E|Complete: Teaching beginners is different ___ explaining a topic to experienced colleagues.|from|Different from — отличаться от.
+===
+284
+W|a mastery indicator|показатель усвоения
+W|a practical demonstration|практическая демонстрация
+W|an unfamiliar task|незнакомое задание
+W|a delivery statistic|статистика проведения занятий
+D|Paz|The workshop count tells us how much training we delivered.|Число семинаров показывает, сколько обучения мы провели.
+D|Uma|We need to distinguish that from evidence that people mastered the skills.|Нужно отличить это от доказательств, что люди освоили навыки.
+D|Paz|Would a practical task completed without guidance provide useful evidence?|Даст ли полезное доказательство практическое задание без подсказок?
+D|Uma|Yes, provided that it assesses the competence we intended to develop.|Да, если оно оценивает компетенцию, которую мы намеревались развить.
+P|The number of activities is a measure of delivery, not necessarily of learning.|Число мероприятий измеряет объём проведения, а не обязательно обучение.
+R|The centre introduces a fictional task that requires learners to apply the taught method to a new example. Several participants complete it independently, while others need guidance. The report records both outcomes instead of assigning the same mastery status to everyone who attended. Attendance remains useful for understanding reach, but the new task provides more direct information about what participants can do without assistance.
+Q|Why are independent and guided task results reported separately?|They provide different evidence about mastery.|All attendance records must be discarded.|Guidance always proves a participant has mastered the skill.
+E|Complete: We must distinguish attendance ___ independent performance.|from|Distinguish X from Y — различать X и Y.
+E|Complete: The statistic measures delivery rather ___ mastery.|than|Rather than противопоставляет два варианта.
+E|Complete: More workshops do not necessarily ___ (lead) to better outcomes.|lead|Do not + инфинитив.
+===
+285
+W|a feedback invitation|приглашение оставить отзыв
+W|a stated choice|явно указанная возможность выбора
+W|an access condition|условие доступа
+W|an optional response|необязательный ответ
+D|Ira|The invitation currently says users must answer the survey.|В приглашении сейчас сказано, что пользователи обязаны ответить на опрос.
+D|Jay|If participation is voluntary, they should not have to answer to receive information.|Если участие добровольное, им не нужно отвечать, чтобы получить информацию.
+D|Ira|We can state clearly that the service is available without a response.|Можно ясно указать, что услуга доступна без ответа.
+D|Jay|Then a request for feedback can be made separately.|Тогда просьбу об отзыве можно направить отдельно.
+P|Modal verbs can change a request into an apparent obligation.|Модальные глаголы могут превратить просьбу в кажущуюся обязанность.
+R|The reviewer compares the revised invitation with the original wording. In the revised version, the information link appears independently of the survey, and a short explanation describes how feedback will be used. The team considers asking users whether the choice was clear rather than relying solely on the response rate. This would help distinguish participation from an assumption that answering was necessary to obtain the service.
+Q|Why does the revised invitation separate the information link?|To make it clear that answering the survey is not an access condition.|To make feedback impossible.|To require every visitor to respond before reading.
+E|Complete: Users do not have ___ answer the optional survey.|to|Do not have to — отсутствие обязательства.
+E|Complete: Users must ___ (receive) information even if they decline. Use the base form.|receive|Must + инфинитив без to.
+E|Complete: We should ___ (explain) the purpose of the survey.|explain|Should + инфинитив выражает рекомендацию.
+===
+286
+W|a relevant qualification|релевантная квалификация
+W|a verifiable claim|проверяемое утверждение
+W|a disciplinary limit|граница научной области
+W|a specialist assessment|оценка специалиста
+D|Ren|Her experience is relevant to part of the argument, but not necessarily to the whole claim.|Её опыт относится к части аргумента, но не обязательно ко всему утверждению.
+D|Kai|Could we identify which evidence requires a specialist from the other field?|Можем ли мы определить, какие доказательства требуют специалиста из другой области?
+D|Ren|Yes, and the argument itself should be open to examination regardless of her reputation.|Да, и сам аргумент должен подлежать рассмотрению независимо от её репутации.
+D|Kai|That avoids both automatic acceptance and automatic dismissal.|Это позволяет избежать и автоматического принятия, и автоматического отклонения.
+P|Expertise strengthens a relevant contribution but does not replace evidence.|Компетентность усиливает релевантный вклад, но не заменяет доказательства.
+R|A specialist later confirms one part of the speaker's explanation but questions another. The moderator retains the supported observation and asks for further evidence about the disputed claim. The audience sees that evaluation need not produce a single verdict on everything the speaker has said. A careful assessment can recognise the value of a contribution while identifying the limits of the expertise and evidence behind it.
+Q|How does the moderator respond to the specialist's assessment?|By keeping the supported part and seeking evidence for the disputed part.|By rejecting the entire contribution automatically.|By accepting every claim because one was supported.
+E|Complete: The claim should be evaluated regardless ___ the speaker's reputation.|of|Regardless of — независимо от.
+E|Complete: This judgement falls within the scope ___ her experience.|of|Within the scope of — в пределах области.
+E|Complete: Relevant expertise does not ___ (replace) supporting evidence.|replace|Does not + инфинитив.
+===
+287
+W|a conditional deadline|условный срок
+W|a resource commitment|обязательство предоставить ресурсы
+W|a clarification question|уточняющий вопрос
+W|a meeting summary|резюме встречи
+D|Mia|So you mean the deadline is achievable if the additional support is agreed?|То есть вы имеете в виду, что срок достижим, если дополнительная поддержка согласована?
+D|Dev|That is correct; I am not committing to the date without that condition.|Верно: я не обязуюсь соблюдать дату без этого условия.
+D|Mia|Let's include the condition explicitly in the meeting notes.|Давайте явно укажем условие в протоколе встречи.
+D|Dev|Thank you; that reflects what I intended to say.|Спасибо, это отражает то, что я хотел сказать.
+P|Clarification is more useful than attributing an intention that was not expressed.|Уточнение полезнее приписывания намерения, которое не было выражено.
+R|The draft meeting summary initially states that the deadline has been accepted. Dev points out that the necessary support has not yet been agreed. The group revises the sentence to describe a conditional commitment and names the outstanding resource decision. This avoids an apparent contradiction between the spoken discussion and the written record. The example shows how accurate summaries can protect both practical coordination and the speaker's intended meaning.
+Q|Why does the group revise the draft summary?|It omitted an important condition attached to the deadline.|Dev had promised to finish regardless of resources.|The group wants to remove every commitment from the record.
+E|Complete: Did you mean ___ the date was impossible?|that|Mean that вводит содержание предполагаемого смысла.
+E|Complete: The deadline may be achievable if additional support ___ (be) agreed.|is|В реальном условии используется Present Simple.
+E|Complete: Could you clarify what you ___ (mean) by difficult?|meant|Прошедшая форма mean относится к уже сказанному.
+===
+288
+W|a confounding variable|смешивающая переменная
+W|a temporal relationship|временная связь
+W|an alternative mechanism|альтернативный механизм
+W|a causal interpretation|причинная интерпретация
+D|Tutor|The observation is compatible with more than one explanation.|Наблюдение совместимо с несколькими объяснениями.
+D|Learner|Could people with stronger connections already be more likely to attend?|Могли бы люди с более прочными связями уже чаще посещать мероприятия?
+D|Tutor|Yes, and free time might influence both behaviours independently.|Да, и свободное время может независимо влиять на оба вида поведения.
+D|Learner|Then I should describe the association without presenting the cause as established.|Тогда мне следует описать связь, не представляя причину как установленную.
+P|An observed association can support further inquiry without proving a causal mechanism.|Наблюдаемая связь может обосновывать дальнейшее исследование, не доказывая причинный механизм.
+R|The lecturer asks learners to imagine a follow-up that records social connections before and after new participants begin attending. Such a study could provide information about timing, though it would not automatically exclude every competing explanation. The class distinguishes evidence that makes a hypothesis more plausible from evidence that conclusively establishes it. The original observation remains useful as a starting point for asking more precise research questions.
+Q|What might a follow-up that records changes over time help clarify?|The timing of changes relative to participation.|The exact cause of every social connection.|Whether observational evidence is always worthless.
+E|Complete: The finding may be compatible ___ several causal hypotheses.|with|Compatible with — совместимый с.
+E|Complete: Available free time might ___ (influence) both variables.|influence|Might + инфинитив.
+E|Complete: An association does not establish ___ one variable causes the other.|that|Establish that вводит утверждение, которое требуется доказать.
+===
+289
+W|an evening opening|вечернее время работы
+W|a staffing implication|последствие для кадрового обеспечения
+W|a limited extension|ограниченное продление
+W|a service proposal|предложение по услуге
+D|Tao|I propose that the centre trial one later closing time each week.|Я предлагаю, чтобы центр испытал более позднее закрытие один раз в неделю.
+D|Lia|Would the letter explain how demand and staffing costs would be reviewed?|Объяснит ли письмо, как будут оценивать спрос и затраты на персонал?
+D|Tao|Yes, and I will ask staff to identify any practical difficulties.|Да, и я попрошу сотрудников указать практические трудности.
+D|Lia|That makes the proposal specific without assuming a permanent change is justified.|Это делает предложение конкретным, не предполагая, что постоянное изменение оправдано.
+P|A limited trial can make a formal proposal easier to evaluate.|Ограниченный пилот может упростить оценку формального предложения.
+R|The centre replies that one later evening might be possible if existing activities can be rescheduled. Tao asks which day would be most useful to users and whether staff would prefer a different arrangement. She retains the original aim of improving access while treating the implementation details as open to discussion. The exchange demonstrates how advocacy can remain constructive when the recipient identifies genuine constraints.
+Q|What does Tao retain while discussing alternative arrangements?|The objective of improving access.|A demand for permanent extension every evening.|The claim that staffing constraints do not exist.
+E|Complete: I propose that the centre ___ (extend) its hours on one weekday. Use the base form.|extend|После propose that возможна базовая форма сослагательного наклонения.
+E|Complete: We suggest ___ (collect) feedback during the trial.|collecting|Suggest + -ing — предлагать действие.
+E|Complete: The proposal should take staffing constraints ___ account.|into|Take into account — учитывать.
+===
+290
+W|a mandatory check|обязательная проверка
+W|an optional refinement|необязательная доработка
+W|a deferred improvement|отложенное улучшение
+W|a review sequence|последовательность проверки
+D|Kira|We should prioritise the accuracy check over changes to the layout.|Нам следует отдать приоритет проверке точности, а не изменениям оформления.
+D|Abe|Can we remove repeated review steps without losing any required evidence?|Можем ли мы убрать повторяющиеся шаги проверки, не потеряв обязательных доказательств?
+D|Kira|Yes, but the validation requirements themselves must remain unchanged.|Да, но сами требования валидации должны остаться неизменными.
+D|Abe|Then the report should distinguish completed checks from deferred refinements.|Тогда отчёт должен отличать завершённые проверки от отложенных доработок.
+P|Removing redundant work is different from omitting essential verification.|Устранение избыточной работы отличается от пропуска существенной проверки.
+R|The team identifies two review steps that examine the same formatting issue and combines them, but it retains an independent accuracy review because that check answers a different question. The revised schedule leaves time to respond if the accuracy review reveals a problem. The group saves time without changing what counts as an acceptable document, demonstrating that efficiency can be improved by analysing dependencies rather than weakening criteria.
+Q|Why is the independent accuracy review retained?|It verifies a different requirement from the formatting steps.|It examines the same formatting issue twice.|The team wants to delay the document indefinitely.
+E|Complete: We should prioritise reliability ___ optional formatting.|over|Prioritise X over Y — отдавать приоритет X перед Y.
+E|Complete: Redundant checks can be ___ (combine) without changing the criterion.|combined|Can be + V3 — пассивная возможность.
+E|Complete: The team avoided ___ (omit) the required validation.|omitting|Avoid + герундий.
+===
+291
+W|a baseline scale|исходная шкала
+W|a numerical difference|числовое различие
+W|a chart caption|подпись к графику
+W|a visual exaggeration|визуальное преувеличение
+D|Zia|The bars appear to differ much more than the numerical labels suggest.|Кажется, столбцы различаются гораздо сильнее, чем показывают числовые подписи.
+D|Tom|Would displaying the values and the baseline make the comparison clearer?|Сделает ли отображение значений и основания шкалы сравнение яснее?
+D|Zia|Yes, we could also describe the difference in absolute terms.|Да, можно также описать разницу в абсолютных величинах.
+D|Tom|That avoids relying on the visual impression alone.|Это позволяет не полагаться только на визуальное впечатление.
+P|A clear scale helps readers compare the values rather than the apparent size of the bars.|Ясная шкала помогает читателям сравнивать значения, а не кажущийся размер столбцов.
+R|The student prepares two versions of the fictional chart. The first uses a baseline at zero to show the overall size of the values; the second uses a clearly labelled narrow scale to examine a small difference. She explains the different purposes and includes the values in both. The exercise shows that presenting a detailed comparison can be legitimate when the scale and its implications are made explicit.
+Q|Why are both chart versions accompanied by the actual values?|Readers can understand what the different scales represent.|The values must be concealed on narrow scales.|A zero baseline guarantees that every conclusion is correct.
+E|Complete: The difference appears ___ be larger than it is.|to|Appear to + инфинитив выражает впечатление.
+E|Complete: The scores differ only slightly in absolute ___.|terms|In absolute terms — в абсолютном выражении.
+E|Complete: The bars have been ___ (label) with their actual values.|labelled~labeled|Оба варианта написания допустимы в британском и американском английском.
+===
+292
+W|an outstanding source|ожидаемый источник
+W|a delivery dependency|зависимость срока сдачи
+W|a missed deadline|пропущенный срок
+W|a conditional estimate|условная оценка срока
+D|Ava|We should have explained that the delivery depended on the missing source.|Нам следовало объяснить, что сдача зависела от отсутствующего источника.
+D|Ken|We could also have notified the recipient as soon as the delay became clear.|Мы также могли бы уведомить получателя, как только задержка стала очевидной.
+D|Ava|The next update should state what is complete and what remains dependent on the source.|Следующее сообщение должно указать, что завершено и что по-прежнему зависит от источника.
+D|Ken|Agreed; another unconditional promise would repeat the original mistake.|Согласен: ещё одно безусловное обещание повторило бы исходную ошибку.
+P|Acknowledging a missed commitment is useful when it leads to a more credible next decision.|Признание невыполненного обязательства полезно, если оно ведёт к более обоснованному следующему решению.
+R|The recipient replies that an initial summary would be useful even before the missing document arrives. The team checks whether it can provide that summary without presenting unverified conclusions. It distinguishes available findings from the section still dependent on the source and agrees to communicate them separately. The revised approach addresses the recipient's immediate need without making a new promise about work that cannot yet be completed.
+Q|Why does the team consider providing an initial summary?|It may meet an immediate need without claiming unavailable evidence.|It proves the missing source is unnecessary for the full report.|It allows the team to conceal the missed deadline.
+E|Complete: We should have ___ (identify) the dependency before promising the date.|identified|Should have + V3 выражает сожаление о прошлом.
+E|Complete: We could have ___ (notify) the recipient earlier.|notified|Could have + V3 — нереализованная возможность в прошлом.
+E|Complete: We should not ___ promised an unconditional date.|have|Should not have + V3 указывает на нежелательное прошлое действие.
+===
+293
+W|a published criterion|опубликованный критерий
+W|a declared interest|заявленный интерес
+W|a consistent rubric|согласованная шкала оценивания
+W|a review request|запрос пересмотра
+D|Luz|Publishing the criteria early would allow participants to prepare relevant submissions.|Заблаговременная публикация критериев позволила бы участникам подготовить соответствующие заявки.
+D|Dax|Would declaring conflicts also enable the panel to identify questionable decisions?|Позволило бы раскрытие конфликтов комиссии выявить сомнительные решения?
+D|Luz|Yes, but the process should explain how such conflicts will be handled.|Да, но процесс должен объяснять, как такие конфликты будут рассматривать.
+D|Dax|The aim is understandable and consistent decisions, not a promise of perfect agreement.|Цель — понятные и последовательные решения, а не обещание полного согласия.
+P|A transparent evaluation process enables participants to understand how decisions are reached.|Прозрачный процесс оценки позволяет участникам понимать, как принимаются решения.
+R|A participant later asks why two submissions received different scores. The organisers refer to the published rubric and explain which criterion produced the difference. They also allow a request for clarification if the recorded explanation is incomplete. This does not guarantee that every evaluator will make the same judgement, but it provides a more specific basis for discussing the result than an unexplained final ranking.
+Q|What does the published rubric provide in the discussion?|A specific basis for explaining and reviewing the scores.|A guarantee that all submissions receive identical scores.|Permission to change the criteria after the event.
+E|Complete: Early publication allows participants ___ prepare relevant submissions.|to|Allow + дополнение + to-infinitive.
+E|Complete: The rubric enables evaluators ___ explain their decisions.|to|Enable + дополнение + to-infinitive.
+E|Complete: The organisers should ___ (declare) relevant conflicts in advance.|declare|Should + инфинитив.
+===
+294
+W|an exploratory phase|исследовательский этап
+W|a sampling limitation|ограничение выборки
+W|a population estimate|оценка для генеральной совокупности
+W|a qualitative finding|качественный результат
+D|Ada|Whether we choose interviews or a survey depends on our immediate question.|Выбор интервью или опроса зависит от нашего текущего вопроса.
+D|Ian|If we need to discover unexpected reasons, exploratory interviews may be more informative.|Если нужно выявить неожиданные причины, исследовательские интервью могут быть информативнее.
+D|Ada|We can then use the findings to design a later survey.|Затем можно использовать результаты для разработки последующего опроса.
+D|Ian|But we must not treat a small interview sample as a population estimate.|Но нельзя выдавать небольшую выборку интервью за оценку всей совокупности.
+P|The usefulness of a research method depends on the question it is intended to answer.|Полезность метода исследования зависит от вопроса, на который он должен ответить.
+R|The researchers identify an unexpected concern during the fictional interviews: several people did not understand how to access the service. They add this concern to a proposed questionnaire but avoid reporting how common it is in the wider population. The interview evidence helps refine the later question, while a suitably designed survey would address a different issue. The sequence illustrates how methods can complement each other without being interchangeable.
+Q|How are the interview findings used?|To identify a concern that a later survey could investigate more broadly.|To calculate its exact frequency in the whole population.|To prove that no questionnaire is ever useful.
+E|Complete: The choice depends ___ the research question.|on|Depend on — зависеть от.
+E|Complete: ___ we use a survey or interviews depends on the evidence required.|Whether|Whether ... or вводит выбор между альтернативами.
+E|Complete: The sample is too small ___ establish a population-wide frequency.|to|Too + adjective + to-infinitive выражает ограничение.
+===
+295
+W|a reflective account|рефлексивное описание
+W|an underlying weakness|скрытая слабость
+W|a changed approach|изменённый подход
+W|a subsequent performance|последующая результативность
+D|Host|How can we tell whether someone has actually learned from a mistake?|Как определить, действительно ли человек научился на ошибке?
+D|Guest|We need evidence of a changed approach and its effect in another situation.|Нам нужны доказательства изменённого подхода и его эффекта в другой ситуации.
+D|Host|Is a convincing explanation of the mistake sufficient on its own?|Достаточно ли одного убедительного объяснения ошибки?
+D|Guest|Not necessarily; it should be accompanied by relevant evidence of improvement.|Не обязательно: оно должно сопровождаться релевантными доказательствами улучшения.
+P|A setback becomes educational when reflection leads to a demonstrable change.|Неудача становится образовательной, когда осмысление приводит к доказуемому изменению.
+R|The panel considers a learner who describes a mistake accurately but repeats it when the task changes slightly. The reflection is valuable, yet the follow-up shows that the new understanding has not transferred reliably. Rather than dismissing the learner's account, the trainer identifies what remains difficult and offers another opportunity to practise. The next assessment will examine whether the correction works beyond the original example.
+Q|Why is a new task used after the learner's reflection?|To check whether the corrected understanding transfers to another situation.|To punish the learner for explaining the mistake.|To prove that reflection is always useless.
+E|Complete: A mistake helps us learn only ___ we change our approach.|if|Only if вводит необходимое условие.
+E|Complete: Only after a follow-up assessment ___ we judge whether performance improved. Use can.|can|Only after в начале требует инверсии.
+E|Complete: A reflective account does not necessarily ___ (demonstrate) mastery.|demonstrate|Does not + инфинитив.
+===
+296
+W|an online alternative|онлайн-альтернатива
+W|an access need|потребность в доступе
+W|a universal conclusion|универсальный вывод
+W|a constructive response|конструктивный ответ
+D|Ema|While I agree that online access can be convenient, I question the conclusion that it suits everyone.|Хотя я согласна, что онлайн-доступ может быть удобным, я ставлю под сомнение вывод, что он подходит всем.
+D|Sol|Could you acknowledge the author's strongest point before presenting your objection?|Можешь признать сильнейший аргумент автора перед своим возражением?
+D|Ema|Yes, and I will distinguish convenience for some users from universal accessibility.|Да, и я отличу удобство для некоторых пользователей от всеобщей доступности.
+D|Sol|That keeps the discussion focused on the argument rather than the author.|Это сохраняет обсуждение аргумента, а не личности автора.
+P|A qualified disagreement can challenge a conclusion while accepting a valid premise.|Несогласие с оговоркой может оспаривать вывод, признавая верную посылку.
+R|The editor asks whether Ema believes every service must retain exactly the same in-person provision. She clarifies that her objection concerns the universal claim, not a demand for one fixed solution. Different services may face different access needs. Her revised letter therefore recommends assessing alternatives in each context and explaining the evidence behind the decision, rather than replacing the original overgeneralisation with an equally broad opposing claim.
+Q|What is the focus of Ema's objection?|The unsupported universal conclusion about online access.|Every observation about convenience.|A demand to prohibit all online services.
+E|Complete: While I agree with the premise, I ___ (question) the conclusion.|question|While вводит уступку, основное предложение выражает возражение.
+E|Complete: The observation applies to some users, not necessarily ___ all users.|to|Apply to — распространяться на.
+E|Complete: Rather than attack the author, we should ___ (examine) the argument.|examine|Should + инфинитив.
+===
+297
+W|a working definition|рабочее определение
+W|an audience test|проверка понятности для аудитории
+W|a terminology choice|выбор терминологии
+W|a concise explanation|краткое объяснение
+D|Mara|Before introducing the term, we should define the meaning we intend.|Прежде чем вводить термин, следует определить смысл, который мы имеем в виду.
+D|Leo|Could we check the explanation with someone outside the project?|Можем ли проверить объяснение с кем-нибудь вне проекта?
+D|Mara|Yes, without removing the essential distinction between the two meanings.|Да, не устраняя существенное различие между двумя значениями.
+D|Leo|That should make the presentation easier to follow without oversimplifying it.|Это должно сделать презентацию понятнее без чрезмерного упрощения.
+P|Shared terminology depends on explicit meaning, not merely on fluent delivery.|Общая терминология зависит от явного смысла, а не только от беглого изложения.
+R|During a second rehearsal, an external colleague correctly explains the intended meaning of the revised expression but asks about another abbreviation. The presenters add a brief definition at its first appearance rather than expanding every slide into a technical glossary. The feedback helps them identify where explanation is needed. It does not imply that one accent or communication style is preferable to all others.
+Q|How is the external colleague's feedback used?|To identify terms that require clarification for the audience.|To impose one accent on the presenters.|To remove every technical term from the presentation.
+E|Complete: Before ___ (use) the term, define it.|using|Before + -ing при одном исполнителе.
+E|Complete: We can clarify the wording without ___ (remove) the distinction.|removing|Without + -ing.
+E|Complete: The revised expression was ___ (understand) by the external colleague.|understood|Was + V3 — Past Simple Passive.
+===
+298
+W|a withdrawal condition|условие отмены
+W|a retained arrangement|сохранённая мера
+W|a booking channel|канал бронирования
+W|a trial cost|затраты на пилот
+D|Una|If the policy were reversed, which arrangements would need to remain available?|Если бы политику отменили, какие меры пришлось бы сохранить доступными?
+D|Pio|We would need to retain the previous booking records and an alternative access route.|Нам пришлось бы сохранить прежние записи бронирования и альтернативный путь доступа.
+D|Una|Could the trial impose costs that would not be recovered after withdrawal?|Может ли пилот повлечь расходы, которые не возместятся после отмены?
+D|Pio|Yes, reversibility reduces some risks but does not eliminate every cost.|Да, обратимость снижает некоторые риски, но не устраняет все затраты.
+P|A reversible trial should specify what can be restored and what cannot be recovered.|Обратимый пилот должен указывать, что можно восстановить и что нельзя возместить.
+R|The committee estimates that changing the fictional booking arrangements would require staff time even if the trial ended early. It records that cost separately from the question of whether the previous system could be restored. Members agree on a review date and identify the information needed to decide whether to continue. The proposal therefore treats reversibility as a useful property with defined limits, rather than a guarantee of a cost-free experiment.
+Q|Why does the committee record staff time separately?|Some costs may be incurred even if the previous arrangements can be restored.|Reversibility guarantees that all costs are recovered.|Staff time proves the policy cannot be reversed.
+E|Complete: If the policy were reversed, we would need ___ restore the previous arrangements.|to|Would need to + инфинитив выражает гипотетическую необходимость.
+E|Complete: Some costs might remain even if the trial ___ (be) ended. Use were.|were|Were в гипотетическом условии.
+E|Complete: The committee would reconsider the policy if access ___ (deteriorate).|deteriorated|Second conditional использует Past Simple в if-части.
+===
+299
+W|a target population|целевая совокупность
+W|a satisfaction indicator|показатель удовлетворённости
+W|a participation gap|пробел участия
+W|a reconciled interpretation|согласованная интерпретация
+D|Nora|Having compared the two study populations, I can see why the findings differ.|Сравнив две исследуемые группы, я вижу, почему результаты различаются.
+D|Emil|Can both findings be valid within their respective scopes?|Могут ли оба результата быть верными в пределах соответствующих областей?
+D|Nora|Yes, the service may satisfy regular users while remaining difficult for others to access.|Да, услуга может удовлетворять постоянных пользователей, оставаясь труднодоступной для других.
+D|Emil|Then the synthesis should explain both findings rather than choose one automatically.|Тогда обобщение должно объяснять оба результата, а не автоматически выбирать один.
+P|Different research questions can produce findings that appear contradictory but coexist.|Разные исследовательские вопросы могут давать результаты, которые кажутся противоречивыми, но сосуществуют.
+R|The student adds a third source that describes the total number of registered users but contains no information about satisfaction or barriers. She includes the figure as a separate observation and explains why it cannot settle the disagreement between the other reports. The synthesis distinguishes reach, experience and access rather than treating every source as evidence of the same outcome. This makes the final recommendation more precise.
+Q|Why can the registration figure not settle the disagreement?|It does not measure either satisfaction or barriers directly.|It proves that no barriers exist.|It shows that both other reports are invalid.
+E|Complete: Having ___ (compare) the populations, the student revised her interpretation.|compared|Having + V3 обозначает действие, завершившееся раньше основного.
+E|Complete: Examining different outcomes, the reports may ___ (reach) different conclusions.|reach|May + инфинитив.
+E|Complete: The service may satisfy regular users while ___ (remain) difficult to access for others.|remaining|While + -ing при одном подлежащем.
+===
+300
+W|a staffing assumption|допущение о персонале
+W|a limited commitment|ограниченное обязательство
+W|a measurable outcome|измеримый результат
+W|an adaptable conclusion|адаптируемый вывод
+D|Chair|Suppose the centre cannot extend its hours on every proposed day. How would that affect your recommendation?|Предположим, центр не может продлить часы во все предложенные дни. Как это повлияет на рекомендацию?
+D|Speaker|I would retain the access objective but reconsider the scale of the trial.|Я бы сохранил цель доступности, но пересмотрел масштаб пилота.
+D|Chair|What evidence would justify a wider commitment later?|Какие доказательства оправдали бы более широкое обязательство позже?
+D|Speaker|We would need comparable information about participation, staffing and unmet access needs.|Нам понадобилась бы сопоставимая информация об участии, персонале и неудовлетворённых потребностях доступности.
+P|A defensible recommendation links its scope to the available evidence and the remaining uncertainties.|Обоснованная рекомендация связывает свой объём с имеющимися доказательствами и оставшейся неопределённостью.
+R|A second committee member asks whether downloadable materials would make longer opening hours unnecessary. The learner explains that the options address different barriers and that the information available does not establish their equivalence. She proposes measuring how each option serves its intended users. The final recommendation identifies what can be tried now and what must remain conditional, without claiming that the fictional case has proved a universal solution.
+Q|Why does the learner avoid treating downloadable materials as a substitute for longer hours?|The options address different barriers and their equivalence has not been established.|Downloadable materials are never useful.|The committee has proved that everyone can attend in person.
+E|Complete: If staffing had been confirmed earlier, the original proposal might have ___ (differ).|differed|Might have + V3 выражает возможное альтернативное прошлое следствие.
+E|Complete: If the trial showed unmet access needs, we ___ reconsider its scope. Use would.|would|Second conditional выражает гипотетическое будущее решение.
+E|Complete: Had we known the staffing constraint, we ___ have proposed a smaller trial. Use would.|would|Had-инверсия условного предложения третьего типа.

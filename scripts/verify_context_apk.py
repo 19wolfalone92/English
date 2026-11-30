@@ -39,7 +39,32 @@ for name in sys.argv[1:]:
             b=z.read('assets/neural_dialogue/'+r['file'])
             assert len(b)==r['bytes'] and hashlib.sha256(b).hexdigest()==r['sha256']==pins[r['id']]
         assert z.read('assets/neural_dialogue/index.js')==(assets/'neural_dialogue/index.js').read_bytes()
-        for f in ('context.js','context_packs_a.js','context_packs_b.js','context_packs_c.js','context_packs_d.js','context_packs_e.js','context_packs_f.js','context_packs_g.js','context_packs_h.js','context_packs_i.js','context_packs_j.js','context_packs_k.js','context_packs_l.js','context_packs_m.js','context_packs_n.js','context_packs_o.js','context_packs_p.js','context_packs_q.js','context_packs_r.js','context_checks.js','context_checks_d.js','context_checks_e.js','context_checks_f.js','context_checks_g.js','context_checks_h.js','context_checks_i.js','context_checks_j.js','context_checks_k.js','context_checks_l.js','context_checks_m.js','context_checks_n.js','context_checks_o.js','context_checks_p.js','context_checks_q.js','context_checks_r.js','teacher_rules.js','teacher.js','index.html','study.js','app.js','studio.js','studio.css'):
+        for f in sorted(p.name for p in assets.iterdir() if p.is_file() and p.suffix in {'.js','.css','.html'}):
             assert z.read('assets/'+f)==(assets/f).read_bytes(),f
+        from compile_foundations_104 import load as load_foundations
+        frows=json.loads(z.read('assets/foundation_audio/manifest.json'))
+        fpacks={p['id']:p for p in load_foundations()}
+        assert len(frows)==120 and {(r['id'],r['kind']) for r in frows}=={(k,t) for k in fpacks for t in ('dialogue','dictation')}
+        for r in frows:
+            p=fpacks[r['id']]; txt='\n'.join(t for _,t in p['dialogue']) if r['kind']=='dialogue' else p['dictation']
+            assert r['engine']=='espeak-fallback-not-neural' and r['text_sha256']==hashlib.sha256(txt.encode()).hexdigest()
+            b=z.read('assets/foundation_audio/'+r['file']);assert len(b)==r['bytes'] and hashlib.sha256(b).hexdigest()==r['sha256']
+        from compile_foundation_practice_105 import load as load_practice
+        prows=json.loads(z.read('assets/foundation_practice_audio/manifest.json'));supp=load_practice()
+        assert len(prows)==120 and {(r['id'],r['kind']) for r in prows}=={(k,t) for k in supp for t in ('listening','extra-dictation')}
+        for r in prows:
+            field='passage' if r['kind']=='listening' else 'dictation';txt=supp[r['id']][field]
+            assert r['file']==r['id']+'-'+r['kind']+'.mp3' and r['engine']=='espeak-fallback-not-neural' and r['text_sha256']==hashlib.sha256(txt.encode()).hexdigest()
+            b=z.read('assets/foundation_practice_audio/'+r['file']);assert len(b)==r['bytes'] and hashlib.sha256(b).hexdigest()==r['sha256']
+        main=json.loads(z.read('assets/main_neural/manifest.json'))['tracks']
+        assert len(main)==300 and {r['day'] for r in main}==set(range(1,301))
+        expected_main={p['id']:p for p in list(fpacks.values())+[p for p in packs.values() if p['day']>60]}
+        assert set(expected_main)=={r['id'] for r in main}
+        for r in main:
+            text='\n'.join(t[1] for t in expected_main[r['id']]['dialogue'])
+            assert r['transcript']==text and r['text_sha256']==hashlib.sha256(text.encode()).hexdigest()
+            b=z.read('assets/main_neural/'+r['file'])
+            assert len(b)==r['bytes'] and hashlib.sha256(b).hexdigest()==r['sha256']
+        assert z.read('assets/main_neural/index.js')==(assets/'main_neural/index.js').read_bytes()
         assert b'context_packs_a.js' in z.read('assets/index.html')
     print(f'PASS: {name}: {len(records)} dialogue + {len(reading)} reading + 6 neural reading alternate + 21 neural dialogue MP3s and context source assets byte-identical to checked build inputs')

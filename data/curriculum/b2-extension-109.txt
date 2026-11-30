@@ -1,0 +1,175 @@
+230
+W|a shaded route|маршрут в тени
+W|an access barrier|барьер доступности
+W|a heat advisory|предупреждение о жаре
+W|a temporary refuge|временное место укрытия
+D|Ana|Could the centre stay open later during a heat advisory?|Может ли центр работать дольше во время предупреждения о жаре?
+D|Rex|Yes, but we would also need a shaded route from the bus stop.|Да, но нам также понадобится маршрут в тени от автобусной остановки.
+D|Ana|Rather than rely on posters, we could contact isolated residents directly.|Вместо того чтобы полагаться на плакаты, можно связаться с одинокими жителями напрямую.
+D|Rex|That would address both awareness and physical access.|Это помогло бы решить и проблему осведомлённости, и проблему физической доступности.
+P|Short-term relief must complement, rather than replace, preventive investment.|Краткосрочная помощь должна дополнять, а не заменять профилактические вложения.
+R|An accessibility audit might reveal that the shortest walking route crosses a wide road with no shade. Moving the entrance or offering a shuttle could make the facility usable for people who would otherwise remain at home. In evaluating the service, the district should distinguish the number of people who receive a notice from the number who can actually use the centre. Trees remain valuable, but their benefits will develop gradually.
+Q|What distinction should the evaluation make?|Receiving information versus being able to use the service.|New trees versus old trees only.|Residents versus council employees only.
+E|Complete: The plan must address both transport ___ opening hours.|and|Both соединяется с and.
+E|Complete: Rather ___ rely solely on posters, the council could call residents.|than|Rather than выражает предпочтение альтернативы.
+E|Complete: Both measures ___ (be) needed, even if they work on different timescales.|are|Both measures — множественное число.
+===
+231
+W|an unintended consequence|непредвиденное последствие
+W|a turnout figure|показатель посещаемости
+W|a trial timetable|экспериментальное расписание
+W|a public acknowledgement|публичное признание
+D|Kim|Had we consulted evening visitors beforehand, we might have anticipated the problem.|Если бы мы заранее посоветовались с вечерними посетителями, мы могли бы предвидеть проблему.
+D|Vic|We should distinguish people who disliked the change from those who could not attend at all.|Нам следует различать тех, кому изменение не понравилось, и тех, кто вообще не мог прийти.
+D|Kim|Let's publish the revised timetable together with an explanation.|Давай опубликуем исправленное расписание вместе с объяснением.
+D|Vic|Agreed, and we can review turnout after a month.|Согласен, и через месяц можно проверить посещаемость.
+P|Reversing a decision need not imply that every original concern was mistaken.|Отмена решения не обязательно означает, что все исходные опасения были ошибочны.
+R|The centre retains its concern about staffing expenditure. Instead of restoring every late session at once, it tests two late evenings and asks whether demand justifies further changes. This approach makes the reversal easier to evaluate: visitors can see what has changed and the manager can compare attendance on different days. A public explanation also reduces the chance that the revised schedule will be interpreted as another unexplained experiment.
+Q|Why does the centre initially restore only two late evenings?|It wants to test demand while retaining cost concerns.|It intends to cancel all activities.|It has stopped monitoring attendance.
+E|Complete with inversion: Had we ___ (ask) parents earlier, we might have avoided the disruption.|asked|После Had + подлежащее используется причастие прошедшего времени.
+E|Complete: If the centre had listened earlier, it might ___ retained more visitors.|have|Might have + причастие относится к нереализованной возможности в прошлом.
+E|Rewrite: If she had seen the figures, she would have reconsidered. ___ she seen the figures, she would have reconsidered.|Had|Инверсия Had заменяет If в условии третьего типа.
+===
+232
+W|a scheduling constraint|ограничение расписания
+W|an equivalent session|равноценное занятие
+W|a documented exception|документированное исключение
+W|an attendance requirement|требование посещаемости
+D|Dina|The same material could be delivered at two different times.|Один и тот же материал можно было бы преподавать в разное время.
+D|Pete|How would we ensure that each session is equally useful?|Как мы убедимся, что каждое занятие одинаково полезно?
+D|Dina|The instructors could use a common assessment so that the outcomes can be compared.|Преподаватели могли бы использовать общую проверку, чтобы результаты можно было сравнить.
+D|Pete|Then requests for exceptions would not have to be handled informally.|Тогда запросы на исключения не пришлось бы рассматривать неформально.
+P|An identical requirement does not necessarily create an equivalent opportunity.|Одинаковое требование не обязательно создаёт равную возможность.
+R|The representative proposes a short review after the first training cycle. Attendance figures would be considered alongside the results of the common assessment, because simply increasing attendance does not prove that the alternative sessions are effective. Individual explanations for absence would be treated confidentially. The resulting discussion could focus on whether the training objective has been achieved, instead of asking employees to justify personal circumstances in front of colleagues.
+Q|Why is a common assessment useful?|It helps compare whether different sessions achieve the same learning objective.|It makes personal circumstances public.|It eliminates all scheduling costs.
+E|Complete: Equivalent sessions need to ___ offered at different times.|be|Need to be + причастие — пассивный инфинитив.
+E|Complete: The material should be ___ (deliver) consistently.|delivered|После be в пассивном залоге используется Past Participle.
+E|Complete: Records are kept so ___ the results can be compared.|that|So that вводит цель действия.
+===
+233
+W|a running cost|эксплуатационный расход
+W|a break-even point|точка безубыточности
+W|a usage forecast|прогноз использования
+W|a replacement interval|интервал замены
+D|Sara|The cheaper machine may cost considerably more to run.|Более дешёвый аппарат может обходиться значительно дороже в эксплуатации.
+D|Mo|Could we estimate the break-even point under moderate demand?|Можем ли мы оценить точку равенства затрат при умеренном спросе?
+D|Sara|We should also compare the availability of spare parts.|Следует также сравнить доступность запасных частей.
+D|Mo|A low price is less attractive if repairs take weeks.|Низкая цена менее привлекательна, если ремонт длится неделями.
+P|The figures are only as reliable as the assumptions behind them.|Цифры надёжны лишь настолько, насколько надёжны лежащие в их основе допущения.
+R|One member asks whether the cooperative should consider renting the machine instead. Renting would avoid a large initial payment, but it might be more expensive if usage were high and the agreement lasted several years. The committee therefore adds a rental scenario to its comparison. It does not treat the least expensive estimate as a guarantee, because demand, service charges and the length of ownership could all change.
+Q|Why is renting added to the comparison?|It offers a different balance between initial and ongoing costs.|It is guaranteed to cost nothing.|It makes usage forecasts irrelevant.
+E|Complete: The rental option is ___ expensive in the first year than buying outright. Use less.|less|Less + прилагательное + than — сравнительная конструкция.
+E|Complete: The more often it breaks down, the ___ we spend on repairs. Use more.|more|Парная сравнительная конструкция the more..., the more....
+E|Complete: We have fewer spare parts ___ we expected.|than|После fewer используется than при сравнении.
+===
+234
+W|a shared objective|общая цель
+W|a factual discrepancy|фактическое расхождение
+W|a workable compromise|приемлемый компромисс
+W|a review priority|приоритет проверки
+D|Eli|I appreciate the urgency, but I have a reservation about the cost figure.|Я понимаю срочность, но у меня есть сомнение по поводу суммы затрат.
+D|Fran|Would a second person checking the calculation address that concern?|Устранит ли это опасение проверка расчёта вторым человеком?
+D|Eli|It might, provided we leave enough time to correct any discrepancy.|Возможно, при условии что мы оставим достаточно времени для исправления расхождений.
+D|Fran|Let's do that before we spend time on the layout.|Давай сделаем это, прежде чем тратить время на оформление.
+P|A specific reservation is easier to address than a general accusation.|Конкретное сомнение легче устранить, чем общее обвинение.
+R|When a third colleague joins the discussion, Eli summarises the agreed objective and the remaining uncertainty. He avoids claiming that Fran wanted to publish inaccurate information. This matters because a distorted summary would make it harder for her to support the compromise without appearing to admit a mistake she never made. The team records the chosen review sequence so that everyone knows what is expected before delivery.
+Q|Why does Eli avoid attributing a careless intention to Fran?|It would misrepresent her proposal and impede agreement.|He believes figures should never be checked.|The client has forbidden all discussion.
+E|Complete: I agree with the objective, ___ I have concerns about the method.|but|But соединяет согласие и возражение.
+E|Complete: I would suggest ___ (check) the figure first.|checking|Suggest допускает форму -ing.
+E|Complete: I am not entirely convinced ___ skipping the review is necessary.|that|Convinced that вводит содержание сомнения.
+===
+235
+W|a learning outcome|результат обучения
+W|downloadable material|скачиваемый материал
+W|a feedback session|занятие с обратной связью
+W|a participation measure|показатель участия
+D|Host|Does a high completion rate necessarily indicate effective learning?|Обязательно ли высокий процент завершения означает эффективное обучение?
+D|Guest|Not necessarily; learners may complete tasks without understanding them.|Не обязательно: учащиеся могут выполнять задания, не понимая их.
+D|Host|What evidence would you collect in addition to scores?|Какие доказательства вы бы собирали помимо оценок?
+D|Guest|I would examine participation and whether learners can apply new knowledge independently.|Я бы изучила участие и способность учащихся самостоятельно применять новые знания.
+P|Convenience should not be confused with educational effectiveness.|Удобство не следует путать с образовательной эффективностью.
+R|The researcher describes a course in which students can download notes but must discuss a new problem in a weekly session. The discussion reveals misconceptions that a completed multiple-choice quiz might not expose. For students who cannot attend at the scheduled time, an equivalent feedback session is offered later. She stresses that the comparison must account for access to learning opportunities, not merely the features of the platform.
+Q|What can the weekly discussion reveal?|Misconceptions not exposed by a completed quiz.|The exact price of all internet connections.|Whether every student owns the same device.
+E|Complete: A convenient platform does not ___ (necessarily) improve outcomes. Use the adverb.|necessarily|Наречие necessarily уточняет степень утверждения.
+E|Complete with inversion: Only when learners receive feedback ___ they identify certain misconceptions. Use can.|can|После вынесенного Only when требуется инверсия главной части.
+E|Complete: The materials can be ___ (download) before the session.|downloaded|Can be + Past Participle образует пассив.
+===
+236
+W|a referral procedure|порядок перенаправления
+W|a booking limit|лимит записи
+W|a trial period|пробный период
+W|a scope restriction|ограничение объёма работ
+D|Mae|We could limit bookings in order to avoid overwhelming the volunteers.|Можно ограничить запись, чтобы не перегружать волонтёров.
+D|Sol|Visitors should know beforehand which items cannot be accepted.|Посетителям следует заранее знать, какие предметы нельзя принимать.
+D|Mae|Let's explain the referral procedure so that nobody expects a hazardous repair.|Давай объясним порядок перенаправления, чтобы никто не ожидал опасного ремонта.
+D|Sol|The pilot report can include both accepted and declined requests.|В отчёт о пилоте можно включить и принятые, и отклонённые запросы.
+P|A well-defined scope protects the integrity of a pilot scheme.|Чётко определённые рамки защищают целостность пилотного проекта.
+R|The organisers also consider how to avoid turning the pilot into a competition for the highest number of repairs. A volunteer who refers an unsuitable item to a specialist has made an appropriate decision, even though no repair is recorded. The funding committee agrees that the report should distinguish completed work from responsible referrals. This allows it to assess whether the service is useful without encouraging volunteers to exceed their competence.
+Q|Why should responsible referrals be recorded separately?|They show appropriate decisions even when a repair is not completed.|They demonstrate that every item was repaired.|They prove that specialist services are unnecessary.
+E|Complete: The organisers limit bookings in order ___ manage demand.|to|In order to + инфинитив выражает цель.
+E|Complete: A referral is offered so ___ unsuitable work is not attempted.|that|So that + предложение выражает цель.
+E|Complete: The pilot is limited to avoid ___ (overload) volunteers.|overloading|После avoid употребляется герундий.
+===
+237
+W|a reporting threshold|порог регистрации
+W|a case count|число случаев
+W|a comparable sample|сопоставимая выборка
+W|a rate per user|показатель на пользователя
+D|Tess|The count rose by three, but we still do not know the rate per user.|Число выросло на три, но показатель на пользователя всё ещё неизвестен.
+D|Hal|Could the service have attracted twice as many visitors?|Могло ли число посетителей услуги удвоиться?
+D|Tess|It could, and the complaint rate might then have remained stable.|Могло, и тогда доля жалоб могла остаться стабильной.
+D|Hal|We should state what is missing rather than infer a deterioration.|Нам следует указать, каких данных не хватает, а не делать вывод об ухудшении.
+P|A dramatic percentage can conceal a modest absolute change.|Впечатляющий процент может скрывать небольшое абсолютное изменение.
+R|Suppose the service recorded one hundred visits in the first month and two hundred in the second. Three complaints in the first period and six in the second would represent the same number of complaints per hundred visits. This hypothetical illustration does not establish that the real rate was stable; it shows why the missing denominator matters. The editor would label any such calculation as an example rather than a reported finding.
+Q|Why is the hypothetical example not a finding about the service?|The actual number of visits is unknown.|Three and six are equal counts.|Percentages cannot be calculated from counts.
+E|Complete: The number increased ___ three to six.|from|From...to описывает начальное и конечное значения.
+E|Complete: The count increased ___ three complaints.|by|By указывает величину изменения.
+E|Complete: There were twice as ___ complaints in the second period.|many|Many используется с исчисляемым множественным числом.
+===
+238
+W|an affected visitor|пострадавший посетитель
+W|a verified date|подтверждённая дата
+W|a publication check|проверка перед публикацией
+W|an unqualified promise|обещание без оговорок
+D|Ria|We apologise for publishing the wrong opening date.|Мы приносим извинения за публикацию неверной даты открытия.
+D|Tom|Should we also explain where visitors can find the corrected schedule?|Следует ли объяснить, где посетители найдут исправленное расписание?
+D|Ria|Yes, and we should acknowledge that the error was ours.|Да, и нам следует признать, что ошибка была нашей.
+D|Tom|We can describe the new publication check without guaranteeing perfection.|Можно описать новую проверку публикаций, не гарантируя безошибочность.
+P|An apology is stronger when it identifies the harm and the corrective action.|Извинение убедительнее, когда оно обозначает причинённый вред и меры исправления.
+R|The team also decides how to respond to visitors who contact the venue individually. A standard reply can provide the correct date, but staff should acknowledge a specific inconvenience when it is described. The venue cannot promise a particular remedy before checking the circumstances. A concise public statement and a consistent private response can therefore serve different purposes without contradicting one another.
+Q|Why should individual replies not simply repeat the public statement?|They can acknowledge the particular inconvenience described by a visitor.|They must conceal the correct date.|They should blame visitors for the error.
+E|Complete: We apologise for ___ (give) visitors incorrect information.|giving|После apologise for употребляется -ing.
+E|Complete: We acknowledge ___ the original notice was inaccurate.|that|Acknowledge that вводит признаваемый факт.
+E|Complete: The new dates have been ___ (verify).|verified|Have been + причастие — Present Perfect Passive.
+===
+239
+W|a reversible arrangement|обратимая мера
+W|a delivery window|временной интервал доставки
+W|a review threshold|порог пересмотра
+W|a competing use|конкурирующий вариант использования
+D|Chair|Would you support a trial provided that deliveries remain possible?|Поддержали бы вы пилот при условии, что доставка останется возможной?
+D|Member|Yes, as long as we agree on the access criteria beforehand.|Да, если заранее согласуем критерии доступности.
+D|Chair|What would justify ending the arrangement early?|Что оправдало бы досрочное прекращение меры?
+D|Member|Repeated disruption that cannot be addressed within the trial would be a reason to reconsider.|Повторяющиеся нарушения, которые нельзя устранить в рамках пилота, были бы основанием для пересмотра.
+P|Conditional support depends on what the trial actually demonstrates.|Условная поддержка зависит от того, что действительно покажет пилот.
+R|The panel asks the organisers to publish both positive and negative results. A lively event on the square would not by itself establish that ordinary access had improved. Likewise, one complaint about a delivery would not automatically demonstrate persistent disruption. Agreeing on how evidence will be interpreted before the trial begins makes it harder for either side to select only the examples that favour its position.
+Q|Why are evaluation criteria agreed before the trial?|To reduce selective interpretation of the results.|To guarantee that no complaints occur.|To ensure the parking area can never be restored.
+E|Complete: We support the trial provided ___ access is maintained.|that|Provided that вводит необходимое условие.
+E|Complete: We can continue as ___ as the disruption remains manageable.|long|As long as — при условии что.
+E|Complete: Unless the problems can be resolved, the trial ___ end. Use may.|may|Unless задаёт условие исключения, may передаёт возможность.
+===
+240
+W|a funding commitment|подтверждённое финансирование
+W|a phased proposal|поэтапное предложение
+W|an unsupported assumption|неподкреплённое допущение
+W|a revised recommendation|пересмотренная рекомендация
+D|Luz|Our initial conclusion depended on funding beyond the first year.|Наш исходный вывод зависел от финансирования после первого года.
+D|Dan|That premise is no longer established, but the first phase could still be viable.|Эта посылка больше не подтверждена, но первый этап всё ещё может быть осуществим.
+D|Luz|We should therefore distinguish the immediate decision from any future commitment.|Поэтому следует различать немедленное решение и любые будущие обязательства.
+D|Dan|Agreed; the recommendation must state what evidence would justify phase two.|Согласен: в рекомендации следует указать, какие доказательства оправдают второй этап.
+P|A revised conclusion can be more defensible than a rigid defence of the original claim.|Пересмотренный вывод может быть убедительнее жёсткой защиты исходного утверждения.
+R|During the presentation, a listener asks whether the revised recommendation is weaker because it is less ambitious. The students explain that its narrower scope is a consequence of the available evidence, not a rejection of the larger objective. They also identify a possible counterexample: if the first phase required equipment that had no useful purpose without phase two, even the smaller project might be unjustified. This qualification clarifies the limits of their conclusion.
+Q|What would undermine the recommendation to proceed with phase one?|Equipment that is useless unless phase two is completed.|A clearly defined first-year budget.|Evidence that the first phase has independent benefits.
+E|Complete: The funding is uncertain; ___, we cannot commit to the entire project. Use therefore.|therefore|Therefore связывает посылку с выводом.
+E|Complete: The conclusion depends ___ the validity of its premises.|on|Depend on — устойчивое сочетание.
+E|Complete: If the first phase were useless on its own, the recommendation ___ be reconsidered. Use would.|would|Second conditional: were + would + инфинитив.

@@ -34,5 +34,13 @@ public class UpgradeQualificationTest {
   org.json.JSONObject expected=new org.json.JSONObject(SEED),actual=new org.json.JSONObject(raw);
   java.util.Iterator<String> keys=expected.keys();while(keys.hasNext()){String k=keys.next();assertEquals("Preserved field "+k,expected.get(k).toString(),actual.get(k).toString());}
  }
- @Test public void verifyNew()throws Exception{assertEquals(23,version());verifyFields(new ProgressVault(ctx()).load());verifyUi();verifyFields(new ProgressVault(ctx()).load());}
+ private int expectedNewVersion(){
+  String raw=InstrumentationRegistry.getArguments().getString("expectedNewVersionCode");
+  assertNotNull("Pass expectedNewVersionCode from the checked Gradle build configuration",raw);
+  assertTrue("Expected version must be a positive decimal integer",raw.matches("[1-9][0-9]*"));
+  int expected=Integer.parseInt(raw);
+  assertTrue("Target must be newer than the pinned 0.9.2 baseline",expected>22);
+  return expected;
+ }
+ @Test public void verifyNew()throws Exception{assertEquals("Installed target version",expectedNewVersion(),version());verifyFields(new ProgressVault(ctx()).load());verifyUi();verifyFields(new ProgressVault(ctx()).load());}
 }

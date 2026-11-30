@@ -23,3 +23,14 @@ local.properties
 /release-signing/
 
 /app/src/main/assets/neural_dialogue/
+
+/app/src/main/assets/foundation_audio/
+__pycache__/
+
+/app/src/main/assets/foundation_practice_audio/
+
+# Verified build-time neural recordings of the frozen main route
+/app/src/main/assets/main_neural/
+
+# Native build outputs
+/app/.cxx/

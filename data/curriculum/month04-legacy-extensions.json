@@ -1,0 +1,2289 @@
+[
+  {
+    "pack": {
+      "id": "mission-v2-092",
+      "day": 92,
+      "level": "A2",
+      "title": "A phone that won't charge",
+      "ru": "Телефон не заряжается",
+      "goal": "Описать неисправность, задать вопросы о ремонте, сравнить варианты.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Have to / don't have to",
+        "rule": "Have to выражает необходимость; don't have to — отсутствие необходимости, а не запрет. В третьем лице: has to / doesn't have to. Must not выражает запрет; do not have to — отсутствие обязанности. Эти выражения не взаимозаменяемы. Вопрос о необходимости: Do I have to sign? После does употребляется have, а не has.",
+        "pattern": "subject + have/has to + verb",
+        "example": "You don't have to bring the original box.",
+        "pitfall": "Don't have to не равно mustn't.",
+        "exercises": [
+          [
+            "choice",
+            "You ___ pay for the first inspection; it is free.",
+            [
+              "mustn't",
+              "don't have to",
+              "has to"
+            ],
+            1,
+            "No payment is necessary; it is not a prohibition."
+          ],
+          [
+            "type",
+            "Complete: Does she ___ (have to / leave) her phone?",
+            [
+              "have to leave"
+            ],
+            "Does takes the base form have."
+          ],
+          [
+            "order",
+            "Составь: Мне не нужно приносить коробку.",
+            [
+              "bring",
+              "I",
+              "box",
+              "have",
+              "don't",
+              "to",
+              "the"
+            ],
+            "I don't have to bring the box",
+            "Don't have to means there is no obligation."
+          ],
+          [
+            "choice",
+            "You ___ pay until you approve the estimate. There is no obligation.",
+            [
+              "do not have to",
+              "must not",
+              "has to"
+            ],
+            0,
+            "No obligation: do not have to."
+          ],
+          [
+            "type",
+            "Complete: Does the customer ___ (have to / sign) today?",
+            [
+              "have to sign"
+            ],
+            "After does use have."
+          ],
+          [
+            "order",
+            "Скажи: Мне не нужно решать сегодня.",
+            [
+              "today",
+              "decide",
+              "to",
+              "have",
+              "not",
+              "do",
+              "I"
+            ],
+            "I do not have to decide today",
+            "No obligation."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a charging cable",
+          "кабель зарядки"
+        ],
+        [
+          "a power adapter",
+          "сетевой адаптер"
+        ],
+        [
+          "a loose connection",
+          "неплотное соединение"
+        ],
+        [
+          "a repair estimate",
+          "предварительная стоимость ремонта"
+        ],
+        [
+          "a warranty claim",
+          "обращение по гарантии"
+        ],
+        [
+          "a spare charger",
+          "запасное зарядное устройство"
+        ],
+        [
+          "an inspection receipt",
+          "квитанция о диагностике"
+        ],
+        [
+          "a repair authorisation",
+          "разрешение на ремонт"
+        ],
+        [
+          "a temporary replacement",
+          "временная замена"
+        ],
+        [
+          "a collection notification",
+          "уведомление о готовности"
+        ]
+      ],
+      "phrases": [
+        [
+          "My phone stops charging after a few minutes.",
+          "Мой телефон перестаёт заряжаться через несколько минут."
+        ],
+        [
+          "Do I have to leave it here overnight?",
+          "Мне нужно оставить его здесь на ночь?"
+        ],
+        [
+          "Could you tell me the estimated cost?",
+          "Не могли бы вы назвать примерную стоимость?"
+        ],
+        [
+          "It is still under warranty.",
+          "Он ещё на гарантии."
+        ],
+        [
+          "Please call me before you replace anything.",
+          "Пожалуйста, позвоните мне, прежде чем что-либо заменять."
+        ],
+        [
+          "You don't have to approve the repair immediately.",
+          "Вам не нужно сразу согласовывать ремонт."
+        ],
+        [
+          "Do I have to sign this repair authorisation?",
+          "Мне нужно подписать разрешение на ремонт?"
+        ],
+        [
+          "Please list the parts and labour separately.",
+          "Пожалуйста, укажите детали и работу отдельно."
+        ],
+        [
+          "I must not lose the inspection receipt.",
+          "Мне нельзя потерять квитанцию о диагностике."
+        ],
+        [
+          "Can you send a collection notification by text?",
+          "Можете сообщить о готовности сообщением?"
+        ]
+      ],
+      "reading": {
+        "title": "A phone that won't charge",
+        "paragraphs": [
+          "Mila's phone has stopped charging properly. She tries another cable at home, but the problem remains. At a repair shop, she explains when it started and shows the receipt. The assistant says that a technician can inspect the phone that afternoon. Mila asks whether she has to leave it overnight.",
+          "The assistant explains that the initial inspection is free, but repairs may cost money if the warranty does not cover the problem. Mila asks for a phone call before any repair begins. She borrows a spare charger from Ben while she waits for the result. She wants to understand the options before agreeing to pay.",
+          "Before leaving the shop, Mila receives a receipt describing the device and the reported charging problem. She asks whether she must decide about the repair that day. The assistant explains that she can wait for the estimate, which will list the possible parts and labour separately. Mila keeps the receipt and asks for a written notification when the inspection is complete."
+        ],
+        "questions": [
+          [
+            "What has Mila already tried?",
+            [
+              "A different cable",
+              "A new phone",
+              "A different shop"
+            ],
+            0
+          ],
+          [
+            "What is free?",
+            [
+              "Every repair",
+              "The initial inspection",
+              "A replacement phone"
+            ],
+            1
+          ],
+          [
+            "What does Mila ask for?",
+            [
+              "A new warranty",
+              "A refund immediately",
+              "A call before repairs begin"
+            ],
+            2
+          ],
+          [
+            "When does Mila have to approve paid work?",
+            [
+              "Immediately",
+              "She can wait for the estimate",
+              "Before the inspection"
+            ],
+            1
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Mila",
+          "The phone won't charge. Can you look at it?",
+          "Телефон не заряжается. Можете его посмотреть?"
+        ],
+        [
+          "Assistant",
+          "Certainly. Do you have the receipt?",
+          "Конечно. У вас есть чек?"
+        ],
+        [
+          "Mila",
+          "Yes. Do I have to pay for the inspection?",
+          "Да. Нужно платить за диагностику?"
+        ],
+        [
+          "Assistant",
+          "No. We'll contact you before starting any paid work.",
+          "Нет. Мы свяжемся с вами до начала платных работ."
+        ],
+        [
+          "Mila",
+          "Do I have to approve a repair today?",
+          "Мне нужно согласовать ремонт сегодня?"
+        ],
+        [
+          "Assistant",
+          "No, you can wait until you receive the estimate.",
+          "Нет, можно дождаться предварительной стоимости."
+        ],
+        [
+          "Mila",
+          "Please list the parts and labour separately.",
+          "Пожалуйста, укажите детали и работу отдельно."
+        ],
+        [
+          "Assistant",
+          "Certainly. Keep this inspection receipt.",
+          "Конечно. Сохраните квитанцию о диагностике."
+        ]
+      ],
+      "listening": [
+        "What does the assistant promise?",
+        [
+          "A free new phone",
+          "Contact before paid work",
+          "A repair in five minutes"
+        ],
+        1
+      ],
+      "speaking": [
+        "Explain a fault with a device you use every day.",
+        "Ask a repair worker about price and estimated time.",
+        "Compare repairing an old phone with buying a new one.",
+        "Explain the difference between a free inspection and a free repair.",
+        "Role-play a request for permission before extra work is done."
+      ],
+      "writing": [
+        "Write a short repair request describing the fault and what you tried.",
+        "Write a message to Ben asking to borrow a charger and saying when you will return it.",
+        "Write a brief review of a repair service, including one positive point and one concern."
+      ],
+      "model": "Hello, my phone stops charging after a few minutes. I have tried another cable. Could you inspect it and contact me with the estimated cost before doing any work?",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Объяснить симптомы и уточнить условия разрешения ремонта.",
+        "successCriteria": "Различить запрет и отсутствие обязанности, спросить о стоимости и подтверждении.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "The shop offers a free inspection but charges for repairs. Which statement is accurate?",
+        [
+          "All repairs are free.",
+          "You don't have to pay for the inspection.",
+          "You mustn't ask about prices."
+        ],
+        1,
+        "No payment is required for the inspection only."
+      ],
+      [
+        "type",
+        "Complete: He doesn't ___ (have to / bring) a charger.",
+        [
+          "have to bring"
+        ],
+        "After doesn't, use have, not has."
+      ],
+      [
+        "choice",
+        "What is the clearest instruction to the repair shop?",
+        [
+          "Fix anything you find.",
+          "Contact me with the cost before paid work begins.",
+          "Send me a new phone for free."
+        ],
+        1,
+        "The request distinguishes inspection from authorisation of paid work."
+      ]
+    ],
+    "source_shard": "context_packs_a.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-093",
+      "day": 93,
+      "level": "A2",
+      "title": "A first appointment at the gym",
+      "ru": "Первое занятие в спортзале",
+      "goal": "Уточнить условия занятия и объяснить свои привычки и цели.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Adverbs of frequency",
+        "rule": "Usually, often, sometimes, never обычно ставятся перед смысловым глаголом, но после be. Never уже несёт отрицание. Rarely и never обычно стоят перед смысловым глаголом; с be — после него: I am rarely late. Sometimes может стоять в начале предложения. Не добавляй not к never в стандартном английском.",
+        "pattern": "subject + usually + verb; subject + be + usually",
+        "example": "I usually walk to work, but I am often tired in the evening.",
+        "pitfall": "Не говори I don't never exercise.",
+        "exercises": [
+          [
+            "choice",
+            "I ___ go for a walk after dinner.",
+            [
+              "usually",
+              "am usually",
+              "usual"
+            ],
+            0,
+            "Adverb before the main verb go."
+          ],
+          [
+            "type",
+            "Put often in the correct position: She is tired. (Write the whole sentence.)",
+            [
+              "she is often tired"
+            ],
+            "With be, frequency adverbs normally follow the verb."
+          ],
+          [
+            "order",
+            "Составь: Я никогда не пропускаю разминку.",
+            [
+              "never",
+              "warm-up",
+              "I",
+              "the",
+              "skip"
+            ],
+            "I never skip the warm-up",
+            "Never precedes the lexical verb."
+          ],
+          [
+            "choice",
+            "I am ___ free on Thursday evenings.",
+            [
+              "usually",
+              "usual",
+              "usually am"
+            ],
+            0,
+            "After am."
+          ],
+          [
+            "type",
+            "Put rarely in the usual position: He misses a class.",
+            [
+              "he rarely misses a class"
+            ],
+            "Before the main verb."
+          ],
+          [
+            "order",
+            "Скажи: Иногда я работаю допоздна.",
+            [
+              "late",
+              "work",
+              "sometimes",
+              "I"
+            ],
+            "I sometimes work late",
+            "Frequency adverb."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a trial session",
+          "пробное занятие"
+        ],
+        [
+          "a membership fee",
+          "членский взнос"
+        ],
+        [
+          "a changing room",
+          "раздевалка"
+        ],
+        [
+          "a warm-up",
+          "разминка"
+        ],
+        [
+          "a fitness goal",
+          "цель физической подготовки"
+        ],
+        [
+          "a training schedule",
+          "график тренировок"
+        ],
+        [
+          "a flexible membership",
+          "гибкий абонемент"
+        ],
+        [
+          "a class attendance record",
+          "журнал посещения занятий"
+        ],
+        [
+          "a recovery day",
+          "день восстановления"
+        ],
+        [
+          "a realistic routine",
+          "реалистичный режим"
+        ]
+      ],
+      "phrases": [
+        [
+          "I'd like to try a session before joining.",
+          "Я хотел бы попробовать занятие перед оформлением абонемента."
+        ],
+        [
+          "I usually have free time in the evening.",
+          "Обычно у меня есть свободное время вечером."
+        ],
+        [
+          "Is there a beginner's class?",
+          "Есть занятие для начинающих?"
+        ],
+        [
+          "How often do the classes take place?",
+          "Как часто проходят занятия?"
+        ],
+        [
+          "I prefer a schedule that I can follow regularly.",
+          "Я предпочитаю расписание, которого смогу регулярно придерживаться."
+        ],
+        [
+          "I rarely have free time before nine.",
+          "У меня редко бывает свободное время до девяти."
+        ],
+        [
+          "I'm usually free on Thursday evenings.",
+          "Обычно я свободен по вечерам в четверг."
+        ],
+        [
+          "I sometimes change my work schedule.",
+          "Иногда у меня меняется рабочий график."
+        ],
+        [
+          "Can I book each class separately?",
+          "Можно записываться на каждое занятие отдельно?"
+        ],
+        [
+          "I want a routine I can maintain.",
+          "Я хочу режим, которого смогу придерживаться."
+        ]
+      ],
+      "reading": {
+        "title": "A first appointment at the gym",
+        "paragraphs": [
+          "Ben wants to become more active, so he visits a gym near his office. He does not buy a yearly membership immediately because he is unsure whether the classes fit his work schedule. A member of staff explains that beginners can attend a trial session on Tuesday or Thursday evening.",
+          "Ben chooses Thursday and asks where the changing rooms are. After the trial, he talks to the instructor about a realistic routine. He prefers two regular sessions a week to an ambitious plan he might abandon. He decides to try a monthly membership first. His goal is to develop a habit rather than compete with the other people in the gym.",
+          "At the end of the session Ben writes two possible evenings in his calendar. He is usually free on Thursday, but Tuesday sometimes conflicts with work. The instructor encourages him to choose a realistic schedule and to review it after a month. Ben asks about a flexible membership, so he will not pay for a class that he knows he cannot attend."
+        ],
+        "questions": [
+          [
+            "Why doesn't Ben buy a yearly membership immediately?",
+            [
+              "The gym is closed",
+              "He is unsure about his schedule",
+              "He already owns a gym"
+            ],
+            1
+          ],
+          [
+            "Which day does he choose?",
+            [
+              "Thursday",
+              "Monday",
+              "Saturday"
+            ],
+            0
+          ],
+          [
+            "What is Ben's main goal?",
+            [
+              "Win a competition",
+              "Train every day",
+              "Develop a regular habit"
+            ],
+            2
+          ],
+          [
+            "Why might a flexible membership suit Ben?",
+            [
+              "His work schedule sometimes changes",
+              "He has no interest in exercise",
+              "He wants a yearly plan"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Ben",
+          "Do you have a class for beginners?",
+          "У вас есть занятия для начинающих?"
+        ],
+        [
+          "Staff",
+          "Yes, on Tuesday and Thursday evenings.",
+          "Да, вечером во вторник и четверг."
+        ],
+        [
+          "Ben",
+          "Could I try one class before joining?",
+          "Могу я попробовать одно занятие перед вступлением?"
+        ],
+        [
+          "Staff",
+          "Of course. The trial session is free.",
+          "Конечно. Пробное занятие бесплатное."
+        ],
+        [
+          "Ben",
+          "I'm usually free on Thursday evenings.",
+          "Обычно я свободен вечером в четверг."
+        ],
+        [
+          "Staff",
+          "You can book each class separately.",
+          "Можно записываться на каждое занятие отдельно."
+        ],
+        [
+          "Ben",
+          "I sometimes work late on Tuesdays.",
+          "Иногда я работаю допоздна по вторникам."
+        ],
+        [
+          "Staff",
+          "Then a flexible membership may suit you better.",
+          "Тогда гибкий абонемент может подойти вам лучше."
+        ]
+      ],
+      "listening": [
+        "How much does the trial session cost?",
+        [
+          "Ten pounds",
+          "Nothing",
+          "A yearly fee"
+        ],
+        1
+      ],
+      "speaking": [
+        "Ask about the times of a beginner's class.",
+        "Describe your usual activity during a working week.",
+        "Explain why a realistic routine matters to you.",
+        "Ask which facilities are included in a membership.",
+        "Compare a monthly membership with a yearly one."
+      ],
+      "writing": [
+        "Write a request for information about a trial class.",
+        "Write a realistic weekly activity schedule using frequency adverbs.",
+        "Write a short diary entry after trying a new hobby."
+      ],
+      "model": "Hello, I'm interested in a beginner's class. I usually finish work at six. Could I attend a trial session on Thursday evening?",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Обсудить регулярность, свободное время и пробные занятия.",
+        "successCriteria": "Назвать привычки и согласовать выполнимое расписание.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "Which sentence correctly describes a regular routine?",
+        [
+          "I am never skip the class.",
+          "I often walk after dinner.",
+          "I go often always."
+        ],
+        1,
+        "Often normally comes before the lexical verb."
+      ],
+      [
+        "type",
+        "Insert usually: They are at the gym on Monday. (Write the whole sentence.)",
+        [
+          "they are usually at the gym on monday"
+        ],
+        "Frequency adverb follows be."
+      ],
+      [
+        "choice",
+        "You are unsure about the class schedule. Which is a sensible request?",
+        [
+          "Can I try a session before buying a membership?",
+          "Can I buy a year without checking the times?",
+          "Can I cancel everyone else's class?"
+        ],
+        0,
+        "A trial provides relevant information before commitment."
+      ]
+    ],
+    "source_shard": "context_packs_b.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-094",
+      "day": 94,
+      "level": "A2",
+      "title": "The recipe that went wrong",
+      "ru": "Неудачный рецепт",
+      "goal": "Объяснить ошибку в прошлом, предложить решение и рассказать о результате.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Imperatives and negative imperatives",
+        "rule": "Императив начинается с базовой формы глагола: Mix the flour. Отрицательная форма: Don't + base verb. Используется в инструкциях; please смягчает просьбу. В последовательности инструкций используются first, then, next, finally. После before/after можно употреблять герундий: before mixing. Do not + base form для отрицательной инструкции.",
+        "pattern": "base verb; don't + base verb",
+        "example": "Don't add the salt yet.",
+        "pitfall": "Не используй to mix в начале обычной инструкции.",
+        "exercises": [
+          [
+            "choice",
+            "___ the ingredients before you start.",
+            [
+              "Measure",
+              "To measure",
+              "Measuring"
+            ],
+            0,
+            "An imperative uses the base form."
+          ],
+          [
+            "type",
+            "Complete the negative instruction: ___ add any more salt. Use don't.",
+            [
+              "don't"
+            ],
+            "Don't + base form."
+          ],
+          [
+            "order",
+            "Составь: Сначала проверь рецепт.",
+            [
+              "recipe",
+              "Check",
+              "first",
+              "the"
+            ],
+            "Check the recipe first",
+            "Imperative with no explicit subject."
+          ],
+          [
+            "choice",
+            "___ the containers before mixing.",
+            [
+              "Label",
+              "To label",
+              "Labels"
+            ],
+            0,
+            "Imperative."
+          ],
+          [
+            "type",
+            "Complete: Do not ___ (touch) the hot tray.",
+            [
+              "touch"
+            ],
+            "Do not + base verb."
+          ],
+          [
+            "order",
+            "Скажи: Затем установи таймер.",
+            [
+              "timer",
+              "the",
+              "set",
+              "Then"
+            ],
+            "Then set the timer",
+            "Sequence marker + imperative."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a mixing bowl",
+          "миска для смешивания"
+        ],
+        [
+          "a measuring spoon",
+          "мерная ложка"
+        ],
+        [
+          "a recipe instruction",
+          "указание в рецепте"
+        ],
+        [
+          "a missing ingredient",
+          "отсутствующий ингредиент"
+        ],
+        [
+          "a burnt crust",
+          "подгоревшая корочка"
+        ],
+        [
+          "to start from scratch",
+          "начать с нуля"
+        ],
+        [
+          "a separate container",
+          "отдельная ёмкость"
+        ],
+        [
+          "an oven timer",
+          "таймер духовки"
+        ],
+        [
+          "a labelled ingredient",
+          "подписанный ингредиент"
+        ],
+        [
+          "a second attempt",
+          "вторая попытка"
+        ]
+      ],
+      "phrases": [
+        [
+          "I added the wrong ingredient by mistake.",
+          "Я по ошибке добавил не тот ингредиент."
+        ],
+        [
+          "Don't throw it away just yet.",
+          "Пока не выбрасывай это."
+        ],
+        [
+          "Let's check the recipe again.",
+          "Давай ещё раз проверим рецепт."
+        ],
+        [
+          "The crust is burnt, but the filling is fine.",
+          "Корочка подгорела, но начинка в порядке."
+        ],
+        [
+          "Next time I'll measure the ingredients first.",
+          "В следующий раз я сначала отмерю ингредиенты."
+        ],
+        [
+          "Read the whole recipe before starting.",
+          "Прочитай весь рецепт перед началом."
+        ],
+        [
+          "Keep the ingredients in separate containers.",
+          "Храни ингредиенты в отдельных ёмкостях."
+        ],
+        [
+          "Don't answer messages while measuring.",
+          "Не отвечай на сообщения во время измерения."
+        ],
+        [
+          "Set the timer before you leave the kitchen.",
+          "Установи таймер перед тем, как выйти из кухни."
+        ],
+        [
+          "Let's write down what went wrong.",
+          "Давай запишем, что пошло не так."
+        ]
+      ],
+      "reading": {
+        "title": "The recipe that went wrong",
+        "paragraphs": [
+          "Ben decides to make an apple cake for a family visit. He follows a recipe on his phone while answering messages from work. He accidentally adds too much salt because he reads the wrong line. When Mila arrives, she tastes a small piece after baking and notices the problem immediately.",
+          "Ben wants to throw the cake away, but Mila suggests checking what went wrong before trying again. They read the instructions together and prepare the ingredients in separate bowls. This time Ben concentrates on the recipe instead of his phone. The second cake tastes much better. At the family visit, he tells everyone about the first attempt and admits that the mistake was his own.",
+          "Before the second attempt, they label the containers and read the complete recipe once more. Ben sets the timer and puts his phone on a shelf away from the table. After the cake is ready, he writes a short note about the mistake so that he can remember what to do differently next time."
+        ],
+        "questions": [
+          [
+            "Why does Ben add too much salt?",
+            [
+              "He reads the wrong line while distracted",
+              "The recipe has no instructions",
+              "Mila adds it"
+            ],
+            0
+          ],
+          [
+            "What do they do before the second attempt?",
+            [
+              "Buy a finished cake",
+              "Prepare ingredients in separate bowls",
+              "Change the oven"
+            ],
+            1
+          ],
+          [
+            "What does Ben admit at the visit?",
+            [
+              "He never cooked before",
+              "Mila made the first cake",
+              "The mistake was his own"
+            ],
+            2
+          ],
+          [
+            "What does Ben do with his phone?",
+            [
+              "Puts it away from the table",
+              "Uses it to measure",
+              "Leaves it in the oven"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Ben",
+          "I think I've added too much salt.",
+          "Кажется, я добавил слишком много соли."
+        ],
+        [
+          "Mila",
+          "Let's check the recipe before we try again.",
+          "Давай проверим рецепт, прежде чем повторить попытку."
+        ],
+        [
+          "Ben",
+          "I'll put my phone away this time.",
+          "На этот раз я уберу телефон."
+        ],
+        [
+          "Mila",
+          "Good idea. Measure everything before mixing.",
+          "Хорошая идея. Отмерь всё перед смешиванием."
+        ],
+        [
+          "Ben",
+          "Should I write the ingredients on the containers?",
+          "Мне подписать ингредиенты на ёмкостях?"
+        ],
+        [
+          "Mila",
+          "Yes. Keep the salt separate from the sugar.",
+          "Да. Держи соль отдельно от сахара."
+        ],
+        [
+          "Ben",
+          "I'll set the timer now.",
+          "Я сейчас установлю таймер."
+        ],
+        [
+          "Mila",
+          "And don't answer messages while measuring.",
+          "И не отвечай на сообщения во время измерения."
+        ]
+      ],
+      "listening": [
+        "What will Ben do with his phone?",
+        [
+          "Use it to call a restaurant",
+          "Put it away",
+          "Buy a new one"
+        ],
+        1
+      ],
+      "speaking": [
+        "Describe a small mistake you made while cooking or preparing something.",
+        "Give three simple instructions for a dish you know.",
+        "Suggest what to do when a recipe fails.",
+        "Explain why preparing ingredients in advance might help.",
+        "Tell a humorous short story about a mistake that ended well."
+      ],
+      "writing": [
+        "Write a simple recipe using positive and negative imperatives.",
+        "Write a message explaining why dinner will be late.",
+        "Write a short story about a failed recipe and a successful second attempt."
+      ],
+      "model": "I added too much salt because I read the wrong line. Next time, measure all the ingredients first. Don't mix them until you have checked the recipe.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Дать последовательную инструкцию и объяснить ошибку.",
+        "successCriteria": "Использовать три положительные и две отрицательные инструкции.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "You are giving a simple recipe instruction. Which form is correct?",
+        [
+          "To add the flour first.",
+          "Add the flour first.",
+          "Adding the flour first."
+        ],
+        1,
+        "Use the base verb for an imperative."
+      ],
+      [
+        "type",
+        "Complete the negative instruction: ___ open the oven yet. Use don't.",
+        [
+          "don't"
+        ],
+        "Don't + base form."
+      ],
+      [
+        "choice",
+        "You added the wrong ingredient. Which response supports a useful second attempt?",
+        [
+          "Blame the recipe without checking.",
+          "Check the instructions and prepare the ingredients again.",
+          "Ignore the mistake and repeat it."
+        ],
+        1,
+        "Review the cause before repeating the task."
+      ]
+    ],
+    "source_shard": "context_packs_c.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-095",
+      "day": 95,
+      "level": "A2",
+      "title": "The community swap table",
+      "ru": "Стол обмена вещами",
+      "goal": "Описывать состояние предметов и уточнять правила обмена.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Comparatives with less / more",
+        "rule": "More + длинное прилагательное образует сравнительную степень; less + adjective — меньшая степень признака. Than вводит объект сравнения. Less bulky означает меньшую степень громоздкости; easier — сравнительная степень easy. Для одинаковой степени употребляй as + adjective + as. Не сочетай more с окончанием -er.",
+        "pattern": "more useful than; less expensive than",
+        "example": "This bag is less expensive than the new one.",
+        "pitfall": "Не говори more cheaper.",
+        "exercises": [
+          [
+            "choice",
+            "This box is ___ useful than the broken one.",
+            [
+              "more",
+              "most",
+              "many"
+            ],
+            0,
+            "More + useful + than."
+          ],
+          [
+            "type",
+            "Complete with less: This option is ___ expensive than buying new.",
+            [
+              "less"
+            ],
+            "Less expresses a lower degree."
+          ],
+          [
+            "order",
+            "Составь: Эта сумка более удобная, чем та.",
+            [
+              "that",
+              "more",
+              "bag",
+              "comfortable",
+              "This",
+              "than",
+              "is",
+              "one"
+            ],
+            "This bag is more comfortable than that one",
+            "More + longer adjective."
+          ],
+          [
+            "choice",
+            "These boxes are ___ bulky than the large ones.",
+            [
+              "less",
+              "least",
+              "few"
+            ],
+            0,
+            "Less + adjective."
+          ],
+          [
+            "type",
+            "Complete: The smaller bag is ___ (easy) to carry.",
+            [
+              "easier"
+            ],
+            "Easy → easier."
+          ],
+          [
+            "order",
+            "Скажи: Этот ящик не такой тяжёлый, как тот.",
+            [
+              "one",
+              "that",
+              "as",
+              "heavy",
+              "as",
+              "not",
+              "is",
+              "box",
+              "This"
+            ],
+            "This box is not as heavy as that one",
+            "Not as ... as."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a swap event",
+          "мероприятие по обмену вещами"
+        ],
+        [
+          "a second-hand item",
+          "подержанная вещь"
+        ],
+        [
+          "a small scratch",
+          "небольшая царапина"
+        ],
+        [
+          "in working condition",
+          "в рабочем состоянии"
+        ],
+        [
+          "an exchange rule",
+          "правило обмена"
+        ],
+        [
+          "a reusable bottle",
+          "многоразовая бутылка"
+        ],
+        [
+          "a donation collection point",
+          "пункт сбора пожертвований"
+        ],
+        [
+          "a working desk lamp",
+          "исправная настольная лампа"
+        ],
+        [
+          "a damaged surface",
+          "повреждённая поверхность"
+        ],
+        [
+          "a reusable storage box",
+          "многоразовый ящик для хранения"
+        ]
+      ],
+      "phrases": [
+        [
+          "Is this still in good working condition?",
+          "Это всё ещё в исправном состоянии?"
+        ],
+        [
+          "It has a small scratch on the side.",
+          "Сбоку есть небольшая царапина."
+        ],
+        [
+          "This one is more useful for my needs.",
+          "Этот вариант полезнее для моих нужд."
+        ],
+        [
+          "Do I need to bring something in exchange?",
+          "Нужно ли принести что-нибудь взамен?"
+        ],
+        [
+          "I'd rather give it away than throw it away.",
+          "Я предпочёл бы отдать это, а не выбрасывать."
+        ],
+        [
+          "This box is less bulky than the old one.",
+          "Этот ящик менее громоздкий, чем старый."
+        ],
+        [
+          "The lamp is still useful despite the scratch.",
+          "Лампа всё ещё полезна, несмотря на царапину."
+        ],
+        [
+          "I'd like to check the condition first.",
+          "Я хотел бы сначала проверить состояние."
+        ],
+        [
+          "The smaller boxes are easier to carry.",
+          "Маленькие ящики легче нести."
+        ],
+        [
+          "Please leave unwanted items at the donation point.",
+          "Пожалуйста, оставляйте ненужные вещи в пункте сбора."
+        ]
+      ],
+      "reading": {
+        "title": "The community swap table",
+        "paragraphs": [
+          "The community centre holds a swap event on Saturday. People bring clean items they no longer need and choose something useful in return. Ben brings a book and a reusable bottle. He notices a desk lamp with a small scratch and asks the volunteer whether it is still working. The volunteer explains that visitors should check the condition of items before choosing them.",
+          "Ben decides that a set of storage boxes would be more useful for his flat. He takes the boxes and leaves the book and bottle for other visitors. Mila chooses a puzzle for her niece. At the end of the morning, the volunteers collect the remaining items for donation. The event helps neighbours reuse things without buying everything new.",
+          "Before leaving, Ben compares two sets of boxes. The larger set is useful but difficult to carry on the bus. The smaller boxes are less bulky and fit inside his bag. He leaves his book at the donation point and thanks the volunteers. He has chosen an item according to his needs rather than its original price."
+        ],
+        "questions": [
+          [
+            "What does Ben bring?",
+            [
+              "A book and a bottle",
+              "A lamp and a table",
+              "A puzzle and a chair"
+            ],
+            0
+          ],
+          [
+            "What does Ben choose?",
+            [
+              "The lamp",
+              "Storage boxes",
+              "A new phone"
+            ],
+            1
+          ],
+          [
+            "What happens to remaining items?",
+            [
+              "They are burnt",
+              "They are hidden",
+              "They are collected for donation"
+            ],
+            2
+          ],
+          [
+            "Why does Ben prefer the smaller boxes?",
+            [
+              "They are easier to carry",
+              "They have a higher price",
+              "They are broken"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Ben",
+          "Is this lamp still working?",
+          "Эта лампа ещё работает?"
+        ],
+        [
+          "Volunteer",
+          "Yes, but it has a scratch on the side.",
+          "Да, но сбоку есть царапина."
+        ],
+        [
+          "Ben",
+          "I think these boxes are more useful for me.",
+          "Думаю, эти коробки мне нужнее."
+        ],
+        [
+          "Volunteer",
+          "That's fine. You can take them instead.",
+          "Хорошо. Можете взять их вместо лампы."
+        ],
+        [
+          "Ben",
+          "These smaller boxes are easier to carry.",
+          "Эти маленькие ящики легче нести."
+        ],
+        [
+          "Volunteer",
+          "They are less bulky than the large one.",
+          "Они менее громоздкие, чем большой."
+        ],
+        [
+          "Ben",
+          "Can I leave the book here for someone else?",
+          "Могу оставить здесь книгу для кого-нибудь ещё?"
+        ],
+        [
+          "Volunteer",
+          "Yes, at the donation collection point.",
+          "Да, в пункте сбора пожертвований."
+        ]
+      ],
+      "listening": [
+        "What does the volunteer mention about the lamp?",
+        [
+          "It is new",
+          "It has a scratch",
+          "It is expensive"
+        ],
+        1
+      ],
+      "speaking": [
+        "Describe a used object and mention its condition honestly.",
+        "Compare two items that could be useful at home.",
+        "Ask a volunteer how a swap event works.",
+        "Explain why you would donate rather than discard an item.",
+        "Tell a friend what you exchanged and why."
+      ],
+      "writing": [
+        "Write an advertisement for an item you want to give away, including its condition.",
+        "Write a message inviting a neighbour to a community swap.",
+        "Compare buying a new item with exchanging a used one."
+      ],
+      "model": "I'm giving away a reusable bottle. It is clean and has a small scratch, but it is still useful. You can collect it on Saturday at the community centre.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Сравнить состояние и пригодность подержанных вещей.",
+        "successCriteria": "Дать обоснованный выбор с less, -er и as ... as.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "Which description is honest about a used item?",
+        [
+          "Perfect, despite its broken handle.",
+          "The handle is scratched, but the bag is usable.",
+          "New, because I used it for a year."
+        ],
+        1,
+        "Describe both the condition and limitation."
+      ],
+      [
+        "type",
+        "Complete: This design is ___ practical than the old one. Use more.",
+        [
+          "more"
+        ],
+        "More + practical."
+      ],
+      [
+        "choice",
+        "You need storage but not a lamp. What is a suitable choice?",
+        [
+          "Choose the boxes because they meet your needs.",
+          "Take everything without asking.",
+          "Throw away someone else's items."
+        ],
+        0,
+        "Choose according to practical needs."
+      ]
+    ],
+    "source_shard": "context_packs_d.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-096",
+      "day": 96,
+      "level": "A2",
+      "title": "A wallet at the cinema",
+      "ru": "Бумажник в кинотеатре",
+      "goal": "Объяснить, где и когда потерян предмет, и уточнить его приметы.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "There was / there were",
+        "rule": "There was употребляется с единственным числом и неисчисляемыми существительными; there were — с множественным. Вопрос: Was there…? Were there…? Отрицание: There was not a key / There were no keys. В вопросе was/were ставятся перед there. Any обычно употребляется в вопросах и отрицаниях, но не ограничивается ими.",
+        "pattern": "There was a wallet. There were two cards.",
+        "example": "There were two tickets inside the wallet.",
+        "pitfall": "Не говори there was two tickets.",
+        "exercises": [
+          [
+            "choice",
+            "There ___ two tickets inside.",
+            [
+              "was",
+              "were",
+              "is"
+            ],
+            1,
+            "Two tickets is plural."
+          ],
+          [
+            "type",
+            "Complete: There ___ a key in the bag yesterday.",
+            [
+              "was"
+            ],
+            "A key is singular and yesterday is past."
+          ],
+          [
+            "order",
+            "Составь: В кармане был телефон.",
+            [
+              "phone",
+              "the",
+              "was",
+              "There",
+              "in",
+              "pocket",
+              "a"
+            ],
+            "There was a phone in the pocket",
+            "There was + singular noun."
+          ],
+          [
+            "choice",
+            "___ there a name on the wallet?",
+            [
+              "Was",
+              "Were",
+              "Are"
+            ],
+            0,
+            "Singular name."
+          ],
+          [
+            "type",
+            "Complete: There ___ no tickets left in the pocket yesterday.",
+            [
+              "were"
+            ],
+            "Plural tickets."
+          ],
+          [
+            "order",
+            "Спроси: Внутри были какие-нибудь карточки?",
+            [
+              "inside",
+              "cards",
+              "any",
+              "there",
+              "Were"
+            ],
+            "Were there any cards inside",
+            "Were there + plural."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a lost-property desk",
+          "стойка находок"
+        ],
+        [
+          "a leather wallet",
+          "кожаный бумажник"
+        ],
+        [
+          "a ticket stub",
+          "корешок билета"
+        ],
+        [
+          "a seat number",
+          "номер места"
+        ],
+        [
+          "a distinguishing mark",
+          "отличительный признак"
+        ],
+        [
+          "a claim form",
+          "бланк обращения"
+        ],
+        [
+          "a collection confirmation",
+          "подтверждение получения"
+        ],
+        [
+          "a personal description",
+          "личное описание"
+        ],
+        [
+          "a lost-item reference",
+          "номер обращения о находке"
+        ],
+        [
+          "a private detail",
+          "личная подробность"
+        ]
+      ],
+      "phrases": [
+        [
+          "I think I left my wallet in the cinema.",
+          "Кажется, я оставил бумажник в кинотеатре."
+        ],
+        [
+          "There were two cinema tickets inside it.",
+          "Внутри было два билета в кино."
+        ],
+        [
+          "Could you check whether anyone handed it in?",
+          "Не могли бы вы проверить, не сдал ли кто-нибудь его в бюро находок?"
+        ],
+        [
+          "It has a small scratch near the zip.",
+          "Возле молнии есть небольшая царапина."
+        ],
+        [
+          "I'll bring identification when I collect it.",
+          "Я принесу удостоверение личности, когда буду забирать его."
+        ],
+        [
+          "Was there a small key inside the wallet?",
+          "Внутри бумажника был маленький ключ?"
+        ],
+        [
+          "Were there any other identifying details?",
+          "Были ли другие отличительные признаки?"
+        ],
+        [
+          "There was no name on the outside.",
+          "Снаружи не было имени."
+        ],
+        [
+          "Could you give me a lost-item reference?",
+          "Не могли бы вы дать номер обращения о находке?"
+        ],
+        [
+          "I can describe the contents in private.",
+          "Я могу описать содержимое лично."
+        ]
+      ],
+      "reading": {
+        "title": "A wallet at the cinema",
+        "paragraphs": [
+          "After watching a film, Ben discovers that his wallet is missing. He remembers paying for popcorn before the film and putting the wallet in his coat pocket. At home, he checks the coat again but finds only his phone. He calls the cinema and explains where he sat and what the wallet looks like.",
+          "The employee says that a member of staff found a wallet after the evening screening. Ben describes a small scratch near the zip and says there were two cinema tickets inside. The employee asks him to visit the lost-property desk with identification. Ben agrees to collect it the following afternoon. He is pleased that somebody handed it in.",
+          "The employee gives Ben a reference number and asks him not to publish personal details online. Ben writes down the number and agrees to describe the contents privately at the desk. When he collects the wallet, the employee records that the item has been returned. Ben checks that the wallet is his before thanking the staff."
+        ],
+        "questions": [
+          [
+            "Where does Ben think he lost the wallet?",
+            [
+              "At a bus station",
+              "At the cinema",
+              "At work"
+            ],
+            1
+          ],
+          [
+            "What detail helps identify it?",
+            [
+              "A scratch near the zip",
+              "A large red ribbon",
+              "A broken handle"
+            ],
+            0
+          ],
+          [
+            "What should Ben bring?",
+            [
+              "A new wallet",
+              "Popcorn",
+              "Identification"
+            ],
+            2
+          ],
+          [
+            "Why does Ben keep the reference number?",
+            [
+              "To identify the lost-item record",
+              "To buy popcorn",
+              "To choose a seat"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Ben",
+          "Has anyone handed in a wallet from screen three?",
+          "Кто-нибудь сдавал бумажник из третьего зала?"
+        ],
+        [
+          "Employee",
+          "We found one after the last film. Can you describe it?",
+          "Мы нашли один после последнего фильма. Можете его описать?"
+        ],
+        [
+          "Ben",
+          "It's brown leather, with a scratch near the zip.",
+          "Он коричневый, кожаный, с царапиной возле молнии."
+        ],
+        [
+          "Employee",
+          "Please visit the lost-property desk with identification.",
+          "Пожалуйста, подойдите к стойке находок с удостоверением личности."
+        ],
+        [
+          "Employee",
+          "Were there any other identifying details?",
+          "Были ли другие отличительные признаки?"
+        ],
+        [
+          "Ben",
+          "There was a small key inside as well.",
+          "Внутри также был маленький ключ."
+        ],
+        [
+          "Employee",
+          "That matches our record. Here is your reference number.",
+          "Это совпадает с нашей записью. Вот номер обращения."
+        ],
+        [
+          "Ben",
+          "Thank you. I'll bring identification tomorrow.",
+          "Спасибо. Завтра принесу удостоверение личности."
+        ]
+      ],
+      "listening": [
+        "What colour is the wallet?",
+        [
+          "Black",
+          "Brown",
+          "Blue"
+        ],
+        1
+      ],
+      "speaking": [
+        "Describe a fictional lost object in enough detail to identify it.",
+        "Ask a cinema employee about something left after a film.",
+        "Reconstruct the last three places you used a fictional wallet.",
+        "Explain which information should be shared privately rather than posted publicly.",
+        "Thank someone who returned a missing item."
+      ],
+      "writing": [
+        "Write a lost-property enquiry describing a fictional object and its last known location.",
+        "Write a brief message to a friend explaining that you found a missing wallet.",
+        "Write a reply from a lost-property desk explaining how to collect an item."
+      ],
+      "model": "Hello, I may have left a brown wallet in screen three yesterday evening. There were two cinema tickets inside it. Could you check your lost-property desk? Thank you.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Описать находку и запросить подтверждение.",
+        "successCriteria": "Различить was/were, назвать три проверяемых признака без публикации личных данных.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "Which sentence describes three missing keys yesterday?",
+        [
+          "There was three keys.",
+          "There were three keys.",
+          "There are a keys."
+        ],
+        1,
+        "There were + plural in the past."
+      ],
+      [
+        "type",
+        "Complete: There ___ a receipt inside the envelope yesterday.",
+        [
+          "was"
+        ],
+        "A receipt is singular."
+      ],
+      [
+        "choice",
+        "Which enquiry helps staff identify a lost item?",
+        [
+          "I lost something.",
+          "I left a brown wallet in screen three; it has a scratch near the zip.",
+          "Give me any wallet."
+        ],
+        1,
+        "Include the object, location and distinguishing feature."
+      ]
+    ],
+    "source_shard": "context_packs_e.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-097",
+      "day": 97,
+      "level": "A2",
+      "title": "The broken zip at the tailor",
+      "ru": "Ремонт молнии в ателье",
+      "goal": "Описать неисправность вещи, уточнить цену и срок ремонта.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Comparatives with than",
+        "rule": "Короткие прилагательные обычно образуют сравнительную степень с -er, длинные — с more. После сравнения используется than. Good → better. Quick → quicker, strong → stronger, suitable → more suitable. Much перед сравнительной степенью усиливает различие: much cheaper. Не употребляй very cheaper.",
+        "pattern": "cheaper than; more expensive than",
+        "example": "A repair is cheaper than a new bag.",
+        "pitfall": "Не употребляй more cheaper.",
+        "exercises": [
+          [
+            "choice",
+            "This repair is ___ than buying a new coat.",
+            [
+              "cheaper",
+              "more cheaper",
+              "cheapest"
+            ],
+            0,
+            "Short adjective: cheaper."
+          ],
+          [
+            "type",
+            "Complete: This option is ___ (good) than the first one.",
+            [
+              "better"
+            ],
+            "Good has an irregular comparative."
+          ],
+          [
+            "order",
+            "Составь: Этот ремонт дороже того.",
+            [
+              "one",
+              "that",
+              "than",
+              "expensive",
+              "more",
+              "is",
+              "repair",
+              "This"
+            ],
+            "This repair is more expensive than that one",
+            "More + long adjective + than."
+          ],
+          [
+            "choice",
+            "The smaller repair may be ___ quicker.",
+            [
+              "much",
+              "very",
+              "most"
+            ],
+            0,
+            "Much + comparative."
+          ],
+          [
+            "type",
+            "Complete: This fastening is ___ (strong) than the other.",
+            [
+              "stronger"
+            ],
+            "Short adjective + er."
+          ],
+          [
+            "order",
+            "Скажи: Эта смета более подробная, чем та.",
+            [
+              "one",
+              "that",
+              "than",
+              "detailed",
+              "more",
+              "is",
+              "estimate",
+              "This"
+            ],
+            "This estimate is more detailed than that one",
+            "Long adjective + more."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a broken zip",
+          "сломанная молния"
+        ],
+        [
+          "a tailor's shop",
+          "ателье"
+        ],
+        [
+          "a replacement slider",
+          "сменный бегунок молнии"
+        ],
+        [
+          "a repair estimate",
+          "предварительная стоимость ремонта"
+        ],
+        [
+          "a torn lining",
+          "порванная подкладка"
+        ],
+        [
+          "a collection date",
+          "дата получения"
+        ],
+        [
+          "a sewing repair quote",
+          "смета ремонта одежды"
+        ],
+        [
+          "a fabric sample",
+          "образец ткани"
+        ],
+        [
+          "a repair receipt",
+          "квитанция о ремонте"
+        ],
+        [
+          "a replacement fastening",
+          "сменная застёжка"
+        ]
+      ],
+      "phrases": [
+        [
+          "The zip gets stuck halfway up.",
+          "Молния заедает на середине."
+        ],
+        [
+          "Can you repair it without replacing the whole zip?",
+          "Можно починить её без замены всей молнии?"
+        ],
+        [
+          "How much would the repair cost?",
+          "Сколько будет стоить ремонт?"
+        ],
+        [
+          "That is cheaper than a new jacket.",
+          "Это дешевле новой куртки."
+        ],
+        [
+          "When can I collect it?",
+          "Когда я могу забрать вещь?"
+        ],
+        [
+          "Is a smaller repair quicker than a full replacement?",
+          "Небольшой ремонт быстрее полной замены?"
+        ],
+        [
+          "The original fastening is stronger than this one.",
+          "Исходная застёжка прочнее этой."
+        ],
+        [
+          "I'd like the cheaper option if it is suitable.",
+          "Я хотел бы более дешёвый вариант, если он подходит."
+        ],
+        [
+          "Please let me know before the cost changes.",
+          "Пожалуйста, сообщите мне до изменения стоимости."
+        ],
+        [
+          "The collection date is more important than the colour.",
+          "Дата получения важнее цвета."
+        ]
+      ],
+      "reading": {
+        "title": "The broken zip at the tailor",
+        "paragraphs": [
+          "Maya takes her favourite jacket to a tailor because the zip no longer closes properly. She bought the jacket two years ago and still likes it, so she does not want to replace it. The tailor looks at the zip and explains that the slider may be the only broken part. Replacing the whole zip would cost more and take longer.",
+          "Maya asks for an estimate before agreeing to any work. The tailor offers to check the smaller repair first and call her if more work is needed. They agree on Friday as the collection date. Maya leaves with a receipt and feels pleased that she may be able to keep her jacket.",
+          "Maya checks the written estimate and asks whether the collection date is the same for both repair options. The tailor says that a smaller repair is often quicker, but he needs to inspect the fastening first. Maya agrees to receive a call if the estimate changes. She keeps the receipt and makes a note of Friday in her calendar."
+        ],
+        "questions": [
+          [
+            "What is wrong with the jacket?",
+            [
+              "The zip does not close properly",
+              "The colour has changed",
+              "A button is missing"
+            ],
+            0
+          ],
+          [
+            "Which repair may cost less?",
+            [
+              "Replacing the whole jacket",
+              "Replacing only the slider",
+              "Changing the lining"
+            ],
+            1
+          ],
+          [
+            "When will Maya collect it?",
+            [
+              "Monday",
+              "Wednesday",
+              "Friday"
+            ],
+            2
+          ],
+          [
+            "What will the tailor do if the estimate changes?",
+            [
+              "Call Maya",
+              "Replace the jacket without asking",
+              "Keep the receipt"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Maya",
+          "The zip on this jacket keeps getting stuck.",
+          "Молния на этой куртке постоянно заедает."
+        ],
+        [
+          "Tailor",
+          "I may be able to change just the slider.",
+          "Возможно, смогу заменить только бегунок."
+        ],
+        [
+          "Maya",
+          "Would that be cheaper than a new zip?",
+          "Это будет дешевле новой молнии?"
+        ],
+        [
+          "Tailor",
+          "Yes. I'll call you if we need a bigger repair.",
+          "Да. Позвоню, если понадобится более серьёзный ремонт."
+        ],
+        [
+          "Maya",
+          "Is changing the slider quicker than replacing the zip?",
+          "Замена бегунка быстрее замены молнии?"
+        ],
+        [
+          "Tailor",
+          "Usually, yes, if the rest is in good condition.",
+          "Обычно да, если остальное в хорошем состоянии."
+        ],
+        [
+          "Maya",
+          "Please call me before the price changes.",
+          "Пожалуйста, позвоните до изменения цены."
+        ],
+        [
+          "Tailor",
+          "Of course. Keep the repair receipt until Friday.",
+          "Конечно. Сохраните квитанцию до пятницы."
+        ]
+      ],
+      "listening": [
+        "When will the tailor call?",
+        [
+          "If more repair is needed",
+          "Every morning",
+          "When the shop opens"
+        ],
+        0
+      ],
+      "speaking": [
+        "Describe a problem with a fictional bag or jacket.",
+        "Compare two repair options using cheaper and more expensive.",
+        "Ask for a price before agreeing to a service.",
+        "Explain why you prefer repairing something to replacing it.",
+        "Role-play collecting a repaired jacket and checking the receipt."
+      ],
+      "writing": [
+        "Write a short repair request for a jacket.",
+        "Write a comparison of two fictional repair estimates.",
+        "Write a message asking whether an item is ready to collect."
+      ],
+      "model": "Hello, the zip on my jacket is stuck. Could you check whether the slider needs replacing? Please tell me the price before starting the repair.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Сравнить сроки и стоимость ремонта, согласовать изменения.",
+        "successCriteria": "Сделать три корректных сравнения и подтвердить условия.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "Which comparative is correct?",
+        [
+          "This is more easy than that.",
+          "This is easier than that.",
+          "This is easiest than that."
+        ],
+        1,
+        "Easy changes to easier."
+      ],
+      [
+        "type",
+        "Complete: The second repair is ___ (expensive) than the first.",
+        [
+          "more expensive"
+        ],
+        "Long adjectives use more."
+      ],
+      [
+        "choice",
+        "A repair shop offers two prices. Which question helps you decide?",
+        [
+          "What does each price include?",
+          "What is your favourite colour?",
+          "Can I leave without my jacket forever?"
+        ],
+        0,
+        "Compare what is included."
+      ]
+    ],
+    "source_shard": "context_packs_f.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-098",
+      "day": 98,
+      "level": "A2",
+      "title": "Exchanging the wrong size",
+      "ru": "Обмен вещи неподходящего размера",
+      "goal": "Объяснить проблему с размером, попросить обмен и уточнить условия возврата.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Too / enough with adjectives",
+        "rule": "Too + adjective — чрезмерная степень; adjective + enough — достаточная степень. Not + adjective + enough означает недостаточность. Enough + noun — достаточное количество. Enough предшествует существительному, но следует за прилагательным: enough time, long enough. Too + adjective + to-infinitive выражает препятствие: too tight to wear comfortably.",
+        "pattern": "too small; large enough; enough time",
+        "example": "These shoes are too tight.",
+        "pitfall": "Не пиши enough big: big enough.",
+        "exercises": [
+          [
+            "choice",
+            "This shirt is ___ small for me.",
+            [
+              "too",
+              "enough",
+              "many"
+            ],
+            0,
+            "Too precedes the adjective."
+          ],
+          [
+            "type",
+            "Complete: The bag is not large ___ for my books.",
+            [
+              "enough"
+            ],
+            "Enough follows an adjective."
+          ],
+          [
+            "order",
+            "Составь: Эти брюки слишком длинные.",
+            [
+              "long",
+              "too",
+              "are",
+              "trousers",
+              "These"
+            ],
+            "These trousers are too long",
+            "Too + adjective."
+          ],
+          [
+            "choice",
+            "The sleeves are not ___ enough.",
+            [
+              "long",
+              "length",
+              "longer than"
+            ],
+            0,
+            "Adjective + enough."
+          ],
+          [
+            "type",
+            "Complete: We have ___ time for the exchange. Use enough.",
+            [
+              "enough"
+            ],
+            "Enough before noun."
+          ],
+          [
+            "order",
+            "Скажи: Куртка слишком тесная, чтобы носить её удобно.",
+            [
+              "comfortably",
+              "wear",
+              "to",
+              "tight",
+              "too",
+              "is",
+              "jacket",
+              "The"
+            ],
+            "The jacket is too tight to wear comfortably",
+            "Too + adjective + to."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a clothing exchange",
+          "обмен одежды"
+        ],
+        [
+          "a size label",
+          "этикетка размера"
+        ],
+        [
+          "a fitting room mirror",
+          "зеркало примерочной"
+        ],
+        [
+          "a proof of purchase",
+          "подтверждение покупки"
+        ],
+        [
+          "a store credit voucher",
+          "ваучер на сумму покупки"
+        ],
+        [
+          "an exchange policy",
+          "условия обмена"
+        ],
+        [
+          "a sleeve length",
+          "длина рукава"
+        ],
+        [
+          "a fitting-room check",
+          "проверка в примерочной"
+        ],
+        [
+          "a replacement size",
+          "заменяющий размер"
+        ],
+        [
+          "a receipt reference",
+          "номер квитанции"
+        ]
+      ],
+      "phrases": [
+        [
+          "This size is too small for me.",
+          "Этот размер слишком маленький для меня."
+        ],
+        [
+          "Could I exchange it for a larger size?",
+          "Можно обменять на больший размер?"
+        ],
+        [
+          "I still have the receipt and the label.",
+          "У меня сохранились чек и этикетка."
+        ],
+        [
+          "Do you have the same model in stock?",
+          "Есть такая же модель в наличии?"
+        ],
+        [
+          "This one is comfortable enough.",
+          "Эта вещь достаточно удобная."
+        ],
+        [
+          "The sleeves are not long enough.",
+          "Рукава недостаточно длинные."
+        ],
+        [
+          "This size is large enough but too loose.",
+          "Этот размер достаточно большой, но слишком свободный."
+        ],
+        [
+          "Could I check the sleeve length before deciding?",
+          "Можно проверить длину рукава, прежде чем решить?"
+        ],
+        [
+          "Do I have enough time to exchange it?",
+          "У меня достаточно времени для обмена?"
+        ],
+        [
+          "Please include the receipt reference on the new document.",
+          "Пожалуйста, укажите номер квитанции в новом документе."
+        ]
+      ],
+      "reading": {
+        "title": "Exchanging the wrong size",
+        "paragraphs": [
+          "Sam buys a shirt as a present for his brother, but when his brother tries it on, the sleeves are too short. Sam keeps the receipt and the original label, so he goes back to the shop on Monday. He explains that the shirt is new and that he would like to exchange it for a larger size.",
+          "The shop assistant checks the stock and finds the same shirt in the next size. Sam asks whether the price is the same. The assistant confirms that it is and completes the exchange. This time Sam checks the size label before leaving. He also keeps the new receipt in case there is another problem.",
+          "Sam asks his brother to check the sleeve length before the exchange is final. The new shirt is comfortable and the sleeves are long enough. The assistant prints a receipt showing the original purchase and the replacement size. Sam keeps the document and decides to check measurements more carefully when buying clothes as gifts in the future."
+        ],
+        "questions": [
+          [
+            "Why does Sam return the shirt?",
+            [
+              "The colour is wrong",
+              "The sleeves are too short",
+              "The shirt is dirty"
+            ],
+            1
+          ],
+          [
+            "What does he have with him?",
+            [
+              "The receipt and label",
+              "A different shirt only",
+              "A shopping basket"
+            ],
+            0
+          ],
+          [
+            "What does the assistant find?",
+            [
+              "A different brand",
+              "A gift card only",
+              "The same shirt in a larger size"
+            ],
+            2
+          ],
+          [
+            "What does the new receipt show?",
+            [
+              "The original purchase and replacement size",
+              "The assistant’s address",
+              "A different price only"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Sam",
+          "I'd like to exchange this shirt. It's too small.",
+          "Я хотел бы обменять эту рубашку. Она слишком мала."
+        ],
+        [
+          "Assistant",
+          "Do you have the receipt?",
+          "У вас есть чек?"
+        ],
+        [
+          "Sam",
+          "Yes, and the original label is still attached.",
+          "Да, и оригинальная этикетка ещё на месте."
+        ],
+        [
+          "Assistant",
+          "We have the next size in stock.",
+          "Следующий размер есть в наличии."
+        ],
+        [
+          "Sam",
+          "Could I check the sleeve length before deciding?",
+          "Можно проверить длину рукава, прежде чем решить?"
+        ],
+        [
+          "Assistant",
+          "Of course. The fitting room is over there.",
+          "Конечно. Примерочная там."
+        ],
+        [
+          "Sam",
+          "These sleeves are long enough. Is the price the same?",
+          "Эти рукава достаточно длинные. Цена та же?"
+        ],
+        [
+          "Assistant",
+          "Yes. I'll print a new receipt for the exchange.",
+          "Да. Я распечатаю новый чек на обмен."
+        ]
+      ],
+      "listening": [
+        "What does the shop have available?",
+        [
+          "The next size",
+          "Only a refund form",
+          "No shirts"
+        ],
+        0
+      ],
+      "speaking": [
+        "Explain why an imaginary item is unsuitable using too or not enough.",
+        "Ask a shop assistant for an exchange rather than a new purchase.",
+        "Compare two sizes using comfortable enough and too tight.",
+        "Ask whether a replacement costs the same.",
+        "Role-play checking the label before accepting an exchange."
+      ],
+      "writing": [
+        "Write a message asking a shop about exchanging a gift.",
+        "Write a short description of a sizing problem.",
+        "Write a confirmation that an exchange has been completed."
+      ],
+      "model": "Hello, I bought this shirt as a gift, but it is too small. I still have the receipt and the label. Could I exchange it for the next size if it is available?",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Объяснить размер и уточнить условия обмена.",
+        "successCriteria": "Применить too/enough в трёх конструкциях и подтвердить цену.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "Which sentence says a suitcase has insufficient space?",
+        [
+          "The suitcase is not big enough.",
+          "The suitcase is enough big.",
+          "The suitcase is too enough."
+        ],
+        0,
+        "Enough follows the adjective."
+      ],
+      [
+        "type",
+        "Complete: The coat is ___ (too/enough) heavy for this weather.",
+        [
+          "too"
+        ],
+        "Too expresses an excessive degree."
+      ],
+      [
+        "choice",
+        "Which question clarifies an exchange before accepting it?",
+        [
+          "Does the replacement have the same price?",
+          "Why are receipts made of paper?",
+          "Can I ignore the size label?"
+        ],
+        0,
+        "Confirm the exchange terms."
+      ]
+    ],
+    "source_shard": "context_packs_g.js"
+  }
+]

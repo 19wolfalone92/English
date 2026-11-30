@@ -14,12 +14,36 @@ on:
       - 'scripts/verify_*.mjs'
       - 'scripts/verify_*.py'
       - 'scripts/ui_*.py'
+      - 'scripts/build_main_neural_112.py'
+      - 'scripts/fetch_main_neural_models_112.py'
+      - 'scripts/import_main_neural.py'
+      - 'scripts/test_main_neural_112.mjs'
+      - 'research/main_neural_112_pins.json'
       - 'scripts/build_context_audio.py'
       - 'scripts/import_neural_pilot.py'
       - 'scripts/import_neural_month01.py'
       - 'research/month01_neural_pins.json'
       - 'scripts/audit_course_depth.mjs'
       - 'scripts/compile_curriculum_batch.py'
+      - 'scripts/compile_thematic_106.py'
+      - 'scripts/compile_b2_107.py'
+      - 'scripts/test_b2_route_107.mjs'
+      - 'scripts/compile_extended_106.py'
+      - 'scripts/compile_foundation_transfer_106.py'
+      - 'scripts/compile_foundation_dialogue_109.py'
+      - 'scripts/compile_foundation_production_110.py'
+      - 'scripts/compile_exams_110.py'
+      - 'scripts/test_exams_110.mjs'
+      - 'scripts/test_diagnostic_import_security_111.mjs'
+      - 'scripts/test_active_time_lifecycle_111.mjs'
+      - 'scripts/compile_foundations_104.py'
+      - 'scripts/build_foundation_audio.py'
+      - 'scripts/test_foundations_104.mjs'
+      - 'scripts/compile_foundation_practice_105.py'
+      - 'scripts/build_foundation_practice_audio.py'
+      - 'scripts/test_foundation_practice_105.mjs'
+      - 'scripts/compile_rza_depth_104.py'
+      - 'scripts/test_rza_depth_104.mjs'
       - '.github/workflows/android.yml'
   workflow_dispatch:
 jobs:
@@ -36,6 +60,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Generate frozen main-route neural build inputs
+        env:
+          ORT_DISABLE_TELEMETRY: '1'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python3 -m pip install piper-tts==1.8.0 onnxruntime==1.32.0 numpy==2.5.5
+          python3 scripts/fetch_main_neural_models_112.py
+          python3 scripts/build_main_neural_112.py
+          python3 scripts/import_main_neural.py research-evidence/main-neural
+      - name: Verify current and stale neural transcript selection
+        run: node scripts/test_main_neural_112.mjs
       - name: Verify generated learning materials are reproducible
         run: |
           python3 scripts/build_expanded_content.py
@@ -52,10 +88,31 @@ jobs:
         run: node scripts/verify_diagnostic.mjs
       - name: Verify progress schema and backup integrity
         run: node scripts/verify_progress.mjs
+      - name: Verify diagnostic import security and active timer lifecycle
+        run: |
+          node scripts/test_diagnostic_import_security_111.mjs
+          node scripts/test_active_time_lifecycle_111.mjs
+          node scripts/test_active_time.mjs
       - name: Verify authored batch compilation and inventory
-        run: python3 scripts/compile_curriculum_batch.py --check
+        run: |
+          python3 scripts/compile_extended_106.py --check
+          python3 scripts/compile_curriculum_batch.py --check
+          python3 scripts/compile_b2_107.py --check
+          python3 scripts/compile_foundation_transfer_106.py --check
+          python3 scripts/compile_foundation_dialogue_109.py --check
+          python3 scripts/compile_foundation_production_110.py --check
+          python3 scripts/compile_exams_110.py --check
+      - name: Test foundation route and preserved progress
+        run: |
+          node scripts/test_foundations_104.mjs
+          node scripts/test_foundation_practice_105.mjs
+          node scripts/test_exams_110.mjs
+      - name: Validate professional supplements and persisted assessment
+        run: node scripts/test_rza_depth_104.mjs
       - name: Validate authored contextual learning packages
-        run: node scripts/verify_context.mjs
+        run: |
+          node scripts/verify_context.mjs
+          node scripts/test_b2_route_107.mjs
       - name: Verify Study Studio and objective evidence
         run: node scripts/verify_studio.mjs
       - name: Verify bounded grammar tutor and proposal rejection
@@ -65,6 +122,11 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends espeak ffmpeg
           python3 scripts/build_context_audio.py
+          python3 scripts/compile_foundations_104.py --check
+          python3 scripts/compile_rza_depth_104.py --check
+          python3 scripts/build_foundation_audio.py
+          python3 scripts/compile_foundation_practice_105.py --check
+          python3 scripts/build_foundation_practice_audio.py
       # The pilot is a qualified immutable research artifact, not a network dependency in the APK.
       - name: Fetch qualified neural pilot
         uses: actions/download-artifact@v4
@@ -113,7 +175,7 @@ jobs:
       - name: Upload browser screenshots
         uses: actions/upload-artifact@v4
         with:
-          name: Wolfie-English-v0.9.6-browser-evidence
+          name: Wolfie-English-v0.10.12-browser-evidence
           path: ui-evidence/*.png
           if-no-files-found: error
       - name: Check JavaScript syntax
@@ -158,7 +220,7 @@ jobs:
       - name: Upload installable APK and checksum
         uses: actions/upload-artifact@v4
         with:
-          name: Wolfie-English-v0.9.6-debug
+          name: Wolfie-English-v0.10.12-debug
           path: |
             app/build/outputs/apk/debug/app-debug.apk
             app/build/outputs/apk/debug/app-debug.apk.sha256
@@ -173,7 +235,7 @@ jobs:
       - name: Upload side-by-side preview APK
         uses: actions/upload-artifact@v4
         with:
-          name: Wolfie-English-v0.9.6-preview
+          name: Wolfie-English-v0.10.12-preview
           path: |
             app/build/outputs/apk/preview/app-preview.apk
             app/build/outputs/apk/preview/app-preview.apk.sha256

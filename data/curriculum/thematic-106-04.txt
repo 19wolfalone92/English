@@ -1,0 +1,349 @@
+201|An unreliable online meeting link|Неработающая ссылка на онлайн-встречу|Проверить доступные сведения и договориться о резервном способе связи.
+W|a meeting link|ссылка на встречу
+W|a waiting room|зал ожидания
+W|a connection error|ошибка подключения
+W|an invitation message|сообщение-приглашение
+W|a backup call|резервный звонок
+W|a host account|аккаунт организатора
+D|Host|Several people have reported a connection error.|Несколько человек сообщили об ошибке подключения.
+D|Guest|I've checked the link twice, but I still can't join.|Я дважды проверил ссылку, но всё ещё не могу подключиться.
+D|Host|Could you confirm which invitation you're using?|Можете подтвердить, какое приглашение используете?
+D|Guest|I'll send the reference without including any private access details.|Отправлю ссылочные сведения без конфиденциальных данных доступа.
+P|If we cannot resolve the problem, we can arrange a backup call.|Если не решим проблему, можем договориться о резервном звонке.
+R|A language group is due to meet online at seven. Some members enter the meeting, while others receive an error message. The host checks whether a revised invitation was sent earlier in the day. One participant discovers that he has opened an old invitation from the previous week.
+R|The host posts a short update in the group's usual communication channel. She does not ask participants to share passwords or access codes. She gives them time to locate the current invitation and explains that a backup call can be arranged if necessary. The group begins once everyone has confirmed that they can join.
+Q|What did one participant open?|An invitation from the previous week|A shopping list|A private bank account
+Q|What does the host avoid requesting?|Passwords and access codes|Confirmation of joining|The use of the normal channel
+Q|When does the group begin?|When everyone confirms access|Before anyone joins|When the old link is deleted
+L|What does the guest say he has checked twice?|The link|His passport|The sound recording
+G|Present Perfect and still/yet|Present Perfect сообщает о выполненном действии, связанном с настоящим; still подчёркивает сохраняющееся состояние; yet — ожидаемый результат.|I've checked; I still can't join; haven't resolved it yet|I've checked the link twice, but I still can't join.|Не заменяй still can't на can't still в этой фразе.
+E|Several people ___ reported an error.|have|has|are|Plural subject + have + V3.
+E|I've checked the address, but I ___ can't open it.|still|yet of|since|Still expresses a continuing problem.
+E|We haven't found a solution ___.|yet|already of|since now|Yet in a negative present perfect sentence.
+T|The guests ___ received the updated invitation.|have|has|are|Plural guests + have.
+T|I haven't completed the registration ___.|yet|yesterday ago|still of|Yet marks an expected result.
+T|Which reports a continuing problem after a check?|I've restarted the app, but it still won't open.|The app has opened successfully.|I never tried to open the app.|Still signals that the problem remains.
+S|Describe an online meeting connection error without claiming its cause.
+S|Ask a participant to check the date of an invitation.
+S|Suggest a backup call if a link remains unavailable.
+S|Explain what has been checked and what still fails.
+S|Role-play sending an update without sharing confidential access details.
+Y|Write a meeting update with a backup plan and a decision time.
+Y|Draft a support message about an invitation that no longer works.
+Y|Write a short record of the checks and the confirmed result.
+N|connection /kəˈnekʃən/; invitation /ˌɪnvɪˈteɪʃən/; stress still in still can't join.|I've checked the link twice, but I still can't join. Could you confirm which invitation you're using?
+===
+202|A delivery route with roadworks|Маршрут доставки при дорожных работах|Сравнить маршруты, объяснить условные изменения и сообщить о неопределённом времени прибытия.
+W|roadworks|дорожные работы
+W|a diversion|объезд
+W|an estimated arrival time|предполагаемое время прибытия
+W|a route restriction|ограничение маршрута
+W|a delivery slot|интервал доставки
+W|a revised estimate|уточнённая оценка
+D|Driver|The usual route is closed because of roadworks.|Обычный маршрут закрыт из-за дорожных работ.
+D|Dispatcher|Could you use the northern diversion?|Можешь воспользоваться северным объездом?
+D|Driver|Yes, but it may take twenty minutes longer.|Да, но это может занять на двадцать минут больше.
+D|Dispatcher|I'll notify the customer that the arrival time is an estimate.|Сообщу клиенту, что время прибытия приблизительное.
+P|We cannot confirm a new delivery slot until the route is clear.|Не можем подтвердить новый интервал доставки, пока маршрут не прояснится.
+R|A driver learns that a section of the usual delivery route is closed for roadworks. A diversion is available, but traffic conditions may change during the afternoon. The driver informs the dispatcher before leaving the depot. He estimates that the journey could take twenty minutes longer than usual.
+R|The dispatcher checks the delivery schedule and contacts the customer. She explains the reason for the possible delay and gives an estimated arrival window. She avoids promising an exact time that the driver cannot guarantee. They agree that she will send a revised estimate if the traffic conditions change substantially. The delivery remains scheduled.
+Q|Why is the usual route closed?|Roadworks|The depot is closing|A customer requested cancellation
+Q|How much extra time does the driver estimate?|Twenty minutes|Two hours|Five minutes
+Q|What will trigger a revised estimate?|A substantial change in traffic|The customer's birthday|The usual route name
+L|What will the dispatcher tell the customer?|The arrival time is an estimate|The delivery has already arrived|The roadworks have ended
+G|Because of and because|Because of + существительное или именная группа; because + предложение с подлежащим и глаголом.|because of roadworks; because the road is closed|The route is closed because of roadworks.|Не ставь because of перед полноценным предложением.
+E|The journey was delayed ___ heavy traffic.|because of|because the|despite of|Because of + noun phrase.
+E|We changed the route ___ the bridge was closed.|because|because of|due|Because + clause.
+E|The new route ___ take longer, but we are not sure.|may|may to|is may|May expresses possibility.
+T|The flight was delayed ___ fog.|because of|because the|due of|Because of + noun.
+T|I took the bus ___ my bicycle was unavailable.|because|because of|owing|Because + clause.
+T|Which states an estimate rather than a guarantee?|We may arrive around four.|We will definitely arrive at four.|We arrived at four yesterday.|May indicates uncertainty.
+S|Explain why a fictional route has changed.
+S|Compare two possible diversions and their limitations.
+S|Give an estimated arrival time without a guarantee.
+S|Ask when a customer needs the next update.
+S|Role-play a dispatcher explaining an uncertain delay.
+Y|Write a delay notification with a reason and a time window.
+Y|Write a route comparison using because and because of.
+Y|Draft a revised update after the traffic conditions improve.
+N|diversion /daɪˈvɜːʃən/; estimate noun /ˈestɪmət/; stress may in may take longer.|The usual route is closed because of roadworks, so the new journey may take longer.
+===
+203|A complaint about a shared kitchen|Жалоба на общую кухню|Сформулировать наблюдение, просьбу и совместное решение в общем помещении.
+W|a shared kitchen|общая кухня
+W|an agreed routine|согласованный распорядок
+W|a cleaning rota|график уборки
+W|an unfinished task|незавершённое дело
+W|a reasonable request|разумная просьба
+W|a trial arrangement|пробная договорённость
+D|Resident|The sink was full of dishes when I arrived this morning.|Когда я пришёл утром, раковина была полна посуды.
+D|Housemate|I'm sorry. I thought I was supposed to clean it this evening.|Извини. Я думал, что должен убрать её вечером.
+D|Resident|Could we agree to clear the sink after each meal?|Можем договориться освобождать раковину после каждого приёма пищи?
+D|Housemate|Let's try that for a week and see whether it works.|Давай попробуем неделю и посмотрим, работает ли это.
+P|I would like to discuss the routine rather than blame one person.|Я хотел бы обсудить распорядок, а не обвинять одного человека.
+R|Four people share a house and use the same kitchen. One resident finds the sink full of dishes before breakfast. The existing cleaning rota says who cleans the room each evening, but it does not explain who should wash dishes after meals. Two residents have understood the routine differently.
+R|They discuss the problem at their weekly house meeting. Instead of accusing a housemate of being careless, they identify the missing agreement. They propose clearing the sink after each meal and keeping the evening rota for other tasks. They will review the arrangement after a week to see whether it is practical for everyone.
+Q|What was unclear in the rota?|Responsibility for dishes after meals|The names of the residents|The location of the kitchen
+Q|What change do they propose?|Clear the sink after each meal|Remove the sink|Cancel all house meetings
+Q|When will they review the arrangement?|After a week|After a year|Before discussing it
+L|What did the housemate think?|Cleaning was expected that evening|The kitchen was closed|Nobody used the kitchen
+G|Be supposed to and polite requests|Be supposed to + verb сообщает об ожидаемой обязанности или договорённости; could we + verb — предложение совместного действия.|I was supposed to clean; could we agree|I thought I was supposed to clean it this evening.|Be supposed to не гарантирует, что действие выполнено.
+E|We are supposed ___ the table after lunch.|to clear|clearing to|clear to|Be supposed to + infinitive.
+E|I ___ supposed to finish the task yesterday.|was|were|am yesterday|Past be with I is was.
+E|Could we ___ on a new routine?|agree|to agree|agreed|Could + base verb.
+T|The guests are supposed ___ their keys at reception.|to leave|leaving to|left|Supposed to + verb.
+T|She ___ supposed to call at noon yesterday.|was|were|is tomorrow|Past expectation, was.
+T|Which proposes a shared solution?|Could we try a different routine?|You are always wrong.|I have cancelled your rota.|Could we invites agreement.
+S|Describe a shared-kitchen problem using one specific observation.
+S|Explain what you believed you were supposed to do.
+S|Ask for a shared routine that everyone can understand.
+S|Role-play a housemate who proposes a practical compromise.
+S|Summarise how the group will review its trial arrangement.
+Y|Write a neutral note about an unclear shared-house routine.
+Y|Draft a short cleaning agreement with specific responsibilities.
+Y|Write a follow-up message after the one-week trial.
+N|routine /ruːˈtiːn/; supposed /səˈpəʊzd/; practise was supposed to as a linked expression.|I thought I was supposed to clean it this evening. Could we agree on a different routine?
+===
+204|A lost property enquiry|Запрос о потерянной вещи|Описать предмет и обстоятельства, задать уточняющие вопросы и избежать неподтверждённого опознания.
+W|a lost property office|бюро находок
+W|a distinctive feature|отличительный признак
+W|a property reference|номер записи о вещи
+W|a collection arrangement|договорённость о получении
+W|a matching description|совпадающее описание
+W|an identification check|проверка принадлежности
+D|Visitor|I may have left a grey umbrella on the bus yesterday.|Возможно, я оставил серый зонт в автобусе вчера.
+D|Officer|Can you describe anything distinctive about it?|Можете описать его отличительные признаки?
+D|Visitor|It has a wooden handle and a small blue strap.|У него деревянная ручка и небольшой синий ремешок.
+D|Officer|We'll check whether any items match that description.|Проверим, есть ли вещи, соответствующие этому описанию.
+P|I am not certain where I last had it.|Я не уверен, где он был у меня в последний раз.
+R|A visitor realises that his umbrella is missing after travelling home by bus. He thinks he may have left it beside his seat, but he also visited a café that afternoon. He contacts the bus company's lost property office and describes the umbrella, including its wooden handle and blue strap.
+R|The officer explains that several umbrellas have been handed in. She asks for the route and approximate travel time, then records his description. She cannot confirm ownership until the item is checked. The visitor agrees to wait for an update and also contacts the café because he is not certain where the umbrella disappeared.
+Q|Where else did the visitor go?|A café|An airport|A museum
+Q|What does he describe?|The umbrella's handle and strap|The officer's clothing|A new bus ticket
+Q|What must happen before ownership is confirmed?|The item must be checked|All umbrellas must be sold|The visitor must buy another umbrella
+L|What colour is the strap?|Blue|Red|Black
+G|May have and might have|May/might have + V3 выражает возможность события в прошлом, а не уверенность. Для подтверждённого события используй Past Simple.|may have left; might have forgotten|I may have left it on the bus.|Не говори may have leave: нужна третья форма.
+E|I may have ___ my keys at the café.|left|leave|leaving|May have + V3.
+E|She might have ___ the wrong bag.|taken|took|take|Might have + past participle.
+E|I ___ not certain where I last saw it.|am|have|do|Be + adjective certain.
+T|He may have ___ the receipt at home.|forgotten|forget|forgot|May have + V3.
+T|We might have ___ at the wrong stop.|got off|get off|getting off|Might have + past participle.
+T|Which expresses uncertainty about a past event?|I may have left my book at work.|I definitely left my book at work.|I will leave my book at work.|May have indicates a possible past event.
+S|Describe a fictional lost object with two identifying details.
+S|Explain two possible places where you may have left it.
+S|Ask the lost property office how to collect a confirmed item.
+S|Explain why a similar colour alone may not establish ownership.
+S|Role-play a follow-up call after an item with matching details is found.
+Y|Write a lost property enquiry including a description and approximate time.
+Y|Draft a short message to another possible location.
+Y|Write an update distinguishing a possible match from confirmed ownership.
+N|distinctive /dɪˈstɪŋktɪv/; property /ˈprɒpəti/; weak have in may have left.|I may have left a grey umbrella on the bus, but I am not certain.
+===
+205|A translation that changes an instruction|Перевод, изменяющий смысл инструкции|Обнаружить смысловое расхождение, уточнить модальность и предложить исправление.
+W|a source sentence|исходное предложение
+W|a translated version|переводная версия
+W|a requirement|требование
+W|an optional step|необязательный шаг
+W|a meaning change|изменение смысла
+W|a revised translation|исправленный перевод
+D|Reviewer|The original says the extra exercise is optional.|В оригинале сказано, что дополнительное упражнение необязательно.
+D|Translator|I wrote that participants must complete it.|Я написал, что участники обязаны его выполнить.
+D|Reviewer|That changes a choice into a requirement.|Это превращает выбор в требование.
+D|Translator|I'll revise the sentence and ask you to check the meaning again.|Исправлю предложение и попрошу тебя снова проверить смысл.
+P|Participants do not have to complete the extra exercise.|Участникам не обязательно выполнять дополнительное упражнение.
+R|A volunteer translates instructions for a fictional language club. The source text explains that participants can complete an extra exercise if they wish. In the translated version, the sentence accidentally says that everyone must complete it. A reviewer notices the difference while comparing the two documents.
+R|They discuss the intended meaning before editing the translation. The reviewer explains that changing an optional activity into a requirement may affect how participants plan their time. The translator replaces the misleading sentence and asks for a second check. They record the revision and keep the original version available for comparison. Their goal is to preserve the instruction, not merely produce fluent wording.
+Q|What changed in the translation?|An optional activity became a requirement|The club's name became shorter|The text became a list of prices
+Q|Why could that matter?|It may affect participants' plans|The font would be smaller|The room would become colder
+Q|What do they request after revision?|A second meaning check|Deletion of the source text|A payment from participants
+L|What does the translator say he wrote?|Participants must complete it|Participants may leave early|The exercise was cancelled
+G|Modals: must, can and don't have to|Must — необходимость, can — возможность, don't have to — отсутствие необходимости. Mustn't — запрет.|can complete; must complete; do not have to complete|Participants don't have to do the extra exercise.|Не путай don't have to и mustn't.
+E|The exercise is optional. Learners ___ complete it.|do not have to|mustn't to|have must|Don't have to means no obligation.
+E|The rule says entry is prohibited. Visitors ___ enter.|must not|do not have to|can to|Must not expresses prohibition.
+E|The guide offers a choice. Users ___ select either mode.|can|must to|are can|Can expresses possibility.
+T|A ticket is not required for this fictional event. Guests ___ buy one.|do not have to|must not to|have must|No obligation is expressed by don't have to.
+T|The sign prohibits access. You ___ use that entrance.|must not|do not have to|should to|Must not = prohibition.
+T|Which preserves optional meaning?|You may try the extra task if you wish.|You must complete the extra task.|You must not try the extra task.|May + if you wish preserves choice.
+S|Explain how a translation can change an instruction's meaning.
+S|Compare must, must not and do not have to using fictional club rules.
+S|Ask a translator whether a requirement was present in the original.
+S|Role-play a reviewer giving a specific correction respectfully.
+S|Describe what should be checked after a translation is revised.
+Y|Write a short translation review explaining one change in modality.
+Y|Rewrite a fictional instruction so an optional task remains optional.
+Y|Draft a note documenting the original meaning and the corrected version.
+N|optional /ˈɒpʃənəl/; requirement /rɪˈkwaɪəmənt/; contrast must and mustn't.|The original says the exercise is optional. Participants do not have to complete it.
+===
+206|A report with two different dates|Отчёт с двумя разными датами|Сверить хронологию, описать противоречие и запросить подтверждение до исправления отчёта.
+W|a timeline|хронология
+W|a date discrepancy|расхождение дат
+W|a source record|исходная запись
+W|a revision history|история изменений
+W|a draft report|черновик отчёта
+W|a confirmed date|подтверждённая дата
+D|Editor|The report says the visit took place on the twelfth.|В отчёте сказано, что визит состоялся двенадцатого числа.
+D|Author|The calendar entry shows the thirteenth.|В календаре указано тринадцатое число.
+D|Editor|Had the visit been moved before the report was drafted?|Визит перенесли до того, как составили отчёт?
+D|Author|I'll check the original confirmation before changing the date.|Проверю первоначальное подтверждение, прежде чем изменить дату.
+P|The two dates differ, so the actual date needs verification.|Две даты различаются, поэтому фактическую дату нужно проверить.
+R|An employee prepares a report about a visit to a partner organisation. During the review, a colleague notices that the report gives the twelfth as the date, while the calendar entry shows the thirteenth. They cannot tell from these two records alone which date is correct.
+R|The author searches for the original confirmation message and checks whether the visit had been rescheduled. He keeps the draft unchanged until the date can be verified. Once the source record is found, the team will update the report and note the reason in the revision history. They distinguish identifying a discrepancy from resolving it.
+Q|Which records disagree?|The report and calendar entry|Two restaurant bills|A map and travel ticket
+Q|What does the author check?|The original confirmation and possible rescheduling|A colleague's private account|The price of the visit
+Q|When will the draft be changed?|After verification|Before any source is checked|Only next year
+L|Which date does the calendar entry show?|The thirteenth|The twelfth|The fifteenth
+G|Past Perfect Passive and chronology|Had been + V3 описывает пассивное действие, произошедшее до другой точки в прошлом. Had + V3 используется в активной форме.|had been moved; had drafted|Had the visit been moved before the report was drafted?|Не пропускай been в Past Perfect Passive.
+E|The meeting had ___ moved before we arrived.|been|be|being|Past Perfect Passive: had been + V3.
+E|The author had ___ the report before the review. (write)|written|wrote|write|Active Past Perfect: had + V3.
+E|___ the appointment been changed before you left?|Had|Did|Was|Had starts a Past Perfect Passive question.
+T|The invitation had been ___ before the event.|updated|update|updating to|Had been + V3.
+T|She had ___ the original note before the meeting. (read)|read|reads|reading|Past Perfect uses the past participle.
+T|Which indicates a discrepancy without guessing the correct date?|The two records give different dates.|The calendar is certainly wrong.|The author deliberately changed the date.|The first states only the observed conflict.
+S|Explain a fictional conflict between two dates in a report.
+S|Ask whether an appointment had been rescheduled earlier.
+S|Describe which source would help verify the actual date.
+S|Role-play reviewing a document without silently changing uncertain facts.
+S|Summarise the correction and its supporting evidence once confirmed.
+Y|Write a report review note identifying a date discrepancy.
+Y|Draft a request for the original visit confirmation.
+Y|Write a revision-history entry after a fictional date has been verified.
+N|timeline /ˈtaɪmlaɪn/; revision /rɪˈvɪʒən/; pronounce had been clearly in a question.|Had the visit been moved before the report was drafted? I'll check the original confirmation.
+===
+207|A handover between two shifts|Передача дел между сменами|Передать завершённые и незавершённые задачи, уточнить ограничения и запросить подтверждение.
+W|a shift handover|передача смены
+W|an outstanding task|незавершённая задача
+W|a completed check|завершённая проверка
+W|a pending response|ожидаемый ответ
+W|a handover record|запись о передаче смены
+W|a next action|следующее действие
+D|Outgoing|I've completed the inventory check, but the supplier hasn't replied yet.|Я завершил проверку запасов, но поставщик ещё не ответил.
+D|Incoming|Is there anything I need to do before the end of the shift?|Есть ли что-то, что мне нужно сделать до конца смены?
+D|Outgoing|Please check for a reply at four and record what you receive.|Пожалуйста, проверь ответ в четыре и запиши, что получишь.
+D|Incoming|Understood. I'll record it as pending until the reply arrives.|Понял. Буду считать задачу ожидающей ответа, пока он не поступит.
+P|A completed check does not mean that every related issue is resolved.|Завершённая проверка не означает, что все связанные вопросы решены.
+R|At the end of a shift in a fictional equipment storeroom, an employee prepares a handover for the next colleague. He has checked the available stock and recorded the quantities. One question remains open because the supplier has not replied to a request for updated delivery information.
+R|The incoming colleague reads the handover and asks which actions are still required. They agree that the incoming employee will check for a reply at four and update the record if new information arrives. The outgoing employee distinguishes the completed inventory check from the pending supplier question. Both confirm their understanding before the first employee leaves.
+Q|What has been completed?|The inventory check|The supplier's reply|The next shift
+Q|What remains open?|A question about delivery information|The location of the storeroom|The employee's name
+Q|What will the next employee do?|Check for a reply at four|Mark every task complete immediately|Discard the record
+L|What status will the incoming colleague record?|Pending|Cancelled|Completed
+G|Present Perfect and until|Present Perfect сообщает о текущем результате; until + Present Simple выражает продолжение состояния до будущего события.|I've completed; until the reply arrives|I'll record it as pending until the reply arrives.|Не употребляй until the reply will arrive в обычной временной конструкции.
+E|I've ___ the stock check. (complete)|completed|completing|complete|Have + V3.
+E|Keep the case open until the reply ___.|arrives|will arrives|arriving|Present Simple in future time clauses.
+E|The supplier hasn't replied ___.|yet|yesterday ago|since tomorrow|Yet marks an expected response.
+T|The team has ___ the first review. (finish)|finished|finish|finishing|Present Perfect result.
+T|Wait until the manager ___ the record.|checks|will checks|checking|Until + Present Simple.
+T|Which correctly describes an open task?|The request is pending; no reply has arrived.|The request is completed, although we have no reply.|The supplier definitely approved it.|Pending describes a task awaiting action.
+S|Give a short handover with one completed and one pending task.
+S|Ask which action you need to take before a deadline.
+S|Repeat an instruction to confirm mutual understanding.
+S|Explain why a completed check does not close an unrelated request.
+S|Role-play an incoming employee who asks for a missing detail.
+Y|Write a structured handover with status, next action and time.
+Y|Write a follow-up entry after new delivery information is received.
+Y|Draft a handover clarification question about an unresolved item.
+N|handover /ˈhændəʊvə(r)/; outstanding /aʊtˈstændɪŋ/; contrast completed and pending.|I've completed the inventory check, but the supplier hasn't replied yet.
+===
+208|Choosing a repair or replacement|Выбор ремонта или замены|Сравнить затраты, срок и ограничения вариантов на основе имеющейся информации.
+W|a repair quotation|предложение цены ремонта
+W|a replacement cost|стоимость замены
+W|an expected waiting time|предполагаемое время ожидания
+W|a warranty condition|условие гарантии
+W|a practical trade-off|практический компромисс
+W|a confirmed estimate|подтверждённая оценка
+D|Owner|The repair is cheaper, but it may take two weeks.|Ремонт дешевле, но может занять две недели.
+D|Adviser|How important is it to have the device working this week?|Насколько важно, чтобы устройство работало на этой неделе?
+D|Owner|I can borrow another one, so waiting may be acceptable.|Я могу одолжить другое, поэтому ожидание может быть приемлемым.
+D|Adviser|Then compare the warranty conditions before deciding.|Тогда сравни условия гарантии, прежде чем принять решение.
+P|The cheapest option is not necessarily the most convenient one.|Самый дешёвый вариант не обязательно самый удобный.
+R|Liam's portable speaker stops working, and an authorised repair shop provides a quotation. Repairing it would cost less than buying a replacement, but the shop estimates a two-week wait for a spare part. Liam needs a speaker for a small gathering next weekend. A friend offers to lend him one for that event.
+R|Liam compares both options rather than choose on price alone. He asks what the repair quotation includes and whether any warranty applies to the work. He also checks the cost and conditions of a replacement. Because he has a temporary alternative, he may be able to wait, but he wants the relevant terms confirmed first.
+Q|Why might the repair take two weeks?|The shop is waiting for a spare part|The owner has lost the device|The gathering is cancelled
+Q|What temporary option is available?|Borrow a speaker from a friend|Buy two new speakers|Cancel every future event
+Q|What does Liam compare before deciding?|Cost, waiting time and warranty conditions|Only the colour|The names of shop employees
+L|What does the adviser suggest checking?|Warranty conditions|The friend's birthday|A train schedule
+G|Comparatives and qualified conclusions|Cheaper/more expensive сравнивают варианты; not necessarily ограничивает вывод; may/might показывают неопределённость.|cheaper than; not necessarily the best; may take longer|The cheapest option is not necessarily the most convenient.|Не используй more cheaper; cheaper уже сравнительная форма.
+E|Repairing it is ___ than replacing it in this estimate.|cheaper|more cheaper|cheapest than|Comparative with than.
+E|The fastest option is not ___ the best one.|necessarily|necessity|necessary to|Necessarily modifies the conclusion.
+E|Waiting ___ be acceptable if we have a temporary device.|may|may to|is may|May expresses possibility.
+T|This route is ___ than the other one.|longer|more longer|longest than|Longer + than.
+T|A higher price does not ___ mean better quality.|necessarily|necessity|necessary to|Not necessarily qualifies the inference.
+T|Which acknowledges a practical trade-off?|Repair costs less, but replacement is faster.|The cheapest option is always best.|Both options have exactly the same cost and time.|The first compares two dimensions.
+S|Compare fictional repair and replacement offers on three criteria.
+S|Explain how a temporary alternative affects your choice.
+S|Ask what a repair quotation includes.
+S|Use not necessarily to challenge an overly simple conclusion.
+S|Present a recommendation with one unresolved condition.
+Y|Write a comparison of repair and replacement options for a fictional item.
+Y|Draft a request for clarification of a quotation and warranty terms.
+Y|Write a short decision note explaining a trade-off and a condition.
+N|quotation /kwəʊˈteɪʃən/; replacement /rɪˈpleɪsmənt/; stress not necessarily.|The repair is cheaper, but it may take two weeks. The cheapest option is not necessarily the most convenient.
+===
+209|A problem-solving meeting|Совещание по решению проблемы|Организовать обсуждение, отделить факт от гипотезы и зафиксировать проверяемое решение.
+W|a verified observation|проверенное наблюдение
+W|a possible explanation|возможное объяснение
+W|an action owner|ответственный за действие
+W|a review date|дата пересмотра
+W|a meeting note|запись совещания
+W|an agreed decision|согласованное решение
+D|Facilitator|What do we know for certain about the missing records?|Что мы точно знаем об отсутствующих записях?
+D|Member|Three entries are missing, but we haven't established why.|Три записи отсутствуют, но мы не установили причину.
+D|Facilitator|Let's identify what evidence could explain the gap.|Давайте определим, какие доказательства могут объяснить пробел.
+D|Member|I can check the original register and report back tomorrow.|Я могу проверить исходный журнал и сообщить результат завтра.
+P|We should distinguish the agreed action from an unverified explanation.|Нужно отличать согласованное действие от непроверенного объяснения.
+R|A small team reviews a register and discovers that three expected entries are missing. One person suggests that the records may have been stored elsewhere, while another thinks they might not have been created. Neither explanation has been verified. The facilitator asks the group to state the observed facts before discussing possible causes.
+R|The team agrees that one member will compare the register with the original documents and report back the next day. They write the action, its owner and the review time in the meeting notes. No cause is recorded as established until the evidence has been examined. The problem remains open.
+Q|What is known for certain?|Three expected entries are missing|A particular employee deleted them|The register is permanently unusable
+Q|What will one member compare?|The register and original documents|Two unrelated calendars|Personal messages of every colleague
+Q|What remains open?|The cause of the missing records|The agreed next action|The review time
+L|When will the member report back?|Tomorrow|Next month|Yesterday
+G|Questions about evidence and modals of possibility|What do we know...? запрашивает факт; may/might have + V3 описывает возможное прошлое; can + verb предлагает действие.|may have been stored; might not have been created|The records may have been stored elsewhere.|Возможная причина не равна установленному факту.
+E|The documents may have ___ stored in another folder.|been|be|being|Perfect passive after may: have been + V3.
+E|We ___ check the original register tomorrow.|can|can to|are can|Can + verb expresses possible action.
+E|We haven't established the reason ___.|yet|yesterday ago|since tomorrow|Yet indicates unresolved status.
+T|The package might have ___ delivered to another office.|been|be|being|Might have been + V3.
+T|Which proposes a check rather than a conclusion?|We can compare the two lists.|The missing entries were definitely deleted.|There is no need to examine the records.|Can introduces a possible verification action.
+T|We have not confirmed the cause ___.|yet|last yesterday|ago|Yet indicates that confirmation is still pending.
+S|Summarise a fictional register discrepancy in one factual sentence.
+S|Offer two possible explanations without treating either as proven.
+S|Suggest a check that could distinguish between the explanations.
+S|Assign a next action and ask for agreement on the review date.
+S|Role-play a facilitator who prevents a premature conclusion.
+Y|Write meeting notes separating observations, hypotheses and actions.
+Y|Write a brief request for the evidence needed to investigate a gap.
+Y|Draft a follow-up report that distinguishes a confirmed finding from a remaining uncertainty.
+N|facilitator /fəˈsɪlɪteɪtə(r)/; evidence /ˈevɪdəns/; stress certain in know for certain.|Three entries are missing, but we haven't established why. Let's check the original register.
+===
+210|Reviewing a solved and an unresolved problem|Итог B1: решённая и нерешённая проблема|Представить связное резюме действий, результатов и оставшихся вопросов с точными временными формами.
+W|a completed action|завершённое действие
+W|an unresolved issue|нерешённый вопрос
+W|a supporting record|подтверждающая запись
+W|a verified outcome|подтверждённый результат
+W|a follow-up deadline|срок последующего действия
+W|a concise summary|краткое резюме
+D|Coach|Which problem has your team resolved this week?|Какую проблему команда решила на этой неделе?
+D|Learner|We corrected the booking error after checking both confirmations.|Мы исправили ошибку бронирования после проверки обоих подтверждений.
+D|Coach|And what remains unresolved?|А что остаётся нерешённым?
+D|Learner|The delivery date hasn't been confirmed, so we'll follow up tomorrow.|Дата доставки ещё не подтверждена, поэтому уточним завтра.
+P|We have evidence for the first outcome, but not for the second.|У нас есть доказательства первого результата, но не второго.
+R|At a language club's end-of-month review, participants practise explaining two fictional problems. In the first case, a room had been booked twice. The team compared the confirmations, agreed on an alternative room and received a new written booking. The group can describe the booking problem as resolved because the new arrangement was confirmed.
+R|In the second case, an order was missing an item and the supplier had not yet confirmed whether another parcel was due. The team sent a query and recorded the case reference, but it did not mark the delivery problem complete. The learners prepare a concise summary containing the actions, evidence and next step for each case.
+Q|Why is the booking problem resolved?|A new booking was confirmed in writing|The team simply sent a query|The original conflict was ignored
+Q|What has not been confirmed in the second case?|Whether another parcel is due|That a query was sent|That an item was missing
+Q|What does the summary contain?|Actions, evidence and next steps|Only a list of vocabulary|A guarantee that every problem is solved
+L|When will the team follow up on the delivery date?|Tomorrow|Last week|At the end of the year
+G|Review: Past Simple, Present Perfect and pending conditions|Past Simple — завершённое событие; Present Perfect — текущий результат; passive has been + V3; will + verb — будущее действие.|we corrected; has not been confirmed; will follow up|We corrected the booking error. The delivery date has not been confirmed.|Не смешивай намерение с уже достигнутым результатом.
+E|We ___ the booking error after checking the records yesterday.|corrected|have correct|correcting|Past Simple for a finished event.
+E|The new delivery date has not ___ confirmed yet.|been|be|being|Present Perfect Passive.
+E|We will ___ up tomorrow.|follow|followed|to follow|Will + base verb.
+T|The team ___ the revised report last Monday.|sent|has send|sending|Past Simple for a finished date.
+T|The replacement date hasn't been ___ yet.|agreed|agree|agreeing|Hasn't been + V3.
+T|Which reports a completed and a pending action accurately?|We sent the query, but no reply has arrived.|The query was sent, so a reply definitely arrived.|We will send the query yesterday.|The first separates completed submission from pending response.
+S|Present a two-minute summary of two fictional problems with different statuses.
+S|Explain what evidence shows that one issue has been resolved.
+S|Describe a pending issue with one clear next action and deadline.
+S|Respond to a listener who mistakes an acknowledgement for a completed result.
+S|Reflect on one communication skill you have improved during B1 practice.
+Y|Write a structured two-case summary with evidence and next steps.
+Y|Write a follow-up message for the unresolved case using future forms.
+Y|Write a reflection on how careful tense and modality choices prevent misunderstandings.
+N|resolved /rɪˈzɒlvd/; unresolved /ˌʌnrɪˈzɒlvd/; stress the contrast between completed and pending.|We corrected the booking error, but the delivery date has not been confirmed yet.

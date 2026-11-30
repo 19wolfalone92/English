@@ -1,0 +1,349 @@
+166|Joining a community choir|Вступление в хор|Рассказать о новом коллективе, выяснить условия участия и сообщить о прошлом опыте.
+W|an audition|прослушивание
+W|a rehearsal schedule|график репетиций
+W|a voice part|вокальная партия
+W|a membership fee|членский взнос
+W|sheet music|ноты
+W|a trial session|пробное занятие
+D|Leah|I've never sung in a choir before.|Я раньше никогда не пела в хоре.
+D|Mark|Have you had any singing lessons?|Ты когда-нибудь брала уроки пения?
+D|Leah|I took lessons at school, but that was years ago.|Я занималась в школе, но это было много лет назад.
+D|Mark|Come to the trial session on Thursday.|Приходи на пробное занятие в четверг.
+P|I have not decided whether to join yet.|Я ещё не решила, вступать ли в хор.
+R|Leah has wanted to sing with other people for a long time. She found a notice about a community choir at her local library. The choir rehearses once a week and welcomes beginners. Before paying the membership fee, a newcomer can attend a trial session. Leah took singing lessons at school, but she has not performed in public since then.
+R|She contacted Mark, who organises rehearsals, and asked whether she needed to read sheet music. He explained that the conductor helps new members find their voice part. Leah decided to attend on Thursday and bring a notebook. She wants to see whether she enjoys the group before making a commitment.
+Q|Where did Leah find the notice?|At the library|At a concert hall|At work
+Q|What can a newcomer do before paying?|Attend a trial session|Choose the conductor|Perform alone
+Q|Why does Leah want to attend first?|To decide whether she enjoys the group|To teach the choir|To collect a prize
+L|When is the trial session?|Thursday|Monday|Saturday
+G|Present Perfect and Past Simple|Present Perfect связывает опыт с настоящим; Past Simple указывает завершённое прошлое с определённым временем.|have/has + V3; past form with a finished time|I have sung before. I sang at school.|Не употребляй yesterday с Present Perfect в этом значении.
+E|Leah ___ lessons at school years ago.|took|has taken|takes|Years ago относится к завершённому прошлому.
+E|Mark ___ the rehearsal schedule yet.|has not sent|did not sent|has not send|Yet указывает на ожидаемый результат, has not + V3.
+E|Have you ever ___ in public?|sung|sang|sing|После have нужна третья форма.
+T|We ___ the drama club last Tuesday.|visited|have visited|visit|Last Tuesday требует Past Simple.
+T|My cousin has never ___ a pottery class.|attended|attend|attends|Present Perfect: has + V3.
+T|Which asks about experience without a finished date?|Have you ever played in an orchestra?|Did you played yesterday?|Have you played last Friday?|Ever — вопрос об опыте без завершённой даты.
+S|Describe an activity you have never tried but would like to try.
+S|Ask a choir organiser about the cost and rehearsal times.
+S|Explain when you last took a music lesson.
+S|Role-play a newcomer who cannot read sheet music.
+S|Say what would make you return after a trial session.
+Y|Write an enquiry about joining a local choir, including your experience.
+Y|Describe a past performance and a skill you have developed since then.
+Y|Write a short message declining membership politely after a trial.
+N|choir /ˈkwaɪə(r)/; rehearsal /rɪˈhɜːsəl/; contrast sung and sang.|I took singing lessons at school, but I have not performed in public since then.
+===
+167|A friend moving abroad|Друг переезжает за границу|Обсудить намерения, договорённости и неопределённые будущие события при переезде.
+W|a relocation|переезд
+W|a departure date|дата отъезда
+W|temporary accommodation|временное жильё
+W|a farewell gathering|прощальная встреча
+W|a contact number|контактный номер
+W|a time difference|разница во времени
+D|Nina|I'm moving to Lisbon in September.|Я переезжаю в Лиссабон в сентябре.
+D|Owen|Are you going to look for a flat there?|Ты собираешься искать там квартиру?
+D|Nina|Yes, but I'm staying with my aunt for the first week.|Да, но первую неделю я живу у тёти.
+D|Owen|I'll send you my new number before you leave.|Я отправлю тебе свой новый номер до твоего отъезда.
+P|We are meeting for coffee on the twentieth.|Мы встречаемся за кофе двадцатого числа.
+R|Nina is moving abroad in September because she has accepted a new job. She has booked a flight, but she has not arranged permanent accommodation. Her aunt has offered her a room for the first week. Nina plans to visit several flats after she arrives, rather than rent one without seeing it.
+R|Her friend Owen wants to organise a small farewell gathering. They compare their work schedules and choose an evening when both are free. Owen also suggests a regular video call after the move. They will agree on a suitable time once Nina knows her new working hours. Neither of them wants to make a promise they cannot keep.
+Q|What has Nina already booked?|A flight|A permanent flat|A hotel for a month
+Q|Where will she stay initially?|With her aunt|With Owen|At her workplace
+Q|Why is the video call time not fixed?|Nina does not know her new working hours|Owen dislikes video calls|The flight has been cancelled
+L|What will Owen send Nina?|His new number|A rental contract|A plane ticket
+G|Future arrangements and intentions|Present Continuous выражает согласованную договорённость; going to — намерение; will часто выражает решение или обещание.|am/is/are + -ing; be going to + verb; will + verb|I'm meeting her on Friday. I'll call you.|Не используй will после before для обычного будущего времени.
+E|Our tickets are booked. We ___ on Friday.|are flying|fly yesterday|flying|Present Continuous выражает подтверждённый план.
+E|She intends to study Portuguese. She ___ a course.|is going to take|has took|going take|Be going to + глагол выражает намерение.
+E|I will text you before I ___.|leave|will leave|left|В придаточном времени Present Simple.
+T|The appointment is confirmed: he ___ the dentist at nine tomorrow.|is seeing|seen|was see|Договорённость выражается Present Continuous.
+T|I promise I ___ your documents tonight.|will return|returning|returned|Will для обещания.
+T|Call me when you ___ at the station.|arrive|will arrives|arriving|After when, Present Simple for future time.
+S|Tell a friend about a confirmed arrangement for next month.
+S|Describe two intentions that are not booked yet.
+S|Ask about accommodation before a fictional move.
+S|Suggest a realistic way to keep in touch across time zones.
+S|Explain why a plan may need to change after arrival.
+Y|Write a farewell invitation with a confirmed date and place.
+Y|Write to a relative about intentions for the first week abroad.
+Y|Send a message proposing, but not confirming, a regular video call.
+N|departure /dɪˈpɑːtʃə(r)/; accommodation /əˌkɒməˈdeɪʃən/; reduce going to naturally, but keep meaning clear.|I'm staying with my aunt for the first week and I'm going to look for a flat.
+===
+168|Remembering a family recipe|Семейный рецепт|Объяснить последовательность действий и различие между привычкой в прошлом и настоящим.
+W|a handwritten recipe|рукописный рецепт
+W|a measuring jug|мерный кувшин
+W|a baking tray|противень
+W|a pinch of salt|щепотка соли
+W|a family tradition|семейная традиция
+W|an ingredient list|список ингредиентов
+D|Pavel|Grandma used to make this cake on Sundays.|Бабушка раньше пекла этот пирог по воскресеньям.
+D|Sofia|Did she use to measure the ingredients?|Она раньше измеряла ингредиенты?
+D|Pavel|Not really; she knew the amounts by heart.|Не совсем; она знала количество наизусть.
+D|Sofia|Let's write down what we remember first.|Давай сначала запишем, что помним.
+P|I am used to following a written recipe.|Я привыкла следовать письменному рецепту.
+R|Pavel and Sofia found a photograph of their grandmother's birthday cake, but the original recipe was missing. Pavel remembered watching her prepare it on Sunday mornings. He thought she added lemon peel, while Sofia remembered a little vanilla. They realised that each of them remembered different details.
+R|Rather than argue about which memory was correct, they called their uncle. He found a handwritten recipe in an old notebook and sent them a photograph. Some measurements were unclear, so the pair decided to make a small trial cake and record the quantities they used. They wanted to preserve the tradition without pretending that every detail was certain.
+Q|What was missing?|The original recipe|The photograph|The oven
+Q|Who found a handwritten recipe?|Their uncle|Their neighbour|Their grandmother's teacher
+Q|Why will they make a trial cake?|Some measurements are unclear|They plan to open a restaurant|They want to sell the notebook
+L|What did Grandma use to make on Sundays?|This cake|Soup|Bread
+G|Used to versus be used to|Used to + начальная форма описывает прежнюю привычку. Be used to + существительное или -ing — быть привыкшим к чему-либо.|used to cook; be used to cooking|She used to cook by eye. I am used to measuring.|После did употребляй use to, а не used to.
+E|He ___ help in the kitchen as a child.|used to|use to|is used to help|Used to + base verb for past habit.
+E|Did she ___ add vanilla?|use to|used to|using to|Did уже обозначает прошлое.
+E|I am used to ___ a digital scale.|using|use|used|После be used to употребляется -ing.
+T|We ___ play outside every evening when we were children.|used to|are used to play|use to played|Прежняя привычка.
+T|My brother is used to ___ early.|getting up|get up|got up|Be used to + gerund.
+T|Which is a question about a former habit?|Did you use to cycle to school?|Are you used to cycling to school?|Will you cycle tomorrow?|Did + use to спрашивает о прошлом.
+S|Describe a food tradition you remember from childhood.
+S|Ask a relative how a family dish used to be prepared.
+S|Explain which kitchen routines you are used to now.
+S|Tell a partner what you would do if a recipe were incomplete.
+S|Compare two memories without accusing either person of being wrong.
+Y|Write a short account of a family tradition that has changed.
+Y|Write instructions for recording a recipe with uncertain measurements.
+Y|Send a relative a message asking for missing ingredients and quantities.
+N|recipe /ˈresəpi/; ingredient /ɪnˈɡriːdiənt/; pronounce used to as a linked expression.|Grandma used to make this cake on Sundays, but we are used to following written recipes.
+===
+169|Helping a colleague settle in|Помощь новому коллеге|Предложить помощь без навязывания, дать совет и уточнить потребности коллеги.
+W|an induction|вводное обучение
+W|a workplace routine|рабочий распорядок
+W|a shared folder|общая папка
+W|an access request|запрос доступа
+W|a team contact|контакт сотрудника команды
+W|a follow-up meeting|повторная встреча
+D|Mia|Would you like me to show you the shared folder?|Хочешь, я покажу тебе общую папку?
+D|Jon|Thanks, but I haven't received access yet.|Спасибо, но я ещё не получил доступ.
+D|Mia|You should ask the administrator to check the request.|Тебе стоит попросить администратора проверить запрос.
+D|Jon|Could we meet again after lunch?|Можем встретиться снова после обеда?
+P|You do not have to learn everything on your first day.|Тебе не обязательно узнавать всё в первый день.
+R|Jon started a new office job on Monday. During his induction, he received a list of team contacts and a short explanation of the workplace routine. He understood most of the information, but he could not open the shared folder because his access request was still pending.
+R|Mia offered to help. Instead of asking for Jon's password or trying to open his account, she suggested contacting the administrator through the usual support channel. She also explained which documents he could read without access. Jon said that he preferred to review those documents before their next meeting. They arranged to meet after lunch and agreed that he could ask questions at any time.
+Q|Why could Jon not open the shared folder?|His access request was pending|He deleted the folder|He forgot the office address
+Q|What did Mia suggest?|Contacting the administrator|Sharing a password|Skipping induction completely
+Q|What will Jon do before meeting Mia again?|Review accessible documents|Approve his own request|Leave the company
+L|When does Jon suggest meeting again?|After lunch|Before breakfast|Next month
+G|Advice, offers and lack of obligation|Should + глагол — совет; would you like me to + глагол — предложение помощи; don't have to — отсутствие необходимости.|should ask; would you like me to help; don't have to rush|You should check the request. You don't have to hurry.|Don't have to не означает запрет, в отличие от mustn't.
+E|You ___ memorise every name today; you have a list.|don't have to|mustn't to|should to|Отсутствие необходимости, не запрет.
+E|Would you like me ___ the printer?|to show you|showing you|showed you|Предложение: would you like me to + verb.
+E|You should ___ support if the account is unavailable.|contact|to contact|contacted|После should начальная форма без to.
+T|You ___ bring a laptop; the room has computers.|don't have to|mustn't to|shouldn't to|Отсутствие необходимости.
+T|Would you like me ___ a copy for you?|to print|printed|printing|Would you like me to + verb.
+T|Which is polite advice, not an obligation?|You could speak to your supervisor.|You must speak immediately.|You are forbidden to speak.|Could предлагает возможное действие.
+S|Offer to show a new colleague the office without assuming they need help.
+S|Explain what a beginner does not have to learn immediately.
+S|Suggest a secure way to resolve missing access.
+S|Role-play asking for help with a document you cannot open.
+S|Agree on a follow-up meeting and explain its purpose.
+Y|Write a welcome message with two practical suggestions for a new colleague.
+Y|Draft a support request explaining that access has not been granted.
+Y|Write a short induction note separating required and optional activities.
+N|colleague /ˈkɒliːɡ/; administrator /ədˈmɪnɪstreɪtə(r)/; practise unstressed to in would you like me to.|Would you like me to show you the shared folder? You don't have to learn everything today.
+===
+170|Choosing a volunteering shift|Выбор смены волонтёра|Сравнить обязанности, ограничения и предпочтения, согласовать посильную смену.
+W|a volunteer rota|график волонтёров
+W|a donation desk|стойка приёма пожертвований
+W|a collection point|пункт сбора
+W|an available shift|свободная смена
+W|a replacement volunteer|подменный волонтёр
+W|a commitment|обязательство
+D|Coordinator|We need someone at the donation desk on Saturday.|Нам нужен человек у стойки приёма пожертвований в субботу.
+D|Alex|I'd rather take the morning shift than the afternoon one.|Я предпочёл бы утреннюю смену дневной.
+D|Coordinator|Could you stay until eleven?|Можешь остаться до одиннадцати?
+D|Alex|Yes, but I need to leave on time.|Да, но мне нужно уйти вовремя.
+P|I would prefer to confirm one shift rather than promise two.|Я предпочёл бы подтвердить одну смену, а не обещать две.
+R|A local charity is collecting warm clothing for families. The coordinator has prepared a rota with morning and afternoon shifts. Alex wants to volunteer, but he has a family appointment on Saturday afternoon. He would prefer to help for two hours in the morning rather than accept a shift he might not finish.
+R|At the donation desk, volunteers check that items are clean and record what has arrived. Another team moves the bags to the collection point. Alex asks which task requires less lifting because he has a sore shoulder. The coordinator offers him the desk shift and records his finishing time. They agree that another volunteer will take over at eleven.
+Q|Why does Alex prefer the morning shift?|He has a family appointment later|He dislikes charities|He works at night
+Q|Why does he ask about lifting?|His shoulder is sore|He has no bag|He has lost his phone
+Q|What has the coordinator recorded?|Alex's finishing time|Alex's medical diagnosis|The family's address
+L|Until what time can Alex stay?|Eleven|Nine|One
+G|Would rather and would prefer|Would rather + начальная форма; would prefer + to-infinitive; сравнивай два действия с than/rather than.|I'd rather help than wait; I'd prefer to help|I'd rather take the morning shift.|Не ставь to после would rather перед глаголом.
+E|I'd rather ___ at the desk than carry boxes.|work|to work|working|Rather + base verb.
+E|She would prefer ___ a shorter shift.|to take|take to|taking to|Would prefer + to-infinitive.
+E|I'd rather ask first than ___ a promise.|make|to making|made|Параллельные начальные формы.
+T|He'd rather ___ by bus than drive in heavy traffic.|travel|to travel|travelled|Would rather + bare infinitive.
+T|I'd prefer ___ the appointment until Monday.|to move|move to|moved|Would prefer + to-infinitive.
+T|Which expresses a preference rather than an order?|I'd rather start early.|You must start early.|You cannot start early.|I'd rather сообщает предпочтение.
+S|Explain your availability for a fictional charity event.
+S|Compare two volunteering tasks using rather than.
+S|State an honest limitation without giving unnecessary personal details.
+S|Negotiate a finishing time and a handover.
+S|Explain why confirming one shift may be better than promising several.
+Y|Write a message volunteering for one specific shift.
+Y|Draft a rota note showing an agreed handover and the time.
+Y|Write a polite refusal of a second shift with an alternative suggestion.
+N|volunteer /ˌvɒlənˈtɪə(r)/; commitment /kəˈmɪtmənt/; stress rather in a preference.|I'd rather take the morning shift than the afternoon one, because I need to leave on time.
+===
+171|A shared holiday photo album|Общий фотоальбом поездки|Попросить разрешение, объяснить границы распространения фотографий и согласовать выбор.
+W|a shared album|общий фотоальбом
+W|a group photograph|групповая фотография
+W|permission|разрешение
+W|a privacy preference|предпочтение приватности
+W|a download link|ссылка для скачивания
+W|a private invitation|личное приглашение
+D|Emma|Would you mind if I added this photo to our shared album?|Ты не против, если я добавлю это фото в наш общий альбом?
+D|Leo|That's fine, as long as it stays private.|Хорошо, при условии, что оно останется приватным.
+D|Emma|I'll ask the other people in the photo as well.|Я также спрошу остальных людей на фото.
+D|Leo|Please don't post it on a public page.|Пожалуйста, не публикуй его на открытой странице.
+P|We can share the landscape pictures without including anyone's face.|Мы можем поделиться фотографиями пейзажей, не показывая ничьих лиц.
+R|After a weekend trip, Emma wanted to create an album that everyone in the group could view. She had several landscape pictures and a group photograph taken at a café. Leo was happy to share the group photograph privately, but he did not want it to appear on a public page.
+R|Emma decided to ask each person before adding photographs that showed their faces. Two friends preferred to keep their photographs for personal use. She respected their choices and created a separate folder containing only landscapes. The group received a private invitation rather than an open download link. Everyone could enjoy the memories without having to accept the same privacy preferences.
+Q|Which photo did Leo want to keep private?|The group photograph|A photo of a mountain|A picture of an empty street
+Q|What did two friends prefer?|Personal use only|Public advertising|Deleting all landscape photos
+Q|What did Emma send to the group?|A private invitation|An open download link|A printed bill
+L|What will Emma ask the other people for?|Permission to include their photo|Money for the trip|Their travel dates
+G|Permission: would you mind if|Would you mind if I + Past Simple — вежливая просьба о разрешении; would you mind + -ing — просьба к собеседнику.|Would you mind if I shared...? Would you mind closing...?|Would you mind if I added this photo?|No, not at all означает согласие, а не отказ.
+E|Would you mind if I ___ this picture?|shared|share yesterday|sharing|После would you mind if употребляется прошедшая форма для вежливости.
+E|Would you mind ___ the link private?|keeping|to keep|kept|Просьба к собеседнику: mind + -ing.
+E|Someone says 'No, not at all' to a permission request. What does it mean?|They do not object.|They refuse permission.|They have not heard.|No отвечает на вопрос о возражении.
+T|Would you mind if I ___ the window?|opened|opening|to open|Mind if + past form.
+T|Would you mind ___ the blinds before the presentation?|lowering|to lower|lowered|Mind + -ing.
+T|Which asks permission before using a name?|Would you mind if I mentioned your name?|I mentioned your name yesterday.|You must mention my name.|Первый вариант спрашивает разрешение.
+S|Ask permission to include a friend in a fictional holiday album.
+S|Explain a boundary about public and private sharing.
+S|Respond politely to someone who does not want a photo shared.
+S|Suggest a way to share scenery without identifying people.
+S|Describe how you would handle conflicting privacy preferences.
+Y|Draft a message requesting consent to share a group photo privately.
+Y|Write a clear album invitation explaining who can view the files.
+Y|Write a polite reply declining public sharing while accepting private use.
+N|permission /pəˈmɪʃən/; private /ˈpraɪvət/; practise polite rising intonation in the request.|Would you mind if I added this photo to our shared album? Please keep it private.
+===
+172|Discussing a disappointing course|Обсуждение неудачного курса|Сформулировать сожаление и конструктивную обратную связь о завершённом опыте.
+W|a course outline|описание программы
+W|a practical assignment|практическое задание
+W|a feedback form|форма обратной связи
+W|a missed opportunity|упущенная возможность
+W|an expectation|ожидание
+W|a suggested improvement|предложение по улучшению
+D|Tutor|What did you think of the weekend course?|Что ты думаешь о курсе выходного дня?
+D|Ben|I wish we had had more practical exercises.|Жаль, что у нас было недостаточно практических упражнений.
+D|Tutor|Which part would you change?|Какую часть ты бы изменил?
+D|Ben|I'd add a session for practising with a partner.|Я бы добавил занятие для практики с партнёром.
+P|I wish I had asked about the course outline before booking.|Жаль, что я не спросил о программе до записи.
+R|Ben attended a weekend presentation course because he wanted to become more confident when speaking in meetings. The tutor explained several useful techniques and gave examples of clear slides. However, the participants spent most of the second day listening to explanations and had little time to practise speaking themselves.
+R|At the end, Ben completed a feedback form. He wrote that the examples were useful, but he wished there had been more practical assignments. He suggested that future courses include short presentations followed by feedback from another participant. The tutor thanked him for being specific. Ben decided to use the notes he had taken and look for another opportunity to practise.
+Q|Why did Ben attend the course?|To improve meeting presentations|To become a computer technician|To learn cooking
+Q|What did he find useful?|The examples of clear slides|The lack of breaks|The price of the café
+Q|What change did Ben suggest?|More practice with feedback|Removing all examples|Making the course longer without practice
+L|What would Ben add?|A partner practice session|A written examination only|A second lunch break
+G|Wish about the past|Wish + Past Perfect выражает сожаление о прошлом, которое изменить нельзя; would + глагол помогает предложить гипотетическое изменение.|I wish I had asked; I would add|I wish there had been more practice.|Не используй I wish I have asked для завершённого прошлого.
+E|I wish I ___ the outline before the course.|had read|have read|read tomorrow|Past Perfect после wish о прошлом.
+E|She wishes she ___ more questions yesterday.|had asked|has ask|will ask|Yesterday относится к прошлому сожалению.
+E|If I designed the course, I ___ a practice task.|would include|will included|included tomorrow|Would + base verb for hypothetical choice.
+T|I wish we ___ the instructions before starting.|had checked|have checked|are checking|Сожаление о прошлом.
+T|He wishes he ___ a spare battery last night.|had brought|has brought|brings|Past Perfect после wish.
+T|Which gives a constructive hypothetical change?|I would add a short demonstration.|I had added yesterday.|You always do everything wrong.|Would описывает предлагаемое изменение.
+S|Describe a fictional course that partly met your expectations.
+S|Express a past regret using wish and Past Perfect.
+S|Identify one specific improvement rather than blaming the tutor.
+S|Compare listening to explanations with practising a skill.
+S|Role-play a feedback conversation in which the tutor asks for evidence.
+Y|Write balanced feedback with a positive point and a specific improvement.
+Y|Write a reflection on a past learning opportunity you wish you had used.
+Y|Propose a new session plan with an opportunity for participant feedback.
+N|opportunity /ˌɒpəˈtjuːnəti/; assignment /əˈsaɪnmənt/; distinguish had and reduced 'd in I'd add.|I wish we had had more practical exercises, but the examples were useful.
+===
+173|A book club disagreement|Разногласие в книжном клубе|Выразить несогласие уважительно, подкрепить интерпретацию примером из текста.
+W|an interpretation|интерпретация
+W|a narrator|рассказчик
+W|a turning point|поворотный момент
+W|a character's motive|мотив персонажа
+W|a supporting example|подтверждающий пример
+W|an open ending|открытый финал
+D|Lena|I think the ending suggests that the character has changed.|Думаю, финал предполагает, что персонаж изменился.
+D|Sam|I'm not sure I agree with that interpretation.|Не уверен, что согласен с этой интерпретацией.
+D|Lena|What makes you see it differently?|Почему ты воспринимаешь это иначе?
+D|Sam|The narrator leaves several important questions unanswered.|Рассказчик оставляет несколько важных вопросов без ответа.
+P|Although we disagree, both readings of the ending are possible.|Хотя мы не согласны друг с другом, обе трактовки финала возможны.
+R|A book club discussed a fictional novel about a young architect who returns to her hometown. Lena believed that the main character had finally accepted responsibility for an earlier decision. Sam disagreed. He pointed out that the narrator did not describe what happened after the final conversation.
+R|The group returned to two earlier scenes. In one scene the architect avoids a difficult question; in another she listens carefully to an old friend. Some readers saw this contrast as evidence of change. Others thought it was not enough to prove her intentions. The club decided that the open ending allowed several interpretations, provided readers could explain their reasoning with examples from the book.
+Q|What did Lena believe about the main character?|She had accepted responsibility|She had moved to another country|She had stopped speaking
+Q|What did Sam point out?|The narrator did not describe what happened afterwards|The book had no ending|The architect was a narrator
+Q|What did the group require of interpretations?|Reasoning supported with examples|Everyone agreeing|A vote for one winner
+L|What does Sam say about the narrator?|Important questions remain unanswered|The narrator changes jobs|The narrator explains everything
+G|Although, however and despite|Although + предложение; however связывает отдельные предложения; despite + существительное или -ing.|Although we disagree, ...; Despite the difference, ...|Although the ending is open, we can discuss it.|Не употребляй despite of.
+E|___ Sam disagreed, he listened carefully.|Although|Despite|However of|Although вводит придаточное предложение.
+E|___ their different views, they continued discussing the book.|Despite|Although of|However the|Despite + noun phrase.
+E|The final scene is short. ___, it raises an important question.|However|Despite|Although of|However связывает самостоятельные предложения.
+T|___ the rain, the book fair stayed open.|Despite|Although|However of|Despite + noun phrase.
+T|___ the evidence was limited, the researcher made a cautious suggestion.|Although|Despite|In spite|Although + clause.
+T|The proposal was popular. ___, its cost remained unclear.|However|Despite of|Although of|However signals contrast across sentences.
+S|Describe two interpretations of a fictional open ending.
+S|Disagree respectfully with a partner and ask for an example.
+S|Explain how a narrator can leave information uncertain.
+S|Use although to acknowledge a reasonable alternative view.
+S|Summarise the club's discussion without choosing a winner.
+Y|Write a paragraph supporting an interpretation with two fictional details.
+Y|Write a reply to a reader whose interpretation differs from yours.
+Y|Prepare a meeting summary distinguishing evidence and personal opinion.
+N|interpretation /ɪnˌtɜːprɪˈteɪʃən/; narrator /nəˈreɪtə(r)/; pause before however.|Although we disagree, both interpretations of the ending are possible.
+===
+174|Planning a reunion on a budget|Встреча выпускников с ограниченным бюджетом|Согласовать расходы, оценить варианты и использовать количественные выражения без давления.
+W|a venue deposit|задаток за помещение
+W|a shared budget|общий бюджет
+W|an estimated cost|предполагаемая стоимость
+W|a contribution|взнос
+W|a cancellation policy|условия отмены
+W|an affordable option|доступный по цене вариант
+D|Irina|We have a little money left in the reunion budget.|В бюджете встречи осталось немного денег.
+D|Tom|How many people have confirmed so far?|Сколько человек подтвердило участие к настоящему моменту?
+D|Irina|Only a few, so let's avoid paying a large deposit.|Всего несколько, поэтому давай не будем платить большой задаток.
+D|Tom|We could book a smaller room if everyone agrees.|Мы могли бы забронировать меньший зал, если все согласны.
+P|There is not enough money for both the venue and a full meal.|Денег недостаточно и на помещение, и на полноценный обед.
+R|Irina and Tom are arranging a reunion for former classmates. They initially considered a restaurant with a private room, but the venue requires a deposit before the date can be reserved. Only a few people have confirmed that they will attend. Several others have not replied, and the organisers do not want to ask for a contribution before explaining the costs.
+R|Tom finds a community room that is less expensive and allows guests to bring their own food. Irina checks the cancellation policy and prepares a simple comparison of the two options. They decide to send the comparison to the group and wait for replies before making a booking. They want the reunion to be affordable and welcoming.
+Q|Why have they not booked the restaurant?|Few people have confirmed and a deposit is required|The restaurant is permanently closed|Everyone dislikes the food
+Q|What does the community room allow?|Guests may bring their own food|Guests may stay overnight|Guests may change the price
+Q|What will they do before booking?|Send a comparison and wait for replies|Collect money secretly|Cancel the reunion
+L|How many people have confirmed?|Only a few|Everyone|Nobody
+G|Quantifiers with countable and uncountable nouns|A few + исчисляемое множественное, a little + неисчисляемое. Few/little без a подчёркивают недостаток; enough — достаточность.|a few people; a little money; enough time|We have a few replies and a little money.|Не говори a few money или many money.
+E|We have ___ chairs left, so three more guests can sit.|a few|a little|much|Chairs исчисляемое множественное.
+E|There is ___ time to compare the offers.|a little|a few|many|Time в значении запаса времени неисчисляемое.
+E|We don't have ___ money to pay the deposit.|enough|many|a few|Enough expresses sufficiency.
+T|Only ___ volunteers replied before noon.|a few|a little|much|Volunteers countable plural.
+T|Add ___ water to the jug.|a little|a few|many|Water uncountable.
+T|Which describes an insufficient budget?|We don't have enough money.|We have many money.|We have a few money.|Enough + uncountable noun.
+S|Compare two fictional venue options with a limited budget.
+S|Ask how many guests have confirmed without pressuring anyone.
+S|Explain the difference between confirmed attendance and interest.
+S|Suggest an affordable alternative and mention one disadvantage.
+S|Negotiate a deadline for replies before paying a deposit.
+Y|Write a group message presenting two venue options and estimated costs.
+Y|Write a short note explaining why a booking is not confirmed.
+Y|Draft a polite question about cancellation terms and payment deadlines.
+N|deposit /dɪˈpɒzɪt/; contribution /ˌkɒntrɪˈbjuːʃən/; stress enough when explaining a limit.|Only a few people have confirmed, and we don't have enough money for both options.
+===
+175|A conversation after a misunderstanding|Разговор после недопонимания|Уточнить содержание сообщения, передать слова собеседника и исправить ошибочную интерпретацию.
+W|a misunderstanding|недопонимание
+W|a brief message|краткое сообщение
+W|an intended meaning|предполагаемый смысл
+W|a clarification|уточнение
+W|an assumption|предположение
+W|an apology|извинение
+D|Dana|I thought you said the meeting was cancelled.|Я подумала, что ты сказал, что встречу отменили.
+D|Eric|I meant that the room had changed, not the meeting.|Я имел в виду, что изменилось помещение, а не встреча.
+D|Dana|I'm sorry I misunderstood your message.|Извини, что я неправильно поняла твоё сообщение.
+D|Eric|No problem; I'll send the complete address now.|Ничего страшного; сейчас отправлю полный адрес.
+P|Could you clarify whether the start time has changed as well?|Можешь уточнить, изменилось ли также время начала?
+R|Dana received a short message from Eric shortly before a planning meeting. The message mentioned a change, but it did not clearly identify what had changed. Dana assumed that the meeting itself had been cancelled and went back to her usual work. Later, another colleague asked why she had not arrived.
+R|Dana called Eric and explained what she had understood from his message. Eric said that the meeting was still scheduled for the original time; only the room had changed. He apologised for not including the full address. Dana also acknowledged that she could have asked for clarification. They agreed to include both the time and location in future messages about changes.
+Q|What did Dana assume?|The meeting was cancelled|The meeting started early|Eric had left the company
+Q|What had actually changed?|The room|The meeting topic|The day of the week
+Q|What will they include in future change messages?|Both time and location|Only the sender's name|A personal opinion
+L|What will Eric send now?|The complete address|A cancellation notice|A new invoice
+G|Reported statements and embedded questions|После said/thought в прошедшем часто происходит согласование времён. Если факт всё ещё актуален, настоящее может сохраняться. В косвенном вопросе порядок слов прямой.|She said the room had changed; whether the time has changed|I thought you said the meeting was cancelled.|Не употребляй инверсию внутри whether: whether has it changed.
+E|He said that the room ___ changed before the meeting.|had|has been to|have|Past Perfect показывает предшествующее изменение.
+E|Could you clarify whether the door ___ open?|is|is it|does it is|Прямой порядок слов в косвенном вопросе.
+E|She told ___ that the appointment was still on.|me|to me that|I|Tell + object.
+T|They said the bus ___ already left when they arrived.|had|have|will|Предшествующее событие в прошлом.
+T|Please tell me where the reception desk ___.|is|is it|does be|Embedded question, statement word order.
+T|Which sentence asks for clarification politely?|Could you explain what you meant?|You clearly meant something else.|You never say anything useful.|Первый вариант уточняет без обвинения.
+S|Role-play clarifying an ambiguous message about a work appointment.
+S|Report what a colleague said without adding information.
+S|Explain a misunderstanding using I thought and I meant.
+S|Ask two embedded questions about a revised appointment.
+S|Agree on a clearer format for future messages.
+Y|Write a clarification message with the exact time and location of a meeting.
+Y|Write an apology for misunderstanding a short notification.
+Y|Write a factual account of a fictional conversation, distinguishing assumptions from confirmed details.
+N|misunderstanding /ˌmɪsʌndəˈstændɪŋ/; clarify /ˈklærɪfaɪ/; stress the contrast between room and meeting.|I thought the meeting was cancelled, but Eric explained that only the room had changed.

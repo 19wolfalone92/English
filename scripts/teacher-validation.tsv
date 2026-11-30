@@ -1,0 +1,105 @@
+A1	agreement	The engineer check the pressure reading.	The engineer checks the pressure reading.
+A1	agreement	My brother live in a small flat.	My brother lives in a small flat.
+A1	agreement	She teach at a college.	She teaches at a college.
+A1	agreement	He has lunch at noon.	=
+A1	agreement	The dogs are asleep.	=
+A1	agreement	The technician have a new instrument.	The technician has a new instrument.
+A1	agreement	These reports is ready.	These reports are ready.
+A1	agreement	I is tired today.	I am tired today.
+A1	agreement	My friend don't speak German.	My friend doesn't speak German.
+A1	agreement	We has enough time.	We have enough time.
+A1	agreement	They usually leave after six.	=
+A1	agreement	The equipment is expensive.	=
+A1	articles	We saw a elephant at the zoo.	We saw an elephant at the zoo.
+A1	articles	He bought an bicycle last week.	He bought a bicycle last week.
+A1	articles	She found a interesting article.	She found an interesting article.
+A1	articles	The project needs an unique identifier.	The project needs a unique identifier.
+A1	articles	It took an hour to finish.	=
+A1	articles	She is an engineer.	=
+A1	articles	He is electrician.	He is an electrician.
+A1	articles	We ordered a university textbook.	=
+A1	articles	An MRI scan was scheduled.	=
+A1	articles	A useful idea came to mind.	=
+A2	past	Did they took the wrong road?	Did they take the wrong road?
+A2	past	Why did she left so early?	Why did she leave so early?
+A2	past	I didn't received the parcel.	I didn't receive the parcel.
+A2	past	He buyed a second-hand bicycle.	He bought a second-hand bicycle.
+A2	past	She ate breakfast before work.	=
+A2	past	We have known each other since 2019.	=
+A2	past	The engineer has inspected the equipment last night.	The engineer inspected the equipment last night.
+A2	past	I had work to do yesterday.	=
+A2	past	I have just finished reading.	=
+A2	past	They had lunch at the station.	=
+A2	modals	She might needs a taxi.	She might need a taxi.
+A2	modals	The technician must to check the report.	The technician must check the report.
+A2	modals	They couldn't found the entrance.	They couldn't find the entrance.
+A2	modals	You should not have left so early.	=
+A2	modals	He cannot attend the meeting.	=
+A2	modals	We do not can stay here.	We cannot stay here.
+A2	modals	He can to help us tomorrow.	He can help us tomorrow.
+A2	modals	They may need extra time.	=
+A2	comparison	The new alarm is more clearer than the old one.	The new alarm is clearer than the old one.
+A2	comparison	This is the most safest route.	This is the safest route.
+A2	comparison	That room is as large than ours.	That room is as large as ours.
+A2	comparison	The house is much more comfortable now.	=
+A2	comparison	He is the oldest member of the team.	=
+A2	comparison	This is the most unusual case.	=
+A2	prepositions	We arrived to the airport at noon.	We arrived at the airport at noon.
+A2	prepositions	She is married with a dentist.	She is married to a dentist.
+A2	prepositions	I depend of my colleagues.	I depend on my colleagues.
+A2	prepositions	We arrived in London on Monday.	=
+A2	prepositions	They are looking at the drawing.	=
+B1	questions	Do you know where is the entrance?	Do you know where the entrance is?
+B1	questions	Could you explain why did the alarm occur?	Could you explain why the alarm occurred?
+B1	questions	I wonder how does the relay work.	I wonder how the relay works.
+B1	questions	Where she is going?	Where is she going?
+B1	questions	Can you tell me what the problem is?	=
+B1	questions	Who called the office?	=
+B1	questions	Do you remember how we met?	=
+B1	linking	Despite of the delay, they continued.	Despite the delay, they continued.
+B1	linking	We stayed because of the bad weather.	=
+B1	linking	In spite of the noise, she kept reading.	=
+B1	linking	Although the office was closed, but we waited.	Although the office was closed, we waited.
+B1	linking	Because of she was ill, she stayed at home.	Because she was ill, she stayed at home.
+B1	linking	He went to the station for meet his friend.	He went to the station to meet his friend.
+B1	verb-patterns	They enjoy to cook together.	They enjoy cooking together.
+B1	verb-patterns	I decided taking a break.	I decided to take a break.
+B1	verb-patterns	She avoids to drive at night.	She avoids driving at night.
+B1	verb-patterns	He admitted forgetting the appointment.	=
+B1	verb-patterns	We look forward to seeing you.	=
+B1	verb-patterns	I am interested in study abroad.	I am interested in studying abroad.
+B1	verb-patterns	She stopped smoking last year.	=
+B1	verb-patterns	Remember to check the address.	=
+B1	verb-patterns	He offered carrying the bag.	He offered to carry the bag.
+B1	lexical	They discussed about the new schedule.	They discussed the new schedule.
+B1	lexical	They talked about the new schedule.	=
+B1	lexical	We need some advices.	We need some advice.
+B1	lexical	This information is confidential.	=
+B1	pronouns	She gave the book to I.	She gave the book to me.
+B1	pronouns	Between you and me, it was difficult.	=
+B1	pronouns	My colleague and I wrote the report.	=
+B2	passive	The cable has been inspect twice.	The cable has been inspected twice.
+B2	passive	The drawings have been reviewed by the team.	=
+B2	passive	The engineer had already went home.	The engineer had already gone home.
+B2	passive	The relay was being tested at the time.	=
+B2	conditionals	If she would have seen the note, she would have called.	If she had seen the note, she would have called.
+B2	conditionals	Had we took the earlier train, we would have arrived on time.	Had we taken the earlier train, we would have arrived on time.
+B2	conditionals	If I were you, I would ask for help.	=
+B2	conditionals	I wish I had more free time.	=
+B2	conditionals	If you would sign here, we could proceed.	=
+B2	relative	The technician which sent the document is away.	The technician who sent the document is away.
+B2	relative	The report which arrived yesterday is incomplete.	=
+B2	reported	She said she was ready.	=
+B2	reported	He told that the train was late.	He said that the train was late.||He told us that the train was late.
+B2	variety	The team are playing well today.	=
+B2	variety	I have got a spare key.	=
+B2	variety	We travelled to Glasgow last month.	=
+B2	variety	We traveled to Boston last month.	=
+B2	variety	The data were collected in June.	=
+B2	variety	The data was collected in June.	=
+B2	multiple	He don't can speaks French.	He cannot speak French.||He can't speak French.
+B2	multiple	They was tired and didn't went home.	They were tired and didn't go home.
+B2	professional	The settings have been verified against the approved document.	=
+B2	professional	The circuit breaker were closed during the recorded event.	The circuit breaker was closed during the recorded event.
+B2	professional	The relay can receives an external signal.	The relay can receive an external signal.
+B2	professional	The disturbance record contains no evidence of a fault.	=

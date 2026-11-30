@@ -1,0 +1,2288 @@
+[
+  {
+    "pack": {
+      "id": "mission-v2-062",
+      "day": 62,
+      "level": "A2",
+      "title": "A change of plans",
+      "ru": "Изменение планов",
+      "goal": "Сообщить о смене планов, предложить альтернативу и учесть чувства друга.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Would like vs want",
+        "rule": "Would like + to + verb — вежливое выражение желания; want + to + verb нейтральное и более прямое. Would you like…? — предложение. Would like + существительное: I’d like a table. Would like + to + глагол: I’d like to book a table. Для предложения помощи: Would you like me to check? Здесь me — исполнитель действия. Want подходит для прямого сообщения о желании, но в просьбе часто звучит менее мягко.",
+        "pattern": "would like + noun / to-infinitive",
+        "example": "Would you like to meet on Sunday instead?",
+        "pitfall": "Не используй would like meet без to.",
+        "exercises": [
+          [
+            "choice",
+            "Would you like ___ lunch before the concert?",
+            [
+              "have",
+              "having",
+              "to have"
+            ],
+            2,
+            "Would like takes to + infinitive here."
+          ],
+          [
+            "type",
+            "Complete: I would like ___ (visit) the art centre.",
+            [
+              "to visit"
+            ],
+            "Would like + to-infinitive."
+          ],
+          [
+            "order",
+            "Составь: Хочешь встретиться завтра?",
+            [
+              "meet",
+              "you",
+              "tomorrow",
+              "Would",
+              "to",
+              "like"
+            ],
+            "Would you like to meet tomorrow",
+            "Use question order: Would + subject + like + to."
+          ],
+          [
+            "choice",
+            "Would you like me ___ the reservation?",
+            [
+              "check",
+              "to check",
+              "checking"
+            ],
+            1,
+            "Would like + object + to-infinitive."
+          ],
+          [
+            "type",
+            "Complete politely: I would like ___ table for two.",
+            [
+              "a"
+            ],
+            "A table is a singular countable noun."
+          ],
+          [
+            "order",
+            "Предложи проверить время встречи.",
+            [
+              "time",
+              "the",
+              "check",
+              "to",
+              "me",
+              "like",
+              "you",
+              "Would"
+            ],
+            "Would you like me to check the time",
+            "После me нужна форма to check."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a day off",
+          "выходной день"
+        ],
+        [
+          "a change of plan",
+          "изменение плана"
+        ],
+        [
+          "to rearrange",
+          "переносить, менять договорённость"
+        ],
+        [
+          "an outdoor concert",
+          "концерт на открытом воздухе"
+        ],
+        [
+          "a weather forecast",
+          "прогноз погоды"
+        ],
+        [
+          "to cheer someone up",
+          "подбодрить кого-либо"
+        ],
+        [
+          "an alternative arrangement",
+          "альтернативная договорённость"
+        ],
+        [
+          "a work shift",
+          "рабочая смена"
+        ],
+        [
+          "a concert ticket confirmation",
+          "подтверждение билетов на концерт"
+        ],
+        [
+          "to confirm availability",
+          "подтвердить возможность встречи"
+        ]
+      ],
+      "phrases": [
+        [
+          "I'm sorry I can't make it on Saturday.",
+          "Извини, что не смогу прийти в субботу."
+        ],
+        [
+          "Would you like to meet on Sunday instead?",
+          "Хочешь встретиться вместо этого в воскресенье?"
+        ],
+        [
+          "I was really looking forward to it.",
+          "Я очень этого ждал."
+        ],
+        [
+          "Let's find something we can both enjoy.",
+          "Давай найдём то, что понравится нам обоим."
+        ],
+        [
+          "Thanks for being so flexible.",
+          "Спасибо, что так легко подстраиваешься."
+        ],
+        [
+          "Would you like me to check the booking?",
+          "Хочешь, я проверю бронирование?"
+        ],
+        [
+          "I'd like to keep the original tickets if possible.",
+          "Мне хотелось бы сохранить исходные билеты, если возможно."
+        ],
+        [
+          "I can let you know by six.",
+          "Я могу сообщить тебе до шести."
+        ],
+        [
+          "Sunday works better for me.",
+          "Воскресенье подходит мне больше."
+        ],
+        [
+          "Could you confirm the time before we book lunch?",
+          "Можешь подтвердить время, прежде чем мы забронируем обед?"
+        ]
+      ],
+      "reading": {
+        "title": "A change of plans",
+        "paragraphs": [
+          "Mila and Ben have tickets for an outdoor concert. On Friday, Ben learns that he must work on Saturday afternoon. He feels disappointed because he has been looking forward to hearing the band. He sends Mila a message as soon as he knows about the change, rather than waiting until the last minute.",
+          "Mila is sad at first, but she checks whether the tickets can be used on Sunday. The organiser confirms that they can. She suggests meeting on Sunday and having lunch before the concert. Ben thanks her for finding a solution. They decide to check their work schedules before making their next plan.",
+          "Before booking lunch, Ben checks his work schedule again. His Sunday shift ends in the morning, so he will be free by one o’clock. He offers to book a table, but Mila asks him to wait until they know the weather forecast. They keep the tickets and agree to send one final message on Saturday evening with the meeting time. Neither friend has to guess whether the new arrangement is definite."
+        ],
+        "questions": [
+          [
+            "Why can't Ben attend on Saturday?",
+            [
+              "He is ill",
+              "He must work",
+              "He lost the tickets"
+            ],
+            1
+          ],
+          [
+            "What does Mila check?",
+            [
+              "Whether the band is famous",
+              "Whether Ben can change jobs",
+              "Whether the tickets work on Sunday"
+            ],
+            2
+          ],
+          [
+            "What will they do before making another plan?",
+            [
+              "Check work schedules",
+              "Buy more tickets",
+              "Wait until the last minute"
+            ],
+            0
+          ],
+          [
+            "Why do they wait before booking lunch?",
+            [
+              "They want to check the forecast",
+              "They have lost their tickets",
+              "They cannot read the menu"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Ben",
+          "I'm afraid I have to work on Saturday.",
+          "Боюсь, мне придётся работать в субботу."
+        ],
+        [
+          "Mila",
+          "Oh, that's a shame. Would you like to go on Sunday?",
+          "Ох, как жаль. Хочешь пойти в воскресенье?"
+        ],
+        [
+          "Ben",
+          "Yes, if our tickets are still valid.",
+          "Да, если наши билеты ещё действительны."
+        ],
+        [
+          "Mila",
+          "I've checked. We can use them on either day.",
+          "Я проверила. Мы можем использовать их в любой из двух дней."
+        ],
+        [
+          "Ben",
+          "That's good news. Would you like me to book a table for lunch?",
+          "Отличная новость. Хочешь, я забронирую столик на обед?"
+        ],
+        [
+          "Mila",
+          "Yes, please, but let's check the forecast first.",
+          "Да, пожалуйста, но давай сначала проверим прогноз."
+        ],
+        [
+          "Ben",
+          "I'll send you the details after my shift.",
+          "Я пришлю тебе подробности после смены."
+        ],
+        [
+          "Mila",
+          "Great. We don't need to buy another pair of tickets.",
+          "Отлично. Нам не нужно покупать ещё два билета."
+        ]
+      ],
+      "listening": [
+        "What day does Mila suggest?",
+        [
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        2
+      ],
+      "speaking": [
+        "Tell a friend you cannot attend a planned event and give a reason.",
+        "Offer two different activities for a rainy afternoon.",
+        "Describe how you feel when a plan changes suddenly.",
+        "Ask a friend whether they would like to reschedule dinner.",
+        "Thank someone for changing their plans to help you."
+      ],
+      "writing": [
+        "Write an apology for cancelling a meeting, with a specific alternative.",
+        "Invite a friend to an indoor activity and explain why it suits both of you.",
+        "Write a diary entry about a change of plans that ended well."
+      ],
+      "model": "I'm sorry I can't meet on Saturday. Would you like to come on Sunday instead? I can finish work early and we could have lunch first.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Вежливо предложить новую дату, помощь и подтверждение деталей.",
+        "successCriteria": "Сформулировать просьбу с would like, подтвердить время и объяснить причину переноса.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "A friend cannot meet on Friday. Which reply offers an alternative without pressure?",
+        [
+          "You must come on Friday.",
+          "Would Sunday work for you instead?",
+          "Why do you never care?"
+        ],
+        1,
+        "A question offers a specific alternative and preserves choice."
+      ],
+      [
+        "type",
+        "Complete: We would like ___ (book) a table for Sunday.",
+        [
+          "to book"
+        ],
+        "Would like + to-infinitive."
+      ],
+      [
+        "choice",
+        "Which message acknowledges disappointment and proposes a next step?",
+        [
+          "Never mind, goodbye.",
+          "I'm disappointed, but let's find another date.",
+          "You have ruined everything."
+        ],
+        1,
+        "Express the feeling without accusing the other person."
+      ]
+    ],
+    "source_shard": "context_packs_a.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-063",
+      "day": 63,
+      "level": "A2",
+      "title": "A birthday gift on a budget",
+      "ru": "Подарок в пределах бюджета",
+      "goal": "Сравнивать подарки и объяснять выбор с учётом интересов другого человека.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Too / enough",
+        "rule": "Too + adjective — чрезмерно. Adjective + enough — достаточно. Enough + noun — достаточное количество. Too + прилагательное + to-infinitive означает, что избыток свойства мешает действию: too heavy to carry. Прилагательное + enough + to-infinitive показывает достаточность: small enough to fit. Enough + существительное: enough space. Very не обязательно означает проблему.",
+        "pattern": "too expensive; cheap enough; enough money",
+        "example": "The book is interesting and cheap enough.",
+        "pitfall": "Не ставь enough перед прилагательным: enough cheap.",
+        "exercises": [
+          [
+            "choice",
+            "The bag is ___ expensive. We can't afford it.",
+            [
+              "enough",
+              "too",
+              "very enough"
+            ],
+            1,
+            "Too indicates excessive cost."
+          ],
+          [
+            "type",
+            "Complete with enough: We don't have ___ money for that gift.",
+            [
+              "enough"
+            ],
+            "Enough comes before a noun."
+          ],
+          [
+            "order",
+            "Составь: Книга достаточно интересная.",
+            [
+              "enough",
+              "The",
+              "interesting",
+              "is",
+              "book"
+            ],
+            "The book is interesting enough",
+            "Enough follows an adjective."
+          ],
+          [
+            "choice",
+            "The box is ___ heavy to carry on the bus.",
+            [
+              "too",
+              "enough",
+              "many"
+            ],
+            0,
+            "Too heavy to carry describes a barrier."
+          ],
+          [
+            "type",
+            "The card is big ___ for two messages.",
+            [
+              "enough"
+            ],
+            "Enough follows big."
+          ],
+          [
+            "order",
+            "Скажи: У нас достаточно места для открытки.",
+            [
+              "card",
+              "the",
+              "for",
+              "space",
+              "enough",
+              "have",
+              "We"
+            ],
+            "We have enough space for the card",
+            "Enough precedes a noun."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a gift receipt",
+          "чек для обмена подарка"
+        ],
+        [
+          "a handmade card",
+          "открытка ручной работы"
+        ],
+        [
+          "a price tag",
+          "ценник"
+        ],
+        [
+          "a spending limit",
+          "лимит расходов"
+        ],
+        [
+          "a thoughtful gift",
+          "подарок, выбранный с вниманием"
+        ],
+        [
+          "a bookshop voucher",
+          "подарочный сертификат книжного магазина"
+        ],
+        [
+          "a paperback edition",
+          "издание в мягкой обложке"
+        ],
+        [
+          "a price range",
+          "ценовой диапазон"
+        ],
+        [
+          "a gift exchange deadline",
+          "срок обмена подарка"
+        ],
+        [
+          "a personal inscription",
+          "личная надпись"
+        ]
+      ],
+      "phrases": [
+        [
+          "I'd like something that fits her interests.",
+          "Мне хотелось бы что-нибудь, что соответствует её интересам."
+        ],
+        [
+          "This one is too expensive for our budget.",
+          "Этот вариант слишком дорог для нашего бюджета."
+        ],
+        [
+          "We have enough money for a book and a card.",
+          "У нас достаточно денег на книгу и открытку."
+        ],
+        [
+          "A small gift can still be thoughtful.",
+          "Даже небольшой подарок может быть внимательным."
+        ],
+        [
+          "Shall we keep the gift receipt?",
+          "Сохраним чек для обмена?"
+        ],
+        [
+          "Is this edition within our price range?",
+          "Это издание укладывается в наш ценовой диапазон?"
+        ],
+        [
+          "The box is too large to carry home.",
+          "Коробка слишком большая, чтобы нести её домой."
+        ],
+        [
+          "The card is large enough for both our messages.",
+          "Открытка достаточно большая для обоих наших посланий."
+        ],
+        [
+          "Do we have enough time to wrap it?",
+          "У нас достаточно времени, чтобы упаковать подарок?"
+        ],
+        [
+          "We don't need to spend the whole budget.",
+          "Нам не нужно тратить весь бюджет."
+        ]
+      ],
+      "reading": {
+        "title": "A birthday gift on a budget",
+        "paragraphs": [
+          "Mila and Ben want to buy a birthday gift for their friend Tara. They agree on a spending limit before visiting the shops. Ben first suggests a large speaker, but it costs more than they planned to spend. Mila remembers that Tara enjoys reading crime novels and has recently joined a book club.",
+          "They find an interesting detective story and buy a handmade card. The shop assistant offers a gift receipt in case Tara already owns the book. They decide not to spend the rest of their money simply because it is available. At the birthday party, Tara says she likes the book and especially appreciates the personal message inside the card.",
+          "At the counter, Ben asks about the exchange policy. The assistant explains that the gift receipt does not show the price. Mila checks the cover and finds a short description of the story. She decides to leave enough space in the card for Ben to write his own message. They have money left, but they prefer to keep it rather than add an unnecessary gift. Their decision is based on Tara’s interests, not the size of the purchase."
+        ],
+        "questions": [
+          [
+            "Why don't they buy the speaker?",
+            [
+              "Tara already has one",
+              "It is too expensive",
+              "The shop is closed"
+            ],
+            1
+          ],
+          [
+            "What interest does Mila remember?",
+            [
+              "Crime novels",
+              "Gardening",
+              "Photography"
+            ],
+            0
+          ],
+          [
+            "What does Tara especially appreciate?",
+            [
+              "The price tag",
+              "The large speaker",
+              "The personal message"
+            ],
+            2
+          ],
+          [
+            "Why do they keep part of the budget?",
+            [
+              "They want to buy a speaker later",
+              "They do not need an extra gift",
+              "The card is unavailable"
+            ],
+            1
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Ben",
+          "How about this speaker?",
+          "Как насчёт этой колонки?"
+        ],
+        [
+          "Mila",
+          "It's too expensive. Tara loves detective stories.",
+          "Она слишком дорогая. Тара любит детективы."
+        ],
+        [
+          "Ben",
+          "Then let's choose a book and a card.",
+          "Тогда давай выберем книгу и открытку."
+        ],
+        [
+          "Mila",
+          "Good idea. We have enough money for both.",
+          "Хорошая идея. У нас достаточно денег на оба."
+        ],
+        [
+          "Ben",
+          "Do you think the paperback is interesting enough for Tara?",
+          "Думаешь, книга в мягкой обложке достаточно интересна для Тары?"
+        ],
+        [
+          "Mila",
+          "Yes, and this one has a story she hasn't read.",
+          "Да, и в этой книге история, которую она не читала."
+        ],
+        [
+          "Ben",
+          "The assistant can include a gift receipt.",
+          "Продавец может вложить чек для обмена."
+        ],
+        [
+          "Mila",
+          "Perfect. Let's write something personal in the card.",
+          "Отлично. Давай напишем в открытке что-нибудь личное."
+        ]
+      ],
+      "listening": [
+        "What do they decide to buy?",
+        [
+          "A speaker",
+          "A book and a card",
+          "Only a card"
+        ],
+        1
+      ],
+      "speaking": [
+        "Compare two gifts for someone who likes reading.",
+        "Explain why a personal gift need not cost much.",
+        "Ask a shop assistant whether a gift can be exchanged.",
+        "Suggest a birthday present within a specific budget.",
+        "Describe a memorable gift you received and why you liked it."
+      ],
+      "writing": [
+        "Write a birthday card with a personal wish and a reason for choosing the gift.",
+        "Write a message to a friend suggesting two affordable gifts.",
+        "Describe a gift you would choose for someone with a particular hobby."
+      ],
+      "model": "Happy birthday, Tara! I chose this book because you love detective stories. I hope you enjoy it. Let's talk about it at our next coffee meeting.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Сравнить подарки с ограничением бюджета и объяснить выбор.",
+        "successCriteria": "Дать два разных примера too/enough и обосновать покупку без превышения бюджета.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "Your budget is £20 and the item costs £35. Which sentence is accurate?",
+        [
+          "It is expensive enough for us.",
+          "It is too expensive for our budget.",
+          "We have enough money for it."
+        ],
+        1,
+        "Too expensive expresses that the price exceeds the limit."
+      ],
+      [
+        "type",
+        "Complete with too or enough: The card is cheap ___ for our budget.",
+        [
+          "enough"
+        ],
+        "Enough follows an adjective."
+      ],
+      [
+        "choice",
+        "The recipient may already own the book. What should you ask?",
+        [
+          "Could I have a gift receipt?",
+          "Can I remove the price from every book?",
+          "Can you choose a more expensive gift?"
+        ],
+        0,
+        "A gift receipt can support an exchange."
+      ]
+    ],
+    "source_shard": "context_packs_b.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-064",
+      "day": 64,
+      "level": "A2",
+      "title": "Coffee after the exhibition",
+      "ru": "Кофе после выставки",
+      "goal": "Начать непринуждённое знакомство, проявить интерес и предложить встретиться снова.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Wh-questions in Present Simple",
+        "rule": "Question word + do/does + subject + base verb. Для вопроса к подлежащему who/what без do: Who lives here? Вопрос к дополнению: What does Alex like? После does глагол без -s. Вопрос к подлежащему: Who takes the photographs? Здесь do/does не нужен. Если в конце нужен предлог, он остаётся: What does it remind you of? Which выбирает из известных вариантов; what задаёт более открытый вопрос.",
+        "pattern": "What do you like? Where does she work?",
+        "example": "What kind of music do you listen to?",
+        "pitfall": "Не говори What does she likes?",
+        "exercises": [
+          [
+            "choice",
+            "What ___ your friend like about this picture?",
+            [
+              "does",
+              "do",
+              "is"
+            ],
+            0,
+            "Does is used with a singular third-person subject."
+          ],
+          [
+            "type",
+            "Complete: Where ___ you usually take photos? Use do or does.",
+            [
+              "do"
+            ],
+            "Do with you."
+          ],
+          [
+            "order",
+            "Составь: Какую музыку ты любишь?",
+            [
+              "music",
+              "like",
+              "What",
+              "do",
+              "you"
+            ],
+            "What music do you like",
+            "Wh-word + do + subject + base verb."
+          ],
+          [
+            "choice",
+            "___ took this photograph? The name is on the wall.",
+            [
+              "Who",
+              "Who did",
+              "Where"
+            ],
+            0,
+            "Who is the subject of took."
+          ],
+          [
+            "type",
+            "What does this picture remind you ___?",
+            [
+              "of"
+            ],
+            "Remind someone of something."
+          ],
+          [
+            "order",
+            "Спроси: Когда у тебя обычно есть свободное время?",
+            [
+              "time",
+              "free",
+              "have",
+              "usually",
+              "you",
+              "do",
+              "When"
+            ],
+            "When do you usually have free time",
+            "Do + subject + base form."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a photography exhibition",
+          "фотовыставка"
+        ],
+        [
+          "a favourite subject",
+          "любимая тема"
+        ],
+        [
+          "a shared interest",
+          "общий интерес"
+        ],
+        [
+          "a coffee break",
+          "перерыв на кофе"
+        ],
+        [
+          "a friendly conversation",
+          "дружеский разговор"
+        ],
+        [
+          "to exchange contact details",
+          "обменяться контактами"
+        ],
+        [
+          "an opening photograph",
+          "фотография в начале экспозиции"
+        ],
+        [
+          "a camera lens",
+          "объектив фотоаппарата"
+        ],
+        [
+          "a street scene",
+          "уличная сцена"
+        ],
+        [
+          "an opening in the calendar",
+          "свободное время в календаре"
+        ]
+      ],
+      "phrases": [
+        [
+          "What kind of photographs do you enjoy?",
+          "Какие фотографии тебе нравятся?"
+        ],
+        [
+          "How did you get interested in photography?",
+          "Как ты заинтересовался фотографией?"
+        ],
+        [
+          "I really enjoyed talking to you.",
+          "Мне очень понравилось с тобой разговаривать."
+        ],
+        [
+          "Would you like to get a coffee sometime?",
+          "Хочешь как-нибудь выпить кофе?"
+        ],
+        [
+          "No worries if you're busy this week.",
+          "Ничего страшного, если ты занят на этой неделе."
+        ],
+        [
+          "Which picture do you find most interesting?",
+          "Какая фотография кажется тебе самой интересной?"
+        ],
+        [
+          "What does this scene remind you of?",
+          "О чём тебе напоминает эта сцена?"
+        ],
+        [
+          "Who took this photograph?",
+          "Кто сделал эту фотографию?"
+        ],
+        [
+          "When do you usually have some free time?",
+          "Когда у тебя обычно бывает свободное время?"
+        ],
+        [
+          "I'll check my schedule and get back to you.",
+          "Я проверю расписание и отвечу тебе."
+        ]
+      ],
+      "reading": {
+        "title": "Coffee after the exhibition",
+        "paragraphs": [
+          "At a photography exhibition, Mila stops in front of a picture of an empty railway station. A visitor named Alex is looking at the same photograph. Mila asks what he likes about it. Alex says that it reminds him of childhood trips with his family. They begin discussing places they enjoy visiting and discover that they both like taking pictures of ordinary city life.",
+          "After the exhibition, Alex suggests getting coffee nearby. Mila has another appointment, so she cannot stay that afternoon. She says she enjoyed the conversation and asks whether they could meet another day. Alex agrees, and they exchange contact details. Neither makes a promise about a future meeting until they have checked their schedules.",
+          "Before leaving, Mila notices another photograph of an early morning street. She asks Alex who took it, and he points to the name printed beside the frame. He does not claim to know the photographer personally. They discuss whether they prefer pictures of people or buildings. Mila says she usually takes pictures of small details. Later, she checks her calendar and offers two possible times for coffee, without expecting Alex to accept either one immediately."
+        ],
+        "questions": [
+          [
+            "What starts their conversation?",
+            [
+              "A photograph of a railway station",
+              "A sports competition",
+              "A lost ticket"
+            ],
+            0
+          ],
+          [
+            "Why can't Mila stay for coffee?",
+            [
+              "She dislikes coffee",
+              "She has another appointment",
+              "She is leaving the country"
+            ],
+            1
+          ],
+          [
+            "What do they do before parting?",
+            [
+              "Book a holiday",
+              "Buy a camera",
+              "Exchange contact details"
+            ],
+            2
+          ],
+          [
+            "What does Alex point to beside the frame?",
+            [
+              "The camera price",
+              "The opening time",
+              "The photographer’s name"
+            ],
+            2
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Alex",
+          "Do you often come to exhibitions like this?",
+          "Ты часто бываешь на таких выставках?"
+        ],
+        [
+          "Mila",
+          "Sometimes. I like photos of ordinary city life.",
+          "Иногда. Мне нравятся фотографии обычной городской жизни."
+        ],
+        [
+          "Alex",
+          "Would you like to get a coffee nearby?",
+          "Хочешь выпить кофе неподалёку?"
+        ],
+        [
+          "Mila",
+          "I'd like to, but I'm busy today. How about next week?",
+          "С удовольствием, но сегодня я занята. Как насчёт следующей недели?"
+        ],
+        [
+          "Alex",
+          "Which photograph do you like best in this room?",
+          "Какая фотография в этом зале нравится тебе больше всего?"
+        ],
+        [
+          "Mila",
+          "The one of the station. What does it remind you of?",
+          "Та, где вокзал. О чём она тебе напоминает?"
+        ],
+        [
+          "Alex",
+          "Family trips. Who takes the photographs in your family?",
+          "О семейных поездках. Кто фотографирует в твоей семье?"
+        ],
+        [
+          "Mila",
+          "Usually me. I'll check my schedule and message you.",
+          "Обычно я. Я проверю расписание и напишу тебе."
+        ]
+      ],
+      "listening": [
+        "When does Mila suggest meeting?",
+        [
+          "Today",
+          "Next week",
+          "Next year"
+        ],
+        1
+      ],
+      "speaking": [
+        "Ask a new acquaintance about a hobby without making the conversation feel like an interview.",
+        "Describe a photograph that you find interesting.",
+        "Suggest coffee after an event and give the other person a choice.",
+        "Respond kindly when someone says they are busy today.",
+        "Explain two shared interests that could lead to another conversation."
+      ],
+      "writing": [
+        "Write a friendly follow-up message after meeting someone at an exhibition.",
+        "Write a short invitation to coffee with two possible dates.",
+        "Describe a memorable conversation with someone you met recently."
+      ],
+      "model": "Hi Alex! I enjoyed talking about photography today. Would you like to get coffee next week? I'm free on Tuesday or Thursday. Let me know if either day works for you.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Начать беседу по общему интересу и предложить встречу без давления.",
+        "successCriteria": "Задать вопрос к подлежащему, два вопроса с do/does и договориться о следующем шаге.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "A new acquaintance says they are busy this evening. Which answer is respectful?",
+        [
+          "You have to come.",
+          "No problem. Would another day work for you?",
+          "I'll wait outside your home."
+        ],
+        1,
+        "Offer another day while respecting the person's choice."
+      ],
+      [
+        "type",
+        "Complete with do or does: What kind of books ___ your friend read?",
+        [
+          "does"
+        ],
+        "Does with third-person singular."
+      ],
+      [
+        "choice",
+        "Which question invites a conversation about someone's interests?",
+        [
+          "Why don't you agree with me?",
+          "What do you enjoy about photography?",
+          "Tell me your password."
+        ],
+        1,
+        "An open question about interests invites conversation."
+      ]
+    ],
+    "source_shard": "context_packs_c.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-065",
+      "day": 65,
+      "level": "A2",
+      "title": "A quiet evening instead",
+      "ru": "Спокойный вечер вместо прогулки",
+      "goal": "Выразить предпочтение, отказаться без обиды и договориться о другом времени.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Prefer + -ing / noun",
+        "rule": "Prefer + noun или -ing описывает общее предпочтение. Prefer A to B сравнивает два варианта; would prefer to + verb подходит для конкретной ситуации. Prefer + noun/-ing описывает привычку; prefer A to B сравнивает однородные формы: prefer walking to driving. Would prefer to do — выбор сейчас или в конкретной ситуации. Отрицание: would prefer not to do. Вместо предпочтения можно предложить вариант вопросом Would a shorter walk work for you?",
+        "pattern": "prefer walking to driving; would prefer to stay",
+        "example": "I would prefer to stay at home tonight.",
+        "pitfall": "Не говори prefer tea than coffee.",
+        "exercises": [
+          [
+            "choice",
+            "I prefer tea ___ coffee.",
+            [
+              "than",
+              "to",
+              "from"
+            ],
+            1,
+            "Prefer A to B."
+          ],
+          [
+            "type",
+            "Complete: I would prefer ___ (stay) at home this evening.",
+            [
+              "to stay"
+            ],
+            "Would prefer + to-infinitive."
+          ],
+          [
+            "order",
+            "Составь: Я предпочитаю читать, а не смотреть телевизор.",
+            [
+              "watching",
+              "prefer",
+              "to",
+              "I",
+              "reading",
+              "TV"
+            ],
+            "I prefer reading to watching TV",
+            "Compare two gerunds with to."
+          ],
+          [
+            "choice",
+            "I would prefer ___ go out late tonight.",
+            [
+              "not to",
+              "to not going",
+              "not"
+            ],
+            0,
+            "Would prefer not to + verb."
+          ],
+          [
+            "type",
+            "She prefers walking ___ driving.",
+            [
+              "to"
+            ],
+            "Both sides use -ing."
+          ],
+          [
+            "order",
+            "Скажи: Я предпочитаю небольшие встречи большим мероприятиям.",
+            [
+              "events",
+              "large",
+              "to",
+              "gatherings",
+              "small",
+              "prefer",
+              "I"
+            ],
+            "I prefer small gatherings to large events",
+            "Prefer A to B."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a quiet evening",
+          "спокойный вечер"
+        ],
+        [
+          "a crowded venue",
+          "многолюдное место"
+        ],
+        [
+          "a personal preference",
+          "личное предпочтение"
+        ],
+        [
+          "a restful weekend",
+          "спокойные выходные"
+        ],
+        [
+          "a change of mood",
+          "перемена настроения"
+        ],
+        [
+          "to take a rain check",
+          "перенести встречу на другой раз"
+        ],
+        [
+          "an energy level",
+          "уровень сил"
+        ],
+        [
+          "a flexible arrangement",
+          "гибкая договорённость"
+        ],
+        [
+          "a weekend routine",
+          "порядок выходного дня"
+        ],
+        [
+          "a window seat in a café",
+          "место у окна в кафе"
+        ]
+      ],
+      "phrases": [
+        [
+          "I'd prefer to stay in tonight.",
+          "Сегодня вечером я предпочёл бы остаться дома."
+        ],
+        [
+          "It's not about you; I just need some rest.",
+          "Дело не в тебе, мне просто нужен отдых."
+        ],
+        [
+          "Could we take a rain check on the concert?",
+          "Можем перенести поход на концерт на другой раз?"
+        ],
+        [
+          "I prefer quiet cafés to crowded bars.",
+          "Я предпочитаю тихие кафе многолюдным барам."
+        ],
+        [
+          "Let's choose a day when we both feel ready.",
+          "Давай выберем день, когда мы оба будем готовы."
+        ],
+        [
+          "I prefer small gatherings to large events.",
+          "Я предпочитаю небольшие встречи большим мероприятиям."
+        ],
+        [
+          "I'd prefer not to go out late tonight.",
+          "Я предпочёл бы не выходить сегодня поздно."
+        ],
+        [
+          "Would a shorter walk work for you?",
+          "Тебе подойдёт более короткая прогулка?"
+        ],
+        [
+          "We can decide on Sunday morning.",
+          "Мы можем решить утром в воскресенье."
+        ],
+        [
+          "I enjoy spending time with you, but I need some rest.",
+          "Мне нравится проводить с тобой время, но мне нужно отдохнуть."
+        ]
+      ],
+      "reading": {
+        "title": "A quiet evening instead",
+        "paragraphs": [
+          "After a busy week, Alex invites Mila to a music event in the city centre. Mila likes spending time with him, but she feels too tired for a crowded venue. She worries that refusing might sound unfriendly. Instead of making up an excuse, she explains that she would prefer a quiet evening at home.",
+          "Alex says he understands and asks whether she would enjoy a short walk on Sunday. Mila agrees and suggests a café near the park. They decide to check the weather that morning. Mila is pleased that they can talk about different preferences without turning a simple invitation into an argument. She sends Alex a friendly message thanking him for being understanding.",
+          "On Saturday evening, Mila sends a short message to confirm that she still wants to meet. Alex offers two options: a walk if the weather is dry, or breakfast in a sheltered café if it rains. Mila generally prefers walking to sitting indoors, but she is happy to choose a different plan when necessary. They agree to decide on Sunday morning. The conversation remains friendly because each person can express a preference without treating it as a demand."
+        ],
+        "questions": [
+          [
+            "Why does Mila decline the event?",
+            [
+              "She needs rest",
+              "She dislikes Alex",
+              "She has no shoes"
+            ],
+            0
+          ],
+          [
+            "What does Alex suggest instead?",
+            [
+              "A crowded bar",
+              "A short Sunday walk",
+              "A long trip"
+            ],
+            1
+          ],
+          [
+            "What will they check?",
+            [
+              "Their bank accounts",
+              "The café's music list",
+              "The weather"
+            ],
+            2
+          ],
+          [
+            "When do they intend to choose between the two options?",
+            [
+              "On Friday",
+              "On Sunday morning",
+              "After the event"
+            ],
+            1
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Alex",
+          "Would you like to go out tonight?",
+          "Хочешь сегодня вечером куда-нибудь сходить?"
+        ],
+        [
+          "Mila",
+          "I'd prefer to stay in. It's been a long week.",
+          "Я предпочла бы остаться дома. Неделя была тяжёлой."
+        ],
+        [
+          "Alex",
+          "No problem. What about a walk on Sunday?",
+          "Без проблем. Как насчёт прогулки в воскресенье?"
+        ],
+        [
+          "Mila",
+          "That sounds lovely. Thanks for understanding.",
+          "Звучит замечательно. Спасибо за понимание."
+        ],
+        [
+          "Alex",
+          "Would you prefer a short walk or breakfast on Sunday?",
+          "Ты предпочла бы короткую прогулку или завтрак в воскресенье?"
+        ],
+        [
+          "Mila",
+          "I usually prefer walking to sitting indoors.",
+          "Обычно я предпочитаю прогулки сидению в помещении."
+        ],
+        [
+          "Alex",
+          "We can decide when we see the weather.",
+          "Можем решить, когда узнаем погоду."
+        ],
+        [
+          "Mila",
+          "That works for me. I don't want to make a firm plan yet.",
+          "Мне подходит. Пока я не хочу окончательно договариваться."
+        ]
+      ],
+      "listening": [
+        "What activity does Alex suggest for Sunday?",
+        [
+          "A walk",
+          "A concert",
+          "A film"
+        ],
+        0
+      ],
+      "speaking": [
+        "Explain a preference for a quiet or lively weekend.",
+        "Decline an invitation politely and propose another day.",
+        "Respond kindly when someone wants time alone.",
+        "Compare two places to meet a friend using prefer.",
+        "Describe how people can respect different social preferences."
+      ],
+      "writing": [
+        "Write a friendly message declining an evening invitation and suggesting an alternative.",
+        "Write a reply accepting someone's need for rest.",
+        "Describe your ideal weekend and explain two preferences."
+      ],
+      "model": "Thanks for inviting me! I'd prefer to stay in tonight because I'm tired. Could we go for a walk on Sunday instead? I'd really like to see you when I have more energy.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Выразить общее предпочтение и конкретное решение с учётом другого человека.",
+        "successCriteria": "Различить prefer и would prefer, выразить отрицательное предпочтение и предложить альтернативу.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "Which reply expresses a preference without blaming the other person?",
+        [
+          "Your plans are always terrible.",
+          "I'd prefer a quiet evening tonight. Could we meet tomorrow?",
+          "You should never invite me."
+        ],
+        1,
+        "State your preference and offer an alternative."
+      ],
+      [
+        "type",
+        "Complete: She prefers cycling ___ driving.",
+        [
+          "to"
+        ],
+        "Prefer A to B."
+      ],
+      [
+        "choice",
+        "A friend declines an invitation because they are tired. Which response respects their choice?",
+        [
+          "You must explain everything.",
+          "No problem. We can arrange another day.",
+          "I'll keep asking until you agree."
+        ],
+        1,
+        "Accept the refusal and leave room for a later plan."
+      ]
+    ],
+    "source_shard": "context_packs_d.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-066",
+      "day": 66,
+      "level": "A2",
+      "title": "A difficult invitation",
+      "ru": "Отказ без обиды",
+      "goal": "Вежливо отклонить приглашение, выразить желание и предложить другой вариант.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Would rather + base verb",
+        "rule": "Would rather + глагол без to выражает предпочтение. Отрицание: would rather not + глагол. Для выбора: I'd rather stay home than go out. Would rather + начальная форма без to: I’d rather walk. Отрицание would rather not + глагол. При сравнении: would rather walk than drive. Вопрос Would you rather A or B? даёт выбор. Эта схема относится к действию самого подлежащего; конструкции с другим подлежащим имеют другую грамматику.",
+        "pattern": "I'd rather + base verb; I'd rather not + base verb",
+        "example": "I'd rather meet tomorrow than go out tonight.",
+        "pitfall": "Не говори I'd rather to stay.",
+        "exercises": [
+          [
+            "choice",
+            "I'd rather ___ at home tonight.",
+            [
+              "staying",
+              "to stay",
+              "stay"
+            ],
+            2,
+            "Would rather takes a bare infinitive."
+          ],
+          [
+            "type",
+            "Complete: I'd rather ___ (not / go) out today.",
+            [
+              "not go"
+            ],
+            "Would rather not + base verb."
+          ],
+          [
+            "order",
+            "Составь: Я предпочёл бы встретиться завтра.",
+            [
+              "rather",
+              "tomorrow",
+              "would",
+              "meet",
+              "I"
+            ],
+            "I would rather meet tomorrow",
+            "Would rather + bare infinitive."
+          ],
+          [
+            "choice",
+            "Would you rather ___ before lunch or after lunch?",
+            [
+              "to meet",
+              "meeting",
+              "meet"
+            ],
+            2,
+            "Would rather takes a bare infinitive."
+          ],
+          [
+            "type",
+            "Complete: I would rather ___ (not / promise) anything yet.",
+            [
+              "not promise"
+            ],
+            "Not comes before the base verb."
+          ],
+          [
+            "order",
+            "Скажи: Я предпочёл бы прогуляться, а не идти на вечеринку.",
+            [
+              "party",
+              "a",
+              "to",
+              "go",
+              "than",
+              "walk",
+              "rather",
+              "would",
+              "I"
+            ],
+            "I would rather walk than go to a party",
+            "Rather + base + than + base."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a personal commitment",
+          "личное обязательство"
+        ],
+        [
+          "a quiet night in",
+          "спокойный вечер дома"
+        ],
+        [
+          "a last-minute invitation",
+          "приглашение в последний момент"
+        ],
+        [
+          "an alternative date",
+          "другая дата"
+        ],
+        [
+          "a polite refusal",
+          "вежливый отказ"
+        ],
+        [
+          "to take it personally",
+          "принимать на свой счёт"
+        ],
+        [
+          "a firm commitment",
+          "твёрдая договорённость"
+        ],
+        [
+          "a suitable alternative",
+          "подходящая альтернатива"
+        ],
+        [
+          "an afternoon appointment",
+          "встреча во второй половине дня"
+        ],
+        [
+          "to decline respectfully",
+          "уважительно отказаться"
+        ]
+      ],
+      "phrases": [
+        [
+          "Thanks for thinking of me.",
+          "Спасибо, что подумал обо мне."
+        ],
+        [
+          "I'd rather have a quiet evening tonight.",
+          "Сегодня вечером я предпочёл бы отдохнуть дома."
+        ],
+        [
+          "It's nothing to do with you.",
+          "Это не связано с тобой."
+        ],
+        [
+          "Could we do something together on Saturday?",
+          "Можем вместе заняться чем-нибудь в субботу?"
+        ],
+        [
+          "I understand if tonight doesn't work for you.",
+          "Я понимаю, если сегодня вечером тебе неудобно."
+        ],
+        [
+          "I'd rather not commit to a late evening.",
+          "Я предпочёл бы не обещать позднюю встречу."
+        ],
+        [
+          "I'd rather meet on Saturday than stay out late tonight.",
+          "Я предпочёл бы встретиться в субботу, а не гулять допоздна сегодня."
+        ],
+        [
+          "Would you rather meet before lunch or after lunch?",
+          "Ты предпочёл бы встретиться до обеда или после?"
+        ],
+        [
+          "Thanks for not taking it personally.",
+          "Спасибо, что не принял это на свой счёт."
+        ],
+        [
+          "Let's keep Saturday open until we know the time.",
+          "Давай пока не будем занимать субботу, пока не узнаем время."
+        ]
+      ],
+      "reading": {
+        "title": "A difficult invitation",
+        "paragraphs": [
+          "Alex invites Mila to a busy party on Friday evening. Mila has had a long week and would rather stay at home. At first, she worries that Alex may think she does not enjoy his company. She decides to thank him for the invitation and explain her preference honestly. She suggests a walk on Saturday instead.",
+          "Alex replies that he understands and says he can go to the party with another friend. He also likes the idea of a walk the next day. Mila feels relieved because she has not made an excuse or agreed to a plan she does not want. The two friends agree that a refusal does not always mean a lack of interest.",
+          "On Saturday, Alex and Mila discuss the time of their walk. Alex offers a morning or afternoon meeting, and Mila chooses the afternoon because she wants a slow morning at home. They agree on a place near the park and leave the exact duration open. Alex does not ask Mila to explain every detail of her evening. Both understand that agreeing freely to one activity is better than making a promise just to avoid disappointing someone."
+        ],
+        "questions": [
+          [
+            "Why does Mila prefer to stay home?",
+            [
+              "She has had a long week",
+              "She dislikes Alex",
+              "She has lost her phone"
+            ],
+            0
+          ],
+          [
+            "What does she suggest instead?",
+            [
+              "A different party tonight",
+              "A walk on Saturday",
+              "No future meeting"
+            ],
+            1
+          ],
+          [
+            "How does Alex respond?",
+            [
+              "He insists she attend",
+              "He stops replying",
+              "He understands and accepts the alternative"
+            ],
+            2
+          ],
+          [
+            "Why does Mila choose an afternoon walk?",
+            [
+              "She wants a slow morning",
+              "The park is closed in the morning",
+              "She has another party"
+            ],
+            0
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Alex",
+          "Would you like to come to a party tonight?",
+          "Хочешь пойти сегодня на вечеринку?"
+        ],
+        [
+          "Mila",
+          "Thanks! I'd rather stay home this evening.",
+          "Спасибо! Сегодня вечером я предпочла бы остаться дома."
+        ],
+        [
+          "Alex",
+          "No problem. What about the weekend?",
+          "Без проблем. А как насчёт выходных?"
+        ],
+        [
+          "Mila",
+          "I'd love to go for a walk on Saturday.",
+          "Я с удовольствием прогуляюсь в субботу."
+        ],
+        [
+          "Alex",
+          "Would you rather meet before lunch or after lunch?",
+          "Ты предпочла бы встретиться до обеда или после?"
+        ],
+        [
+          "Mila",
+          "After lunch, if that works for you.",
+          "После обеда, если тебе подходит."
+        ],
+        [
+          "Alex",
+          "Sure. I don't need an answer about the party.",
+          "Конечно. Мне не нужно, чтобы ты отвечала насчёт вечеринки."
+        ],
+        [
+          "Mila",
+          "Thanks. I'd rather agree on something I can really do.",
+          "Спасибо. Я предпочла бы договориться о том, что действительно смогу сделать."
+        ]
+      ],
+      "listening": [
+        "What does Mila want to do on Saturday?",
+        [
+          "Go for a walk",
+          "Work late",
+          "Host a party"
+        ],
+        0
+      ],
+      "speaking": [
+        "Decline a late invitation while showing that you appreciate it.",
+        "Explain which evening activity you prefer and why.",
+        "Offer two alternatives to a plan you cannot accept.",
+        "Respond to a friend's refusal without taking it personally.",
+        "Role-play an honest conversation about different weekend preferences."
+      ],
+      "writing": [
+        "Write a friendly refusal of an invitation with a specific alternative.",
+        "Write a reply accepting a friend's decision and offering another date.",
+        "Describe your ideal quiet evening and compare it with a busy party."
+      ],
+      "model": "Thanks for inviting me! I'd rather stay in tonight because I'm tired. I'd love to see you on Saturday, though. Would you like to go for a walk?",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Отказаться от приглашения, объяснить предпочтение и согласовать другое время.",
+        "successCriteria": "Использовать rather без to в утверждении, отрицании и вопросе.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "Which reply respects a friend's preference?",
+        [
+          "You must come.",
+          "I understand. Let's meet another day.",
+          "If you refuse, we can't be friends."
+        ],
+        1,
+        "Accept the refusal and offer a choice."
+      ],
+      [
+        "type",
+        "Complete: I'd rather ___ (take) the earlier train.",
+        [
+          "take"
+        ],
+        "Would rather takes a bare infinitive."
+      ],
+      [
+        "choice",
+        "Which sentence states a preference without blaming the listener?",
+        [
+          "You make every evening terrible.",
+          "I'd rather have a quiet evening today.",
+          "You never listen to me."
+        ],
+        1,
+        "State your own preference."
+      ]
+    ],
+    "source_shard": "context_packs_e.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-067",
+      "day": 67,
+      "level": "A2",
+      "title": "The misunderstood voice message",
+      "ru": "Непонятое голосовое сообщение",
+      "goal": "Уточнить услышанное и переформулировать сообщение.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Indirect requests with ask + person + to",
+        "rule": "Ask somebody to do something — попросить кого-либо сделать что-либо; ask somebody not to do — попросить не делать. После ask указываем, к кому обращена просьба. Ask + object + to-infinitive передаёт просьбу: He asked her to repeat the time. Для запрета: asked her not to wait. Объектные формы me/him/her/us/them обязательны вместо I/he/she/we/they. Не путай ask a question (задать вопрос) и ask someone to do something (попросить о действии).",
+        "pattern": "She asked me to call.",
+        "example": "He asked us not to wait.",
+        "pitfall": "Не пропускай объект: She asked me to repeat.",
+        "exercises": [
+          [
+            "choice",
+            "Ana asked ___ to speak more slowly.",
+            [
+              "me",
+              "I",
+              "my"
+            ],
+            0,
+            "Use the object pronoun."
+          ],
+          [
+            "type",
+            "Complete: He asked me ___ (repeat) the number.",
+            [
+              "to repeat"
+            ],
+            "Ask + object + to-infinitive."
+          ],
+          [
+            "order",
+            "Составь: Она попросила нас не ждать.",
+            [
+              "wait",
+              "to",
+              "not",
+              "us",
+              "asked",
+              "She"
+            ],
+            "She asked us not to wait",
+            "Place not before to."
+          ],
+          [
+            "choice",
+            "Ben asked ___ to wait at the entrance.",
+            [
+              "she",
+              "her",
+              "hers"
+            ],
+            1,
+            "Her is the object of asked."
+          ],
+          [
+            "type",
+            "Complete: She asked them ___ (not / guess) the time.",
+            [
+              "not to guess"
+            ],
+            "Ask + object + not to + verb."
+          ],
+          [
+            "order",
+            "Передай просьбу: Он попросил меня подтвердить адрес.",
+            [
+              "address",
+              "the",
+              "confirm",
+              "to",
+              "me",
+              "asked",
+              "He"
+            ],
+            "He asked me to confirm the address",
+            "Ask + object + to-infinitive."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a voice note",
+          "голосовое сообщение"
+        ],
+        [
+          "background noise",
+          "фоновый шум"
+        ],
+        [
+          "a missing detail",
+          "недостающая деталь"
+        ],
+        [
+          "a short reply",
+          "короткий ответ"
+        ],
+        [
+          "a clear recording",
+          "чёткая запись"
+        ],
+        [
+          "a misunderstanding about time",
+          "недоразумение со временем"
+        ],
+        [
+          "an exact pickup location",
+          "точное место, где нужно забрать кого-либо"
+        ],
+        [
+          "a written confirmation",
+          "письменное подтверждение"
+        ],
+        [
+          "an incorrect assumption",
+          "неверное предположение"
+        ],
+        [
+          "to clarify a detail",
+          "уточнить деталь"
+        ]
+      ],
+      "phrases": [
+        [
+          "I couldn't hear the last part.",
+          "Я не расслышал последнюю часть."
+        ],
+        [
+          "Could you say the time again?",
+          "Можешь повторить время?"
+        ],
+        [
+          "Did you mean half past three?",
+          "Ты имел в виду половину четвёртого?"
+        ],
+        [
+          "I'll send it as a text instead.",
+          "Я лучше отправлю это текстом."
+        ],
+        [
+          "Now I understand what you meant.",
+          "Теперь я понимаю, что ты имел в виду."
+        ],
+        [
+          "Could you confirm the exact meeting point?",
+          "Можешь подтвердить точное место встречи?"
+        ],
+        [
+          "She asked me to repeat the address.",
+          "Она попросила меня повторить адрес."
+        ],
+        [
+          "He asked us not to arrive before four.",
+          "Он попросил нас не приезжать раньше четырёх."
+        ],
+        [
+          "I thought you said three thirty, but I wasn't sure.",
+          "Я подумал, что ты сказал половину четвёртого, но не был уверен."
+        ],
+        [
+          "Thanks for putting that in writing.",
+          "Спасибо, что написал это текстом."
+        ]
+      ],
+      "reading": {
+        "title": "The misunderstood voice message",
+        "paragraphs": [
+          "Ben sends Ana a voice message while he is walking home. He wants to meet her near the station on Friday, but there is a lot of traffic noise in the recording. Ana can hear the place and the day, but she is not sure about the time. She thinks Ben says three thirty, although he actually says four thirty.",
+          "Instead of making a guess, Ana sends a short reply asking him to repeat the time. Ben notices how noisy the message is and writes the details in a text. Ana reads it and confirms the correct time. They both agree that a short written message is useful when an important detail is difficult to hear.",
+          "In the written confirmation, Ben also gives the exact meeting point: the main entrance, not the bus stop beside the station. Ana repeats the time and place in her own words. Ben confirms both details. Later, Ana explains to a friend that Ben asked her to wait near the entrance. She has learned to check what she heard without blaming the speaker. If the meeting point changes, both friends will use a written message to avoid another misunderstanding."
+        ],
+        "questions": [
+          [
+            "Where does Ben want to meet?",
+            [
+              "Near the station",
+              "At the library",
+              "At home"
+            ],
+            0
+          ],
+          [
+            "What detail is unclear?",
+            [
+              "The day",
+              "The time",
+              "The place"
+            ],
+            1
+          ],
+          [
+            "How does Ben clarify it?",
+            [
+              "He calls a taxi",
+              "He sends a photo",
+              "He writes a text"
+            ],
+            2
+          ],
+          [
+            "Where exactly should Ana wait?",
+            [
+              "At the bus stop",
+              "At the main entrance",
+              "On the train"
+            ],
+            1
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Ana",
+          "I couldn't hear the time in your voice note.",
+          "Я не расслышала время в твоём сообщении."
+        ],
+        [
+          "Ben",
+          "Sorry, I said four thirty.",
+          "Извини, я сказал половина пятого."
+        ],
+        [
+          "Ana",
+          "Could you send the details in a text?",
+          "Можешь прислать детали текстом?"
+        ],
+        [
+          "Ben",
+          "Sure. I'll write them now.",
+          "Конечно. Сейчас напишу."
+        ],
+        [
+          "Ana",
+          "So we're meeting at four thirty near the station, right?",
+          "Значит, встречаемся в половине пятого возле вокзала, верно?"
+        ],
+        [
+          "Ben",
+          "Exactly. Please wait by the main entrance.",
+          "Именно. Пожалуйста, жди у главного входа."
+        ],
+        [
+          "Ana",
+          "All right. You asked me to wait by the main entrance.",
+          "Хорошо. Ты попросил меня ждать у главного входа."
+        ],
+        [
+          "Ben",
+          "Thanks for checking. I'll see you on Friday.",
+          "Спасибо, что уточнила. Увидимся в пятницу."
+        ]
+      ],
+      "listening": [
+        "What is the correct time?",
+        [
+          "Three thirty",
+          "Four thirty",
+          "Five thirty"
+        ],
+        1
+      ],
+      "speaking": [
+        "Explain that you heard only part of a fictional voice message.",
+        "Ask a friend to repeat an address slowly without using a real address.",
+        "Report a request using asked me to.",
+        "Give three alternative ways to confirm a meeting detail.",
+        "Role-play clarifying the difference between thirteen and thirty."
+      ],
+      "writing": [
+        "Write a polite reply to a voice note with an unclear time.",
+        "Write a short confirmation after a friend corrects a detail.",
+        "Describe a time when a written message is clearer than audio."
+      ],
+      "model": "Hi Ben, I heard Friday and the station, but not the time. Could you send it in a text? I want to make sure I understood you correctly.",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Уточнить время и место и передать чужую просьбу без искажения.",
+        "successCriteria": "Подтвердить два услышанных факта, использовать ask с объектом и не угадывать отсутствующие сведения.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "Which sentence reports a request?",
+        [
+          "He asked I to call.",
+          "He asked me to call.",
+          "He asked me call to."
+        ],
+        1,
+        "Ask + object + to-infinitive."
+      ],
+      [
+        "type",
+        "Complete: They asked us ___ (not / leave) yet.",
+        [
+          "not to leave"
+        ],
+        "Negative infinitive after ask."
+      ],
+      [
+        "choice",
+        "You cannot hear whether someone says fifteen or fifty. What is the best reply?",
+        [
+          "I'll choose fifteen.",
+          "Could you repeat the number, please?",
+          "I heard everything."
+        ],
+        1,
+        "Resolve the uncertainty directly."
+      ]
+    ],
+    "source_shard": "context_packs_f.js"
+  },
+  {
+    "pack": {
+      "id": "mission-v2-068",
+      "day": 68,
+      "level": "A2",
+      "title": "A compliment with a specific reason",
+      "ru": "Комплимент с конкретной причиной",
+      "goal": "Дать доброжелательный конкретный отзыв и ответить на него естественно.",
+      "version": 1,
+      "quality": "authored-not-independently-reviewed",
+      "grammar": {
+        "title": "Adjectives and adverbs",
+        "rule": "Прилагательное описывает существительное или состояние после be/look/sound; наречие описывает действие. Clear → clearly, careful → carefully; good → well. Прилагательное после linking verbs be/look/sound описывает подлежащее: The poster looks clear. Наречие отвечает на «как?» при глаголе действия: She explained it clearly. Good — прилагательное, well — обычно наречие действия. Некоторые наречия имеют ту же форму, что прилагательное (fast, hard); не добавляй -ly автоматически.",
+        "pattern": "Your explanation was clear; You explained it clearly.",
+        "example": "You sang very well.",
+        "pitfall": "Не говори You explained it clear в стандартной письменной речи.",
+        "exercises": [
+          [
+            "choice",
+            "You explained the idea very ___.",
+            [
+              "clearly",
+              "clear",
+              "clearness"
+            ],
+            0,
+            "An adverb modifies explained."
+          ],
+          [
+            "type",
+            "Complete: Your drawing looks ___ (beautiful/beautifully).",
+            [
+              "beautiful"
+            ],
+            "Looks is a linking verb here."
+          ],
+          [
+            "order",
+            "Составь: Ты очень хорошо справился.",
+            [
+              "well",
+              "very",
+              "did",
+              "You"
+            ],
+            "You did very well",
+            "Well describes how the action was done."
+          ],
+          [
+            "choice",
+            "The heading looks ___.",
+            [
+              "clearly",
+              "clear",
+              "clarity"
+            ],
+            1,
+            "Looks links the subject to an adjective."
+          ],
+          [
+            "type",
+            "She arranged the text ___ (careful/carefully).",
+            [
+              "carefully"
+            ],
+            "The adverb describes how she arranged it."
+          ],
+          [
+            "order",
+            "Скажи: Ты очень понятно объяснил эту идею.",
+            [
+              "clearly",
+              "very",
+              "idea",
+              "the",
+              "explained",
+              "You"
+            ],
+            "You explained the idea very clearly",
+            "Clearly modifies explained."
+          ]
+        ]
+      },
+      "words": [
+        [
+          "a thoughtful comment",
+          "вдумчивый комментарий"
+        ],
+        [
+          "a neat drawing",
+          "аккуратный рисунок"
+        ],
+        [
+          "a clear explanation",
+          "понятное объяснение"
+        ],
+        [
+          "a kind gesture",
+          "добрый жест"
+        ],
+        [
+          "a careful choice",
+          "внимательный выбор"
+        ],
+        [
+          "a sincere compliment",
+          "искренний комплимент"
+        ],
+        [
+          "a readable heading",
+          "читаемый заголовок"
+        ],
+        [
+          "a balanced layout",
+          "сбалансированная компоновка"
+        ],
+        [
+          "a constructive suggestion",
+          "конструктивное предложение"
+        ],
+        [
+          "to acknowledge effort",
+          "признать приложенные усилия"
+        ]
+      ],
+      "phrases": [
+        [
+          "I really liked the way you explained that.",
+          "Мне очень понравилось, как ты это объяснил."
+        ],
+        [
+          "You chose the colours really well.",
+          "Ты очень хорошо подобрал цвета."
+        ],
+        [
+          "That was thoughtful of you.",
+          "Это было очень внимательно с твоей стороны."
+        ],
+        [
+          "Thank you, I'm glad you noticed.",
+          "Спасибо, мне приятно, что ты заметил."
+        ],
+        [
+          "I appreciate your kind words.",
+          "Спасибо за добрые слова."
+        ],
+        [
+          "The heading looks clear even from a distance.",
+          "Заголовок выглядит понятным даже издалека."
+        ],
+        [
+          "You arranged the information very carefully.",
+          "Ты очень аккуратно расположил информацию."
+        ],
+        [
+          "Would you like one suggestion about the spacing?",
+          "Хочешь одно предложение по поводу интервалов?"
+        ],
+        [
+          "I appreciate how much effort you put into this.",
+          "Я ценю, сколько усилий ты в это вложил."
+        ],
+        [
+          "The layout works well for a small poster.",
+          "Компоновка хорошо подходит для небольшого плаката."
+        ]
+      ],
+      "reading": {
+        "title": "A compliment with a specific reason",
+        "paragraphs": [
+          "Leo shows his friend a small poster that he made for a local club. He is not sure whether the design looks good because this is his first poster. Nina looks at it carefully and tells him that the title is easy to read and that the colours work well together. She gives a specific reason instead of simply saying that it is nice.",
+          "Leo smiles and thanks her. He explains that he tried several designs before choosing this one. Nina asks whether he would like one suggestion about the spacing. Leo says yes, and they discuss it together. He feels encouraged because the compliment is sincere and the suggestion is respectful.",
+          "Leo asks Nina to look at the poster from the other side of the room. She can read the heading easily, but the smaller text is harder to see. She explains this carefully and suggests more space between the title and the next line. Leo makes a note of the idea rather than changing the whole design immediately. He appreciates that Nina describes what works well before offering a suggestion, and he asks another friend for feedback later."
+        ],
+        "questions": [
+          [
+            "What did Leo make?",
+            [
+              "A poster",
+              "A cake",
+              "A chair"
+            ],
+            0
+          ],
+          [
+            "What does Nina like about the title?",
+            [
+              "It is expensive",
+              "It is easy to read",
+              "It is very small"
+            ],
+            1
+          ],
+          [
+            "What does Nina ask before giving a suggestion?",
+            [
+              "Whether Leo can pay her",
+              "Whether the club is closed",
+              "Whether he would like advice"
+            ],
+            2
+          ],
+          [
+            "What is harder to see from across the room?",
+            [
+              "The heading",
+              "The colours",
+              "The smaller text"
+            ],
+            2
+          ]
+        ]
+      },
+      "dialogue": [
+        [
+          "Nina",
+          "I like your poster. The title is really clear.",
+          "Мне нравится твой плакат. Заголовок очень понятный."
+        ],
+        [
+          "Leo",
+          "Thanks. I tried a few different designs.",
+          "Спасибо. Я попробовал несколько вариантов."
+        ],
+        [
+          "Nina",
+          "You chose the colours really well.",
+          "Ты очень хорошо подобрал цвета."
+        ],
+        [
+          "Leo",
+          "Thank you. I'm glad you noticed.",
+          "Спасибо. Мне приятно, что ты заметила."
+        ],
+        [
+          "Nina",
+          "Would you like one suggestion about the spacing?",
+          "Хочешь одно предложение по поводу интервалов?"
+        ],
+        [
+          "Leo",
+          "Yes, please. Is the text easy to read from a distance?",
+          "Да, пожалуйста. Текст легко читать издалека?"
+        ],
+        [
+          "Nina",
+          "The heading is clear. You could leave a little more space below it.",
+          "Заголовок понятный. Можно оставить немного больше места под ним."
+        ],
+        [
+          "Leo",
+          "That helps. Thank you for explaining it so clearly.",
+          "Это помогает. Спасибо, что так понятно объяснила."
+        ]
+      ],
+      "listening": [
+        "What does Nina compliment besides the title?",
+        [
+          "The price",
+          "The colours",
+          "The paper size"
+        ],
+        1
+      ],
+      "speaking": [
+        "Give a specific compliment about an imaginary friend's drawing.",
+        "Respond naturally to a compliment without rejecting it.",
+        "Describe how someone completed an action using an adverb.",
+        "Ask whether a friend would like constructive feedback.",
+        "Explain the difference between a vague compliment and a specific one."
+      ],
+      "writing": [
+        "Write a short compliment about a fictional creative project with a reason.",
+        "Write a grateful reply to a positive comment.",
+        "Write a respectful suggestion after asking for permission to offer feedback."
+      ],
+      "model": "Your poster looks great. The title is clear, and you chose the colours really well. I especially like how easy it is to read. Thanks for showing it to me!",
+      "profile": "extended-v1",
+      "competency": {
+        "prerequisites": "Базовые формы настоящего и прошедшего времени; изучить предыдущие занятия.",
+        "canDo": "Дать конкретный комплимент, запросить разрешение на совет и ответить на обратную связь.",
+        "successCriteria": "Различить adjective/adverb в четырёх примерах и написать уважительное сообщение с конкретной причиной.",
+        "cefr": "A2-not-independently-calibrated",
+        "reviewDays": [
+          1,
+          3,
+          7
+        ]
+      }
+    },
+    "checks": [
+      [
+        "choice",
+        "Which sentence describes an action correctly?",
+        [
+          "She spoke very clear.",
+          "She spoke very clearly.",
+          "She spoke very clearness."
+        ],
+        1,
+        "Clearly modifies spoke."
+      ],
+      [
+        "type",
+        "Complete: The music sounds ___ (good/well) in this room.",
+        [
+          "good"
+        ],
+        "Sounds is a linking verb."
+      ],
+      [
+        "choice",
+        "Which compliment gives specific evidence?",
+        [
+          "Everything is perfect.",
+          "The headings make your poster easy to read.",
+          "You are always better than everybody."
+        ],
+        1,
+        "Specific feedback identifies what worked."
+      ]
+    ],
+    "source_shard": "context_packs_g.js"
+  }
+]

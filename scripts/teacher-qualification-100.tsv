@@ -1,0 +1,240 @@
+A1	agreement	My sister repair bicycles on Saturdays.	My sister repairs bicycles on Saturdays.
+A1	agreement	The alarm sound after every test.	The alarm sounds after every test.
+A1	agreement	Our engineer teach the apprentices.	Our engineer teaches the apprentices.
+A1	agreement	The relay have two contacts.	The relay has two contacts.
+A1	agreement	We has a spare key.	We have a spare key.
+A1	agreement	The children is outside.	The children are outside.
+A1	agreement	I are late for lunch.	I am late for lunch.
+A1	agreement	The transformer were cold yesterday.	The transformer was cold yesterday.
+A1	agreement	They doesn't understand the instructions.	They don't understand the instructions.
+A1	agreement	My brother don't drive at night.	My brother doesn't drive at night.
+A1	agreement	A team of volunteers is waiting by the door.	=
+A1	agreement	The police are investigating the incident.	=
+A1	agreement	Neither answer seems convincing.	=
+A1	agreement	The scissors are in the drawer.	=
+A1	agreement	There is a little milk left.	=
+A1	agreement	My family are planning a holiday.	=
+A1	agreement	The data were recorded yesterday.	=
+A1	agreement	If she were here, we could ask her.	=
+A1	agreement	The new manager works remotely.	=
+A1	agreement	The train leaves after midnight.	=
+A1	articles	We need a oscilloscope.	We need an oscilloscope.
+A1	articles	She is nurse.	She is a nurse.
+A1	articles	There was a honest mistake.	There was an honest mistake.
+A1	articles	I bought an yellow scarf.	I bought a yellow scarf.
+A1	articles	He booked a appointment.	He booked an appointment.
+A1	articles	They found an unique solution.	They found a unique solution.
+A1	articles	I am engineer.	I am an engineer.
+A1	articles	He gave us an one-day pass.	He gave us a one-day pass.
+A1	articles	A elephant crossed the path.	An elephant crossed the path.
+A1	articles	Please bring an uniform.	Please bring a uniform.
+A1	articles	I need an MRI scan.	=
+A1	articles	A European visitor asked for directions.	=
+A1	articles	We had a great time at the fair.	=
+A1	articles	She went to school by bus.	=
+A1	articles	The information is useful.	=
+A1	articles	An honest answer is welcome.	=
+A1	articles	He has a one-hour break.	=
+A1	articles	She plays the violin.	=
+A1	articles	Water freezes at zero degrees Celsius.	=
+A1	articles	I saw an unusual cloud.	=
+A2	auxiliaries	Did you bought the tickets online?	Did you buy the tickets online?
+A2	auxiliaries	She could to explain the procedure.	She could explain the procedure.
+A2	auxiliaries	We must takes the earlier bus.	We must take the earlier bus.
+A2	auxiliaries	He didn't understood my question.	He didn't understand my question.
+A2	auxiliaries	They should brought a notebook.	They should bring a notebook.
+A2	auxiliaries	Did he received the parcel?	Did he receive the parcel?
+A2	auxiliaries	You may to leave your bag here.	You may leave your bag here.
+A2	auxiliaries	I don't can swim across the river.	I cannot swim across the river.||I can't swim across the river.
+A2	auxiliaries	The technician can't repairs it today.	The technician can't repair it today.
+A2	auxiliaries	We will to discuss the results tomorrow.	We will discuss the results tomorrow.
+A2	auxiliaries	She ought to speak more slowly.	=
+A2	auxiliaries	I used to take the bus.	=
+A2	auxiliaries	Do you know the way to the station?	=
+A2	auxiliaries	He must have forgotten his appointment.	=
+A2	auxiliaries	You needn't bring any food.	=
+A2	auxiliaries	Could I borrow your charger?	=
+A2	auxiliaries	They didn't read the last page.	=
+A2	auxiliaries	We have to wait until the shop opens.	=
+A2	auxiliaries	She might be working from home.	=
+A2	auxiliaries	I would rather stay inside.	=
+A2	tense	She has reserved the room yesterday.	She reserved the room yesterday.
+A2	tense	We have delivered the package last year.	We delivered the package last year.
+A2	tense	They goed to a museum on Sunday.	They went to a museum on Sunday.
+A2	tense	I buyed the blue jacket.	I bought the blue jacket.
+A2	tense	He has collected the documents last night.	He collected the documents last night.
+A2	tense	She is know the answer.	She knows the answer.
+A2	tense	We have replaced the fuse last week.	We replaced the fuse last week.
+A2	tense	I am believe your explanation.	I believe your explanation.
+A2	tense	They has completed the project.	They have completed the project.
+A2	tense	He eated all the grapes.	He ate all the grapes.
+A2	tense	I have lived here since 2018.	=
+A2	tense	We were eating when the lights went out.	=
+A2	tense	She has already checked the address.	=
+A2	tense	I am looking at the timetable.	=
+A2	tense	They had left before the rain started.	=
+A2	tense	I have been waiting for half an hour.	=
+A2	tense	The alarm sounded twice last night.	=
+A2	tense	We are meeting our friends tomorrow.	=
+A2	tense	She has been here since last month.	=
+A2	tense	I saw him yesterday and again today.	=
+A2	prepositions	We arrived to the substation before noon.	We arrived at the substation before noon.
+A2	prepositions	The answer depends of the context.	The answer depends on the context.
+A2	prepositions	He is married with a dentist.	He is married to a dentist.
+A2	prepositions	Could you explain the problem to she?	Could you explain the problem to her?
+A2	prepositions	I sent the invitation to they.	I sent the invitation to them.
+A2	prepositions	The meeting starts in Monday.	The meeting starts on Monday.
+A2	prepositions	I am waiting the bus.	I am waiting for the bus.
+A2	prepositions	She is interested on photography.	She is interested in photography.
+A2	prepositions	We discussed about our plans.	We discussed our plans.
+A2	prepositions	The message was for he.	The message was for him.
+A2	prepositions	We arrived in Berlin at dawn.	=
+A2	prepositions	They arrived at an agreement.	=
+A2	prepositions	She is looking for a new job.	=
+A2	prepositions	He walked across the courtyard.	=
+A2	prepositions	I travelled by train.	=
+A2	prepositions	We are discussing how to proceed.	=
+A2	prepositions	The notice is on the wall.	=
+A2	prepositions	The receptionist is at lunch.	=
+A2	prepositions	I prefer tea to coffee.	=
+A2	prepositions	He is good at drawing.	=
+A2	countability	We need some informations about the course.	We need some information about the course.
+A2	countability	They bought more equipments for the workshop.	They bought more equipment for the workshop.
+A2	countability	Can you give me some advices?	Can you give me some advice?
+A2	countability	There are three childs in the room.	There are three children in the room.
+A2	countability	I have much books on my shelf.	I have many books on my shelf.||I have a lot of books on my shelf.
+A2	countability	There is too many noise outside.	There is too much noise outside.
+A2	countability	She has two tooths missing.	She has two teeth missing.
+A2	countability	We bought a new furnitures.	We bought new furniture.||We bought a new piece of furniture.
+A2	countability	How much chairs do we need?	How many chairs do we need?
+A2	countability	The news are excellent today.	The news is excellent today.
+A2	countability	The fish are swimming near the rocks.	=
+A2	countability	She ordered two coffees.	=
+A2	countability	The equipment is stored in the cupboard.	=
+A2	countability	We have fewer problems this month.	=
+A2	countability	I need a bit of advice.	=
+A2	countability	Several pieces of furniture were damaged.	=
+A2	countability	There are two pairs of trousers on the bed.	=
+A2	countability	The works of this author are popular.	=
+A2	countability	There is plenty of space in the boot.	=
+A2	countability	She picked three leaves from the ground.	=
+B1	questions	Do you know why are they upset?	Do you know why they are upset?
+B1	questions	Could you tell me what time does the museum open?	Could you tell me what time the museum opens?
+B1	questions	I wonder where did he buy that coat.	I wonder where he bought that coat.
+B1	questions	Can you explain why is it necessary?	Can you explain why it is necessary?
+B1	questions	Do you remember when did she leave?	Do you remember when she left?
+B1	questions	Where you are going?	Where are you going?
+B1	questions	Do you know where is the clinic?	Do you know where the clinic is?
+B1	questions	Could you tell me when does the pharmacy close?	Could you tell me when the pharmacy closes?
+B1	questions	Why she was absent?	Why was she absent?
+B1	questions	Do you know how does this machine work?	Do you know how this machine works?
+B1	questions	Who called the office this morning?	=
+B1	questions	I wonder what happened at the meeting.	=
+B1	questions	Could you tell me which train goes to the airport?	=
+B1	questions	Do you know why they changed the schedule?	=
+B1	questions	What time are you leaving?	=
+B1	questions	Tell me who is responsible for the report.	=
+B1	questions	Do you remember where you put your keys?	=
+B1	questions	I wonder whether the weather will improve.	=
+B1	questions	What does the warning mean?	=
+B1	questions	Can you ask her if she needs help?	=
+B1	verb-patterns	He enjoys to cook at weekends.	He enjoys cooking at weekends.
+B1	verb-patterns	They decided leaving early.	They decided to leave early.
+B1	verb-patterns	She avoided to drive in the snow.	She avoided driving in the snow.
+B1	verb-patterns	I look forward to meet the team.	I look forward to meeting the team.
+B1	verb-patterns	He offered carrying the suitcase.	He offered to carry the suitcase.
+B1	verb-patterns	They admitted to lose the receipt.	They admitted losing the receipt.||They admitted to losing the receipt.
+B1	verb-patterns	She suggested to visit the exhibition.	She suggested visiting the exhibition.
+B1	verb-patterns	I am interested in learn Japanese.	I am interested in learning Japanese.
+B1	verb-patterns	He refused answering the question.	He refused to answer the question.
+B1	verb-patterns	They agreed sharing the expenses.	They agreed to share the expenses.
+B1	verb-patterns	She stopped to buy some bread.	=
+B1	verb-patterns	I remember visiting that beach as a child.	=
+B1	verb-patterns	We regret to inform you of the delay.	=
+B1	verb-patterns	Try pressing the green button.	=
+B1	verb-patterns	He likes to read before bed.	=
+B1	verb-patterns	I forgot to lock the door.	=
+B1	verb-patterns	They continued working after lunch.	=
+B1	verb-patterns	I would love to join you.	=
+B1	verb-patterns	She is used to waking up early.	=
+B1	verb-patterns	He helped me carry the box.	=
+B1	connectors	Despite of the delay, we reached the hotel.	Despite the delay, we reached the hotel.
+B1	connectors	In spite the noise, she slept well.	In spite of the noise, she slept well.
+B1	connectors	Because of he was injured, he missed the match.	Because he was injured, he missed the match.
+B1	connectors	Although it was raining, but we cycled home.	Although it was raining, we cycled home.||It was raining, but we cycled home.
+B1	connectors	Despite he was tired, he finished the task.	Although he was tired, he finished the task.
+B1	connectors	She went to the market for buy vegetables.	She went to the market to buy vegetables.
+B1	connectors	We missed the train due to it was cancelled.	We missed the train because it was cancelled.
+B1	connectors	I stayed home because of I had a cold.	I stayed home because I had a cold.
+B1	connectors	Although the shop was closed, but we found another one.	Although the shop was closed, we found another one.
+B1	connectors	I came here for collect my order.	I came here to collect my order.
+B1	connectors	Despite the cost, they chose the better option.	=
+B1	connectors	We left early so that we could catch the bus.	=
+B1	connectors	Because of the fog, the flight was delayed.	=
+B1	connectors	She stayed calm even though everyone else was worried.	=
+B1	connectors	I brought an umbrella in case it rained.	=
+B1	connectors	He left without saying goodbye.	=
+B1	connectors	In spite of his injury, he completed the race.	=
+B1	connectors	While I was shopping, my phone rang.	=
+B1	connectors	She went to the library to study.	=
+B1	connectors	Although it is expensive, it may last longer.	=
+B2	passive-perfect	The documents have been send to the client.	The documents have been sent to the client.
+B2	passive-perfect	The measurements had already took place.	The measurements had already taken place.
+B2	passive-perfect	The report has been write in English.	The report has been written in English.
+B2	passive-perfect	She had went home before I called.	She had gone home before I called.
+B2	passive-perfect	The keys have been find in the corridor.	The keys have been found in the corridor.
+B2	passive-perfect	The work has been do twice.	The work has been done twice.
+B2	passive-perfect	He had saw the warning before the test.	He had seen the warning before the test.
+B2	passive-perfect	The package has been deliver to the wrong address.	The package has been delivered to the wrong address.
+B2	passive-perfect	The equipment was install last week.	The equipment was installed last week.
+B2	passive-perfect	The new policy will be discuss tomorrow.	The new policy will be discussed tomorrow.
+B2	passive-perfect	The results have been checked twice.	=
+B2	passive-perfect	We had already eaten when they arrived.	=
+B2	passive-perfect	The machine is being repaired.	=
+B2	passive-perfect	The report should have been sent yesterday.	=
+B2	passive-perfect	They had a long discussion about the problem.	=
+B2	passive-perfect	The invitation was written in French.	=
+B2	passive-perfect	She has been working all day.	=
+B2	passive-perfect	The roof will be inspected tomorrow.	=
+B2	passive-perfect	The data can be downloaded offline.	=
+B2	passive-perfect	I had read the book before the lecture.	=
+B2	conditionals	If he would have seen the sign, he would have stopped.	If he had seen the sign, he would have stopped.
+B2	conditionals	I wish I can speak Spanish now.	I wish I could speak Spanish now.
+B2	conditionals	Had she went earlier, she would have caught the train.	Had she gone earlier, she would have caught the train.
+B2	conditionals	If they would have bought the tickets, they would have entered.	If they had bought the tickets, they would have entered.
+B2	conditionals	If I knew the answer, I will tell you.	If I knew the answer, I would tell you.||If I know the answer, I will tell you.
+B2	conditionals	I wish I have more free time.	I wish I had more free time.
+B2	conditionals	If we had left sooner, we would arrive yesterday.	If we had left sooner, we would have arrived yesterday.
+B2	conditionals	Unless you don't hurry, you will miss the bus.	Unless you hurry, you will miss the bus.||If you don't hurry, you will miss the bus.
+B2	conditionals	If I would have heard the alarm, I would have called you.	If I had heard the alarm, I would have called you.
+B2	conditionals	If she comes, we would start immediately.	If she comes, we will start immediately.||If she came, we would start immediately.
+B2	conditionals	If you will wait here, I can ask the manager.	=
+B2	conditionals	If I were you, I would ask for a refund.	=
+B2	conditionals	Had we known, we would have stayed longer.	=
+B2	conditionals	If the signal fails, the system records a warning.	=
+B2	conditionals	I wish I could travel more often.	=
+B2	conditionals	If the weather improves, we might go out.	=
+B2	conditionals	Unless the price changes, I will buy it.	=
+B2	conditionals	If she had taken the job, she would live abroad now.	=
+B2	conditionals	I would appreciate it if you could reply today.	=
+B2	conditionals	Even if it rains, we will attend the event.	=
+B2	mixed-register	The engineer which inspected the breaker wrote a report.	The engineer who inspected the breaker wrote a report.||The engineer that inspected the breaker wrote a report.
+B2	mixed-register	The technician which checks the alarms is on leave.	The technician who checks the alarms is on leave.||The technician that checks the alarms is on leave.
+B2	mixed-register	We is ready and should to proceed.	We are ready and should proceed.
+B2	mixed-register	She have an useful reference book.	She has a useful reference book.
+B2	mixed-register	He are tired and must to rest.	He is tired and must rest.
+B2	mixed-register	The devices is faulty and may to stop.	The devices are faulty and may stop.
+B2	mixed-register	They was late and didn't took a taxi.	They were late and didn't take a taxi.
+B2	mixed-register	The team have finish the task yesterday.	The team finished the task yesterday.
+B2	mixed-register	She said me that the meeting was cancelled.	She told me that the meeting was cancelled.||She said to me that the meeting was cancelled.
+B2	mixed-register	I am looking forward to hear from you.	I am looking forward to hearing from you.
+B2	mixed-register	The committee have reached their decision.	=
+B2	mixed-register	I haven't got any cash on me.	=
+B2	mixed-register	The equipment has to be tested before commissioning.	=
+B2	mixed-register	Would you mind sending the disturbance record?	=
+B2	mixed-register	I suggest that she be appointed chair.	=
+B2	mixed-register	The staff are reviewing their schedules.	=
+B2	mixed-register	He said he would call later.	=
+B2	mixed-register	We got the report analysed by a specialist.	=
+B2	mixed-register	The supplier advised us to retain the original packaging.	=
+B2	mixed-register	The fault may have been caused by a loose connection.	=

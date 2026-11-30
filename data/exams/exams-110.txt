@@ -1,0 +1,232 @@
+@A1|a|A visit to the sports centre
+R|Marta wants to play tennis at the sports centre on Sunday. The centre opens at eight, but her tennis class starts at ten. She needs a racket and clean sports shoes. She has shoes, but she can borrow a racket at the desk for two pounds. Her friend Alex cannot come because he is at work. Marta plans to take the bus at half past nine. After the class, she wants to buy a sandwich at the small café next to the centre. The café closes at two.
+L|Hello, I'm Leo from Green Street Dental Clinic. Your visit is on Tuesday, not Monday. Please come at eleven fifteen. Bring your appointment card. Our door is next to the flower shop, on the left. If you cannot come, please phone us before ten on Tuesday morning.
+W|Write a 35–55 word message to a friend about a new activity. Include the day, time, place, what to bring and a question. Use simple sentences.
+S|Arrange a meeting with a partner. Say where you want to go, ask the day and time, ask what you need, and respond to a changed time. Use your own words.
+V|You can keep your money in a ___.|wallet~towel~plate|0
+V|A person who helps customers in a shop is a ___.|farmer~shop assistant~pilot|1
+V|When something costs very little, it is ___.|late~full~cheap|2
+V|Put the books on the ___.|shelf~train~coat|0
+V|The opposite of 'open' is ___.|busy~closed~early|1
+V|I need to buy ___ for a letter.|a glass~a stamp~a spoon|1
+G|My aunt ___ (be) at the station.|is
+G|We ___ (not / have) a car.|do not have~don't have
+G|___ (this / plural) cups are clean.|These
+G|Tom ___ (play) football every Saturday.|plays
+G|Look! The dog ___ (run).|is running
+G|Complete with one preposition: We meet ___ six o'clock.|at
+R|When is Marta's tennis class?|At eight~At ten~At two|1
+R|Which item does Marta already have?|Sports shoes~A racket~A sandwich|0
+R|How much does borrowing the racket cost?|Ten pounds~Five pounds~Two pounds|2
+R|Why is Alex not coming?|He is ill~He is at work~He has no shoes|1
+R|What time does Marta plan to take the bus?|8:30~9:30~10:30|1
+R|Where is the café?|Inside the bus~Behind her house~Next to the centre|2
+L|Which day is the visit?|Monday~Tuesday~Thursday|1
+L|What time should the listener arrive?|11:15~10:15~11:50|0
+L|What should the listener bring?|A passport~A bag~An appointment card|2
+L|What is next to the clinic?|A bookshop~A flower shop~A station|1
+L|Which side is the door on?|Left~Right~Upstairs|0
+L|If the listener cannot come, when should they phone?|After eleven~On Wednesday~Before ten on Tuesday|2
+@A1|b|A parcel for Hana
+R|Hana lives in a flat above a bakery. On Thursday, a parcel arrives while she is at work. The driver leaves a note: the parcel is at a collection shop in Oak Road. The shop opens at nine and closes at six on weekdays. Hana finishes work at four. She asks her brother Amir to meet her at the shop at five. She needs her identity card and the parcel number. Amir has the number on his phone. They plan to walk home together and buy bread at the bakery.
+L|Hi, this is Nora from the community hall. The music class is in Room Three this evening. It begins at seven thirty and finishes at eight thirty. You do not need a guitar; there are guitars in the room. Please bring a notebook and a pencil. The entrance is opposite the post office.
+W|Write a 35–55 word note to someone collecting an item for you. Include the place, opening time, what they need, and a polite thank-you.
+S|Ask a shop assistant for an item, its price and its colour. Explain that you need another size or colour, respond to the answer, and thank the assistant.
+V|A person who brings letters and parcels is a ___.|baker~postal worker~nurse|1
+V|A building where people watch films is a ___.|cinema~bank~garage|0
+V|The opposite of 'heavy' is ___.|dark~light~long|1
+V|I wear ___ on my hands in cold weather.|socks~gloves~boots|1
+V|The last meal of the day is usually ___.|breakfast~lunch~dinner|2
+V|You need a ___ to open this door.|key~ticket~cardboard box|0
+G|Where ___ (be) your friends?|are
+G|He ___ (not / like) coffee.|doesn't like~does not like
+G|I have two ___ (child).|children
+G|Can she ___ (swim)?|swim
+G|Choose the correct word: There ___ a bag under the chair.|are~is~am|1
+G|Complete with one word: This is my sister. ___ name is Leila.|Her
+R|Where does Hana live?|Above a bakery~Next to a school~Behind a station|0
+R|Where is the parcel now?|At her office~At a collection shop~In the bakery|1
+R|When does Hana finish work?|Four~Five~Six|0
+R|What time will Amir meet Hana?|Nine~Six~Five|2
+R|What information does Amir have?|The address of her office~The parcel number~The price of the bread|1
+R|What do they plan to buy on the way home?|Bread~Shoes~A phone|0
+L|Which room is the class in?|One~Two~Three|2
+L|At what time should the guitar student be ready for the lesson?|7:30~8:30~7:00|0
+L|How long is the class?|Thirty minutes~One hour~Two hours|1
+L|Does the listener need a guitar?|Yes~Only if they are new~No|2
+L|Which writing materials should the student bring?|A notebook and pencil~A guitar and a book~A bag of food|0
+L|Where is the entrance?|Next to a library~Opposite the post office~Behind the hall|1
+@A2|a|The community garden
+R|A small neighbourhood garden is opening next month. Until last year, the site was an empty piece of land, and residents often complained that children had nowhere safe to play nearby. The council offered the land to a group of volunteers, who decided to grow vegetables and flowers. There will be twelve small plots. Families can apply for one, but they must agree to share some produce with a local food project. The organisers will provide tools on Saturdays; on other days gardeners should bring their own. A water tank will collect rainwater, so people should not use water from nearby houses. The group is holding a welcome meeting next Wednesday. People who cannot attend may apply online by Friday. The first planting day will be the following Sunday, if the weather is suitable.
+L|Good morning. This is a message for people booked on the Riverside cycling tour. Because the bridge is being repaired, we will follow a different route through the park. The tour will start at the same time, ten o'clock, but please meet at the east gate instead of the museum. Bikes and helmets are included. Bring a drink and a jacket. The new route takes about two hours, thirty minutes longer than usual. If heavy rain is forecast, we will send a message before eight to confirm whether the tour is going ahead.
+W|Write a 70–100 word email to the garden organisers. Explain why you want to join, what experience you have, which day you are available, and ask two practical questions.
+S|Plan an outing with a partner. Compare two times or routes, explain a problem, suggest an alternative, and agree on a plan. Give at least one reason.
+V|If you cannot attend, please ___ the organiser.|warn~inform~describe|1
+V|A person who works without payment to help others is a ___.|volunteer~visitor~customer|0
+V|The train was ___, so we arrived thirty minutes late.|cancelled~crowded~delayed|2
+V|The library will ___ books to members for three weeks.|borrow~lend~owe|1
+V|A large container for storing water is a ___.|tank~tray~shelf|0
+V|This path is too narrow; we need a ___ one.|slower~wider~younger|1
+G|We ___ (visit) our cousins last weekend.|visited
+G|She has lived here ___ 2020.|since
+G|I am going ___ (buy) a new bag tomorrow.|to buy
+G|This exercise is ___ (easy) than the last one.|easier
+G|If it rains tomorrow, we ___ (stay) at home.|will stay~'ll stay
+G|Complete with one word: I don't have ___ sugar left.|any
+R|What was the garden site before?|A car park~An empty piece of land~A school playground|1
+R|Why did residents complain?|Children had no safe nearby play area~They could not buy flowers~The food project was closing|0
+R|What must families share?|Tools~Rainwater~Some produce|2
+R|When can tools be borrowed from organisers?|On Saturdays~Every day~On Fridays only|0
+R|Why is there a water tank?|To store drinking water~To collect rainwater~To wash cars|1
+R|What can someone who misses the meeting do?|Wait until planting day~Phone a neighbour~Apply online by Friday|2
+L|Why has the route changed?|The bridge is being repaired~The museum is closed~No bikes are available|0
+L|Where should participants meet?|The museum~The east gate~The west gate|1
+L|What time will the tour begin?|Eight~Nine thirty~Ten|2
+L|Which equipment is included?|Jackets~Bikes and helmets~Drinks and bags|1
+L|How much longer is the new route?|Thirty minutes~Two hours~One hour|0
+L|When will a possible cancellation message arrive?|After ten~At noon~Before eight|2
+@A2|b|A change at the library
+R|The town library is changing its service next week. It will close on Monday and Tuesday while staff move the children's books upstairs. The new children's room is bigger and has a quiet corner for reading. During the closure, adults can return books using the box outside the main entrance, but they cannot borrow new ones. Anyone with a book due on those two days may keep it until Wednesday without a charge. A new computer course starts on Thursday afternoon. It is free for library members, but places are limited and must be booked. People who need help with online booking can call the library on Wednesday. The old reading group will continue to meet on the first Friday of every month, now in a room beside the lift.
+L|Hello, this is a reminder about the cooking workshop on Saturday. We have moved it from the school kitchen to the youth centre because the school is hosting an exam. The workshop begins at two and finishes at four thirty. All ingredients are provided, but please bring a container to take your food home. We cannot offer a vegetarian menu this week, although next month's workshop will have one. If you have a food allergy, please contact the organiser by Thursday. There is free parking behind the youth centre.
+W|Write a 70–100 word message to a friend who wants to visit the library. Explain the closure, how to return a book, and how to book the new course. Add a useful suggestion.
+S|Phone an organiser about a course. Ask about location, price and equipment. Explain a scheduling difficulty and request another option. Close the conversation politely.
+V|A place in a course is available if you ___ it in advance.|book~bring~build|0
+V|The library will not make you pay a ___ for the late book.|receipt~fee~discount|1
+V|If you are allergic to nuts, tell the organiser about your ___.|address~hobby~allergy|2
+V|A room where you can read without noise is ___.|quiet~brightly~quick|0
+V|We need a ___ to carry the soup home safely.|blanket~container~ticket|1
+V|The class is free of ___.|price~costly~charge|2
+G|They ___ (not / finish) the work yesterday.|didn't finish~did not finish
+G|Have you ever ___ (try) this dish?|tried
+G|There isn't ___ (many / much) time left.|much
+G|You should ___ (bring) a warm coat.|bring
+G|My appointment is ___ (early) than yours.|earlier
+G|Choose the correct option: We were watching TV when the phone ___.|rings~rang~was ring|1
+R|Why will the library close?|Staff will move the children's books~It has no staff~The lift is broken|0
+R|Which days will it be closed?|Wednesday and Thursday~Monday and Tuesday~Friday and Saturday|1
+R|How can adults return books during closure?|At the upstairs desk~By post only~In the box outside the entrance|2
+R|When can books due during closure be returned without charge?|Wednesday~Friday~The following Monday|0
+R|Who can take the new computer course for free?|Visitors from other towns~Library members~Only children|1
+R|Where will the reading group meet?|In the children's room~At the entrance~Beside the lift|2
+L|Why is the workshop at a new place?|The school is hosting an exam~The food has not arrived~The kitchen is too small|0
+L|Where is the new location?|The school hall~The youth centre~The library|1
+L|When does the workshop finish?|Two~Four~Four thirty|2
+L|What should participants bring?|Ingredients~A container~A vegetarian meal|1
+L|What is unavailable this week?|A vegetarian menu~Free parking~Cooking equipment|0
+L|When should a person with an allergy contact the organiser?|Saturday morning~Next month~By Thursday|2
+@B1|a|A trial of flexible opening hours
+R|A local museum has recently tested evening opening on two weekdays. The proposal originally came from a group of young residents who said they rarely had time to visit before five. During the three-month trial, visitors who arrived after six received the same ticket price as daytime visitors. Attendance increased overall, but most extra visits were concentrated on Thursdays. Staff reported that the longer day was tiring, especially when they had to prepare the galleries again the following morning. The museum therefore asked a separate team to work the evening shift instead of extending existing shifts. The survey showed that families preferred Saturday mornings, while students and workers welcomed Thursdays. The manager has decided to keep one evening a week for now, rather than both. A new review will take place after the winter season. She stressed that the decision could change if public transport services become less frequent in the evenings. The museum also plans to collect information about visitors who decided not to come, rather than relying only on feedback from people who had already visited.
+L|I'm calling about the volunteer translation project. We expected everyone to work from home, but several participants have asked for a quiet room with reliable internet. The library has offered us a small meeting room on Wednesdays between six and eight. We can use it for the next four weeks. Volunteers who prefer to work remotely can still do so. Each participant should translate one page and check a page translated by someone else; we want consistent terminology across the whole guide. Please upload the final version by Sunday evening. If you are unsure about a term, add a comment rather than guessing. The coordinator will review disputed translations on Monday morning before the guide is published.
+W|Write a 110–150 word email to a manager recommending whether an evening service should continue. Present evidence, mention a drawback and propose a practical solution. Use a polite, clear register.
+S|Discuss a proposal to extend opening hours. Explain two advantages and one problem, ask for a partner's opinion, respond to a disagreement and agree on a review date.
+V|A temporary test of an idea is a ___.|trial~routine~receipt|0
+V|People who live in an area are its ___.|employees~residents~suppliers|1
+V|If two descriptions use the same terminology, they are ___.|careless~private~consistent|2
+V|The manager will ___ the decision after more evidence is collected.|review~remove~refuse|0
+V|The cost was higher than we had ___.|borrowed~expected~explained|1
+V|The plan ___ feedback from both groups.|insists~avoids~takes into account|2
+G|If I had more free time, I ___ (join) the club.|would join
+G|The room ___ (clean) every morning. Use the present passive.|is cleaned
+G|He said that he ___ (be) tired the day before. Use past tense.|had been~was
+G|I have been waiting ___ (since / for) two hours.|for
+G|She suggested ___ (meet) at the library.|meeting
+G|Choose the correct option: The person ___ helped us lives nearby.|who~where~which|0
+R|Who first suggested evening opening?|A young residents' group~Museum staff~A transport company|0
+R|What happened to ticket prices during the trial?|They rose~They stayed the same in the evening~Evening tickets were free|1
+R|Which evening attracted most extra visits?|Tuesday~Wednesday~Thursday|2
+R|How was the staffing problem addressed?|A separate evening team was arranged~Staff were asked to stay longer~The galleries were closed in the morning|0
+R|What factor might change the manager's decision?|A decrease in the number of families~Less frequent public transport~A different ticket colour|1
+R|Why collect information from non-visitors?|To sell their names~To avoid paying staff~To understand barriers missed by visitor feedback|2
+L|Why was a room requested?|Participants needed quiet and reliable internet~The guide was already printed~Volunteers refused to translate|0
+L|When is the room available?|Mondays six to eight~Wednesdays six to eight~Sundays six to eight|1
+L|For how long can the group use it?|One week~Two months~Four weeks|2
+L|What must each volunteer check?|A page translated by another person~The library's internet bill~All pages in the guide|0
+L|What should volunteers do about uncertain terminology?|Leave it out~Add a comment~Guess immediately|1
+L|When will disputed terms be reviewed?|Wednesday evening~Sunday afternoon~Monday morning|2
+@B1|b|Choosing a repair service
+R|Last autumn, a group of residents set up a monthly repair event in a community centre. Volunteers helped people repair small household items, ranging from loose buttons to broken lamps. The organisers wanted to reduce waste, but they also wanted visitors to learn simple skills. At first, volunteers did most of the work while visitors watched. After receiving feedback, the group changed its approach: visitors now take part whenever the repair can be carried out safely. For jobs requiring specialist knowledge, the volunteers explain the problem and recommend an appropriate service instead. A survey found that more people returned after this change, although repairs sometimes took longer. Some residents said they were disappointed when their items could not be fixed immediately. The organisers have therefore introduced an online booking form that asks for a description of the fault before the event. They hope this will help them assign suitable volunteers and prevent unnecessary journeys. They also plan to offer a short session on basic maintenance between the monthly events. The next survey will focus on whether visitors continue to use the skills at home, not just how many items were repaired.
+L|A colleague sent the following message about our project presentation. The manager has asked us to shorten the presentation to fifteen minutes because two other teams need to use the room. Instead of explaining every stage of the project, we should focus on the original problem, the evidence we collected and our recommended solution. We can include the detailed figures in a separate document. I have already revised the opening slides, but I need someone to check that the final chart uses the updated numbers. Please send me comments by Thursday afternoon. We will rehearse on Friday morning. If we cannot agree on a recommendation by then, we should present both options and explain what further information is needed.
+W|Write a 110–150 word report on a community activity. Explain a problem, a change made in response, its benefits and limitations, and a way to evaluate the next stage.
+S|Discuss how to improve a service. Describe a complaint, propose a change, explain why it could work, respond to a concern and agree on how to measure improvement.
+V|An item that no longer works has a ___.|fault~benefit~purpose|0
+V|A professional with particular skills has ___ knowledge.|ordinary~specialist~empty|1
+V|The organisation aims to ___ waste.|collect~increase~reduce|2
+V|A practice run before a presentation is a ___.|rehearsal~recovery~reception|0
+V|A person who returns to an event is a ___ visitor.|temporary~repeat~recently|1
+V|Please ___ the relevant details in your report.|disappear~occur~include|2
+G|The items ___ (repair) by volunteers last Saturday. Use the past passive.|were repaired
+G|I wish I ___ (have) more time to practise.|had
+G|She asked me ___ (send) the file.|to send
+G|Choose the correct option: ___ it was raining, we went out.|Although~Because of~Despite of|0
+G|They have worked here ___ (since / for) March.|since
+G|If he doesn't reply, we ___ (call) him tomorrow.|will call~'ll call
+R|What did the group want to reduce?|Waste~The number of volunteers~The size of the centre|0
+R|How did the approach change?|Visitors stopped watching~Visitors began helping when safe~Specialists stopped attending|1
+R|What happens with specialist repairs?|They are always done immediately~Visitors must do them alone~Volunteers recommend an appropriate service|2
+R|What did the survey find?|More visitors returned, but repairs could take longer~Fewer visitors returned~All items were fixed immediately|0
+R|Why was the booking form introduced?|To charge every visitor~To match faults with suitable volunteers~To collect survey results only|1
+R|What will the next survey focus on?|The number of buttons repaired~The centre's electricity bill~Whether visitors use skills at home|2
+L|Why must the presentation be shorter?|Other teams need the room~The manager dislikes charts~The project was cancelled|0
+L|What should be included in a separate document?|The opening slides~The detailed figures~The team's names|1
+L|What needs to be checked?|The room booking~The original problem~The numbers in the final chart|2
+L|When should comments arrive?|Thursday afternoon~Friday evening~Monday morning|0
+L|Which time was set for the rehearsal?|Thursday morning~Friday morning~Saturday afternoon|1
+L|What if the team cannot agree?|Cancel the presentation~Choose a random option~Present both and explain missing information|2
+@B2|a|Measuring the benefit of a shared workspace
+R|A regional authority recently funded a shared workspace in a former railway building, hoping to attract independent workers and encourage collaboration between small businesses. An initial evaluation reported that the number of registered users had doubled within six months. The report, however, did not distinguish between people who had used the building regularly and those who had registered merely to attend a single event. Nor did it establish whether participants would have worked together without the workspace. A follow-up study therefore compared booking records with interviews about the origins of new collaborations. It found that the space was particularly valuable to workers who had previously lacked access to reliable meeting facilities, whereas established companies generally treated it as a convenient occasional alternative to their offices. The investigators cautioned that the participants were self-selected and that no equivalent group of non-users had been followed. The authority has not withdrawn the funding, but it has revised the objectives for the next year. Rather than pursuing registrations as an end in themselves, it intends to assess the persistence and accessibility of collaboration. Critics argue that these outcomes are difficult to quantify; supporters reply that the original indicator encouraged decisions which were easy to report but not necessarily beneficial. A compromise is to collect a small set of quantitative indicators alongside documented examples of projects that would otherwise have faced specific obstacles. The authority will also publish limitations of its assessment, so that future funding decisions can be challenged on the basis of evidence rather than promotional claims.
+L|The speaker is explaining a trial of a digital service. During the pilot, processing time fell by twenty percent for requests submitted through the new portal. At first sight, this appears to justify replacing the telephone service. But the pilot took place in two offices with experienced staff and a relatively straightforward range of cases. Requests requiring unusual documentation were still dealt with by telephone, so the two channels were not handling comparable work. We should not infer that the reduction would apply to all requests. I recommend extending the trial to offices with different workloads and recording both the time spent by staff and the time users spend correcting rejected applications. Only then can we assess whether the efficiency gain is genuine rather than a transfer of work from employees to applicants. In the meantime, the existing service should remain available, particularly for people who cannot use the portal independently. The final decision should be based on the total cost of completing a request successfully, not the speed of the first response alone.
+W|Write a 160–210 word briefing evaluating a proposed investment in a public service. Distinguish evidence from assumptions, discuss two limitations, compare alternatives and recommend a proportionate next step with a measurable outcome.
+S|Present a two-minute evaluation of a proposed public service. Distinguish an observed improvement from a causal claim, explain one methodological limitation, respond to a counterargument and propose a fair comparison.
+V|A result that lasts over time is a ___ benefit.|persistent~tentative~redundant|0
+V|An indicator used instead of the outcome itself is a ___ measure.|literal~proxy~neutralised|1
+V|The evidence does not ___ the claim that the policy caused the improvement.|allocate~disclose~substantiate|2
+V|A group formed by people's own decision to participate is ___.|self-selected~pre-assigned~mandatory|0
+V|An approach appropriate to the scale of a problem is ___.|irreversible~proportionate~excessive|1
+V|The policy may ___ work from one group to another without reducing it.|abolish~verify~shift|2
+G|Rewrite in the passive, filling the blank: The team is reviewing the figures. The figures ___ by the team.|are being reviewed
+G|If the trial had included rural offices, the results ___ (be) different. Use a perfect modal of possibility.|might have been~could have been~may have been
+G|Choose the correct option: The data, ___ were collected in June, need further analysis.|which~what~whose|0
+G|Complete with a perfect infinitive: The method appears ___ (reduce) waiting times.|to have reduced
+G|The manager denied ___ (change) the figures before publication.|changing~having changed
+G|Choose the correct linker: The sample was small; ___, the findings are useful as a preliminary indication.|therefore~nevertheless~in order to|1
+R|What was the original evaluation's key limitation?|It counted registrations without distinguishing usage patterns~It ignored all registered users~It interviewed only non-users|0
+R|What did the follow-up study combine?|Ticket prices and building costs~Booking records and interviews~Staff contracts and railway timetables|1
+R|Who benefited especially from the workspace?|Companies with large permanent offices~Everyone equally~Workers lacking reliable meeting facilities|2
+R|Why is a causal conclusion still difficult?|Participants self-selected and no comparable non-user group was followed~The investigators refused to collect data~The building was never used|0
+R|What is the criticism of the revised objectives?|They are unrelated to collaboration~They may be hard to quantify~They eliminate all evidence|1
+R|What compromise does the text describe?|Using registration counts only~Funding all applicants automatically~Combining indicators with documented project examples|2
+L|What outcome improved during the pilot?|Processing time for portal submissions~Total service accessibility~The quality of all documentation|0
+L|Why are the telephone and portal results not directly comparable?|Telephone users were always faster~The channels handled different kinds of case~The portal was tested across all offices|1
+L|What user-side cost should be measured?|The price of a telephone~The travel time to every office~Time correcting rejected applications|2
+L|What does the speaker recommend doing next?|Extend the trial to varied workloads~Replace all telephone staff immediately~Stop all digital applications|0
+L|Why should the existing service remain available?|It is always cheaper~Some users cannot use the portal independently~The new portal never works|1
+L|Which measure should guide the final decision?|Speed of the first reply alone~Number of staff accounts~Total cost of successfully completing a request|2
+@B2|b|A policy for reducing wasted food
+R|A chain of small supermarkets has introduced a policy of reducing prices for products approaching their expiry dates. In its first publicity campaign, the company claimed that the initiative had prevented a substantial amount of food waste. The calculation assumed that every discounted item sold would otherwise have been thrown away. Staff at several branches challenged this assumption, pointing out that some customers who normally bought full-price items had simply switched to discounted versions. In response, the company commissioned a more detailed study. Researchers examined disposal records before and after the policy, comparing branches of similar size and adjusting for seasonal differences in demand. The results suggested that disposal had declined, although the reduction was smaller than the original estimate. A further complication was that customers might buy more than they needed because of attractive prices, transferring waste from shops to households. The company therefore introduced smaller discount bundles and clearer advice on storage. It also offered surplus products to a local food distribution organisation when transport and storage conditions allowed. Some managers argued that the extra checks reduced the time available for serving customers. Others noted that improved ordering decisions could avoid both waste and the need for discounts. The revised policy will be reviewed after twelve months using disposal quantities, customer surveys and staff workload data. The aim is not merely to maximise the number of discounted items sold, but to understand the net effect of the policy across the supply chain. The company has agreed to publish results even if they are less favourable than expected, recognising that credibility depends on acknowledging uncertainty and unintended consequences.
+L|The following is part of an interview about a workplace training programme. The initial evaluation was based on a questionnaire completed immediately after the final session. Almost all participants said they felt more confident. However, the programme was designed to improve the accuracy of technical reports, not confidence alone. A later review of reports found fewer formatting errors, but there was little change in the quality of the explanations. One possible reason is that the training devoted considerable time to templates and very little to interpreting evidence. Another is that participants were not given enough opportunity to apply the new skills before the review. The manager proposes a second pilot in which teams complete a realistic reporting task before and after training, with both samples marked against the same criteria by reviewers who do not know which version they are assessing. Staff should also receive feedback after the evaluation. The programme may be retained, revised or replaced depending on the results. The aim is to distinguish a genuine improvement in reporting from changes in confidence or presentation style.
+W|Write a 160–210 word analytical report about an intervention intended to reduce waste or improve accuracy. Discuss the original claim, identify two possible unintended effects, evaluate evidence and propose a more reliable method of evaluation.
+S|Discuss a proposed improvement at work. Explain why the initial measure may be misleading, compare two evaluation methods, respond to a practical objection and recommend a decision rule for continuing the project.
+V|If buyers choose a cheaper version instead of their usual purchase, they ___ products.|substitute~discard~compile|0
+V|A result that was not planned is an ___ consequence.|universal~unintended~unconditional|1
+V|A conclusion that can be trusted is ___.|eligible~portable~credible|2
+V|To take differences between groups into consideration is to ___ for them.|adjust~accumulate~assign|0
+V|A measure of a policy's overall effect is its ___ impact.|initial~net~nominally|1
+V|A finding that makes an earlier claim less convincing may ___ it.|preserve~implement~undermine|2
+G|Complete with the past perfect passive: By the time the audit began, the records ___ (already / update).|had already been updated
+G|If staff had received clearer instructions, they ___ (avoid) some errors. Use a perfect modal of possibility.|could have avoided~might have avoided~may have avoided
+G|Choose the correct option: The supplier, ___ deliveries were delayed, apologised.|who~whose~which|1
+G|Complete with an -ing clause: ___ (compare) the two samples, the reviewer identified a difference.|Comparing~Having compared
+G|The report is said ___ (contain) several inaccurate figures. Use a simple infinitive.|to contain
+G|Choose the correct linker: The pilot reduced waste in stores; ___, the effect on households remains uncertain.|however~as a result~in addition to|0
+R|Which assumption was questioned in the first calculation?|Every discounted item sold would otherwise be discarded~Food prices never changed~All branches were the same size|0
+R|Why were similar branches compared?|To advertise the largest stores~To make the evaluation more comparable~To decide which stores should close|1
+R|What did the more detailed study suggest?|Disposal increased sharply~The original estimate was exactly correct~Disposal fell by less than originally estimated|2
+R|How might waste be transferred to households?|People might buy too much discounted food~Stores might stop offering discounts~Customers might shop less frequently|0
+R|What alternative did some managers suggest?|Ignoring stock records~Improving ordering decisions~Selling only full-price products|1
+R|Why publish unfavourable findings?|To increase discounts automatically~To avoid collecting evidence next year~To maintain credibility by acknowledging uncertainty|2
+L|What did the first evaluation mainly measure?|Participants' confidence~Accuracy of technical explanations~The total cost of reports|0
+L|Which improvement did the later review identify?|Better interpretation of evidence~Fewer formatting errors~Shorter training sessions|1
+L|What was one possible weakness of the training?|Too much feedback on evidence~No templates at all~Too little attention to interpreting evidence|2
+L|What task should teams complete in the second pilot?|A realistic task before and after training~A confidence survey only~A presentation to customers|0
+L|Why should reviewers not know which version they assess?|To reduce the number of reports~To reduce potential bias~To prevent staff from receiving feedback|1
+L|What decision is intended after the second pilot?|Always retain the programme~Always replace the programme~Retain, revise or replace according to results|2

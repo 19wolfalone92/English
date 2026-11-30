@@ -291,3 +291,15 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-vi
 .context-shell audio{display:block;width:100%;margin:12px 0}
 .context-shell details{padding:10px 0}.context-shell summary{cursor:pointer;min-height:44px}
 .context-shell .study-input{display:block;margin:10px 0}
+
+.local-tools-panel{position:fixed;inset:8px;z-index:1000;overflow:auto;background:var(--surface,#fff);color:var(--text,#18243a);border:1px solid var(--border,#9ba8ba);border-radius:20px;padding:20px;box-shadow:0 12px 40px #0005}.local-tools-panel[hidden]{display:none}.local-tools-panel header{display:flex;justify-content:space-between;align-items:center;gap:12px}.local-tools-panel label{display:block;margin:10px 0 4px}.local-tools-panel button{margin:6px 6px 6px 0}.local-tools-panel pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}.local-tools-panel section{border-block-end:1px solid var(--border,#9ba8ba);padding:10px 0;overflow-wrap:anywhere}
+:root[data-theme="dark"] .local-tools-panel{background:#101b2c;color:#f0f4ff}
+
+/* Foundation route: uses existing theme tokens, no separate visual theme. */
+.foundation-home { margin-bottom: 16px; }
+.foundation-home h1 { margin-block: .4em; font-size: clamp(1.35rem, 5vw, 2rem); }
+.foundation-shell .course-day, .course-days .course-day { white-space: normal; }
+.foundation-shell textarea, .foundation-shell input, .foundation-shell select { max-width: 100%; box-sizing: border-box; }
+.foundation-shell button:focus-visible, .foundation-home button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+.foundation-shell audio { display: block; width: 100%; margin: 0.6em 0; }

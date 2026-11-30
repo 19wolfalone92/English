@@ -1,6 +1,6 @@
 import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
 const w={},ctx=vm.createContext({window:w});
-for(const f of ['teacher_rules.js','teacher.js'])vm.runInContext(fs.readFileSync(new URL('../app/src/main/assets/'+f,import.meta.url),'utf8'),ctx);
+for(const f of ['teacher_rules.js','teacher_language.js','teacher.js'])vm.runInContext(fs.readFileSync(new URL('../app/src/main/assets/'+f,import.meta.url),'utf8'),ctx);
 const t=w.WOLFIE_TEACHER;
 const calibration=[
 ["He don't like coffee.","third-negative","He doesn't like coffee."],

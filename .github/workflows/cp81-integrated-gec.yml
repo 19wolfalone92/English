@@ -108,6 +108,7 @@ jobs:
         run: |
           set -euo pipefail
           curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15427087750/zip" -o "$RUNNER_TEMP/frozen.zip"
+          git fetch --no-tags --depth=1 origin cbf1242f448292ead63fd69d0b4ad7819e6d0319
           git worktree add --detach "$RUNNER_TEMP/baseline" cbf1242f448292ead63fd69d0b4ad7819e6d0319
           cp scripts/restore_frozen_audio_from_apk.py "$RUNNER_TEMP/baseline/scripts/"
           (cd "$RUNNER_TEMP/baseline"; python3 scripts/restore_frozen_audio_from_apk.py --archive "$RUNNER_TEMP/frozen.zip" --variant debug --out "$RUNNER_TEMP/frozen" --restore)

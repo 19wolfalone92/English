@@ -77,12 +77,12 @@ jobs:
             mkdir -p "../app/src/gec/jniLibs/$abi"
             cp "target/$target/release/libwolfie_tokenizer.so" "../app/src/gec/jniLibs/$abi/"
           done
-      - uses: actions/download-artifact@v4
-        with:
-          name: Wolfie-CP79-GEC-pinned-inputs
-          run-id: 46523447900
-          github-token: ${{ github.token }}
-          path: gec-models
+      - name: Fetch original pinned GEC inputs without CI artifact dependency
+        run: |
+          set -euo pipefail
+          mkdir -p gec-models
+          base=https://huggingface.co/visheratin/t5-efficient-tiny-grammar-correction/resolve/a98f126664317cf2e68d33234c7072fdd6b289f3
+          for n in encoder_model_quant.onnx init_decoder_quant.onnx tokenizer.json; do curl --fail --silent --show-error --location --retry 2 "$base/$n" -o "gec-models/$n"; done
       - name: Verify and bundle original T5 weights and exact tokenizer; generate parity corpus
         run: |
           set -euo pipefail
@@ -228,3 +228,13 @@ jobs:
           name: Wolfie-CP81-integrated-GEC-evidence
           path: native-evidence/
           if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: Wolfie-CP81-integrated-GEC-debug-NOT-QA
+          path: |
+            app/build/outputs/apk/debug/app-debug.apk
+            native-evidence/apk.sha256
+            native-evidence/cert.txt
+            native-evidence/commit.txt
+          if-no-files-found: error

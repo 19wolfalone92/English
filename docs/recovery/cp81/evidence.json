@@ -1,6 +1,6 @@
 {
-  "checkpoint": "CP81-WIP",
-  "previous_revision": 80,
+  "checkpoint": "CP81-QUALIFICATION-PARTIAL",
+  "previous_revision": 81,
   "release": "NO GO",
   "version": "0.10.13",
   "version_code": 39,
@@ -64,17 +64,57 @@
     "actual_output": "We have three small dogs.",
     "artifact": 15431901327,
     "archive_sha256": "b99870daa718f4d1d3cebc9c49bc56b553e8b87b2fb1069236ec89cf6b2632da",
-    "apk_exported": false
+    "apk_exported": false,
+    "apk_sha256": "92567435a72181aaee5b0a12c01c16ab1e6d662583a4b51f6403153219a6d091",
+    "debug_certificate_sha256": "931c0262a1913c4b7d00166043185354a2a45c37b7d9e17b9d1fe991fed47d58",
+    "archive_readback_run": 46532005661,
+    "archive_readback_job": 142248071288,
+    "export_commit": "80a7a26c0a184eae93caf9f09339815f8acf43a2",
+    "export_run": 46531697333,
+    "export_job": 142247006678,
+    "export_status": "in_progress"
   },
   "qwen": {
     "old_run": 46522024300,
     "conclusion": "cancelled",
-    "artifact": 15429168875,
-    "archive_sha256": "9a5c62a70979bcf164d7c9982d5ac93a64819188109c96d12040e3dd738a6301",
+    "artifact": 15433155889,
+    "archive_sha256": "af901482f50f177db9a981d56d8a5ff8dd14a483288b44cff299c14c235dada5",
     "retry_commit": "8056f67b71b808d1b2ef22b64c11136e9eb93467",
     "run": 46528321771,
     "job": 142235229748,
-    "status": "in_progress"
+    "status": "completed_failure_timeout_124",
+    "prior_archive": 15429168875,
+    "prior_archive_sha256": "9a5c62a70979bcf164d7c9982d5ac93a64819188109c96d12040e3dd738a6301",
+    "actual_android_generation": true,
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "smoke": {
+      "tokens": 8,
+      "elapsed_ms": 180969,
+      "output": "Hello! How can I assist you today",
+      "test": "OK (1 test)"
+    },
+    "english": {
+      "tokens": 96,
+      "elapsed_ms": 594982,
+      "raw_excerpt": "A is a definite article ... An is an indefinite article",
+      "quality": "FAIL"
+    },
+    "russian": {
+      "tokens": 36,
+      "elapsed_ms": 243048,
+      "raw": "Ответ по-русски: между a и an разница в том, что a - это первая буква слова, а an - это последняя буква слова.",
+      "quality": "FAIL"
+    },
+    "cancel": {
+      "tokens": 1,
+      "elapsed_ms": 47735
+    },
+    "qualification": "FAIL",
+    "optimization_commit": "e527766179f129e22bf46f1ffef363351a77a0d7",
+    "optimization_tree": "95ae0b34397af25c86528156bc45f5da0dcf486a",
+    "optimization_run": 46532447235,
+    "optimization_job": 142249646118,
+    "optimization_status": "in_progress"
   },
   "speech": {
     "commit": "a295ae18e878f615b8d1d335b6220b5e736e3894",
@@ -88,7 +128,12 @@
     "fix_commit": "9cab605616d3b7433445e88cf28604af5733af37",
     "fix_tree": "8c749fe0269126dc958c93b7cc817536a2fd24ec",
     "retry_run": 46531180257,
-    "status": "in_progress"
+    "status": "retry_failed_before_inference",
+    "retry_job": 142245186228,
+    "retry_artifact": 15431907549,
+    "retry_archive_sha256": "23c387bb9d5aec39f81f9f5e34c13c29020a6a901f409a3eca4d0c45b240562d",
+    "retry_failure": "Android system process fatal exception android.fg followed by Activity service Broken pipe (32), exit 224; API35 page size 16384 and installs succeeded; no ASR or TTS outputs",
+    "root_cause_second_failure": "system process crash observed; underlying exception not yet established"
   },
   "assessment": {
     "commit": "30192106e07e7ede35aeb9ed7a49e6d14925bf3a",
@@ -123,10 +168,15 @@
     ]
   },
   "qa": {
-    "commit": "15c3a7e5486d1c7cdd5395c4065670efc0552869",
+    "commit": "45483b0ef477e192910e60bc199fd224f5e54174",
     "status": "blocked",
     "reason": "environment/secret endpoint unsupported; owner recovery and cert not available; full integrated workflow not reviewed",
-    "permanent_apk": false
+    "permanent_apk": false,
+    "owner_script_commit": "15c3a7e5486d1c7cdd5395c4065670efc0552869",
+    "tree": "c1543623628a43a0717a28de0989b47f095adb86",
+    "workflow_blob": "7561835a7f7916b761f392f64a45e65885803afb",
+    "source_consolidation": "all integrated GEC app and native tokenizer blobs identical; only QA workflow, docs and owner script differ among common source files",
+    "exact_commit_approval_gate": true
   },
   "library": {
     "folder": "/Wolfie English/Engineering/CP81",
@@ -155,9 +205,34 @@
         "name": "Wolfie-CP79-Qwen-cancelled-evidence.zip",
         "library_id": "libfile_85d3764233b481918b228b77b4f947ff",
         "sha256": "9a5c62a70979bcf164d7c9982d5ac93a64819188109c96d12040e3dd738a6301"
+      },
+      {
+        "name": "CP81-integrated-GEC-evidence.zip",
+        "library_id": "libfile_6a95545bd9588191b606990e15dd56df",
+        "sha256": "b99870daa718f4d1d3cebc9c49bc56b553e8b87b2fb1069236ec89cf6b2632da"
+      },
+      {
+        "name": "CP81-Qwen-actual-inference-evidence.zip",
+        "library_id": "libfile_508342989e108191a7def164eeefed42",
+        "sha256": "af901482f50f177db9a981d56d8a5ff8dd14a483288b44cff299c14c235dada5"
+      },
+      {
+        "name": "CP81-speech-retry-evidence.zip",
+        "library_id": "libfile_e58a6ee1d5648191ac7221fe8592d9b5",
+        "sha256": "23c387bb9d5aec39f81f9f5e34c13c29020a6a901f409a3eca4d0c45b240562d"
+      },
+      {
+        "name": "CP81-original-teacher-exam.zip",
+        "library_id": "libfile_d76526043f34819183beb65b7edbc28f",
+        "sha256": "24007af79b3ee6a1e0763b0c3522fd3559c68d412f16008e443e1af11c6914cc"
+      },
+      {
+        "name": "CP81-frozen-JFLEG.zip",
+        "library_id": "libfile_1ce823bcf4dc81919c2a06b60087b08e",
+        "sha256": "dfb1cde5af2e6900c059293c8e7b75c42817f52f9aded02f5658b653fd3aa9cf"
       }
     ],
-    "scope": "exact snapshot uploads and metadata readback; local rehash unavailable"
+    "scope": "ten exact snapshot uploads, all ten metadata entries read back; local rehash unavailable"
   },
   "blockers": [
     "permanent owner signature",
@@ -167,5 +242,14 @@
     "independent human educational review",
     "physical device/update test",
     "local executor ClientError; Heavy Executor not connected"
-  ]
+  ],
+  "physical": {
+    "status": "NOT TESTED",
+    "script": "scripts/cp81-device-snapshot.sh",
+    "script_blob": "18e0d9dd918c8e8de4a729dd5484190a88d51f56",
+    "doc": "docs/recovery/cp81/PHYSICAL-DEVICE.md",
+    "syntax_run": 46532005661,
+    "syntax": "PASS",
+    "scope": "read-only snapshot; not a physical qualification"
+  }
 }

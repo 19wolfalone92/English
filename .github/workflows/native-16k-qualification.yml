@@ -49,6 +49,9 @@ jobs:
             echo "::error::Unresolved emulator dynamic dependency"
             exit 1
           fi
+          test -c /dev/kvm
+          sudo chmod a+rw /dev/kvm
+          test -r /dev/kvm && test -w /dev/kvm
           "$ANDROID_HOME/emulator/emulator" -accel-check | tee native-evidence/prebuild-accel-check.txt
       - name: Build native instrumented research APK from actual product sources
         shell: bash

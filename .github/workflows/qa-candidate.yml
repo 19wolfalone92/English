@@ -1,6 +1,9 @@
 name: Owner-signed isolated QA candidate
 on:
   workflow_dispatch:
+  push:
+    branches: ['recovery/wolfie-qa-signing-cp75-20261130']
+    paths: ['docs/qa/owner-signing-request.txt']
 jobs:
   release:
     runs-on: ubuntu-latest

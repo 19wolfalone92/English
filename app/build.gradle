@@ -11,6 +11,8 @@ def ownerQaKeyAlias = System.getenv('WOLFIE_QA_KEY_ALIAS')?.trim()
 def ownerQaKeyPassword = System.getenv('WOLFIE_QA_KEY_PASSWORD')?.trim()
 def ownerQaSigningConfigured = [ownerQaStoreFile, ownerQaStorePassword, ownerQaKeyAlias, ownerQaKeyPassword].every { it != null && !it.isEmpty() }
 android {
+    sourceSets.main.jniLibs.srcDir 'src/gec/jniLibs'
+    sourceSets.androidTest.java.srcDir 'src/gecAndroidTest/java'
     namespace 'com.wolfie.english'
     compileSdk 35
     defaultConfig {
@@ -79,6 +81,7 @@ android {
 }
 
 dependencies {
+    implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.32.0'
     testImplementation 'junit:junit:4.13.2'
     androidTestImplementation 'androidx.test:core:1.6.1'
     androidTestImplementation 'androidx.test:runner:1.6.2'

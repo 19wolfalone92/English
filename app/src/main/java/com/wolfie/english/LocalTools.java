@@ -25,7 +25,7 @@ public final class LocalTools {
     private final LocalModel engine=new LocalModel();
     private final OfflineSpeech speech;
     private final AtomicBoolean busy=new AtomicBoolean();
-    private volatile boolean closed=false;private String pendingDigest;
+    private volatile boolean closed=false;private volatile AtomicBoolean gecStop=new AtomicBoolean(true);private String pendingDigest;
     LocalTools(Activity activity,WebView web){this.activity=activity;this.web=web;audioRoot=new File(activity.getFilesDir(),"audio-packages");modelRoot=new File(activity.getFilesDir(),"local-models");speech=new OfflineSpeech(activity,this::event);}
     private void event(String type,String value){activity.runOnUiThread(()->{if(!closed&&!activity.isDestroyed())web.evaluateJavascript("if(window.WOLFIE_LOCAL_EVENT)window.WOLFIE_LOCAL_EVENT("+JSONObject.quote(type)+","+JSONObject.quote(value)+")",null);});}
     private interface Job{void run()throws Exception;}
@@ -63,9 +63,23 @@ public final class LocalTools {
             terminal.set(true);event(prefix+((engine.wasCancelled(ticket)||tokens<=0)?"fail:":"done:")+id,"");
         },()->{engine.abandon(ticket);if(!terminal.getAndSet(true))event(prefix+"fail:"+id,"");});
     }
-    @JavascriptInterface public void cancel(){engine.cancel();}
+    @JavascriptInterface public boolean gecAvailable(){return GecModelStore.bundled(activity);}
+    @JavascriptInterface public void reviewGec(String input,String id){
+        if(id==null||!id.matches("g[0-9a-f]{24}"))return;
+        if(closed||busy.get()||!gecAvailable()||input==null||input.length()>1024){event("gec-fail:"+id,"");return;}
+        final AtomicBoolean stop=new AtomicBoolean(false);gecStop=stop;
+        final AtomicBoolean terminal=new AtomicBoolean(false);
+        enqueue(()->{
+            File dir=GecModelStore.ensure(activity,stop::get);
+            try(GecEngine gec=new GecEngine(dir)){
+                String answer=gec.propose(input,stop::get);
+                if(!stop.get()){terminal.set(true);event("gec-done:"+id,answer);}
+            }
+        },()->{if(!terminal.getAndSet(true))event("gec-fail:"+id,"");});
+    }
+    @JavascriptInterface public void cancel(){engine.cancel();gecStop.set(true);}
     @JavascriptInterface public void recognizeLocal(String language){if(!closed)speech.start(language);}
     @JavascriptInterface public void stopLocalSpeech(){speech.stop();}
-    void pause(){speech.stop();engine.cancel();}
-    void close(){closed=true;engine.cancel();speech.close();}
+    void pause(){speech.stop();cancel();}
+    void close(){closed=true;cancel();speech.close();}
 }

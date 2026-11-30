@@ -1,0 +1,83 @@
+name: CP81 frozen JFLEG replay and original teacher bank
+on:
+  push:
+    branches: ['recovery/wolfie-assessment-cp81-20261201']
+    paths: ['.github/workflows/cp81-assessment.yml','scripts/cp81_*']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gec:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch pinned original T5 and source only
+        run: |
+          set -euo pipefail
+          mkdir -p model corpus assessment-evidence
+          base=https://huggingface.co/visheratin/t5-efficient-tiny-grammar-correction/resolve/a98f126664317cf2e68d33234c7072fdd6b289f3
+          for n in encoder_model_quant.onnx init_decoder_quant.onnx tokenizer.json; do curl --fail --silent --show-error --location --retry 2 "$base/$n" -o "model/$n"; done
+          (cd model; printf '%s\n' 'ba0b3277cd0b956070d41d9fd57d36620171a4325e1a2a946afaee2354dd784d  encoder_model_quant.onnx' '472a1609d7cc004424826ed61dc99a59dc7ec07d9c43e9394fbeb3595734a596  init_decoder_quant.onnx' 'd7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335  tokenizer.json' | sha256sum -c)
+          curl --fail --silent --show-error --location --retry 2 https://raw.githubusercontent.com/keisks/jfleg/ee06ff806a208aba815ac45313f4e750a48330a5/test/test.src -o corpus/test.src
+      - name: Actual inference over all 747 source sentences before accessing references
+        env:
+          ORT_DISABLE_TELEMETRY: '1'
+        run: |
+          python3 -m pip install onnxruntime==1.32.0 tokenizers==0.22.1 numpy==2.5.5
+          python3 scripts/cp81_gec_replay.py --model model --source corpus/test.src --out assessment-evidence
+          sha256sum assessment-evidence/predictions.jsonl | tee assessment-evidence/predictions.sha256
+      - name: Fetch unchanged references only after predictions; exact paired GLEU method
+        run: |
+          set -euo pipefail
+          for n in ref0 ref1 ref2 ref3; do curl --fail --silent --show-error --location --retry 2 "https://raw.githubusercontent.com/keisks/jfleg/ee06ff806a208aba815ac45313f4e750a48330a5/test/test.$n" -o "corpus/test.$n"; done
+          node scripts/cp81_score_gec.mjs corpus assessment-evidence/predictions.jsonl assessment-evidence/gec-scores.json
+          sha256sum -c assessment-evidence/predictions.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP81-frozen-JFLEG
+          path: assessment-evidence/
+          if-no-files-found: warn
+  teacher:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch same original Qwen and verified host runtime
+        run: |
+          set -euo pipefail
+          mkdir -p research-models teacher-evidence
+          cd research-models
+          curl --fail --location --retry 2 --max-time 240 -o llama.zip https://github.com/ggml-org/llama.cpp/releases/download/b6500/llama-b6500-bin-ubuntu-x64.zip
+          echo '716803084e565fe779bc2d01ea576c418be141f8fabac97509bc6d7c3cd786b2  llama.zip' | sha256sum -c
+          unzip -q llama.zip -d runtime
+          curl --fail --location --retry 2 --max-time 300 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/872f8a96064a1242ac3a3359cad77c3042548405/qwen2.5-0.5b-instruct-q4_k_m.gguf' -o model.gguf
+          echo '74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db  model.gguf' | sha256sum -c
+      - name: Replay untouched teacher exam bank with original evaluator
+        run: |
+          set -euo pipefail
+          server="$(find "$PWD/research-models/runtime" -type f -name llama-server | head -1)"
+          test -x "$server"
+          export LD_LIBRARY_PATH="$(dirname "$server"):${LD_LIBRARY_PATH:-}"
+          sha256sum research/teacher_exam.json scripts/research_teacher.py | tee teacher-evidence/pins.sha256
+          python3 scripts/research_teacher.py --server "$server" --model research-models/model.gguf --out teacher-evidence
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP81-original-teacher-exam
+          path: teacher-evidence/
+          if-no-files-found: warn

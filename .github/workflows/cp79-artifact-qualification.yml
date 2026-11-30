@@ -1,0 +1,80 @@
+name: CP79 immutable APK and frozen audio reuse qualification
+on:
+  push:
+    branches: ['recovery/wolfie-qa-signing-cp75-20261130']
+    paths: ['.github/workflows/cp79-artifact-qualification.yml','scripts/restore_frozen_audio_from_apk.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@07976c6290703d34c16d382cb36445f98bb43b1f
+        with:
+          packages: 'platform-tools build-tools;35.0.0'
+          log-accepted-android-sdk-licenses: 'false'
+      - name: Fetch exact successful artifacts and original failed AVD evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p cp79-evidence
+          for pair in debug:15427087750 preview:15426734626 avd:15427236534; do
+            name="${pair%:*}"; id="${pair#*:}"
+            curl --fail --silent --show-error --location --retry 2 --max-time 180 \
+              -H "Authorization: Bearer $GH_TOKEN" \
+              "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$RUNNER_TEMP/$name.zip"
+          done
+          printf '%s  %s\n' 7152bff83c4ef659c2f6ae4c33ceac09c0a5a051cb708826867d2ba43c568b14 "$RUNNER_TEMP/avd.zip" | sha256sum -c
+          python3 - <<'PY'
+          import zipfile,os
+          from pathlib import Path
+          with zipfile.ZipFile(Path(os.environ['RUNNER_TEMP'])/'avd.zip') as z:
+              assert z.testzip() is None
+              print('Original AVD diagnostic entries:',z.namelist())
+              for n in z.namelist():
+                  if n.split('/')[-1] in {'avds.txt','emulator.log','system-image.txt','prebuild-accel-check.txt'}:
+                      content=z.read(n).decode(errors='replace')
+                      print(n,content[-6000:])
+                      (Path('cp79-evidence')/('old-'+n.split('/')[-1])).write_text(content)
+          PY
+      - name: Verify APK bytes, restore frozen audio and recheck all package data
+        run: |
+          set -euo pipefail
+          python3 scripts/restore_frozen_audio_from_apk.py --archive "$RUNNER_TEMP/debug.zip" --variant debug --out cp79-evidence --restore
+          python3 scripts/restore_frozen_audio_from_apk.py --archive "$RUNNER_TEMP/preview.zip" --variant preview --out cp79-evidence
+          python3 scripts/verify_context_apk.py cp79-evidence/app-preview.apk
+          python3 scripts/verify_native_apk.py cp79-evidence/app-debug.apk cp79-evidence/app-preview.apk | tee cp79-evidence/native-elf.jsonl
+          for variant in debug preview; do
+            apk="cp79-evidence/app-$variant.apk"
+            "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -P 16 -v 4 "$apk" > "cp79-evidence/$variant-zipalign.txt"
+            "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" | tee "cp79-evidence/$variant-certificate.txt"
+            grep -Fx 'Signer #1 certificate SHA-256 digest: ca45489f17149219a5f729f28373f4a91de9988edc261f9817ccad98e6471fcc' "cp79-evidence/$variant-certificate.txt"
+            "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$apk" > "cp79-evidence/$variant-badging.txt"
+            head -1 "cp79-evidence/$variant-badging.txt"
+          done
+          git rev-parse HEAD | tee cp79-evidence/verification-commit.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP79-immutable-artifact-audit
+          path: |
+            cp79-evidence/*.json
+            cp79-evidence/*.jsonl
+            cp79-evidence/*.txt
+            cp79-evidence/*.log
+          if-no-files-found: warn

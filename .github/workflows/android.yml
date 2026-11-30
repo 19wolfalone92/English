@@ -224,7 +224,8 @@ jobs:
           test -f "$ANDROID_HOME/platforms/android-35/android.jar"
           test -x "$ANDROID_HOME/build-tools/35.0.0/apksigner"
           test -x "$ANDROID_HOME/build-tools/35.0.0/zipalign"
-          grep -E '^Pkg.Revision[[:space:]]*=[[:space:]]*27\.2\.12479018
+          grep -Fx 'Pkg.Revision = 27.2.12479018' "$ANDROID_HOME/ndk/27.2.12479018/source.properties"
+          "$ANDROID_HOME/cmake/3.22.1/bin/cmake" --version
       - name: Run Android lint, unit tests and build
         run: gradle --no-daemon -PwolfieLlamaSource="$GITHUB_WORKSPACE/research-models/llama-source" :app:lintDebug :app:testDebugUnitTest :app:assembleDebug :app:assemblePreview
       - name: Verify release signing fails closed without owner inputs

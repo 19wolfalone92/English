@@ -55,6 +55,7 @@ jobs:
           set -euo pipefail
           test -c /dev/kvm
           sudo chmod a+rw /dev/kvm
+          test -r /dev/kvm && test -w /dev/kvm
           sdkmanager --list > native-evidence/sdk-packages.txt
           image="$(python3 - <<'PY'
           import re
@@ -71,20 +72,40 @@ jobs:
           PY
           )"
           printf '%s\n' "$image" | tee native-evidence/system-image.txt
+          test "$image" = 'system-images;android-35;google_apis_playstore_ps16k;x86_64'
           sdkmanager --install "$image"
           printf 'no\n' | avdmanager create avd -n wolfie16k -k "$image" --force
-          nohup "$ANDROID_HOME/emulator/emulator" -avd wolfie16k -no-window -no-audio -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 4096 -cores 2 -partition-size 8192 > native-evidence/emulator.log 2>&1 &
       - name: Require actual 16384-byte Android runtime and launch
         shell: bash
         run: |
           set -euo pipefail
+          emulator="$ANDROID_HOME/emulator/emulator"
+          "$emulator" -version | tee native-evidence/emulator-version.txt
+          "$emulator" -accel-check | tee native-evidence/accel-check.txt
+          ls -l /dev/kvm | tee native-evidence/kvm.txt
+          "$emulator" -list-avds | tee native-evidence/avds.txt
           adb start-server
-          timeout 300 adb wait-for-device
+          "$emulator" -avd wolfie16k -port 5554 -no-window -no-audio -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 4096 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
+          pid=$!
+          echo "$pid" > native-evidence/emulator.pid
           for i in $(seq 1 150); do
-            if [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ]; then break; fi
+            if ! kill -0 "$pid" 2>/dev/null; then
+              echo "::error::Emulator process terminated before boot"
+              tail -100 native-evidence/emulator.log
+              exit 1
+            fi
+            adb devices -l >> native-evidence/adb-poll.txt
+            if [ "$(timeout 5 adb -s emulator-5554 shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)" = 1 ]; then break; fi
             sleep 2
           done
-          test "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1
+          if [ "$(timeout 5 adb -s emulator-5554 shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)" != 1 ]; then
+            echo "::error::Emulator did not complete boot"
+            tail -100 native-evidence/emulator.log
+            exit 1
+          fi
+          echo "ANDROID_SERIAL=emulator-5554" >> "$GITHUB_ENV"
+          export ANDROID_SERIAL=emulator-5554
+          adb devices -l | tee native-evidence/adb-devices.txt
           adb shell getconf PAGE_SIZE | tr -d '\r' | tee native-evidence/page-size.txt
           grep -Fx 16384 native-evidence/page-size.txt
           adb shell getprop ro.build.version.sdk | tr -d '\r' | tee native-evidence/api.txt
@@ -123,6 +144,8 @@ jobs:
         shell: bash
         run: |
           mkdir -p native-evidence
+          adb devices -l > native-evidence/adb-final.txt 2>&1 || true
+          if [ -f native-evidence/emulator.log ]; then tail -100 native-evidence/emulator.log; fi
           timeout 20 adb logcat -d -t 3000 > native-evidence/logcat.txt 2>&1 || true
           timeout 20 adb shell dumpsys meminfo com.wolfie.english > native-evidence/meminfo.txt 2>&1 || true
       - uses: actions/upload-artifact@v4

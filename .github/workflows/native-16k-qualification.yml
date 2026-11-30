@@ -70,32 +70,37 @@ jobs:
           "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -P 16 -v 4 "$apk" > native-evidence/zipalign.txt
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" > native-evidence/cert.txt
           sha256sum "$apk" > native-evidence/apk.sha256
-      - name: Resolve genuine x86_64 16 KiB Android 15 image
+      - name: Create and independently verify genuine 16 KiB AVD
         shell: bash
         run: |
           set -euo pipefail
-          test -c /dev/kvm
-          sudo chmod a+rw /dev/kvm
-          test -r /dev/kvm && test -w /dev/kvm
-          sdkmanager --list > native-evidence/sdk-packages.txt
-          image="$(python3 - <<'PY'
-          import re
-          paths=[]
-          for line in open('native-evidence/sdk-packages.txt'):
-              parts=[x.strip() for x in line.split('|')]
-              if len(parts)<3: continue
-              p=parts[0]
-              if p.startswith('system-images;android-35;') and p.endswith(';x86_64') and (re.search(r'16\s*k(?:b)?',p,re.I) or re.search(r'16\s*kb',parts[2],re.I)):
-                  paths.append(p)
-          paths=sorted(set(paths))
-          if not paths: raise SystemExit('No real x86_64 16 KiB Android 15 image')
-          print(paths[0])
-          PY
-          )"
-          printf '%s\n' "$image" | tee native-evidence/system-image.txt
-          test "$image" = 'system-images;android-35;google_apis_playstore_ps16k;x86_64'
-          sdkmanager --install "$image"
-          printf 'no\n' | avdmanager create avd -n wolfie16k -k "$image" --force
+          mkdir -p native-evidence
+          export ANDROID_USER_HOME="$RUNNER_TEMP/wolfie-android-user"
+          export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+          # Legacy tools resolve ANDROID_SDK_HOME as the parent of .android.
+          unset ANDROID_SDK_HOME
+          mkdir -p "$ANDROID_AVD_HOME"
+          printf '%s\n' "ANDROID_USER_HOME=$ANDROID_USER_HOME" "ANDROID_AVD_HOME=$ANDROID_AVD_HOME" >> "$GITHUB_ENV"
+          printf 'HOME=%s\nANDROID_USER_HOME=%s\nANDROID_AVD_HOME=%s\nANDROID_SDK_HOME=%s\n' "$HOME" "$ANDROID_USER_HOME" "$ANDROID_AVD_HOME" "${ANDROID_SDK_HOME:-unset}" | tee native-evidence/avd-env.txt
+          image='system-images;android-35;google_apis_playstore_ps16k;x86_64'
+          sdkmanager --sdk_root="$ANDROID_HOME" --install "$image" 2>&1 | tee native-evidence/image-install.txt
+          image_dir="$ANDROID_HOME/system-images/android-35/google_apis_playstore_ps16k/x86_64"
+          test -f "$image_dir/package.xml"
+          test -s "$image_dir/system.img"
+          manager="$(realpath "$(command -v avdmanager)")"
+          printf '%s\n' "$manager" | tee native-evidence/avdmanager-path.txt
+          cat "$(dirname "$manager")/../source.properties" | tee native-evidence/cmdline-tools-version.txt
+          printf 'no\n' | "$manager" create avd -n wolfie16k -k "$image" -p "$ANDROID_AVD_HOME/wolfie16k.avd" --force 2>&1 | tee native-evidence/avd-create.txt
+          find "$ANDROID_USER_HOME" "$HOME/.android" -maxdepth 3 -name 'wolfie16k*' -print 2>/dev/null | tee native-evidence/avd-locations.txt || true
+          test -s "$ANDROID_AVD_HOME/wolfie16k.ini"
+          test -s "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
+          cp "$ANDROID_AVD_HOME/wolfie16k.ini" native-evidence/avd.ini
+          cp "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini" native-evidence/avd-config.ini
+          grep -Fx "path=$ANDROID_AVD_HOME/wolfie16k.avd" native-evidence/avd.ini
+          grep -F 'system-images/android-35/google_apis_playstore_ps16k/x86_64' native-evidence/avd-config.ini
+          "$manager" list avd | tee native-evidence/avdmanager-list.txt
+          "$ANDROID_HOME/emulator/emulator" -list-avds | tee native-evidence/avds-created.txt
+          grep -Fx wolfie16k native-evidence/avds-created.txt
       - name: Require actual 16384-byte Android runtime and launch
         shell: bash
         run: |
@@ -104,7 +109,11 @@ jobs:
           "$emulator" -version | tee native-evidence/emulator-version.txt
           "$emulator" -accel-check | tee native-evidence/accel-check.txt
           ls -l /dev/kvm | tee native-evidence/kvm.txt
+          unset ANDROID_SDK_HOME
+          test -s "$ANDROID_AVD_HOME/wolfie16k.ini"
+          test -s "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
           "$emulator" -list-avds | tee native-evidence/avds.txt
+          grep -Fx wolfie16k native-evidence/avds.txt
           adb start-server
           "$emulator" -avd wolfie16k -port 5554 -no-window -no-audio -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 4096 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
           pid=$!

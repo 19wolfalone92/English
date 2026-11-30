@@ -32,6 +32,24 @@ jobs:
           persist-credentials: false
       - name: Provision NDK and CMake
         run: sdkmanager --install 'ndk;27.2.12479018' 'cmake;3.22.1' 'emulator'
+      - name: Install missing emulator host runtime dependency and verify dynamic linkage
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libpulse0
+          qemu="$ANDROID_HOME/emulator/qemu/linux-x86_64/qemu-system-x86_64"
+          test -x "$qemu"
+          mkdir -p native-evidence
+          libroot="$ANDROID_HOME/emulator/lib64"
+          test -d "$libroot"
+          bundled="$(find "$libroot" -type d -print | sort | paste -sd: -)"
+          LD_LIBRARY_PATH="$bundled${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" ldd "$qemu" | tee native-evidence/qemu-ldd.txt
+          if grep -F 'not found' native-evidence/qemu-ldd.txt; then
+            echo "::error::Unresolved emulator dynamic dependency"
+            exit 1
+          fi
+          "$ANDROID_HOME/emulator/emulator" -accel-check | tee native-evidence/prebuild-accel-check.txt
       - name: Build native instrumented research APK from actual product sources
         shell: bash
         run: |
@@ -75,19 +93,6 @@ jobs:
           test "$image" = 'system-images;android-35;google_apis_playstore_ps16k;x86_64'
           sdkmanager --install "$image"
           printf 'no\n' | avdmanager create avd -n wolfie16k -k "$image" --force
-      - name: Install missing emulator host runtime dependency and verify dynamic linkage
-        shell: bash
-        run: |
-          set -euo pipefail
-          sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends libpulse0
-          qemu="$ANDROID_HOME/emulator/qemu/linux-x86_64/qemu-system-x86_64"
-          test -x "$qemu"
-          ldd "$qemu" | tee native-evidence/qemu-ldd.txt
-          if grep -F 'not found' native-evidence/qemu-ldd.txt; then
-            echo "::error::Unresolved emulator dynamic dependency"
-            exit 1
-          fi
       - name: Require actual 16384-byte Android runtime and launch
         shell: bash
         run: |

@@ -1,0 +1,171 @@
+{
+  "checkpoint": "CP81-WIP",
+  "previous_revision": 80,
+  "release": "NO GO",
+  "version": "0.10.13",
+  "version_code": 39,
+  "qa_package": "com.wolfie.english.qa",
+  "counts": {
+    "PASS": 7,
+    "FAIL": 3,
+    "PARTIAL": 17,
+    "NOT TESTED": 2,
+    "UNVERIFIED": 3,
+    "BLOCKED": 1
+  },
+  "lab": {
+    "missing": [],
+    "unexpected": [],
+    "not_passed": [
+      "AI01",
+      "AI02",
+      "AI03",
+      "AI04",
+      "AI05",
+      "AI06",
+      "AI07",
+      "ASR",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "R06",
+      "R07",
+      "R08",
+      "R10"
+    ],
+    "declared_complete": false,
+    "scope": "supplied_statuses_not_independent_proof",
+    "request_id": "a24f3adf-25af-44ce-a16a-615e7c3dab2c"
+  },
+  "freeze": {
+    "feature": true,
+    "content": true
+  },
+  "pr5": "open, not merged",
+  "build": {
+    "prior_full": "cbf1242f448292ead63fd69d0b4ad7819e6d0319",
+    "integrated_gec": "b8fd5421e451d3c0de61e186befff254315191e6",
+    "run": 46529476993,
+    "job": 142239262080,
+    "conclusion": "success",
+    "page_size": 16384,
+    "tokenizer_parity": 23,
+    "actual_output": "We have three small dogs.",
+    "artifact": 15431901327,
+    "archive_sha256": "b99870daa718f4d1d3cebc9c49bc56b553e8b87b2fb1069236ec89cf6b2632da",
+    "apk_exported": false
+  },
+  "qwen": {
+    "old_run": 46522024300,
+    "conclusion": "cancelled",
+    "artifact": 15429168875,
+    "archive_sha256": "9a5c62a70979bcf164d7c9982d5ac93a64819188109c96d12040e3dd738a6301",
+    "retry_commit": "8056f67b71b808d1b2ef22b64c11136e9eb93467",
+    "run": 46528321771,
+    "job": 142235229748,
+    "status": "in_progress"
+  },
+  "speech": {
+    "commit": "a295ae18e878f615b8d1d335b6220b5e736e3894",
+    "run": 46529400801,
+    "job": 142238997003,
+    "result": "failure",
+    "artifact": 15431023494,
+    "archive_sha256": "7b1c1fa1fc130b21c9b90654f644ece07ae188b624da0addcdffa11ae28b6f93",
+    "diagnosis_run": 46530275611,
+    "diagnosis": "lowmemorykiller killed com.wolfie.english to free 272628kB RSS, min watermark breached",
+    "fix_commit": "9cab605616d3b7433445e88cf28604af5733af37",
+    "fix_tree": "8c749fe0269126dc958c93b7cc817536a2fd24ec",
+    "retry_run": 46531180257,
+    "status": "in_progress"
+  },
+  "assessment": {
+    "commit": "30192106e07e7ede35aeb9ed7a49e6d14925bf3a",
+    "run": 46530521644,
+    "gec_job": 142242893524,
+    "teacher_job": 142242894161,
+    "technical_ci": "success",
+    "teacher_exam": "FAIL",
+    "keyed_pass": 7,
+    "keyed_total": 12,
+    "open_review_required": 6,
+    "jfleg_rows": 747,
+    "failures": 0,
+    "identity_gleu": 0.40537312091255384,
+    "raw_gleu": 0.41539728359807865,
+    "screen_gleu": 0.4086499106150672,
+    "raw_false_edits": 182,
+    "screen_false_edits": 173,
+    "reference_clean": 182,
+    "raw_exact": 0,
+    "screen_exact": 9,
+    "scope": "Previously used JFLEG model-selection corpus, not independent final holdout; strict exact metric not normalized",
+    "artifacts": [
+      {
+        "id": 15432126318,
+        "sha256": "24007af79b3ee6a1e0763b0c3522fd3559c68d412f16008e443e1af11c6914cc"
+      },
+      {
+        "id": 15431446404,
+        "sha256": "dfb1cde5af2e6900c059293c8e7b75c42817f52f9aded02f5658b653fd3aa9cf"
+      }
+    ]
+  },
+  "qa": {
+    "commit": "15c3a7e5486d1c7cdd5395c4065670efc0552869",
+    "status": "blocked",
+    "reason": "environment/secret endpoint unsupported; owner recovery and cert not available; full integrated workflow not reviewed",
+    "permanent_apk": false
+  },
+  "library": {
+    "folder": "/Wolfie English/Engineering/CP81",
+    "files": [
+      {
+        "name": "Wolfie-0.10.13-debug-CI.zip",
+        "library_id": "libfile_ab54e2f8ea548191be12ee80ccf8c885",
+        "sha256": "a3788490e2156ec3756edf8cb6c135e8df771a36150dd65ce0abda356b85d531"
+      },
+      {
+        "name": "Wolfie-CP79-GEC-pinned-inputs.zip",
+        "library_id": "libfile_b413b90ecab081918c045175f33e3394",
+        "sha256": "cdc21bd45bc6f134837be4c366c2786bdb5e96516b79d38eaaf8e742b2abd552"
+      },
+      {
+        "name": "Wolfie-CP79-immutable-artifact-audit.zip",
+        "library_id": "libfile_c889fecdec888191a4c279e350210bb1",
+        "sha256": "1fbb94a80855d647bc24d5c2e7966cd1be3cbef3d66e3978c44571bcc67876fc"
+      },
+      {
+        "name": "Wolfie-CP79-Android-GEC-evidence.zip",
+        "library_id": "libfile_85367614ac8481918ab5e09f94282578",
+        "sha256": "92194fe1d867446a844140e372d73a157cae610cecabc37b3c882bfeebb429e8"
+      },
+      {
+        "name": "Wolfie-CP79-Qwen-cancelled-evidence.zip",
+        "library_id": "libfile_85d3764233b481918b228b77b4f947ff",
+        "sha256": "9a5c62a70979bcf164d7c9982d5ac93a64819188109c96d12040e3dd738a6301"
+      }
+    ],
+    "scope": "exact snapshot uploads and metadata readback; local rehash unavailable"
+  },
+  "blockers": [
+    "permanent owner signature",
+    "Qwen Android strict qualification",
+    "speech inference after LMKD",
+    "full teacher integration",
+    "independent human educational review",
+    "physical device/update test",
+    "local executor ClientError; Heavy Executor not connected"
+  ]
+}

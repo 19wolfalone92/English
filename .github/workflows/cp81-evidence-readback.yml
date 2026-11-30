@@ -1,0 +1,42 @@
+name: CP81 original evidence readback and diagnostic syntax
+on:
+  push:
+    branches: ['recovery/wolfie-cp76-evidence-20261130']
+    paths: ['.github/workflows/cp81-evidence-readback.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify original integrated and speech retry archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p audit
+          for pair in 15431901327:b99870daa718f4d1d3cebc9c49bc56b553e8b87b2fb1069236ec89cf6b2632da 15431907549:23c387bb9d5aec39f81f9f5e34c13c29020a6a901f409a3eca4d0c45b240562d; do
+            id="${pair%:*}"; sha="${pair#*:}"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "audit/$id.zip"
+            printf '%s  %s\n' "$sha" "audit/$id.zip" | sha256sum -c
+          done
+          python3 - <<'PY'
+          import zipfile,pathlib,re
+          for p in sorted(pathlib.Path('audit').glob('*.zip')):
+            with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              print('ARCHIVE',p.name)
+              for n in z.namelist():
+                b=n.rsplit('/',1)[-1]
+                if b in ('apk.sha256','cert.txt','commit.txt','page-size.txt','instrumentation.txt','gec-output.txt','host-memory.txt','launch.txt','crash.txt','logcat.txt'):
+                  s=z.read(n).decode(errors='replace')
+                  if b in ('crash.txt','logcat.txt'): s='\n'.join(l for l in s.splitlines() if re.search(r'lowmemorykiller|lmkd|FATAL EXCEPTION|system_server.*(died|kill|fatal)|Broken pipe|OutOfMemory|Fatal signal',l,re.I))[-10000:]
+                  print(b,s[:12000])
+          PY
+          bash -n scripts/cp81-device-snapshot.sh

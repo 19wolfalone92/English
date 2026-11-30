@@ -5,6 +5,11 @@ def ownerReleaseStorePassword = System.getenv('WOLFIE_RELEASE_STORE_PASSWORD')?.
 def ownerReleaseKeyAlias = System.getenv('WOLFIE_RELEASE_KEY_ALIAS')?.trim()
 def ownerReleaseKeyPassword = System.getenv('WOLFIE_RELEASE_KEY_PASSWORD')?.trim()
 def ownerReleaseSigningConfigured = [ownerReleaseStoreFile, ownerReleaseStorePassword, ownerReleaseKeyAlias, ownerReleaseKeyPassword].every { it != null && !it.isEmpty() }
+def ownerQaStoreFile = System.getenv('WOLFIE_QA_STORE_FILE')?.trim()
+def ownerQaStorePassword = System.getenv('WOLFIE_QA_STORE_PASSWORD')?.trim()
+def ownerQaKeyAlias = System.getenv('WOLFIE_QA_KEY_ALIAS')?.trim()
+def ownerQaKeyPassword = System.getenv('WOLFIE_QA_KEY_PASSWORD')?.trim()
+def ownerQaSigningConfigured = [ownerQaStoreFile, ownerQaStorePassword, ownerQaKeyAlias, ownerQaKeyPassword].every { it != null && !it.isEmpty() }
 android {
     namespace 'com.wolfie.english'
     compileSdk 35
@@ -28,6 +33,14 @@ android {
         externalNativeBuild { cmake { path file('src/main/cpp/CMakeLists.txt'); version '3.22.1' } }
     }
     signingConfigs {
+        if (ownerQaSigningConfigured) {
+            create('ownerQa') {
+                storeFile file(ownerQaStoreFile)
+                storePassword ownerQaStorePassword
+                keyAlias ownerQaKeyAlias
+                keyPassword ownerQaKeyPassword
+            }
+        }
         if (ownerReleaseSigningConfigured) {
             create('ownerRelease') {
                 storeFile file(ownerReleaseStoreFile)
@@ -43,6 +56,16 @@ android {
             if (ownerReleaseSigningConfigured) {
                 signingConfig signingConfigs.getByName('ownerRelease')
             }
+        }
+        // Independent, non-debuggable QA identity. Never inherit a debug or main release signer.
+        qa {
+            initWith release
+            applicationIdSuffix '.qa'
+            versionNameSuffix '-qa'
+            manifestPlaceholders = [appLabel: 'Wolfie English QA']
+            matchingFallbacks = ['release']
+            debuggable false
+            signingConfig = ownerQaSigningConfigured ? signingConfigs.getByName('ownerQa') : null
         }
         preview {
             initWith debug
@@ -91,5 +114,29 @@ tasks.register('verifyNativeReleaseConfiguration') {
                 !project.file(project.property('wolfieLlamaSource')).isDirectory()) {
             throw new GradleException('WOLFIE_NATIVE_SOURCE_NOT_CONFIGURED')
         }
+    }
+}
+
+tasks.register('verifyQaSigningConfiguration') {
+    group = 'verification'
+    description = 'Requires a separate owner-controlled permanent QA keystore.'
+    doLast {
+        if (!ownerQaSigningConfigured) {
+            throw new GradleException('WOLFIE_QA_SIGNING_NOT_CONFIGURED')
+        }
+        def keystore = project.file(ownerQaStoreFile)
+        if (!keystore.isFile() || !keystore.canRead()) {
+            throw new GradleException('WOLFIE_QA_KEYSTORE_NOT_READABLE')
+        }
+        if (ownerReleaseSigningConfigured && keystore.canonicalFile == project.file(ownerReleaseStoreFile).canonicalFile) {
+            throw new GradleException('WOLFIE_QA_KEYSTORE_MUST_BE_SEPARATE')
+        }
+    }
+}
+
+tasks.configureEach { task ->
+    if (task.name in ['assembleQa', 'packageQa', 'bundleQa']) {
+        task.dependsOn('verifyQaSigningConfiguration')
+        task.dependsOn('verifyNativeReleaseConfiguration')
     }
 }

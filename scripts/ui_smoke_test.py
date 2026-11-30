@@ -26,21 +26,31 @@ async def main():
     await page.screenshot(path=str(SCREENSHOTS/f'home-{width}-light.png'))
     await page.locator('#open-diagnostic').click()
     await page.locator('[data-diag-level="A2"]').click()
+    # Authored-v3 replaced the old 8-question screening route; keep the exact new gate.
+    form=await page.evaluate("""()=>{const a=JSON.parse(localStorage.getItem('wolfie-progress')).diagnostic.active;const f=window.WOLFIE_DIAGNOSTIC.forms.find(x=>x.id===a.formId);return {id:f.id,count:f.items.length,first:f.items[0].id,listening:f.items.filter(q=>q.skill==='Listening').length}}""")
+    assert form['id']=='diagnostic-A2-a-v3' and form['count']==24 and form['listening']==6,form
     await page.screenshot(path=str(SCREENSHOTS/f'diagnostic-{width}-light.png'))
     await page.locator('[name="diag-choice"]').nth(1).check()
     await page.locator('#diag-next').click()
     await page.reload(wait_until='networkidle')
     await page.locator('#open-diagnostic').click()
     await page.locator('#diag-resume').click()
-    assert await page.get_by_text('2/8',exact=False).is_visible()
-    for _ in range(7):await page.locator('#diag-skip').click()
+    resumed=await page.evaluate("JSON.parse(localStorage.getItem('wolfie-progress')).diagnostic.active")
+    assert resumed['formId']==form['id'] and resumed['index']==1 and resumed['answers'][form['first']]==1,resumed
+    assert await page.get_by_text('A2 · 2/24',exact=False).is_visible()
+    for _ in range(form['count']-1):await page.locator('#diag-skip').click()
+    assert await page.get_by_role('heading',name='Свободные ответы',exact=True).is_visible()
     await page.locator('#diag-writing').fill('A draft for a teacher.')
     await page.locator('#diag-finish').click()
-    assert await page.get_by_text('Listening · Speaking · Writing — не оценены').is_visible()
+    assert await page.get_by_text('Speaking · Writing — не оценены',exact=True).is_visible()
+    rec=await page.evaluate("JSON.parse(localStorage.getItem('wolfie-progress')).diagnostic.history.at(-1)")
+    assert rec['formId']==form['id'] and len(rec['answers'])==24 and rec['writing']=='A draft for a teacher.' and rec['speaking']=='',rec
+    assert rec['report']['stats']['Listening']=={'correct':0,'total':6} and rec['report']['listeningRequested']==0,rec
+    assert rec['report']['unassessed']==['Speaking','Writing'] and rec['report']['qualification']=='authored-practice-exam-not-CEFR',rec
     await page.locator('#diag-menu').click()
     await page.locator('[data-diag-level="A2"]').click()
     active=await page.evaluate("JSON.parse(localStorage.getItem('wolfie-progress')).diagnostic.active.formId")
-    assert active=='diagnostic-A2-b'
+    assert active=='diagnostic-A2-b-v3'
     await page.locator('#diag-back').click()
     assert await page.locator('[data-course="1"]').is_enabled()
     month=page.locator('.course-month').first

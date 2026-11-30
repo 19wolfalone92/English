@@ -1,0 +1,67 @@
+name: CP81 verify exported integrated debug APK
+on:
+  push:
+    branches: ['recovery/wolfie-cp76-evidence-20261130']
+    paths: ['.github/workflows/cp81-export-audit.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Fetch and verify exact exported archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p audit
+          curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15433141216/zip" -o audit/export.zip
+          echo '317f10d48a7841ed9ace9b838b4a866c2ee96ab5d8af602aa10d7bc079f9c304  audit/export.zip' | sha256sum -c
+          python3 - <<'PY'
+          import hashlib,zipfile,pathlib,json,collections
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          with zipfile.ZipFile('audit/export.zip') as z:
+              assert z.testzip() is None
+              files={pathlib.PurePosixPath(n).name:n for n in z.namelist() if not n.endswith('/')}
+              assert {'app-debug.apk','apk.sha256','cert.txt','commit.txt'}<=files.keys()
+              apk=z.read(files['app-debug.apk']);digest=sha(apk)
+              assert z.read(files['apk.sha256']).decode().split()[0]==digest
+              assert z.read(files['commit.txt']).decode().strip()=='80a7a26c0a184eae93caf9f09339815f8acf43a2'
+              pathlib.Path('audit/app-debug.apk').write_bytes(apk)
+              cert=z.read(files['cert.txt']).decode()
+              print('APK_SHA256',digest,'APK_BYTES',len(apk))
+              print(cert)
+              pathlib.Path('audit/build-identity.json').write_text(json.dumps(dict(apk_sha256=digest,apk_bytes=len(apk),commit='80a7a26c0a184eae93caf9f09339815f8acf43a2',certificate_report=cert),indent=2))
+          with zipfile.ZipFile('audit/app-debug.apk') as z:
+              assert z.testzip() is None
+              groups=collections.defaultdict(list);sizes=collections.Counter()
+              for i in z.infolist():
+                  if i.is_dir():continue
+                  b=z.read(i);groups[sha(b)].append((i.filename,i.file_size,i.compress_size))
+                  k='/'.join(i.filename.split('/')[:2]);sizes[k]+=i.compress_size
+              dup=[v for v in groups.values() if len(v)>1 and v[0][1]>0]
+              result=dict(top_compressed=sizes.most_common(20),duplicate_groups=len(dup),duplicate_uncompressed_bytes=sum(sum(x[1] for x in v[1:]) for v in dup),duplicate_compressed_bytes=sum(sum(x[2] for x in v[1:]) for v in dup),scope='Exact byte duplicates only; not all safe to remove; ZIP alignment overhead excluded')
+              pathlib.Path('audit/apk-inventory.json').write_text(json.dumps(result,indent=2))
+              print('APK_INVENTORY',json.dumps(result))
+          PY
+      - uses: android-actions/setup-android@07976c6290703d34c16d382cb36445f98bb43b1f
+        with:
+          packages: 'build-tools;35.0.0'
+      - name: Official verifier against exported bytes
+        run: |
+          set -euo pipefail
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs audit/app-debug.apk | tee audit/verified-cert.txt
+          "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -P 16 -v 4 audit/app-debug.apk > audit/zipalign.txt
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging audit/app-debug.apk > audit/badging.txt
+          head -1 audit/badging.txt
+          grep -F "package: name='com.wolfie.english' versionCode='39' versionName='0.10.13'" audit/badging.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP81-export-audit
+          path: |
+            audit/*.json
+            audit/*.txt
+          if-no-files-found: warn

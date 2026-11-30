@@ -5,9 +5,9 @@
   "feature_freeze": true,
   "content_freeze": true,
   "counts": {
-    "PASS": 6,
+    "PASS": 7,
     "FAIL": 3,
-    "PARTIAL": 18,
+    "PARTIAL": 17,
     "NOT TESTED": 2,
     "UNVERIFIED": 3,
     "BLOCKED": 1
@@ -108,8 +108,20 @@
     "android_tree": "a6770e685aeca7945b0aeb057561bf0fc2726a99",
     "android_run": 46524380781,
     "android_job": 142221365704,
-    "android_status": "IN_PROGRESS",
-    "scope": "ASCII opt-in GEC; no product integration or independent exam claim"
+    "android_status": "SUCCESS",
+    "scope": "ASCII opt-in GEC; no product integration or independent exam claim",
+    "android_artifact": 15430210056,
+    "android_archive_sha256": "92194fe1d867446a844140e372d73a157cae610cecabc37b3c882bfeebb429e8",
+    "android_page_size": 16384,
+    "android_test": "OK (1 test); five exact tokenizer and generated-text comparisons, cancellation, repeat generation, unsupported Unicode rejection; raw output in artifact (downloaded, not independently extracted)",
+    "android_outputs": [
+      "The students were ready for the class.",
+      "I bought two books yesterday.",
+      "We have three small dogs.",
+      "My friend walks to school.",
+      "I don't work on Sundays."
+    ],
+    "android_scope": "Opt-in research build; no product integration, no independent exam, no full Unicode qualification"
   },
   "remaining": {
     "asr": "CT2 weights not yet Android integrated",
@@ -149,11 +161,10 @@
       "R06",
       "R07",
       "R08",
-      "R09",
       "R10"
     ],
     "declared_complete": false,
     "scope": "supplied_statuses_not_independent_proof",
-    "request_id": "c7742275-0f66-4fbb-a52c-8abd74177657"
+    "request_id": "276766a5-dffe-4cba-9d20-fdb7ef951df7"
   }
 }

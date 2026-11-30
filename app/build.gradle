@@ -6,6 +6,10 @@ def ownerReleaseKeyAlias = System.getenv('WOLFIE_RELEASE_KEY_ALIAS')?.trim()
 def ownerReleaseKeyPassword = System.getenv('WOLFIE_RELEASE_KEY_PASSWORD')?.trim()
 def ownerReleaseSigningConfigured = [ownerReleaseStoreFile, ownerReleaseStorePassword, ownerReleaseKeyAlias, ownerReleaseKeyPassword].every { it != null && !it.isEmpty() }
 android {
+    if (project.hasProperty('wolfieSpeech')) {
+        sourceSets.main.java.srcDir 'src/speech/java'
+        sourceSets.androidTest.java.srcDir 'src/speechAndroidTest/java'
+    }
     namespace 'com.wolfie.english'
     compileSdk 35
     defaultConfig {
@@ -55,6 +59,10 @@ android {
 }
 
 dependencies {
+    if (project.hasProperty('wolfieSpeech')) {
+        implementation files('libs/sherpa-onnx.aar')
+        implementation 'org.jetbrains.kotlin:kotlin-stdlib:2.1.0'
+    }
     testImplementation 'junit:junit:4.13.2'
     androidTestImplementation 'androidx.test:core:1.6.1'
     androidTestImplementation 'androidx.test:runner:1.6.2'

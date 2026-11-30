@@ -1,6 +1,6 @@
 {
-  "checkpoint": "CP81-QUALIFICATION-PARTIAL",
-  "previous_revision": 81,
+  "checkpoint": "CP81-EXPORTED-GEC-PARTIAL",
+  "previous_revision": 82,
   "release": "NO GO",
   "version": "0.10.13",
   "version_code": 39,
@@ -72,7 +72,26 @@
     "export_commit": "80a7a26c0a184eae93caf9f09339815f8acf43a2",
     "export_run": 46531697333,
     "export_job": 142247006678,
-    "export_status": "in_progress"
+    "export_status": "SUCCESS",
+    "exported": {
+      "artifact": 15433141216,
+      "archive_sha256": "317f10d48a7841ed9ace9b838b4a866c2ee96ab5d8af602aa10d7bc079f9c304",
+      "archive_bytes": 314228675,
+      "apk_sha256": "20fcd6f6b5b6bae46f33d1c08701f5d5e75cb4e4a56697aae6cd909a86928b6e",
+      "apk_bytes": 405337248,
+      "debug_certificate_sha256": "1fc816b84dc8b0a6ff535a3812c4a24a4df2d8585414a6a697d13615cdc45bb9",
+      "package": "com.wolfie.english",
+      "version": "0.10.13",
+      "version_code": 39,
+      "audit_run": 46532975761,
+      "audit_job": 142251459912,
+      "audit_artifact": 15433322079,
+      "audit_archive_sha256": "ffe62a2f3a9ed5c2cf63ea3844f98c6c7862a9aeac84dd61ba49eb27df9c4ea1",
+      "library_id": "libfile_a894cfd0e42881918117b67cc8008e5d",
+      "actual_16k": true,
+      "gec_test": "OK (1 test); 23 parity cases",
+      "owner_signed": false
+    }
   },
   "qwen": {
     "old_run": 46522024300,
@@ -230,9 +249,14 @@
         "name": "CP81-frozen-JFLEG.zip",
         "library_id": "libfile_1ce823bcf4dc81919c2a06b60087b08e",
         "sha256": "dfb1cde5af2e6900c059293c8e7b75c42817f52f9aded02f5658b653fd3aa9cf"
+      },
+      {
+        "name": "Wolfie-0.10.13-CP81-integrated-GEC-debug-NOT-QA.zip",
+        "library_id": "libfile_a894cfd0e42881918117b67cc8008e5d",
+        "sha256": "317f10d48a7841ed9ace9b838b4a866c2ee96ab5d8af602aa10d7bc079f9c304"
       }
     ],
-    "scope": "ten exact snapshot uploads, all ten metadata entries read back; local rehash unavailable"
+    "scope": "eleven exact snapshot uploads, all eleven metadata entries read back; exported APK and archive independently hashed in CI; local rehash unavailable"
   },
   "blockers": [
     "permanent owner signature",
@@ -251,5 +275,17 @@
     "syntax_run": 46532005661,
     "syntax": "PASS",
     "scope": "read-only snapshot; not a physical qualification"
+  },
+  "inventory": {
+    "apk_bytes": 405337248,
+    "reading_audio_compressed": 131089106,
+    "context_audio_compressed": 59392690,
+    "main_neural_compressed": 58644428,
+    "x86_64_compressed": 57518032,
+    "arm64_compressed": 48578184,
+    "gec_compressed": 26326704,
+    "duplicate_groups": 3,
+    "duplicate_compressed_bytes": 27546,
+    "scope": "Exact byte duplicates only, no deletion; arm64-only packaging possible but not built/tested"
   }
 }

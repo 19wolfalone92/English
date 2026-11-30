@@ -35,6 +35,7 @@ android {
     signingConfigs {
         if (ownerQaSigningConfigured) {
             create('ownerQa') {
+                storeType 'PKCS12'
                 storeFile file(ownerQaStoreFile)
                 storePassword ownerQaStorePassword
                 keyAlias ownerQaKeyAlias

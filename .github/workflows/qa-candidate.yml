@@ -31,62 +31,21 @@ jobs:
           [[ "$WOLFIE_QA_BACKUP_ATTESTED" == "true" ]] || { echo "::error::Owner backup recovery attestation missing"; exit 1; }
           echo "QA prerequisites present; this is not independent proof of backup recovery."
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Generate frozen main-route neural build inputs
+      - name: Restore exact verified frozen audio from successful CI artifact
         env:
-          ORT_DISABLE_TELEMETRY: '1'
+          GH_TOKEN: ${{ github.token }}
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends ffmpeg
-          python3 -m pip install piper-tts==1.8.0 onnxruntime==1.32.0 numpy==2.5.5
-          python3 scripts/fetch_main_neural_models_112.py
-          python3 scripts/build_main_neural_112.py
-          python3 scripts/import_main_neural.py research-evidence/main-neural
-      - name: Build offline synthetic dialogue audio
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends espeak ffmpeg
-          python3 scripts/build_context_audio.py
-          python3 scripts/compile_foundations_104.py --check
-          python3 scripts/compile_rza_depth_104.py --check
-          python3 scripts/build_foundation_audio.py
-          python3 scripts/compile_foundation_practice_105.py --check
-          python3 scripts/build_foundation_practice_audio.py
-      # The pilot is a qualified immutable research artifact, not a network dependency in the APK.
-      - name: Fetch qualified neural pilot
-        uses: actions/download-artifact@v4
-        with:
-          name: Wolfie-neural-audio-comparison-v2
-          path: research-models/neural-pilot
-          run-id: 46003216202
-          github-token: ${{ github.token }}
-      - name: Verify and package actual neural recordings
-        run: python3 scripts/import_neural_pilot.py research-models/neural-pilot
-      - name: Fetch pinned month 01 neural shard 0
-        uses: actions/download-artifact@v4
-        with:
-          name: Wolfie-neural-month01-0
-          path: research-models/neural-month01/0
-          run-id: 46071941627
-          github-token: ${{ github.token }}
-      - name: Fetch pinned month 01 neural shard 1
-        uses: actions/download-artifact@v4
-        with:
-          name: Wolfie-neural-month01-1
-          path: research-models/neural-month01/1
-          run-id: 46071941627
-          github-token: ${{ github.token }}
-      - name: Fetch pinned month 01 neural shard 2
-        uses: actions/download-artifact@v4
-        with:
-          name: Wolfie-neural-month01-resumed-2
-          path: research-models/neural-month01/2
-          run-id: 46072326239
-          github-token: ${{ github.token }}
-      - name: Verify and package 21 new neural dialogues
-        run: python3 scripts/import_neural_month01.py research-models/neural-month01/0 research-models/neural-month01/1 research-models/neural-month01/2
+          set -euo pipefail
+          curl --fail --silent --show-error --location --retry 2 --max-time 180 \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15427087750/zip" -o "$RUNNER_TEMP/wolfie-frozen-audio.zip"
+          python3 scripts/restore_frozen_audio_from_apk.py --archive "$RUNNER_TEMP/wolfie-frozen-audio.zip" --variant debug --out "$RUNNER_TEMP/frozen-audio" --restore
+          rm -f "$RUNNER_TEMP/wolfie-frozen-audio.zip" "$RUNNER_TEMP/frozen-audio/app-debug.apk"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -149,11 +108,11 @@ jobs:
             fi
           done
           umask 077
-          printf '%s' "$WOLFIE_QA_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/wolfie-qa.jks"
-          chmod 600 "$RUNNER_TEMP/wolfie-qa.jks"
-          actual="$(keytool -exportcert -keystore "$RUNNER_TEMP/wolfie-qa.jks" -alias "$WOLFIE_QA_KEY_ALIAS" -storepass:env WOLFIE_QA_STORE_PASSWORD | sha256sum | cut -d' ' -f1)"
+          printf '%s' "$WOLFIE_QA_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/wolfie-qa.p12"
+          chmod 600 "$RUNNER_TEMP/wolfie-qa.p12"
+          actual="$(keytool -exportcert -storetype PKCS12 -keystore "$RUNNER_TEMP/wolfie-qa.p12" -alias "$WOLFIE_QA_KEY_ALIAS" -storepass:env WOLFIE_QA_STORE_PASSWORD | sha256sum | cut -d' ' -f1)"
           test "$actual" = "$WOLFIE_QA_CERT_SHA256" || { echo "::error::QA keystore certificate does not match pinned owner fingerprint"; exit 1; }
-          echo "WOLFIE_QA_STORE_FILE=$RUNNER_TEMP/wolfie-qa.jks" >> "$GITHUB_ENV"
+          echo "WOLFIE_QA_STORE_FILE=$RUNNER_TEMP/wolfie-qa.p12" >> "$GITHUB_ENV"
       - name: Build owner-signed QA APK
         env:
           WOLFIE_QA_STORE_PASSWORD: ${{ secrets.WOLFIE_QA_STORE_PASSWORD }}
@@ -183,7 +142,7 @@ jobs:
             exit 1
           fi
           case "$actual" in
-            263c2e87aeefa7636ac6a3f5fe0a1b684838c37799f0f3ef2c0f5fbcb65e5364|e4e879d9d584173d47041574065f55f245be267be9d84eb984d7f37040b21593)
+            263c2e87aeefa7636ac6a3f5fe0a1b684838c37799f0f3ef2c0f5fbcb65e5364|e4e879d9d584173d47041574065f55f245be267be9d84eb984d7f37040b21593|ca45489f17149219a5f729f28373f4a91de9988edc261f9817ccad98e6471fcc)
               echo "::error::QA certificate matches a historical test/Preview identity"; exit 1 ;;
           esac
           "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging app-qa.apk > app-qa.badging.txt
@@ -200,7 +159,7 @@ jobs:
       - name: Remove temporary runner copy of QA key
         if: always()
         shell: bash
-        run: rm -f "$RUNNER_TEMP/wolfie-qa.jks"
+        run: rm -f "$RUNNER_TEMP/wolfie-qa.p12"
       - uses: actions/upload-artifact@v4
         with:
           name: Wolfie-English-owner-signed-qa

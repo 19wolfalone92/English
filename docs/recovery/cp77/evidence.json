@@ -39,10 +39,10 @@
     ]
   },
   "native": {
-    "sha": "d8dcd52ab4f697a768a26bf881cb4337a6d96c6b",
-    "blob": "1d3d294871dffe7b50d1babe8ea661bc78c3ed12",
-    "run": 46519056374,
-    "job": 142202526758,
+    "sha": "22cd9ccf99655e6c6512bff6dc6a3f6d479db230",
+    "blob": "3a3eb6db013babd6248b92aeac9969bf32bd7ab5",
+    "run": 46520262387,
+    "job": 142206787997,
     "status": "in_progress",
     "prior_failure": {
       "run": 46509467877,
@@ -60,7 +60,30 @@
       "artifact_sha256": "9ba95c8a461031367952cdfac6ebd49f6e25e0565becd452114e0fedc98c4358"
     },
     "page_size": null,
-    "inference": null
+    "inference": null,
+    "followup": [
+      {
+        "run": 46519056374,
+        "job": 142202526758,
+        "commit": "d8dcd52ab4f697a768a26bf881cb4337a6d96c6b",
+        "conclusion": "failure",
+        "libpulse": "resolved",
+        "error": "ldd invoked without emulator bundled library search path",
+        "artifact": 15427340419,
+        "artifact_sha256": "d5b6fa8918d830f331a6e150bcfc8a5387e68a21458251a513d626463ac6f23c"
+      },
+      {
+        "run": 46519833666,
+        "job": 142205284482,
+        "commit": "7e996de31106129caa9b4db3326d4b499a9e5ecb",
+        "conclusion": "failure",
+        "linkage": "no unresolved libraries with bundled search path",
+        "exit": 11,
+        "error": "KVM preflight before permission setup",
+        "artifact": 15427195960,
+        "artifact_sha256": "1c00d1590a1fbf8724b1c839afd6d6c1973556dd3997d76b01c1981b81d6686b"
+      }
+    ]
   },
   "device": {
     "run": 46510161048,
@@ -83,7 +106,7 @@
     "scope": "debug emulator qualification, not owner signed QA or physical device"
   },
   "qa": {
-    "sha": "19420a6656d21c5981ded576b8e71002421ee426",
+    "sha": "19feceaa4baa13bda076c6d52ced1ac8ef50739e",
     "workflow_blob": "69b2633077aee0d546783b085ccad1b8e1102465",
     "package": "com.wolfie.english.qa",
     "version": "0.10.13-qa",
@@ -95,7 +118,8 @@
     "apk": null,
     "backup": null,
     "install": null,
-    "upgrade": null
+    "upgrade": null,
+    "owner_doc_blob": "d0716ce86b9c2f620a704dcf39a3720ccb7e0775"
   },
   "local": "ClientError",
   "heavy_executor": "NOT_CONNECTED",
@@ -134,5 +158,10 @@
     "declared_complete": false,
     "scope": "supplied_statuses_not_independent_proof",
     "request_id": "0d1e72df-3673-4aaa-8474-3711a2914af7"
+  },
+  "source_audit": {
+    "llm": "LocalModel.java imports SHA-256 verified GGUF and invokes native library; model installation/inference not qualified on Android",
+    "asr": "OfflineSpeech.java uses Android on-device SpeechRecognizer, not saved Whisper model; unavailable service explicitly refuses network fallback",
+    "gec": "T5 tokenizer and saved model not integrated in Android, independent AI02 FAIL retained"
   }
 }

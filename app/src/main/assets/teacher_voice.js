@@ -1,0 +1,57 @@
+(()=>{'use strict';
+// A single bounded turn. Learner confirms recognition before GEC; no automatic grades.
+let root=null,panel=null,turn=null,locked=[];
+const b=()=>window.WolfieLocal,q=id=>root.querySelector('#'+id);
+const id=p=>p+Array.from(crypto.getRandomValues(new Uint8Array(12)),x=>x.toString(16).padStart(2,'0')).join('');
+const txt=(tag,s)=>{const e=document.createElement(tag);e.textContent=s;return e;};
+function state(s,message){root.dataset.voiceState=s;q('voice-status').textContent=message;
+ const active=['recording','recognizing','gec','gec-idle','llm','llm-idle','tts','playing'].includes(s);
+ if(active&&!locked.length){for(const x of panel.querySelectorAll('button'))if(!root.contains(x)&&!['local-close','local-cancel'].includes(x.id)){locked.push([x,x.disabled]);x.disabled=true;}}else if(!active&&locked.length){for(const [x,old] of locked)x.disabled=old;locked=[];}
+ q('voice-record').disabled=active;q('voice-process').disabled=active;q('voice-end').disabled=s!=='recording';}
+function finish(message,s='failed'){turn=null;state(s,message);}
+function cancel(){if(!root)return;turn=null;b()?.cancel();state('cancelled','Диалог остановлен. Неполный результат не сохранён.');}
+function prerequisite(){return !!b()?.gecAvailable?.()&&!!b()?.speechPackReady?.()&&!!panel.querySelector('#local-model-select')?.value&&!b()?.operationBusy?.();}
+function mount(p){if(root)return;panel=p;root=document.createElement('section');root.id='voice-tutor';root.innerHTML='<h3>Голосовой преподаватель · локальный режим</h3><p>Whisper распознаёт речь. Подтверди текст, затем T5 предложит исправление, Qwen выберет источник, Piper озвучит английский пример. Русское объяснение отображается текстом. Результат не является оценкой.</p><button id="voice-record" type="button" class="primary">Записать</button><button id="voice-end" type="button" class="secondary">Закончить запись</button><textarea id="voice-transcript" class="study-input" rows="3" maxlength="500" placeholder="Распознанный текст"></textarea><label for="voice-topic">Вопрос или тема урока (при необходимости)</label><input id="voice-topic" class="study-input" maxlength="300"><button id="voice-process" class="primary" type="button">Подтвердить текст и разобрать</button><button id="voice-cancel" class="secondary" type="button">Отменить</button><div id="voice-status" role="status"></div><div id="voice-answer" aria-live="polite"></div><p id="voice-history"></p>';p.append(root);
+ const saved=window.WOLFIE_VOICE_HISTORY?.read();if(saved)q('voice-history').textContent='Последний сохранённый разбор (без оценки): '+saved.transcript+' — '+saved.source;
+ state('ready','Установи речевой пакет и Qwen.');
+ q('voice-record').onclick=()=>{if(!prerequisite()){finish('Установи модели или дождись завершения предыдущей операции.');return;}turn={id:id('v'),stage:'recording'};q('voice-transcript').value='';q('voice-answer').replaceChildren();state('recording','Запуск микрофона…');b().whisperStartFor(turn.id);};
+ q('voice-end').onclick=()=>{if(turn?.stage!=='recording')return;turn.stage='recognizing';state('recognizing','Распознавание Whisper…');b().whisperStop();};
+ q('voice-process').onclick=()=>{if(!prerequisite()){finish('Установи модели или дождись завершения предыдущей операции.');return;}const original=q('voice-transcript').value.trim(),topic=q('voice-topic').value.trim();if(!original||original.length>500||topic.length>300){finish('Подтверди текст до 500 символов.');return;}turn={id:id('v'),gec:id('g'),llm:id('k'),stage:'gec',original,topic,digest:panel.querySelector('#local-model-select').value,raw:'',started:false};q('voice-answer').replaceChildren(txt('p','Исходный текст: '+original));state('gec','T5 выполняет коррекцию…');b().reviewGec(original,turn.gec);};
+ q('voice-cancel').onclick=cancel;p.querySelector('#local-close').addEventListener('click',cancel);
+ p.querySelector('#local-cancel').addEventListener('click',cancel);
+}
+function advance(){if(!turn||b()?.operationBusy?.())return;
+ if(turn.stage==='gec-idle'){
+  const r=window.WOLFIE_TEACHER.analyze(turn.original);turn.rule=r.status==='supported-pattern'?r:null;
+  // Explicit learner topic is the retrieval question; unrelated transcript words must not distort it.
+  const question=turn.topic||turn.original+(turn.rule?'\n'+turn.rule.title:'');
+  const session=window.WOLFIE_KNOWLEDGE.prepare(question,!turn.topic&&turn.rule?{topic:turn.rule.title,level:turn.rule.level}:{});
+  if(session.status!=='ready'){finish('Недостаточно проверенных материалов. Уточни тему.','abstain');return;}
+  turn.session=session;turn.stage='llm';state('llm','Qwen выбирает учебный источник…');b().generateTutor(turn.digest,session.prompt,turn.llm);
+ }else if(turn.stage==='llm-idle'){
+  const selected=window.WOLFIE_KNOWLEDGE.select(turn.session,turn.raw);
+  if(!selected||!selected.examples?.[0]||selected.examples[0].length>500){finish('Модель не выбрала допустимый источник. Уточни тему.','abstain');return;}
+  if(!turn.topic&&turn.rule&&selected.id!=='rule:'+turn.rule.ruleId){finish('Выбранный источник не подтверждает обнаруженное правило.','abstain');return;}
+  turn.source=selected;const out=q('voice-answer');out.append(txt('h4',selected.title),txt('p',selected.explanation),txt('p',selected.examples[0]),txt('small','Источник: '+selected.source));
+  turn.stage='tts';state('tts','Piper синтезирует английский пример…');b().piperSpeakFor(selected.examples[0],panel.querySelector('#local-speech-lang').value,turn.id);
+ }
+}
+function event(type,value){if(!root)return false;if(type==='voice-abort'){if(turn)finish('Диалог прерван при переходе в фон.','cancelled');return true;}
+ if(type==='idle'){advance();return false;}
+ if(!turn)return /^voice-(?:asr|tts)-/.test(type);
+ const t=turn;
+ if(type==='voice-asr-recording:'+t.id){state('recording','Идёт запись Whisper…');return true;}
+ if(type==='voice-asr-done:'+t.id){if(typeof value!=='string'||!value.trim()||value.length>500){finish('Распознанный текст пуст или превышает лимит.');return true;}q('voice-transcript').value=value;finish('Проверь распознанный текст и подтверди его.','recognized');return true;}
+ if(type==='voice-asr-fail:'+t.id||type==='voice-tts-fail:'+t.id){finish('Речевая операция не завершена.');return true;}
+ if(type==='gec-done:'+t.gec&&t.stage==='gec'){if(typeof value!=='string'||!value.trim()||value.length>1500){finish('Недопустимый результат T5.');return true;}t.proposal=value;q('voice-answer').append(txt('p','T5 (непроверенная рекомендация): '+value));t.stage='gec-idle';state('gec-idle','Грамматический результат получен.');return true;}
+ if(type==='gec-fail:'+t.gec&&t.stage==='gec'){finish('T5 не завершила коррекцию.');return true;}
+ if(type==='knowledge-start:'+t.llm&&t.stage==='llm'){t.started=true;return true;}
+ if(type==='knowledge-token:'+t.llm&&t.stage==='llm'){if(t.started&&t.raw.length+value.length<=500)t.raw+=value;else{t.started=false;t.raw='';}return true;}
+ if(type==='knowledge-fail:'+t.llm&&t.stage==='llm'){finish('Qwen не завершила выбор.');return true;}
+ if(type==='knowledge-done:'+t.llm&&t.stage==='llm'){if(!t.started){finish('Недопустимый ответ модели.');return true;}t.stage='llm-idle';state('llm-idle','Источник получен; проверка…');return true;}
+ if(type==='voice-tts-playing:'+t.id&&t.stage==='tts'){t.stage='playing';state('playing','Воспроизводится синтезированный Piper пример.');return true;}
+ if(type==='voice-tts-done:'+t.id&&t.stage==='playing'){const ok=window.WOLFIE_VOICE_HISTORY?.save(t.original,t.proposal,t.source.id,t.source.examples[0]);if(ok)q('voice-history').textContent='Последний сохранённый разбор (без оценки): '+t.original+' — '+t.source.id;finish(ok?'Диалог завершён, разбор сохранён.':'Диалог завершён, сохранение не подтверждено.',ok?'complete':'save-failed');return true;}
+ return /^voice-(?:asr|tts)-/.test(type);
+}
+window.WOLFIE_VOICE={mount,event,cancel};
+})();

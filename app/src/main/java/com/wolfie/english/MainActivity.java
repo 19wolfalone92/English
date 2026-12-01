@@ -78,6 +78,20 @@ public final class MainActivity extends Activity {
             @Override public android.webkit.WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
                 return localTools.intercept(request);
             }
+            @Override public boolean onRenderProcessGone(WebView view, android.webkit.RenderProcessGoneDetail detail) {
+                if(view!=webView)return false;
+                if(localTools!=null)localTools.close();
+                view.removeJavascriptInterface("WolfieLocal");view.removeJavascriptInterface("WolfieAndroid");
+                if(view.getParent() instanceof android.view.ViewGroup)((android.view.ViewGroup)view.getParent()).removeView(view);
+                view.destroy();webView=null;
+                // Do not automatically replay a heavy turn or spin in a crash loop.
+                android.widget.Button retry=new android.widget.Button(MainActivity.this);
+                retry.setText("Интерфейс остановлен. Нажми для безопасного перезапуска");
+                retry.setOnClickListener(v->recreate());
+                setContentView(retry);
+                android.util.Log.w("WolfieRenderer","Renderer gone; explicit restart required");
+                return true;
+            }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 return !LOCAL_URL.equals(request.getUrl().toString());
             }
@@ -155,7 +169,7 @@ public final class MainActivity extends Activity {
             runOnUiThread(() -> {
                 setSystemBarIconMode(dark);
                 int background = dark ? Color.rgb(12, 21, 37) : Color.rgb(245, 248, 255);
-                webView.setBackgroundColor(background);
+                if(webView!=null)webView.setBackgroundColor(background);
                 if (android.os.Build.VERSION.SDK_INT < 30) {
                     getWindow().setStatusBarColor(background);
                     getWindow().setNavigationBarColor(background);
@@ -236,6 +250,12 @@ public final class MainActivity extends Activity {
     }
     private void backupToWeb(String data) {
         if(webView!=null&&!isDestroyed())webView.evaluateJavascript("if(window.WOLFIE_BACKUP_IMPORT){window.WOLFIE_BACKUP_IMPORT("+JSONObject.quote(data)+");}",null);
+    }
+    @Override public void onTrimMemory(int level) {
+        super.onTrimMemory(level);
+        if(level==android.content.ComponentCallbacks2.TRIM_MEMORY_RUNNING_CRITICAL||level>=android.content.ComponentCallbacks2.TRIM_MEMORY_COMPLETE){
+            if(localTools!=null)localTools.memoryPressure();
+        }
     }
     @Override protected void onPause() {
         if(localTools!=null)localTools.pause();

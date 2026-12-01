@@ -1,0 +1,46 @@
+name: CP85 immutable virtual audio root cause
+on:
+  push:
+    branches: ['recovery/wolfie-cp76-evidence-20261130']
+    paths: ['.github/workflows/cp85-mic-audit.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read exact failure artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for pair in 15510162134:b095ebac85edba4911e8857f926ba992be1d8370a974c5540bd846121c4ef9fd 15510717799:2d3e03668fa4426de4898300de6734261f80d29953212ba4dfc6dfef06bb9361; do
+            id="${pair%:*}"; hash="${pair#*:}"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$id.zip"
+            echo "$hash  $id.zip" | sha256sum -c
+          done
+          python3 - <<'PY'
+          import zipfile,re,json,pathlib
+          result={}
+          for id in (15510162134,15510717799):
+              with zipfile.ZipFile(str(id)+'.zip') as z:
+                  assert z.testzip() is None
+                  rows={}
+                  for n in z.namelist():
+                      b=n.split('/')[-1]
+                      if b not in ('emulator.log','pulse-server.log','pulse-source-outputs-final.txt','audio-recording-state.txt','grpc-safety.json','host-virtual-sources.txt','host-virtual-sinks.txt','mic-live-logcat.txt'):continue
+                      lines=z.read(n).decode(errors='replace').splitlines()
+                      if b in ('emulator.log','pulse-server.log','mic-live-logcat.txt','audio-recording-state.txt'):
+                          lines=[s for s in lines if re.search(r'virtio.snd|voice.*mic|audio.*(?:error|fail|record|input)|pulseaudio|alsa|failed to create voice|recordtrack|active.*record|source.?output|audio.?flinger|capture|silenced|recordthread',s,re.I)]
+                      lines=[s for s in lines if not re.search(r'token|authorization|cookie|secret|password|jwks',s,re.I)]
+                      rows[b]=lines[-80:]
+                  result[str(id)]=rows
+          pathlib.Path('audit.json').write_text(json.dumps(result,indent=2))
+          print(json.dumps(result,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CP85-audio-root-cause
+          path: audit.json

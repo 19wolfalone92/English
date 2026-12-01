@@ -106,7 +106,7 @@ public final class LocalTools {
         final AtomicBoolean terminal=new AtomicBoolean(false);
         enqueue(()->{
             if(stop.get())return;
-            android.os.Bundle args=new android.os.Bundle();args.putString("input",input);
+            android.os.Bundle args=new android.os.Bundle();args.putString("input",input);args.putBinder("owner",new android.os.Binder());
             android.os.Bundle result=textCall("gec",op,args);
             if(!stop.get()&&result!=null&&result.getBoolean("ok")){terminal.set(true);event("gec-done:"+id,result.getString("value",""));}
         },()->{if(op.equals(textId))textId=null;if(!terminal.getAndSet(true))event("gec-fail:"+id,"");});

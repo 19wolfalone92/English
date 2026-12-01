@@ -1,4 +1,4 @@
-name: CP85 private text process isolation and full runtime qualification
+name: CP85 owner-death lease and full runtime qualification
 on:
   push:
     branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
@@ -163,7 +163,7 @@ jobs:
           sha256sum speech-pack/speech-models-v1.zip | tee speech-pack/archive.sha256
       - uses: actions/upload-artifact@v4
         with:
-          name: Wolfie-CP85-text-isolation-model-pack
+          name: Wolfie-CP85-owner-lease-model-pack
           path: speech-pack/
           if-no-files-found: error
       - name: Build full integrated product candidate and instrumented tests
@@ -172,6 +172,8 @@ jobs:
           git rev-parse HEAD | tee native-evidence/commit.txt
           gradle --no-daemon -PwolfieLlamaSource="$GITHUB_WORKSPACE/research-models/llama-source" :app:testDebugUnitTest :app:lintDebug :app:assembleDebug :app:assembleDebugAndroidTest 2>&1 | tee native-evidence/gradle.log
           python3 scripts/verify_context_apk.py app/build/outputs/apk/debug/app-debug.apk
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump xmltree app/build/outputs/apk/debug/app-debug.apk AndroidManifest.xml > native-evidence/product-manifest.txt
+          if grep -F 'LeaseProbeProvider' native-evidence/product-manifest.txt; then exit 1; fi
       - name: Record actual native optimization flags
         run: |
           set -euo pipefail
@@ -211,7 +213,7 @@ jobs:
           cat SHA256SUMS
       - uses: actions/upload-artifact@v4
         with:
-          name: Wolfie-CP85-text-isolation-runtime-inputs-NOT-QA
+          name: Wolfie-CP85-owner-lease-runtime-inputs-NOT-QA
           path: runtime-inputs/
           if-no-files-found: error
       - name: Build ARM64-only debug candidate from same source (structural qualification only)
@@ -244,13 +246,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: Wolfie-CP85-text-isolation-arm64-STRUCTURAL-NOT-QA
+          name: Wolfie-CP85-owner-lease-arm64-STRUCTURAL-NOT-QA
           path: arm64-evidence/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP85-text-isolation-build-evidence
+          name: Wolfie-CP85-owner-lease-build-evidence
           path: native-evidence/
           if-no-files-found: warn
   runtime:
@@ -271,11 +273,11 @@ jobs:
           log-accepted-android-sdk-licenses: 'false'
       - uses: actions/download-artifact@v4
         with:
-          name: Wolfie-CP85-text-isolation-runtime-inputs-NOT-QA
+          name: Wolfie-CP85-owner-lease-runtime-inputs-NOT-QA
           path: runtime-inputs
       - uses: actions/download-artifact@v4
         with:
-          name: Wolfie-CP85-text-isolation-model-pack
+          name: Wolfie-CP85-owner-lease-model-pack
           path: speech-pack
       - name: Verify identical source and exact input bytes (no recompilation)
         run: |
@@ -344,6 +346,12 @@ jobs:
           "$manager" list avd | tee native-evidence/avdmanager-list.txt
           "$ANDROID_HOME/emulator/emulator" -list-avds | tee native-evidence/avds-created.txt
           grep -Fx wolfie16k native-evidence/avds-created.txt
+      - name: Confirm bounded diagnostic host capacity
+        run: |
+          set -euo pipefail
+          free -m | tee native-evidence/host-capacity.txt
+          test "$(awk '/^MemAvailable:/{print $2}' /proc/meminfo)" -ge 8388608
+          printf 'Guest 6144 MiB; existing 4096MiB failure retained\n' > native-evidence/profile.txt
       - name: Require actual 16384-byte Android runtime and launch
         shell: bash
         run: |
@@ -358,7 +366,7 @@ jobs:
           "$emulator" -list-avds | tee native-evidence/avds.txt
           grep -Fx wolfie16k native-evidence/avds.txt
           adb start-server
-          "$emulator" -avd wolfie16k -port 5554 -no-window -no-audio -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 4096 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
+          "$emulator" -avd wolfie16k -port 5554 -no-window -no-audio -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 6144 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
           pid=$!
           echo "$pid" > native-evidence/emulator.pid
           for i in $(seq 1 150); do
@@ -437,6 +445,17 @@ jobs:
           adb shell ps -A -o PID,RSS,NAME > native-evidence/guest-processes-pre-qwen.txt
           adb shell pidof system_server | tee native-evidence/system-server-pre-qwen.txt
           free -m | tee native-evidence/host-memory-pre-qwen.txt
+      - name: Actual remote owner death during Qwen then GEC recovery
+        run: |
+          set -euo pipefail
+          adb shell am force-stop com.wolfie.english
+          adb shell am kill-all
+          adb logcat -c
+          timeout 240 adb shell am instrument -w -e class com.wolfie.english.NeuralTextLeaseTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/owner-lease.txt
+          grep -F 'OK (1 test)' native-evidence/owner-lease.txt
+          adb logcat -d -s WolfieTextLease:I WolfieTextProcess:I WolfieNativeStage:I | tee native-evidence/owner-lease-stages.txt
+          grep -F 'owner-death; cancellation requested' native-evidence/owner-lease-stages.txt
+          grep -F 'subsequent real GEC passed' native-evidence/owner-lease-stages.txt
       - name: Actual optimized Qwen grounded source selection through WebView
         run: |
           set -euo pipefail
@@ -491,6 +510,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP85-text-isolation-runtime-evidence
+          name: Wolfie-CP85-owner-lease-runtime-evidence
           path: native-evidence/
           if-no-files-found: warn

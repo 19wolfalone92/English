@@ -19,13 +19,17 @@ public final class NeuralTextProvider extends ContentProvider {
  static final String DESCRIPTOR="com.wolfie.english.NeuralTextSink";
  static final int TOKEN=IBinder.FIRST_CALL_TRANSACTION;
  private static final class Operation {
-  final String id; final AtomicBoolean stopped=new AtomicBoolean();
+  final String id; final AtomicBoolean stopped=new AtomicBoolean(), ownerDead=new AtomicBoolean();
   LocalModel model;
   Operation(String id){this.id=id;}
  }
  static Uri uri(Context c){return Uri.parse("content://"+c.getPackageName()+".neural-text");}
  static Bundle reply(boolean ok,String value){Bundle b=new Bundle();b.putBoolean("ok",ok);b.putString("value",value);return b;}
  @Override public boolean onCreate(){return true;}
+ private static void disconnect(Operation op){
+  synchronized(LOCK){if(active!=op)return;op.ownerDead.set(true);op.stopped.set(true);if(op.model!=null)op.model.cancel();}
+  android.util.Log.w("WolfieTextProcess","owner-death; cancellation requested pid="+android.os.Process.myPid());
+ }
  private static void cancel(String id){
   synchronized(LOCK){
    if(active!=null&&id.equals(active.id)){active.stopped.set(true);if(active.model!=null)active.model.cancel();}
@@ -68,15 +72,23 @@ public final class NeuralTextProvider extends ContentProvider {
    active=op;
   }
   android.util.Log.i("WolfieTextProcess","operation="+method+" pid="+android.os.Process.myPid());
+  IBinder owner=null;boolean linked=false;
+  IBinder.DeathRecipient death=()->disconnect(op);
   try{
    if(args==null||op.stopped.get())return reply(false,"Cancelled or missing input");
+   // A real Binder from the calling UI process covers hashing, model load and prefill,
+   // not merely the first token callback. No new task survives a dead owner.
+   owner=args.getBinder("gec".equals(method)?"owner":"sink");
+   if(owner==null)return reply(false,"Missing operation owner");
+   try{owner.linkToDeath(death,0);linked=true;}catch(RemoteException dead){disconnect(op);return reply(false,"Client disconnected");}
+   if(!owner.isBinderAlive()){disconnect(op);return reply(false,"Client disconnected");}
    if("gec".equals(method)){
     String input=args.getString("input");
     if(input==null||input.length()>1024)return reply(false,"Invalid input");
     File dir=GecModelStore.ensure(c,op.stopped::get);
     try(GecEngine gec=new GecEngine(dir)){
      String value=gec.propose(input,op.stopped::get);
-     return op.stopped.get()?reply(false,"Cancelled"):reply(true,value);
+     return op.ownerDead.get()?reply(false,"Client disconnected"):op.stopped.get()?reply(false,"Cancelled"):reply(true,value);
     }
    }
    String digest=args.getString("digest"),prompt=args.getString("prompt");
@@ -85,12 +97,13 @@ public final class NeuralTextProvider extends ContentProvider {
    File f=new File(new File(c.getFilesDir(),"local-models"),digest+".gguf");
    requireHeadroom(c,f);
    LocalModel model=new LocalModel();GenerationControl.Ticket ticket;
-   synchronized(LOCK){if(op.stopped.get())return reply(false,"Cancelled");op.model=model;ticket=model.prepare();}
+   synchronized(LOCK){if(op.stopped.get())return reply(false,op.ownerDead.get()?"Client disconnected":"Cancelled");op.model=model;ticket=model.prepare();}
    int count=model.generatePrepared(ticket,f,digest,prompt,limit,t->{if(op.stopped.get())return;token(sink,t);});
+   if(op.ownerDead.get())return reply(false,"Client disconnected");
    if(op.stopped.get()||model.wasCancelled(ticket)||count<=0)return reply(false,"Cancelled or empty");
    Bundle result=reply(true,"");result.putInt("tokens",count);return result;
-  }catch(Exception|LinkageError ex){return reply(false,ex.getClass().getSimpleName());}
-  finally{synchronized(LOCK){if(active==op)active=null;}}
+  }catch(Exception|LinkageError ex){return reply(false,op.ownerDead.get()?"Client disconnected":ex.getClass().getSimpleName());}
+  finally{if(linked&&owner!=null){try{owner.unlinkToDeath(death,0);}catch(java.util.NoSuchElementException ignored){}}synchronized(LOCK){if(active==op)active=null;}}
  }
  @Override public Cursor query(Uri u,String[] p,String s,String[] a,String o){throw new UnsupportedOperationException();}
  @Override public String getType(Uri u){return null;}

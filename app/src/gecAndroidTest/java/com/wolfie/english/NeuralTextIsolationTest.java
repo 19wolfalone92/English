@@ -17,6 +17,8 @@ public class NeuralTextIsolationTest {
   assertNotNull(identity);assertTrue(identity.getBoolean("ok"));int pid=identity.getInt("pid");
   assertTrue(pid>0);assertNotEquals(android.os.Process.myPid(),pid);
   Bundle args=new Bundle();args.putString("input","We has three small dogs.");
+  assertEquals("Missing operation owner",call(c,"gec",id(),args).getString("value"));
+  args.putBinder("owner",new android.os.Binder());
   String cancelled=id();assertTrue(call(c,"cancel",cancelled,null).getBoolean("ok"));
   Bundle rejected=call(c,"gec",cancelled,args);assertFalse(rejected.getBoolean("ok"));assertEquals("Cancelled",rejected.getString("value"));
   assertFalse(call(c,"gec","invalid",args).getBoolean("ok"));

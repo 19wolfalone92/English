@@ -14,7 +14,7 @@ public class GecUiQualificationTest {
  }
  @Test public void actualOfflineWebViewT5Bridge()throws Exception{
   try(ActivityScenario<MainActivity> s=ActivityScenario.launch(MainActivity.class)){
-   waitFor(s,"document.querySelector('#local-tools-button') && window.WOLFIE_HYBRID_UI");
+   waitFor(s,"document.readyState==='complete' && document.querySelector('#local-tools-button') && window.WOLFIE_HYBRID_UI && window.WOLFIE_LOCAL");
    js(s,"document.querySelector('#local-tools-button').click();true");
    waitFor(s,"document.querySelector('#hybrid-gec') && WolfieLocal.gecAvailable()");
    js(s,"window.cp84ProgressBefore=WolfieAndroid.loadProgress();document.querySelector('#hybrid-input').value='We has three small dogs.';document.querySelector('#hybrid-gec').click();true");
@@ -24,7 +24,7 @@ public class GecUiQualificationTest {
    waitFor(s,"!document.querySelector('#hybrid-gec').disabled && document.querySelector('#hybrid-gec-result').textContent.includes('не предложила изменения')");
    js(s,"document.querySelector('#hybrid-input').value='We has three small dogs.';document.querySelector('#hybrid-gec').click();document.querySelector('#hybrid-cancel').click();true");
    waitFor(s,"document.querySelector('#hybrid-gec-result').textContent.includes('отменён')");
-   Thread.sleep(1000);
+   waitFor(s,"!WolfieLocal.operationBusy()");
    js(s,"document.querySelector('#hybrid-gec').click();true");
    waitFor(s,"!document.querySelector('#hybrid-gec').disabled && document.querySelector('#hybrid-gec-result').textContent.includes('We have three small dogs.')");
    assertEquals("true",js(s,"WolfieAndroid.loadProgress()===window.cp84ProgressBefore"));

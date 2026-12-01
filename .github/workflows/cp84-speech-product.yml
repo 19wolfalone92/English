@@ -1,13 +1,13 @@
-name: CP85 bounded memory voice tutor qualification
+name: CP85 reproducible build and independent runtime qualification
 on:
   push:
     branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
     paths: ['.github/workflows/cp84-speech-product.yml', 'app/**', 'native-tokenizer/**', 'scripts/cp85_isolate_sherpa.py']
   workflow_dispatch:
 jobs:
-  native:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 30
     permissions:
       contents: read
       actions: read
@@ -32,28 +32,7 @@ jobs:
           path: research-models/llama-source
           persist-credentials: false
       - name: Provision NDK and CMake
-        run: sdkmanager --install 'ndk;27.2.12479018' 'cmake;3.22.1' 'emulator'
-      - name: Install missing emulator host runtime dependency and verify dynamic linkage
-        shell: bash
-        run: |
-          set -euo pipefail
-          sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends libpulse0
-          qemu="$ANDROID_HOME/emulator/qemu/linux-x86_64/qemu-system-x86_64"
-          test -x "$qemu"
-          mkdir -p native-evidence
-          libroot="$ANDROID_HOME/emulator/lib64"
-          test -d "$libroot"
-          bundled="$(find "$libroot" -type d -print | sort | paste -sd: -)"
-          LD_LIBRARY_PATH="$bundled${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" ldd "$qemu" | tee native-evidence/qemu-ldd.txt
-          if grep -F 'not found' native-evidence/qemu-ldd.txt; then
-            echo "::error::Unresolved emulator dynamic dependency"
-            exit 1
-          fi
-          test -c /dev/kvm
-          sudo chmod a+rw /dev/kvm
-          test -r /dev/kvm && test -w /dev/kvm
-          "$ANDROID_HOME/emulator/emulator" -accel-check | tee native-evidence/prebuild-accel-check.txt
+        run: sdkmanager --install 'ndk;27.2.12479018' 'cmake;3.22.1'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -184,7 +163,7 @@ jobs:
           sha256sum speech-pack/speech-models-v1.zip | tee speech-pack/archive.sha256
       - uses: actions/upload-artifact@v4
         with:
-          name: Wolfie-CP85-bounded-model-pack
+          name: Wolfie-CP85-split-model-pack
           path: speech-pack/
           if-no-files-found: error
       - name: Build full integrated product candidate and instrumented tests
@@ -219,6 +198,121 @@ jobs:
           "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -P 16 -v 4 "$apk" > native-evidence/zipalign.txt
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" > native-evidence/cert.txt
           sha256sum "$apk" > native-evidence/apk.sha256
+      - name: Preserve exact same-signer runtime inputs before any emulator test
+        run: |
+          set -euo pipefail
+          mkdir -p runtime-inputs
+          cp app/build/outputs/apk/debug/app-debug.apk runtime-inputs/
+          cp app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk runtime-inputs/
+          cp speech-fixtures/human-0.pcm runtime-inputs/
+          cp native-evidence/commit.txt runtime-inputs/
+          cd runtime-inputs
+          sha256sum app-debug.apk app-debug-androidTest.apk human-0.pcm commit.txt > SHA256SUMS
+          cat SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Wolfie-CP85-split-runtime-inputs-NOT-QA
+          path: runtime-inputs/
+          if-no-files-found: error
+      - name: Build ARM64-only debug candidate from same source (structural qualification only)
+        run: |
+          set -euo pipefail
+          mkdir -p arm64-evidence
+          cp app/build/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/universal.apk"
+          gradle --no-daemon -PwolfieAbi=arm64-v8a -PwolfieLlamaSource="$GITHUB_WORKSPACE/research-models/llama-source" :app:assembleDebug 2>&1 | tee arm64-evidence/gradle.log
+          cp app/build/outputs/apk/debug/app-debug.apk arm64-evidence/arm64-debug.apk
+          python3 scripts/verify_native_apk.py --abi arm64-v8a arm64-evidence/arm64-debug.apk | tee arm64-evidence/native-elf.jsonl
+          "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -P 16 -v 4 arm64-evidence/arm64-debug.apk > arm64-evidence/zipalign.txt
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs arm64-evidence/arm64-debug.apk > arm64-evidence/cert.txt
+          python3 - <<'PY'
+          import zipfile,hashlib,json,pathlib,os
+          def inventory(p):
+              with zipfile.ZipFile(p) as z:
+                  assert z.testzip() is None
+                  return {n:hashlib.sha256(z.read(n)).hexdigest() for n in z.namelist() if n.startswith('assets/')}
+          a=pathlib.Path('arm64-evidence/arm64-debug.apk')
+          u=pathlib.Path(os.environ['RUNNER_TEMP'])/'universal.apk'
+          assert inventory(a)==inventory(u),'Course/model assets differ'
+          with zipfile.ZipFile(a) as z:
+              abi={n.split('/')[1] for n in z.namelist() if n.startswith('lib/') and n.endswith('.so')}
+              assert abi=={'arm64-v8a'},abi
+          result=dict(arm64_bytes=a.stat().st_size,universal_bytes=u.stat().st_size,asset_parity=True,abi=sorted(abi),physical_runtime='NOT TESTED')
+          print(result);pathlib.Path('arm64-evidence/size.json').write_text(json.dumps(result,indent=2))
+          PY
+          sha256sum arm64-evidence/arm64-debug.apk | tee arm64-evidence/apk.sha256
+          git rev-parse HEAD > arm64-evidence/commit.txt
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: Wolfie-CP85-split-arm64-STRUCTURAL-NOT-QA
+          path: arm64-evidence/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP85-split-build-evidence
+          path: native-evidence/
+          if-no-files-found: warn
+  runtime:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@07976c6290703d34c16d382cb36445f98bb43b1f
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0 emulator'
+          log-accepted-android-sdk-licenses: 'false'
+      - uses: actions/download-artifact@v4
+        with:
+          name: Wolfie-CP85-split-runtime-inputs-NOT-QA
+          path: runtime-inputs
+      - uses: actions/download-artifact@v4
+        with:
+          name: Wolfie-CP85-split-model-pack
+          path: speech-pack
+      - name: Verify identical source and exact input bytes (no recompilation)
+        run: |
+          set -euo pipefail
+          mkdir -p native-evidence
+          (cd runtime-inputs; sha256sum -c SHA256SUMS)
+          test "$(cat runtime-inputs/commit.txt)" = "$GITHUB_SHA"
+          cp runtime-inputs/SHA256SUMS native-evidence/runtime-inputs.sha256
+          cp runtime-inputs/commit.txt native-evidence/commit.txt
+          sha256sum -c speech-pack/archive.sha256
+          for name in app-debug app-debug-androidTest; do
+            "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "runtime-inputs/$name.apk" > "native-evidence/$name-cert.txt"
+          done
+          grep 'Signer #1 certificate SHA-256 digest:' native-evidence/app-debug-cert.txt > native-evidence/app-signature.txt
+          grep 'Signer #1 certificate SHA-256 digest:' native-evidence/app-debug-androidTest-cert.txt > native-evidence/test-signature.txt
+          cmp native-evidence/app-signature.txt native-evidence/test-signature.txt
+      - name: Install missing emulator host runtime dependency and verify dynamic linkage
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libpulse0
+          qemu="$ANDROID_HOME/emulator/qemu/linux-x86_64/qemu-system-x86_64"
+          test -x "$qemu"
+          mkdir -p native-evidence
+          libroot="$ANDROID_HOME/emulator/lib64"
+          test -d "$libroot"
+          bundled="$(find "$libroot" -type d -print | sort | paste -sd: -)"
+          LD_LIBRARY_PATH="$bundled${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" ldd "$qemu" | tee native-evidence/qemu-ldd.txt
+          if grep -F 'not found' native-evidence/qemu-ldd.txt; then
+            echo "::error::Unresolved emulator dynamic dependency"
+            exit 1
+          fi
+          test -c /dev/kvm
+          sudo chmod a+rw /dev/kvm
+          test -r /dev/kvm && test -w /dev/kvm
+          "$ANDROID_HOME/emulator/emulator" -accel-check | tee native-evidence/prebuild-accel-check.txt
       - name: Create and independently verify genuine 16 KiB AVD
         shell: bash
         run: |
@@ -292,16 +386,30 @@ jobs:
           adb shell input keyevent 82
           adb shell svc wifi disable
           adb shell svc data disable
-          adb install app/build/outputs/apk/debug/app-debug.apk | tee native-evidence/install.txt
-          adb install -t app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk | tee native-evidence/install-test.txt
+          adb shell dumpsys webviewupdate > native-evidence/webview-provider.txt
+          adb shell cat /proc/meminfo > native-evidence/guest-memory-boot.txt
+          adb shell am kill-all
+          adb install runtime-inputs/app-debug.apk | tee native-evidence/install.txt
+          adb install -t runtime-inputs/app-debug-androidTest.apk | tee native-evidence/install-test.txt
           adb shell am start -W -n com.wolfie.english/com.wolfie.english.MainActivity | tee native-evidence/launch.txt
           grep -F 'Status: ok' native-evidence/launch.txt
-      - name: Test full bundled Android GEC and Unicode parity
+      - name: Qualify real T5 and exact Unicode tokenizer in isolated instrumentation process
         run: |
           set -euo pipefail
-          timeout 420 adb shell am instrument -w -e class 'com.wolfie.english.GecIntegrationTest,com.wolfie.english.GecUiQualificationTest' com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/instrumentation.txt
-          grep -F 'OK (2 tests)' native-evidence/instrumentation.txt
+          adb shell am force-stop com.wolfie.english
+          adb shell am kill-all
+          adb shell cat /proc/meminfo > native-evidence/guest-memory-pre-gec.txt
+          timeout 420 adb shell am instrument -w -e class com.wolfie.english.GecIntegrationTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/gec-native.txt
+          grep -F 'OK (1 test)' native-evidence/gec-native.txt
           adb logcat -d -s WolfieGecIntegration:I | tee native-evidence/gec-output.txt
+      - name: Qualify real T5 WebView bridge in fresh process
+        run: |
+          set -euo pipefail
+          adb shell am force-stop com.wolfie.english
+          adb shell am kill-all
+          adb shell cat /proc/meminfo > native-evidence/guest-memory-pre-gec-ui.txt
+          timeout 420 adb shell am instrument -w -e class com.wolfie.english.GecUiQualificationTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/gec-ui.txt
+          grep -F 'OK (1 test)' native-evidence/gec-ui.txt
       - name: Provision exact original GGUF for real grounded teacher UI
         run: |
           set -euo pipefail
@@ -333,10 +441,12 @@ jobs:
         run: |
           set -euo pipefail
           adb push speech-pack/speech-models-v1.zip /data/local/tmp/cp84-speech.zip
-          adb push speech-fixtures/human-0.pcm /data/local/tmp/cp84-human.pcm
+          adb push runtime-inputs/human-0.pcm /data/local/tmp/cp84-human.pcm
           adb shell chmod 644 /data/local/tmp/cp84-speech.zip /data/local/tmp/cp84-human.pcm
           adb shell "run-as com.wolfie.english sh -c 'cp /data/local/tmp/cp84-speech.zip files/cp84-speech-pack.zip; cp /data/local/tmp/cp84-human.pcm files/cp84-human.pcm'"
           adb shell rm -f /data/local/tmp/cp84-speech.zip /data/local/tmp/cp84-human.pcm
+          adb shell am force-stop com.wolfie.english
+          adb shell am kill-all
           timeout 300 adb shell am instrument -w -e class com.wolfie.english.SpeechProductIntegrationTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/speech-product.txt
           grep -F 'OK (1 test)' native-evidence/speech-product.txt
           adb logcat -d -s WolfieSpeechProduct:I | tee native-evidence/speech-product-output.txt
@@ -373,49 +483,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP85-bounded-voice-evidence
+          name: Wolfie-CP85-split-runtime-evidence
           path: native-evidence/
           if-no-files-found: warn
-      - uses: actions/upload-artifact@v4
-        if: success()
-        with:
-          name: Wolfie-CP85-bounded-voice-universal-debug-NOT-QA
-          path: |
-            app/build/outputs/apk/debug/app-debug.apk
-            native-evidence/apk.sha256
-            native-evidence/cert.txt
-            native-evidence/commit.txt
-          if-no-files-found: error
-      - name: Build ARM64-only debug candidate from same qualified source
-        run: |
-          set -euo pipefail
-          mkdir -p arm64-evidence
-          cp app/build/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/universal.apk"
-          gradle --no-daemon -PwolfieAbi=arm64-v8a -PwolfieLlamaSource="$GITHUB_WORKSPACE/research-models/llama-source" :app:assembleDebug 2>&1 | tee arm64-evidence/gradle.log
-          cp app/build/outputs/apk/debug/app-debug.apk arm64-evidence/arm64-debug.apk
-          python3 scripts/verify_native_apk.py --abi arm64-v8a arm64-evidence/arm64-debug.apk | tee arm64-evidence/native-elf.jsonl
-          "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -P 16 -v 4 arm64-evidence/arm64-debug.apk > arm64-evidence/zipalign.txt
-          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs arm64-evidence/arm64-debug.apk > arm64-evidence/cert.txt
-          python3 - <<'PY'
-          import zipfile,hashlib,json,pathlib,os
-          def inventory(p):
-              with zipfile.ZipFile(p) as z:
-                  assert z.testzip() is None
-                  return {n:hashlib.sha256(z.read(n)).hexdigest() for n in z.namelist() if n.startswith('assets/')}
-          a=pathlib.Path('arm64-evidence/arm64-debug.apk')
-          u=pathlib.Path(os.environ['RUNNER_TEMP'])/'universal.apk'
-          assert inventory(a)==inventory(u),'Course/model assets differ'
-          with zipfile.ZipFile(a) as z:
-              abi={n.split('/')[1] for n in z.namelist() if n.startswith('lib/') and n.endswith('.so')}
-              assert abi=={'arm64-v8a'},abi
-          result=dict(arm64_bytes=a.stat().st_size,universal_bytes=u.stat().st_size,asset_parity=True,abi=sorted(abi),physical_runtime='NOT TESTED')
-          print(result);pathlib.Path('arm64-evidence/size.json').write_text(json.dumps(result,indent=2))
-          PY
-          sha256sum arm64-evidence/arm64-debug.apk | tee arm64-evidence/apk.sha256
-          git rev-parse HEAD > arm64-evidence/commit.txt
-      - uses: actions/upload-artifact@v4
-        if: success()
-        with:
-          name: Wolfie-CP85-bounded-voice-arm64-debug-NOT-QA
-          path: arm64-evidence/
-          if-no-files-found: error

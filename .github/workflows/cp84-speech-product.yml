@@ -2,7 +2,7 @@ name: CP85 isolated native runtime integrated candidate
 on:
   push:
     branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
-    paths: ['.github/workflows/cp84-speech-product.yml', 'app/**', 'native-tokenizer/**']
+    paths: ['.github/workflows/cp84-speech-product.yml', 'app/**', 'native-tokenizer/**', 'scripts/cp85_isolate_sherpa.py']
   workflow_dispatch:
 jobs:
   native:
@@ -169,7 +169,7 @@ jobs:
           (root/'manifest.json').write_text(json.dumps(manifest,indent=2));pathlib.Path('native-evidence/fixture-manifest.json').write_text(json.dumps(manifest,indent=2))
           print('Human fixtures',len(manifest),'distinct speakers',len(speakers))
           PY
-      - name: Isolate exact pinned Sherpa native runtime (no pickFirst)
+      - name: Verify and isolate only supported-ABI Sherpa native runtime (no pickFirst)
         run: |
           set -euo pipefail
           sudo apt-get update -qq

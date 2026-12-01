@@ -1,11 +1,12 @@
 (()=>{'use strict';
 // A single bounded turn. Learner confirms recognition before GEC; no automatic grades.
-let root=null,panel=null,turn=null;
+let root=null,panel=null,turn=null,locked=[];
 const b=()=>window.WolfieLocal,q=id=>root.querySelector('#'+id);
 const id=p=>p+Array.from(crypto.getRandomValues(new Uint8Array(12)),x=>x.toString(16).padStart(2,'0')).join('');
 const txt=(tag,s)=>{const e=document.createElement(tag);e.textContent=s;return e;};
 function state(s,message){root.dataset.voiceState=s;q('voice-status').textContent=message;
  const active=['recording','recognizing','gec','gec-idle','llm','llm-idle','tts','playing'].includes(s);
+ if(active&&!locked.length){for(const x of panel.querySelectorAll('button'))if(!root.contains(x)&&!['local-close','local-cancel'].includes(x.id)){locked.push([x,x.disabled]);x.disabled=true;}}else if(!active&&locked.length){for(const [x,old] of locked)x.disabled=old;locked=[];}
  q('voice-record').disabled=active;q('voice-process').disabled=active;q('voice-end').disabled=s!=='recording';}
 function finish(message,s='failed'){turn=null;state(s,message);}
 function cancel(){if(!root)return;turn=null;b()?.cancel();state('cancelled','Диалог остановлен. Неполный результат не сохранён.');}

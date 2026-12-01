@@ -335,9 +335,13 @@ jobs:
           set -euo pipefail
           adb shell am force-stop com.wolfie.english
           adb shell dumpsys meminfo com.wolfie.english > native-evidence/voice-memory-before.txt
-          (while true; do date -u; timeout 10 adb shell dumpsys meminfo com.wolfie.english || true; adb shell ps -A -T | grep com.wolfie.english || true; sleep 3; done) > native-evidence/voice-memory-series.txt 2>&1 &
+          (while true; do date -u; adb shell ps -A -o PID,RSS,NAME | grep com.wolfie.english || true; adb shell ps -A -T | grep com.wolfie.english || true; sleep 5; done) > native-evidence/voice-memory-series.txt 2>&1 &
           monitor=$!
           trap 'kill "$monitor" 2>/dev/null || true' EXIT
+          adb logcat -c
+          adb logcat -v threadtime > native-evidence/voice-live-logcat.txt 2>&1 &
+          logpid=$!
+          trap 'kill "$monitor" "$logpid" 2>/dev/null || true' EXIT
           timeout 420 adb shell am instrument -w -e class com.wolfie.english.VoiceTutorQualificationTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/voice-cycle.txt
           grep -F 'OK (1 test)' native-evidence/voice-cycle.txt
           adb logcat -d -s WolfieVoiceCycle:I | tee native-evidence/voice-cycle-output.txt
@@ -350,6 +354,7 @@ jobs:
           adb devices -l > native-evidence/adb-final.txt 2>&1 || true
           if [ -f native-evidence/emulator.log ]; then tail -100 native-evidence/emulator.log; fi
           timeout 20 adb logcat -d -t 3000 > native-evidence/logcat.txt 2>&1 || true
+          timeout 20 adb logcat -b crash -d > native-evidence/crash.txt 2>&1 || true
           timeout 20 adb shell dumpsys meminfo com.wolfie.english > native-evidence/meminfo.txt 2>&1 || true
       - uses: actions/upload-artifact@v4
         if: always()

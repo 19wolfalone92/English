@@ -1,0 +1,29 @@
+name: CP85 retrieval regression and independent-format holdout
+on:
+  push:
+    branches: ['recovery/wolfie-pedagogy-cp84-20261201']
+    paths: ['.github/workflows/cp85-retrieval.yml','app/src/main/assets/teacher_knowledge.js','research/cp85_retrieval_holdout.json','scripts/cp85_retrieval_test.mjs']
+permissions:
+  contents: read
+jobs:
+  retrieval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          set -euo pipefail
+          mkdir -p retrieval-evidence
+          sha256sum research/cp85_retrieval_holdout.json | tee retrieval-evidence/holdout.sha256
+          node scripts/cp84_knowledge_test.mjs | tee retrieval-evidence/cp84-regression.json
+          node scripts/cp85_retrieval_test.mjs | tee retrieval-evidence/cp85-holdout.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP85-retrieval-evidence
+          path: retrieval-evidence/

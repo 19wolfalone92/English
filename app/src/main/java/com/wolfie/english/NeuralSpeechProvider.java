@@ -23,20 +23,22 @@ public final class NeuralSpeechProvider extends ContentProvider {
   if("cancel".equals(method)){synchronized(LOCK){if(id.equals(active)&&stopped!=null)stopped.set(true);}return reply(true,"");}
   if(!"asr".equals(method)&&!"tts".equals(method))return reply(false,"Unknown operation");
   AtomicBoolean stop=new AtomicBoolean();synchronized(LOCK){if(active!=null)return reply(false,"Speech engine busy");active=id;stopped=stop;}
+  long operation=PerfTrace.now();long verify=PerfTrace.now();
   try(VerifiedModelPack.Lease lease=SpeechModelStore.openVerified(c,stop::get)){
+   PerfTrace.end(method+"_verify",verify);
    if(stop.get())return reply(false,"Cancelled");
    NeuralSpeechEngine e=new NeuralSpeechEngine();File root=SpeechModelStore.root(c);
    if("asr".equals(method)){
     File f=io(c,id,"pcm");if(f.length()<3200||f.length()>960000||f.length()%2!=0)throw new IOException("PCM size");
     byte[] b;try(InputStream in=new FileInputStream(f)){b=ProgressCodec.readBounded(in,960000);}
     ShortBuffer s=ByteBuffer.wrap(b).order(ByteOrder.LITTLE_ENDIAN).asShortBuffer();float[] x=new float[s.remaining()];for(int i=0;i<x.length;i++)x[i]=s.get()/32768f;
-    String result=e.recognize(new File(root,"whisper"),x,16000,stop::get);return stop.get()?reply(false,"Cancelled"):reply(true,result);
+    String result=e.recognize(new File(root,"whisper"),x,16000,stop::get);if(!stop.get())PerfTrace.end("asr_complete",operation);return stop.get()?reply(false,"Cancelled"):reply(true,result);
    }
    if(extras==null)throw new IOException("Missing input");String voice=extras.getString("voice",""),text=extras.getString("text","");
    if(!voice.equals("en_US-ljspeech-medium")&&!voice.equals("en_GB-alba-medium"))throw new IOException("Voice");
    GeneratedAudio a=e.synthesize(new File(root,voice),voice+".onnx",text,stop::get);File out=io(c,id,"wav");
    if(stop.get()||!a.save(out.getAbsolutePath())||!out.isFile()||out.length()<44||out.length()>6000000){out.delete();throw new IOException("Invalid output");}
-   return reply(true,Integer.toString(a.getSampleRate()));
+   PerfTrace.end("tts_complete",operation);return reply(true,Integer.toString(a.getSampleRate()));
   }catch(Exception|LinkageError ex){return reply(false,ex.getClass().getSimpleName());}finally{synchronized(LOCK){active=null;stopped=null;}}
  }
  @Override public Cursor query(Uri u,String[] p,String s,String[] a,String o){throw new UnsupportedOperationException();}

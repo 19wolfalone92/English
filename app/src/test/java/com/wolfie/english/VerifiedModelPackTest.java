@@ -106,4 +106,13 @@ public class VerifiedModelPackTest {
   p.install(good(),expected(),()->false);p.verify(expected(),()->false);
   assertFalse(stage.exists());assertArrayEquals(B,Files.readAllBytes(sentinel.toPath()));
  }
+
+ @Test public void verificationDoesNotCacheSameSizeSameTimestampCorruption()throws Exception{
+  VerifiedModelPack p=pack();p.install(good(),expected(),()->false);
+  p.verify(expected(),()->false);
+  File f=new File(p.root(),"whisper/a");long old=f.lastModified();byte[] before=Files.readAllBytes(f.toPath());byte[] bad=before.clone();bad[0]^=1;
+  Files.write(f.toPath(),bad);assertTrue(f.setLastModified(old));
+  reject(()->p.verify(expected(),()->false));assertFalse(p.ready());
+  p.install(good(),expected(),()->false);p.verify(expected(),()->false);assertArrayEquals(before,Files.readAllBytes(f.toPath()));
+ }
 }

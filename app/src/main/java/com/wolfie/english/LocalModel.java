@@ -57,7 +57,7 @@ public final class LocalModel {
         if(!available())throw new IOException("Native inference unavailable");if(prompt==null||prompt.trim().isEmpty()||prompt.getBytes(StandardCharsets.UTF_8).length>4096||prompt.contains("<|"))throw new IllegalArgumentException("Invalid prompt");
         if(maxTokens<1||maxTokens>256||sink==null)throw new IllegalArgumentException("Generation limits");
         if(control.isCancelled())return 0;
-        verify(model,expected,control::isCancelled);if(control.isCancelled())return 0;
+        long verify=PerfTrace.now();verify(model,expected,control::isCancelled);PerfTrace.end("qwen_verify",verify);if(control.isCancelled())return 0;
         return generateNative(model.getAbsolutePath().getBytes(StandardCharsets.UTF_8),prompt.getBytes(StandardCharsets.UTF_8),maxTokens,sink);
         }catch(InterruptedIOException e){if(control.isCancelled())return 0;throw e;}finally{control.finish(ticket);}
     }

@@ -12,15 +12,16 @@ with tempfile.TemporaryDirectory() as d,zipfile.ZipFile(a.source) as z,zipfile.Z
     assert z.testzip() is None
     for abi in ('arm64-v8a','x86_64'):
         libs={n.split('/')[-1]:n for n in z.namelist() if re.fullmatch(r'jni/'+abi+r'/[^/]+\.so',n)}
-        assert 'libsherpa-onnx-jni.so' in libs and 'libonnxruntime.so' in libs,libs
+        assert 'libsherpa-onnx-jni.so' in libs,libs
         root=pathlib.Path(d)/abi;root.mkdir()
         for name,n in libs.items():(root/name).write_bytes(z.read(n))
         # Explicit independent names for each potentially overlapping runtime.
-        rename={'libonnxruntime.so':'libwolfie_speech_ort.so'}
+        rename={'libonnxruntime.so':'libwolfie_speech_ort.so'} if 'libonnxruntime.so' in libs else {}
         if 'libc++_shared.so' in libs:rename['libc++_shared.so']='libwolfie_speech_cxx.so'
         for name,n in libs.items():
             f=root/name;before=run('readelf','-d',str(f))
             needed=re.findall(r'\(NEEDED\).*?\[([^]]+)\]',before)
+            if 'libonnxruntime.so' not in libs:assert 'libonnxruntime.so' not in needed, (abi,name,needed)
             cmds=[]
             for old,new in rename.items():
                 if old in needed:cmds+=['--replace-needed',old,new]
@@ -34,4 +35,4 @@ with tempfile.TemporaryDirectory() as d,zipfile.ZipFile(a.source) as z,zipfile.Z
     for n in z.namelist():
         if not n.startswith('jni/') and not n.endswith('/'):out.writestr(n,z.read(n))
 pathlib.Path(a.evidence).write_text(json.dumps(rows,indent=2))
-print('Isolated Sherpa native library inventory',[(r['abi'],r['old'],r['new']) for r in rows])
+print('Supported ABI Sherpa native library inventory',[(r['abi'],r['old'],r['new']) for r in rows])

@@ -23,14 +23,15 @@ function mount(p){if(root)return;panel=p;root=document.createElement('section');
 function advance(){if(!turn||b()?.operationBusy?.())return;
  if(turn.stage==='gec-idle'){
   const r=window.WOLFIE_TEACHER.analyze(turn.original);turn.rule=r.status==='supported-pattern'?r:null;
-  const question=(turn.topic?turn.topic+'\n':'')+turn.original+(turn.rule?'\n'+turn.rule.title:'');
-  const session=window.WOLFIE_KNOWLEDGE.prepare(question,turn.rule?{topic:turn.rule.title,level:turn.rule.level}:{});
+  // Explicit learner topic is the retrieval question; unrelated transcript words must not distort it.
+  const question=turn.topic||turn.original+(turn.rule?'\n'+turn.rule.title:'');
+  const session=window.WOLFIE_KNOWLEDGE.prepare(question,!turn.topic&&turn.rule?{topic:turn.rule.title,level:turn.rule.level}:{});
   if(session.status!=='ready'){finish('Недостаточно проверенных материалов. Уточни тему.','abstain');return;}
   turn.session=session;turn.stage='llm';state('llm','Qwen выбирает учебный источник…');b().generateTutor(turn.digest,session.prompt,turn.llm);
  }else if(turn.stage==='llm-idle'){
   const selected=window.WOLFIE_KNOWLEDGE.select(turn.session,turn.raw);
   if(!selected||!selected.examples?.[0]||selected.examples[0].length>500){finish('Модель не выбрала допустимый источник. Уточни тему.','abstain');return;}
-  if(turn.rule&&selected.id!=='rule:'+turn.rule.ruleId){finish('Выбранный источник не подтверждает обнаруженное правило.','abstain');return;}
+  if(!turn.topic&&turn.rule&&selected.id!=='rule:'+turn.rule.ruleId){finish('Выбранный источник не подтверждает обнаруженное правило.','abstain');return;}
   turn.source=selected;const out=q('voice-answer');out.append(txt('h4',selected.title),txt('p',selected.explanation),txt('p',selected.examples[0]),txt('small','Источник: '+selected.source));
   turn.stage='tts';state('tts','Piper синтезирует английский пример…');b().piperSpeakFor(selected.examples[0],panel.querySelector('#local-speech-lang').value,turn.id);
  }

@@ -48,7 +48,20 @@ public final class LocalTools {
     @JavascriptInterface public String audioUrl(String id,String textDigest){try{return resolve(id,textDigest)!=null?"https://"+HOST+"/audio/"+id+"/"+textDigest:"";}catch(Exception e){return "";}}
     private WebResourceResponse error(int status,String reason){return new WebResourceResponse("text/plain","UTF-8",status,reason,Collections.emptyMap(),new ByteArrayInputStream(new byte[0]));}
     WebResourceResponse intercept(WebResourceRequest r){Uri u=r.getUrl();if(!HOST.equals(u.getHost()))return null;try{if(!"https".equals(u.getScheme())||u.getPort()!=-1||u.getQuery()!=null||!"GET".equals(r.getMethod()))return error(403,"Forbidden");List<String> p=u.getPathSegments();if(p.size()!=3||!"audio".equals(p.get(0)))return error(404,"Not Found");Track t=resolve(p.get(1),p.get(2));if(t==null)return error(404,"Not Found");String range=null;for(Map.Entry<String,String> h:r.getRequestHeaders().entrySet())if(h.getKey().equalsIgnoreCase("Range"))range=h.getValue();AudioRange slice;try{slice=AudioRange.parse(range,t.file.length());}catch(IOException e){return error(416,"Range Not Satisfiable");}Map<String,String> headers=new HashMap<>();headers.put("Accept-Ranges","bytes");headers.put("Cache-Control","no-store");headers.put("Content-Length",Long.toString(slice.length()));if(slice.partial)headers.put("Content-Range","bytes "+slice.start+"-"+slice.end+"/"+slice.total);return new WebResourceResponse("audio/mpeg",null,slice.partial?206:200,slice.partial?"Partial Content":"OK",headers,slice.open(t.file));}catch(Exception e){return error(404,"Not Found");}}
-    @JavascriptInterface public void generate(String digest,String prompt){if(!AudioCatalog.hash(digest)){event("status","Выбери модель.");return;}if(closed||busy.get()){event("status","Операция уже выполняется.");return;}final GenerationControl.Ticket ticket;try{ticket=engine.prepare();}catch(IllegalStateException e){event("status","Генерация уже выполняется.");return;}enqueue(()->{File f=new File(modelRoot,digest+".gguf");ActivityManager am=(ActivityManager)activity.getSystemService(Activity.ACTIVITY_SERVICE);ActivityManager.MemoryInfo info=new ActivityManager.MemoryInfo();am.getMemoryInfo(info);if(info.lowMemory||info.availMem<f.length()+512L*1024*1024)throw new IOException("Insufficient available RAM");event("start","");int tokens=engine.generatePrepared(ticket,f,digest,prompt,128,text->event("token",text));event("status","Токенов: "+tokens+". Это непроверенный ответ модели, не оценка экзамена.");},()->engine.abandon(ticket));}
+    // Admit model work only if model bytes plus allocator/renderer reserve remain
+    // above Android's own low-memory threshold. This is a conservative safety
+    // guard, not a device performance or educational acceptance criterion.
+    private static void requireLlmHeadroom(File model,ActivityManager.MemoryInfo info)throws IOException{
+        if(!model.isFile())throw new IOException("Model unavailable");
+        long reserve=768L*1024*1024;
+        long required=model.length()+reserve+Math.max(0L,info.threshold);
+        android.util.Log.i("WolfieMemoryGate","available="+info.availMem+" threshold="+info.threshold+" model="+model.length()+" required="+required+" low="+info.lowMemory);
+        if(info.lowMemory||info.availMem<required)throw new IOException("Insufficient available RAM");
+    }
+    void memoryPressure(){
+        if(busy.get()){cancel();event("voice-abort","");event("status","Операция отменена: недостаточно свободной памяти. Повтори после освобождения памяти.");}
+    }
+    @JavascriptInterface public void generate(String digest,String prompt){if(!AudioCatalog.hash(digest)){event("status","Выбери модель.");return;}if(closed||busy.get()){event("status","Операция уже выполняется.");return;}final GenerationControl.Ticket ticket;try{ticket=engine.prepare();}catch(IllegalStateException e){event("status","Генерация уже выполняется.");return;}enqueue(()->{File f=new File(modelRoot,digest+".gguf");ActivityManager am=(ActivityManager)activity.getSystemService(Activity.ACTIVITY_SERVICE);ActivityManager.MemoryInfo info=new ActivityManager.MemoryInfo();am.getMemoryInfo(info);requireLlmHeadroom(f,info);event("start","");int tokens=engine.generatePrepared(ticket,f,digest,prompt,128,text->event("token",text));event("status","Токенов: "+tokens+". Это непроверенный ответ модели, не оценка экзамена.");},()->engine.abandon(ticket));}
     /** Tagged stream for experimental review; never writes progress or grades. */
     @JavascriptInterface public void generateTutor(String digest,String prompt,String id){
         if(id==null||!id.matches("[tk][0-9a-f]{24}"))return;
@@ -60,7 +73,7 @@ public final class LocalTools {
         enqueue(()->{
             File f=new File(modelRoot,digest+".gguf");ActivityManager am=(ActivityManager)activity.getSystemService(Activity.ACTIVITY_SERVICE);
             ActivityManager.MemoryInfo info=new ActivityManager.MemoryInfo();am.getMemoryInfo(info);
-            if(info.lowMemory||info.availMem<f.length()+512L*1024*1024)throw new IOException("Insufficient available RAM");
+            requireLlmHeadroom(f,info);
             event(prefix+"start:"+id,"");
             int tokens=engine.generatePrepared(ticket,f,digest,prompt,256,t->event(prefix+"token:"+id,t));
             terminal.set(true);event(prefix+((engine.wasCancelled(ticket)||tokens<=0)?"fail:":"done:")+id,"");

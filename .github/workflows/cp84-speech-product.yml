@@ -1,4 +1,4 @@
-name: CP85 integrated voice tutor and lifecycle qualification
+name: CP85 bounded memory voice tutor qualification
 on:
   push:
     branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
@@ -184,7 +184,7 @@ jobs:
           sha256sum speech-pack/speech-models-v1.zip | tee speech-pack/archive.sha256
       - uses: actions/upload-artifact@v4
         with:
-          name: Wolfie-CP85-voice-model-pack
+          name: Wolfie-CP85-bounded-model-pack
           path: speech-pack/
           if-no-files-found: error
       - name: Build full integrated product candidate and instrumented tests
@@ -312,13 +312,23 @@ jobs:
           adb shell chmod 644 /data/local/tmp/wolfie-cp84.gguf
           adb shell "run-as com.wolfie.english sh -c 'mkdir -p files/local-models; cp /data/local/tmp/wolfie-cp84.gguf files/local-models/$digest.gguf'"
           adb shell rm -f /data/local/tmp/wolfie-cp84.gguf
+      - name: Establish bounded guest memory baseline (no RAM increase)
+        run: |
+          set -euo pipefail
+          adb shell am force-stop com.wolfie.english
+          adb shell am kill-all
+          adb shell cat /proc/meminfo | tee native-evidence/guest-memory-pre-qwen.txt
+          adb shell ps -A -o PID,RSS,NAME > native-evidence/guest-processes-pre-qwen.txt
+          adb shell pidof system_server | tee native-evidence/system-server-pre-qwen.txt
+          free -m | tee native-evidence/host-memory-pre-qwen.txt
       - name: Actual optimized Qwen grounded source selection through WebView
         run: |
           set -euo pipefail
           adb shell am force-stop com.wolfie.english
           timeout 420 adb shell am instrument -w -e class com.wolfie.english.GroundedTeacherUiTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/grounded-ui.txt
           grep -F 'OK (1 test)' native-evidence/grounded-ui.txt
-          adb logcat -d -s WolfieGroundedEvidence:I WolfieNativeStage:I | tee native-evidence/grounded-output.txt
+          adb logcat -d -s WolfieGroundedEvidence:I WolfieNativeStage:I WolfieMemoryGate:I | tee native-evidence/grounded-output.txt
+          grep -F prefill-batch64-ubatch32 native-evidence/grounded-output.txt
       - name: Verify actual installed separate-process speech against product APK
         run: |
           set -euo pipefail
@@ -334,6 +344,8 @@ jobs:
         run: |
           set -euo pipefail
           adb shell am force-stop com.wolfie.english
+          adb shell am kill-all
+          adb shell cat /proc/meminfo > native-evidence/voice-guest-memory-before.txt
           adb shell dumpsys meminfo com.wolfie.english > native-evidence/voice-memory-before.txt
           (while true; do date -u; adb shell ps -A -o PID,RSS,NAME | grep com.wolfie.english || true; adb shell ps -A -T | grep com.wolfie.english || true; sleep 5; done) > native-evidence/voice-memory-series.txt 2>&1 &
           monitor=$!
@@ -346,6 +358,8 @@ jobs:
           grep -F 'OK (1 test)' native-evidence/voice-cycle.txt
           adb logcat -d -s WolfieVoiceCycle:I | tee native-evidence/voice-cycle-output.txt
           adb shell dumpsys meminfo com.wolfie.english > native-evidence/voice-memory-after.txt
+          adb shell pidof system_server > native-evidence/system-server-post-voice.txt
+          cmp native-evidence/system-server-pre-qwen.txt native-evidence/system-server-post-voice.txt
       - name: Capture actual runtime diagnostics
         if: always()
         shell: bash
@@ -359,13 +373,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP85-voice-tutor-evidence
+          name: Wolfie-CP85-bounded-voice-evidence
           path: native-evidence/
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: Wolfie-CP85-voice-tutor-universal-debug-NOT-QA
+          name: Wolfie-CP85-bounded-voice-universal-debug-NOT-QA
           path: |
             app/build/outputs/apk/debug/app-debug.apk
             native-evidence/apk.sha256
@@ -402,6 +416,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: Wolfie-CP85-voice-tutor-arm64-debug-NOT-QA
+          name: Wolfie-CP85-bounded-voice-arm64-debug-NOT-QA
           path: arm64-evidence/
           if-no-files-found: error

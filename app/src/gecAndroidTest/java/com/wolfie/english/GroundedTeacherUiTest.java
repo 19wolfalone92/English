@@ -15,13 +15,13 @@ public class GroundedTeacherUiTest {
  }
  @Test public void actualModelSourceSelectionFromUserInterface()throws Exception{
   try(ActivityScenario<MainActivity> s=ActivityScenario.launch(MainActivity.class)){
-   waitFor(s,"document.querySelector('#local-tools-button') && window.WOLFIE_KNOWLEDGE");
+   waitFor(s,"document.readyState==='complete' && document.querySelector('#local-tools-button') && window.WOLFIE_KNOWLEDGE && window.WOLFIE_LOCAL");
    js(s,"document.querySelector('#local-tools-button').click();true");
-   waitFor(s,"document.querySelector('#local-model-select').options.length>0");
+   waitFor(s,"document.querySelector('#local-model-select')?.options.length>0");
    js(s,"document.querySelector('#local-prompt').value='Почему a и an выбираются по звуку?';document.querySelector('#local-generate').click();true");
-   waitFor(s,"document.querySelector('#local-output').dataset.knowledgeState==='selected' || document.querySelector('#local-output').dataset.knowledgeState==='generating'");
-   waitFor(s,"!document.querySelector('#local-generate').disabled");
-   String state=js(s,"document.querySelector('#local-output').dataset.knowledgeState");
+   waitFor(s,"document.querySelector('#local-output')?.dataset.knowledgeState==='selected' || document.querySelector('#local-output')?.dataset.knowledgeState==='generating'");
+   waitFor(s,"document.querySelector('#local-generate') && !document.querySelector('#local-generate').disabled");
+   String state=js(s,"document.querySelector('#local-output')?.dataset.knowledgeState");
    android.util.Log.i("WolfieGroundedEvidence","state="+state+" output="+js(s,"document.querySelector('#local-output').textContent"));
    assertEquals("\"selected\"",state);
    assertEquals("true",js(s,"document.querySelector('#local-output').textContent.includes('Источник:') && /звук/i.test(document.querySelector('#local-output').textContent)"));

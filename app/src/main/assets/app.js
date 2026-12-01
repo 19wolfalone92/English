@@ -36,6 +36,14 @@ function persist(raw,restore=false){
  }catch(e){storageMessage('Не удалось сохранить прогресс. Экспортируй резервную копию перед выходом.');console.warn('Unable to save progress',e);return false;}
 }
 const save=()=>persist(JSON.stringify(store));
+window.WOLFIE_VOICE_HISTORY={
+ read(){return store.voiceLast?JSON.parse(JSON.stringify(store.voiceLast)):null;},
+ save(transcript,proposal,source,example){
+  const before=store.voiceLast;store.voiceLast={transcript,proposal,source,example,status:'ungraded',at:Date.now()};
+  try{window.WOLFIE_PROGRESS.validate(JSON.stringify(store));if(save())return true;}catch{}
+  if(before===undefined)delete store.voiceLast;else store.voiceLast=before;return false;
+ }
+};
 // Explicit learner save only. Unverified model output is not a score.
 window.WOLFIE_GEC_HISTORY={
  read(){return store.gecLast?JSON.parse(JSON.stringify(store.gecLast)):null;},

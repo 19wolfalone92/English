@@ -2,8 +2,14 @@
 // All factual explanations are selected from existing course/rule sources, not generated.
 const norm=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'");
 const stop=new Set('a an the of to in on is are was were do does did i you we they he she it and or with for how what why when which can could should would tell me please explain difference between use used правило объясни почему когда как что разница между нужно английском английский пример примеры'.split(' '));
-const terms=s=>new Set((norm(s).match(/[a-zа-яё]+(?:'[a-z]+)?/gu)||[]).filter(w=>!stop.has(w)));
+const singular=new Map([['questions','question'],['clauses','clause'],['articles','article'],['verbs','verb'],['conditionals','conditional'],['prepositions','preposition']]);
+const terms=s=>new Set((norm(s).match(/[a-zа-яё]+(?:'[a-z]+)?/gu)||[]).filter(w=>!stop.has(w)).map(w=>singular.get(w)||w));
+function retrievalQuery(s){return norm(s).replace(/(?:^|[.!?]\s+)(?:reply|respond|return|answer)\s+(?:with\s+)?(?:only|just)\s+[^.!?]*(?:[.!?]|$)/gu,' ').replace(/(?:^|[.!?]\s+)(?:return|provide)\s+the\s+(?:complete|corrected|missing)\s+[^.!?]*(?:[.!?]|$)/gu,' ');}
 const aliases=[
+ [/\b(?:embedded|indirect|reported)\s+questions?\b|\bquestions?\s+within\b/u,'indirect question порядок слов'],
+ [/\bby the time\b|\b(?:earlier|prior)\s+past\b|\bpast perfect\b/u,'past perfect participle причастие'],
+ [/\b(?:unreal|hypothetical)\s+(?:past|condition)\b/u,'conditional wish'],
+ [/\b(?:negative adverb|negative adverbial)\b/u,'inversion'],
  [/\b(?:a\s*(?:\/|and|or|и|или)\s*an|an\s*(?:\/|and|or|и|или)\s*a)\b|артикл/u,'article sound артикль'],
  [/согласован|третье лиц|единственн|множественн/u,'agreement согласование'],
  [/прошедш|прошл/u,'past'],[/настоящ/u,'present'],[/будущ/u,'future'],[/условн/u,'conditional'],[/косвенн/u,'indirect questions'],
@@ -17,7 +23,7 @@ function corpus(){
 }
 function retrieve(question,{topic='',level=''}={},limit=3){
  if(typeof question!=='string'||!question.trim()||question.length>1000||/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/u.test(question)||question.includes('<|'))return [];
- let expanded=norm(question);
+ let expanded=retrievalQuery(question);
  for(const [re,add] of aliases)if(re.test(expanded))expanded+=' '+add;
  const q=terms(expanded),rows=corpus(),titleWords=rows.map(r=>terms(r.title)),bodyWords=rows.map(r=>terms(r.explanation+' '+r.examples.join(' ')));
  const df=new Map();for(const t of q)df.set(t,rows.reduce((n,r,i)=>n+(titleWords[i].has(t)||bodyWords[i].has(t)?1:0),0));

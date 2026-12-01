@@ -1,4 +1,4 @@
-name: CP85 isolated native runtime integrated candidate
+name: CP85 integrated voice tutor and lifecycle qualification
 on:
   push:
     branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
@@ -184,7 +184,7 @@ jobs:
           sha256sum speech-pack/speech-models-v1.zip | tee speech-pack/archive.sha256
       - uses: actions/upload-artifact@v4
         with:
-          name: Wolfie-CP85-speech-model-pack
+          name: Wolfie-CP85-voice-model-pack
           path: speech-pack/
           if-no-files-found: error
       - name: Build full integrated product candidate and instrumented tests
@@ -330,6 +330,18 @@ jobs:
           timeout 300 adb shell am instrument -w -e class com.wolfie.english.SpeechProductIntegrationTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/speech-product.txt
           grep -F 'OK (1 test)' native-evidence/speech-product.txt
           adb logcat -d -s WolfieSpeechProduct:I | tee native-evidence/speech-product-output.txt
+      - name: Test full WebView chain using actual human PCM ASR (not microphone)
+        run: |
+          set -euo pipefail
+          adb shell am force-stop com.wolfie.english
+          adb shell dumpsys meminfo com.wolfie.english > native-evidence/voice-memory-before.txt
+          (while true; do date -u; timeout 10 adb shell dumpsys meminfo com.wolfie.english || true; adb shell ps -A -T | grep com.wolfie.english || true; sleep 3; done) > native-evidence/voice-memory-series.txt 2>&1 &
+          monitor=$!
+          trap 'kill "$monitor" 2>/dev/null || true' EXIT
+          timeout 420 adb shell am instrument -w -e class com.wolfie.english.VoiceTutorQualificationTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/voice-cycle.txt
+          grep -F 'OK (1 test)' native-evidence/voice-cycle.txt
+          adb logcat -d -s WolfieVoiceCycle:I | tee native-evidence/voice-cycle-output.txt
+          adb shell dumpsys meminfo com.wolfie.english > native-evidence/voice-memory-after.txt
       - name: Capture actual runtime diagnostics
         if: always()
         shell: bash
@@ -342,13 +354,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP85-speech-product-evidence
+          name: Wolfie-CP85-voice-tutor-evidence
           path: native-evidence/
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: Wolfie-CP85-speech-product-universal-debug-NOT-QA
+          name: Wolfie-CP85-voice-tutor-universal-debug-NOT-QA
           path: |
             app/build/outputs/apk/debug/app-debug.apk
             native-evidence/apk.sha256
@@ -385,6 +397,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: Wolfie-CP85-speech-product-arm64-debug-NOT-QA
+          name: Wolfie-CP85-voice-tutor-arm64-debug-NOT-QA
           path: arm64-evidence/
           if-no-files-found: error

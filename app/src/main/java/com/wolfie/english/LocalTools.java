@@ -83,11 +83,14 @@ public final class LocalTools {
     private void releasePlayer(){if(player!=null){try{player.release();}catch(RuntimeException ignored){}player=null;}if(playerFile!=null){playerFile.delete();playerFile=null;}}
     private String newSpeechId(){return UUID.randomUUID().toString().replace("-","");}
     private android.os.Bundle speechCall(String method,String id,android.os.Bundle data){return activity.getContentResolver().call(NeuralSpeechProvider.uri(activity),method,id,data);}
-    @JavascriptInterface public synchronized void whisperStart(){
-        if(closed||busy.get()||!speechPackReady()){event("neural-speech-status","Установите проверенный речевой пакет; дождитесь завершения операции.");return;}
+    @JavascriptInterface public void whisperStart(){whisperStartTagged("");}
+    @JavascriptInterface public void whisperStartFor(String turn){if(turn!=null&&turn.matches("v[0-9a-f]{24}"))whisperStartTagged(turn);}
+    @JavascriptInterface public boolean operationBusy(){return busy.get();}
+    private synchronized void whisperStartTagged(String turn){
+        if(closed||busy.get()||!speechPackReady()){event("neural-speech-status","Установите проверенный речевой пакет; дождитесь завершения операции.");if(!turn.isEmpty())event("voice-asr-fail:"+turn,"Prerequisites");return;}
         if(activity.checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)!=android.content.pm.PackageManager.PERMISSION_GRANTED){
             activity.runOnUiThread(()->activity.requestPermissions(new String[]{android.Manifest.permission.RECORD_AUDIO},1053));
-            event("neural-speech-status","Разрешите микрофон и нажмите запись ещё раз.");return;
+            event("neural-speech-status","Разрешите микрофон и нажмите запись ещё раз.");if(!turn.isEmpty())event("voice-asr-fail:"+turn,"Permission required");return;
         }
         final String id=newSpeechId();final AtomicBoolean stop=new AtomicBoolean(),end=new AtomicBoolean();speechId=id;neuralStop=stop;recordStop=end;
         final AtomicBoolean success=new AtomicBoolean();
@@ -98,7 +101,7 @@ public final class LocalTools {
                 if(min<=0)throw new IOException("Microphone configuration");
                 rec=new android.media.AudioRecord(android.media.MediaRecorder.AudioSource.VOICE_RECOGNITION,16000,android.media.AudioFormat.CHANNEL_IN_MONO,android.media.AudioFormat.ENCODING_PCM_16BIT,Math.max(min,8192));
                 if(rec.getState()!=android.media.AudioRecord.STATE_INITIALIZED)throw new IOException("Microphone unavailable");
-                rec.startRecording();event("neural-speech-status","Запись Whisper: не более 30 секунд.");
+                rec.startRecording();event("neural-speech-status","Запись Whisper: не более 30 секунд.");if(!turn.isEmpty())event("voice-asr-recording:"+turn,"");
                 try(FileOutputStream out=new FileOutputStream(f)){byte[] b=new byte[4096];int total=0;long until=android.os.SystemClock.elapsedRealtime()+30000;
                   while(!stop.get()&&!end.get()&&total<960000&&android.os.SystemClock.elapsedRealtime()<until){int n=rec.read(b,0,Math.min(b.length,960000-total));if(n<0)throw new IOException("Microphone read");if(n>0){out.write(b,0,n);total+=n;}}
                   out.getFD().sync();}
@@ -106,13 +109,15 @@ public final class LocalTools {
                 event("neural-speech-status","Локальный Whisper распознаёт речь…");
                 android.os.Bundle result=speechCall("asr",id,null);
                 if(stop.get()||result==null||!result.getBoolean("ok"))throw new IOException("Whisper failed");
-                success.set(true);event("neural-speech-transcript",result.getString("value",""));event("neural-speech-status","Распознавание завершено; проверьте текст.");
+                success.set(true);event("neural-speech-transcript",result.getString("value",""));if(!turn.isEmpty())event("voice-asr-done:"+turn,result.getString("value",""));event("neural-speech-status","Распознавание завершено; проверьте текст.");
             }finally{if(rec!=null){try{rec.stop();}catch(RuntimeException ignored){}rec.release();}f.delete();}
-        },()->{if(id.equals(speechId))speechId=null;if(!success.get())event("neural-speech-status","Распознавание отменено или недоступно.");});
+        },()->{if(id.equals(speechId))speechId=null;if(!success.get()){event("neural-speech-status","Распознавание отменено или недоступно.");if(!turn.isEmpty())event("voice-asr-fail:"+turn,"Cancelled or unavailable");}});
     }
     @JavascriptInterface public void whisperStop(){recordStop.set(true);}
-    @JavascriptInterface public synchronized void piperSpeak(String text,String language){
-        if(closed||busy.get()||!speechPackReady()||text==null||text.trim().isEmpty()||text.length()>500){event("neural-speech-status","Нужен речевой пакет и английский текст до 500 символов.");return;}
+    @JavascriptInterface public void piperSpeak(String text,String language){piperSpeakTagged(text,language,"");}
+    @JavascriptInterface public void piperSpeakFor(String text,String language,String turn){if(turn!=null&&turn.matches("v[0-9a-f]{24}"))piperSpeakTagged(text,language,turn);}
+    private synchronized void piperSpeakTagged(String text,String language,String turn){
+        if(closed||busy.get()||!speechPackReady()||text==null||text.trim().isEmpty()||text.length()>500){event("neural-speech-status","Нужен речевой пакет и английский текст до 500 символов.");if(!turn.isEmpty())event("voice-tts-fail:"+turn,"Prerequisites");return;}
         final String id=newSpeechId();final AtomicBoolean stop=new AtomicBoolean();speechId=id;neuralStop=stop;final AtomicBoolean success=new AtomicBoolean();
         activity.runOnUiThread(this::releasePlayer);
         enqueue(()->{
@@ -120,13 +125,13 @@ public final class LocalTools {
             try{android.os.Bundle args=new android.os.Bundle();args.putString("text",text);args.putString("voice","en-GB".equals(language)?"en_GB-alba-medium":"en_US-ljspeech-medium");
                 event("neural-speech-status","Piper синтезирует речь…");android.os.Bundle result=speechCall("tts",id,args);
                 if(stop.get()||result==null||!result.getBoolean("ok")||!f.isFile())throw new IOException("Piper failed");
-                success.set(true);activity.runOnUiThread(()->{try{if(closed||stop.get()){f.delete();return;}releasePlayer();player=new android.media.MediaPlayer();playerFile=f;player.setDataSource(f.getAbsolutePath());player.setOnCompletionListener(p->{releasePlayer();f.delete();event("neural-speech-status","Воспроизведение завершено.");});player.setOnPreparedListener(p->{if(player==p&&!closed&&!stop.get()){p.start();event("neural-speech-status","Piper воспроизводит синтезированную речь.");}});player.setOnErrorListener((p,what,extra)->{if(player==p)releasePlayer();return true;});player.prepareAsync();}catch(Exception e){releasePlayer();f.delete();event("neural-speech-status","Воспроизведение недоступно.");}});
+                success.set(true);activity.runOnUiThread(()->{try{if(closed||stop.get()){f.delete();if(!turn.isEmpty())event("voice-tts-fail:"+turn,"Cancelled");return;}releasePlayer();player=new android.media.MediaPlayer();playerFile=f;player.setDataSource(f.getAbsolutePath());player.setOnCompletionListener(p->{if(player!=p)return;releasePlayer();f.delete();if(stop.get())return;event("neural-speech-status","Воспроизведение завершено.");if(!turn.isEmpty())event("voice-tts-done:"+turn,"");});player.setOnPreparedListener(p->{if(player==p&&!closed&&!stop.get()){p.start();event("neural-speech-status","Piper воспроизводит синтезированную речь.");if(!turn.isEmpty())event("voice-tts-playing:"+turn,"");}});player.setOnErrorListener((p,what,extra)->{if(player==p){releasePlayer();if(!turn.isEmpty())event("voice-tts-fail:"+turn,"Playback error");}return true;});player.prepareAsync();}catch(Exception e){releasePlayer();f.delete();event("neural-speech-status","Воспроизведение недоступно.");if(!turn.isEmpty())event("voice-tts-fail:"+turn,"Playback unavailable");}});
             }finally{if(!success.get())f.delete();}
-        },()->{if(id.equals(speechId))speechId=null;if(!success.get())event("neural-speech-status","Синтез отменён или недоступен.");});
+        },()->{if(id.equals(speechId))speechId=null;if(!success.get()){event("neural-speech-status","Синтез отменён или недоступен.");if(!turn.isEmpty())event("voice-tts-fail:"+turn,"Cancelled or unavailable");}});
     }
     @JavascriptInterface public synchronized void cancel(){engine.cancel();gecStop.set(true);neuralStop.set(true);recordStop.set(true);String id=speechId;activity.runOnUiThread(this::releasePlayer);if(id!=null)SPEECH_CANCEL.execute(()->{try{speechCall("cancel",id,null);}catch(RuntimeException ignored){}});}
     @JavascriptInterface public void recognizeLocal(String language){if(!closed)speech.start(language);}
     @JavascriptInterface public void stopLocalSpeech(){speech.stop();}
-    void pause(){speech.stop();cancel();}
+    void pause(){event("voice-abort","");speech.stop();cancel();}
     void close(){closed=true;cancel();speech.close();}
 }

@@ -1,0 +1,104 @@
+{
+  "scope": "CP85 continuation after revision95; no criterion promotion",
+  "checkpoint_before": 98,
+  "source": "500e5446073b5c99cb660c80776bf7be044d234b",
+  "split": {
+    "commit": "500e5446073b5c99cb660c80776bf7be044d234b",
+    "tree": "6338ef6e92aa218898c95a725d118d000c5b9cac",
+    "ci": [
+      46608369334
+    ],
+    "workflow_blob": "e04e36f4a7482d03d588cba9d3972a5c4511c098",
+    "test_blob": "8635c49bba35c5b1999e8f3fe2d0029b23576f48",
+    "status": "BUILD_PASS_RUNTIME_FAIL",
+    "jobs": [
+      [
+        "build",
+        142506875397,
+        "completed",
+        "success"
+      ],
+      [
+        "runtime",
+        142509821202,
+        "completed",
+        "failure"
+      ]
+    ],
+    "artifacts": [
+      [
+        15465879306,
+        "sha256:cfc17dd656b402776a982954ea1079bbf025bd3af409b4992845698cefb8b9d8"
+      ]
+    ],
+    "arm64": {
+      "artifact": 15466448644,
+      "sha256": "3a6ed00135e655d94c89fd12f733a6df2318ebf5338d8c5aa64e85719f73e9a9",
+      "bytes": 362981723,
+      "archive_sha256": "216ebfa1b6afdd5bbae34f59706d609baf844b8342f3126b08ff7b99a0eb229d"
+    },
+    "runtime_inputs": {
+      "artifact": 15466393746,
+      "sha256": "0158025bea2862662d8050525a54007c31df86543491307ed644a4e0a7c4f5cd",
+      "apk_sha256": "5dc9080dfda23588bb85e309e1938ef63a321a5011951cc95153861e640529b6"
+    },
+    "failure": {
+      "artifact": 15466758678,
+      "sha256": "69060bfacf48f2402b21800286c11c230b2be71b149fd6d5c6517c0ef89aeca3",
+      "audit_run": 46651496935,
+      "cause": "WebView 124 Trichrome SIGSEGV ThreadPoolForeg fault 0x18; native T5 PASS; 2.5GB MemAvailable before UI; not proven LMK"
+    }
+  },
+  "exact": {
+    "commit": "bf3e55ed92bf7db0c8209b49380aa7b1982a7e65",
+    "tree": "cc8b654e5cf29520ae8e9a053e36e29afbc4fd62",
+    "ci": [
+      46651647544
+    ],
+    "status": "PARTIAL",
+    "job": 142657142348,
+    "artifact": 15490760711,
+    "sha256": "5cfbd9c4c00f6ba84c1d15325405b50c35e88cd8a8e6e8fc6a70ee29834964e0",
+    "library_id": "libfile_3897a563dfc4819189a2501432bbda5a",
+    "gates": {
+      "native_gec": "PASS",
+      "gec_ui": "PASS",
+      "qwen_ui": "FAIL_PROCESS_CRASH",
+      "speech": "PASS",
+      "voice_fixture": "PASS"
+    },
+    "audit_commit": "8e2f55a4de4d678568a8bd641710d00200f5ec77"
+  },
+  "qwen_repeat": {
+    "commit": "6d0617fe8e0dd4a0e4664121acee0ff494b28ff6",
+    "tree": "773621b4165a4de3e6195b657f3d9a91fca9bfdc",
+    "workflow_blob": "5eeab6f8a0c043dfbf5318bdc1a5409222f5e4a8",
+    "run": 46653035184,
+    "job": 142662003190,
+    "status": "in_progress"
+  },
+  "audit": {
+    "run": 46652857934,
+    "job": 142661375013,
+    "universal_debug_cert": "3d4bdeae7168f8b89ceedcbe1f850c1f59c49d767a3398187a3e3c2b596ed593",
+    "qwen_crash_reason": "not recovered because prior logcat was cleared before voice; new repeat captures per-test logs"
+  },
+  "counts": {
+    "PASS": 7,
+    "FAIL": 3,
+    "PARTIAL": 17,
+    "NOT TESTED": 2,
+    "UNVERIFIED": 3,
+    "BLOCKED": 1
+  },
+  "library_count": 27,
+  "release": "NO GO",
+  "limitations": [
+    "No permanent signing or owner backup",
+    "No physical ARM64 test",
+    "No independent expert",
+    "No microphone in fixture test",
+    "No multi-turn or long stress qualification",
+    "Prior debug signatures not interchangeable"
+  ]
+}

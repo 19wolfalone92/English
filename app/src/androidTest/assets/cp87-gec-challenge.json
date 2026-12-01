@@ -1,0 +1,74 @@
+[
+  {
+    "id": "g01",
+    "kind": "clean",
+    "input": "The museum closes at half past five.",
+    "key": "The museum closes at half past five."
+  },
+  {
+    "id": "g02",
+    "kind": "clean",
+    "input": "Neither of the proposed routes seems safe.",
+    "key": "Neither of the proposed routes seems safe."
+  },
+  {
+    "id": "g03",
+    "kind": "clean",
+    "input": "She has been waiting since eight o'clock.",
+    "key": "She has been waiting since eight o'clock."
+  },
+  {
+    "id": "g04",
+    "kind": "clean",
+    "input": "The technician whom I met yesterday is on leave.",
+    "key": "The technician whom I met yesterday is on leave."
+  },
+  {
+    "id": "g05",
+    "kind": "clean",
+    "input": "Had we checked the timetable, we would have caught the train.",
+    "key": "Had we checked the timetable, we would have caught the train."
+  },
+  {
+    "id": "g06",
+    "kind": "clean",
+    "input": "The report might have been sent to the wrong address.",
+    "key": "The report might have been sent to the wrong address."
+  },
+  {
+    "id": "g07",
+    "kind": "error",
+    "input": "The clerk don't have a spare key.",
+    "key": "The clerk doesn't have a spare key."
+  },
+  {
+    "id": "g08",
+    "kind": "error",
+    "input": "Did the pilot landed at noon?",
+    "key": "Did the pilot land at noon?"
+  },
+  {
+    "id": "g09",
+    "kind": "error",
+    "input": "We have seen him yesterday.",
+    "key": "We saw him yesterday."
+  },
+  {
+    "id": "g10",
+    "kind": "error",
+    "input": "There are much chairs in the hallway.",
+    "key": "There are many chairs in the hallway."
+  },
+  {
+    "id": "g11",
+    "kind": "error",
+    "input": "Could you explain why did the alarm stop?",
+    "key": "Could you explain why the alarm stopped?"
+  },
+  {
+    "id": "g12",
+    "kind": "error",
+    "input": "Not only she forgot the receipt, but she also lost her wallet.",
+    "key": "Not only did she forget the receipt, but she also lost her wallet."
+  }
+]

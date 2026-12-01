@@ -1,0 +1,32 @@
+name: CP84 grounded pedagogy retrieval and protocol regression
+on:
+  push:
+    branches: ['recovery/wolfie-pedagogy-cp84-20261201']
+    paths: ['.github/workflows/cp84-pedagogy.yml','app/**','scripts/cp84*','research/cp84*']
+permissions:
+  contents: read
+jobs:
+  pedagogy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          set -euo pipefail
+          mkdir -p evidence
+          sha256sum research/cp84_retrieval_holdout.json | tee evidence/holdout.sha256
+          node scripts/test_guidance_101.mjs | tee evidence/guidance.txt
+          node scripts/test_hybrid_102.mjs | tee evidence/hybrid.txt
+          node scripts/cp84_knowledge_test.mjs | tee evidence/retrieval.json
+          node --check app/src/main/assets/local_tools.js
+          node --check app/src/main/assets/teacher_hybrid_ui.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP84-pedagogy-evidence
+          path: evidence/

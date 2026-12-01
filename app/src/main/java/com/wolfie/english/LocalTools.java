@@ -48,8 +48,8 @@ public final class LocalTools {
     @JavascriptInterface public void generate(String digest,String prompt){if(!AudioCatalog.hash(digest)){event("status","Выбери модель.");return;}if(closed||busy.get()){event("status","Операция уже выполняется.");return;}final GenerationControl.Ticket ticket;try{ticket=engine.prepare();}catch(IllegalStateException e){event("status","Генерация уже выполняется.");return;}enqueue(()->{File f=new File(modelRoot,digest+".gguf");ActivityManager am=(ActivityManager)activity.getSystemService(Activity.ACTIVITY_SERVICE);ActivityManager.MemoryInfo info=new ActivityManager.MemoryInfo();am.getMemoryInfo(info);if(info.lowMemory||info.availMem<f.length()+512L*1024*1024)throw new IOException("Insufficient available RAM");event("start","");int tokens=engine.generatePrepared(ticket,f,digest,prompt,128,text->event("token",text));event("status","Токенов: "+tokens+". Это непроверенный ответ модели, не оценка экзамена.");},()->engine.abandon(ticket));}
     /** Tagged stream for experimental review; never writes progress or grades. */
     @JavascriptInterface public void generateTutor(String digest,String prompt,String id){
-        if(id==null||!id.matches("t[0-9a-f]{24}"))return;
-        final String prefix="tutor-";
+        if(id==null||!id.matches("[tk][0-9a-f]{24}"))return;
+        final String prefix=id.startsWith("k")?"knowledge-":"tutor-";
         if(!AudioCatalog.hash(digest)||!LocalModel.available()||closed||busy.get()){event(prefix+"fail:"+id,"");return;}
         final GenerationControl.Ticket ticket;
         try{ticket=engine.prepare();}catch(IllegalStateException e){event(prefix+"fail:"+id,"");return;}

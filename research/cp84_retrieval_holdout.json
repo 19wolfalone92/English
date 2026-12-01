@@ -1,0 +1,86 @@
+[
+  {
+    "id": "r01",
+    "question": "Почему a и an выбираются по звуку?",
+    "allowed": [
+      "rule:article-sound",
+      "rule:phonetic-article"
+    ]
+  },
+  {
+    "id": "r02",
+    "question": "What is a relative clause?",
+    "allowed": [
+      "course:Relative clauses"
+    ]
+  },
+  {
+    "id": "r03",
+    "question": "Explain third conditional",
+    "allowed": [
+      "course:Third conditional"
+    ]
+  },
+  {
+    "id": "r04",
+    "question": "What is the difference between since and for?",
+    "allowed": [
+      "course:Since / for"
+    ]
+  },
+  {
+    "id": "r05",
+    "question": "Explain passive voice",
+    "allowed": [
+      "course:Passive",
+      "course:Modal passive"
+    ]
+  },
+  {
+    "id": "r06",
+    "question": "Что означает инверсия?",
+    "allowed": [
+      "course:Inversion"
+    ]
+  },
+  {
+    "id": "r07",
+    "question": "Explain mixed conditional",
+    "allowed": [
+      "course:Mixed conditional"
+    ]
+  },
+  {
+    "id": "r08",
+    "question": "What is an indirect question?",
+    "allowed": [
+      "course:Indirect questions",
+      "rule:indirect-question"
+    ]
+  },
+  {
+    "id": "r09",
+    "question": "Why use despite instead of although?",
+    "allowed": [
+      "rule:despite-of",
+      "course:Linking ideas"
+    ]
+  },
+  {
+    "id": "r10",
+    "question": "What is the difference between much and many?",
+    "allowed": [
+      "course:Much / many"
+    ]
+  },
+  {
+    "id": "r11",
+    "question": "zxqvpl qzxnt",
+    "allowed": []
+  },
+  {
+    "id": "r12",
+    "question": "What is the weather on Mars tomorrow?",
+    "allowed": []
+  }
+]

@@ -1,0 +1,262 @@
+name: CP85 actual Android progress migration and exact APK reinstall
+on:
+  push:
+    branches: ['recovery/wolfie-cp76-evidence-20261130']
+    paths: ['.github/workflows/cp85-reinstall.yml']
+jobs:
+  runtime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@07976c6290703d34c16d382cb36445f98bb43b1f
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0 emulator'
+          log-accepted-android-sdk-licenses: 'false'
+      - name: Fetch exact previously built archives (no recompilation)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for pair in 15505570807:26e6b26e627771da2cc54ad95d41df1c1dd40428e78166aa9f9bf8a1e1c1ee42:runtime-inputs 15458324154:0c98eb20b94f04a9a61c5313a83c7601568585bfdd96b32147b9f2e57e10604d:wrong-signer; do
+            IFS=: read -r id hash dest <<< "$pair"
+            curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$RUNNER_TEMP/$id.zip"
+            echo "$hash  $RUNNER_TEMP/$id.zip" | sha256sum -c
+            mkdir -p "$dest"
+            unzip -q "$RUNNER_TEMP/$id.zip" -d "$dest"
+          done
+      - name: Verify identical source and exact input bytes (no recompilation)
+        run: |
+          set -euo pipefail
+          mkdir -p native-evidence
+          (cd runtime-inputs; sha256sum -c SHA256SUMS)
+          test "$(cat runtime-inputs/commit.txt)" = "3cb4171551efcb6c0972752608d702775d136bac"
+          cp runtime-inputs/SHA256SUMS native-evidence/runtime-inputs.sha256
+          cp runtime-inputs/commit.txt native-evidence/commit.txt
+          for name in app-debug app-debug-androidTest; do
+            "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "runtime-inputs/$name.apk" > "native-evidence/$name-cert.txt"
+          done
+          grep 'Signer #1 certificate SHA-256 digest:' native-evidence/app-debug-cert.txt > native-evidence/app-signature.txt
+          grep 'Signer #1 certificate SHA-256 digest:' native-evidence/app-debug-androidTest-cert.txt > native-evidence/test-signature.txt
+          cmp native-evidence/app-signature.txt native-evidence/test-signature.txt
+      - name: Install missing emulator host runtime dependency and verify dynamic linkage
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libpulse0
+          qemu="$ANDROID_HOME/emulator/qemu/linux-x86_64/qemu-system-x86_64"
+          test -x "$qemu"
+          mkdir -p native-evidence
+          libroot="$ANDROID_HOME/emulator/lib64"
+          test -d "$libroot"
+          bundled="$(find "$libroot" -type d -print | sort | paste -sd: -)"
+          LD_LIBRARY_PATH="$bundled${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" ldd "$qemu" | tee native-evidence/qemu-ldd.txt
+          if grep -F 'not found' native-evidence/qemu-ldd.txt; then
+            echo "::error::Unresolved emulator dynamic dependency"
+            exit 1
+          fi
+          test -c /dev/kvm
+          sudo chmod a+rw /dev/kvm
+          test -r /dev/kvm && test -w /dev/kvm
+          "$ANDROID_HOME/emulator/emulator" -accel-check | tee native-evidence/prebuild-accel-check.txt
+      - name: Create and independently verify genuine 16 KiB AVD
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p native-evidence
+          export ANDROID_USER_HOME="$RUNNER_TEMP/wolfie-android-user"
+          export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+          # Legacy tools resolve ANDROID_SDK_HOME as the parent of .android.
+          unset ANDROID_SDK_HOME
+          mkdir -p "$ANDROID_AVD_HOME"
+          printf '%s\n' "ANDROID_USER_HOME=$ANDROID_USER_HOME" "ANDROID_AVD_HOME=$ANDROID_AVD_HOME" >> "$GITHUB_ENV"
+          printf 'HOME=%s\nANDROID_USER_HOME=%s\nANDROID_AVD_HOME=%s\nANDROID_SDK_HOME=%s\n' "$HOME" "$ANDROID_USER_HOME" "$ANDROID_AVD_HOME" "${ANDROID_SDK_HOME:-unset}" | tee native-evidence/avd-env.txt
+          image='system-images;android-36;google_apis_ps16k;x86_64'
+          printf '%s\n' "$image" | tee native-evidence/image-choice.txt
+          echo "QUAL_API=36" >> "$GITHUB_ENV"
+          sdkmanager --sdk_root="$ANDROID_HOME" --install "$image" 2>&1 | tee native-evidence/image-install.txt
+          image_dir="$ANDROID_HOME/$(tr ';' '/' <<< "$image")"
+          test -f "$image_dir/package.xml"
+          test -s "$image_dir/system.img"
+          manager="$(realpath "$(command -v avdmanager)")"
+          printf '%s\n' "$manager" | tee native-evidence/avdmanager-path.txt
+          cat "$(dirname "$manager")/../source.properties" | tee native-evidence/cmdline-tools-version.txt
+          printf 'no\n' | "$manager" create avd -n wolfie16k -k "$image" -p "$ANDROID_AVD_HOME/wolfie16k.avd" --force 2>&1 | tee native-evidence/avd-create.txt
+          find "$ANDROID_USER_HOME" "$HOME/.android" -maxdepth 3 -name 'wolfie16k*' -print 2>/dev/null | tee native-evidence/avd-locations.txt || true
+          test -s "$ANDROID_AVD_HOME/wolfie16k.ini"
+          test -s "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
+          cp "$ANDROID_AVD_HOME/wolfie16k.ini" native-evidence/avd.ini
+          cp "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini" native-evidence/avd-config.ini
+          grep -Fx "path=$ANDROID_AVD_HOME/wolfie16k.avd" native-evidence/avd.ini
+          grep -F "$(tr ';' '/' <<< "$image")" native-evidence/avd-config.ini
+          "$manager" list avd | tee native-evidence/avdmanager-list.txt
+          "$ANDROID_HOME/emulator/emulator" -list-avds | tee native-evidence/avds-created.txt
+          grep -Fx wolfie16k native-evidence/avds-created.txt
+      - name: Confirm bounded 6GiB diagnostic profile fits free standard host
+        run: |
+          set -euo pipefail
+          mkdir -p native-evidence
+          free -m | tee native-evidence/host-capacity-before-avd.txt
+          avail="$(awk '/^MemAvailable:/{print $2}' /proc/meminfo)"
+          test "$avail" -ge 8388608
+          printf 'Guest RAM 6144 MiB; 4GiB baseline remains FAIL; no production minimum or physical claim\n' > native-evidence/profile.txt
+      - name: Require actual 16384-byte Android runtime and launch
+        shell: bash
+        run: |
+          set -euo pipefail
+          emulator="$ANDROID_HOME/emulator/emulator"
+          "$emulator" -version | tee native-evidence/emulator-version.txt
+          "$emulator" -accel-check | tee native-evidence/accel-check.txt
+          ls -l /dev/kvm | tee native-evidence/kvm.txt
+          unset ANDROID_SDK_HOME
+          test -s "$ANDROID_AVD_HOME/wolfie16k.ini"
+          test -s "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
+          "$emulator" -list-avds | tee native-evidence/avds.txt
+          grep -Fx wolfie16k native-evidence/avds.txt
+          adb start-server
+          sed -i '/^hw.audioInput=/d' "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
+          printf 'hw.audioInput=yes\n' >> "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
+          "$emulator" -avd wolfie16k -port 5554 -no-window -no-audio -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 6144 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
+          pid=$!
+          echo "$pid" > native-evidence/emulator.pid
+          for i in $(seq 1 150); do
+            if ! kill -0 "$pid" 2>/dev/null; then
+              echo "::error::Emulator process terminated before boot"
+              tail -100 native-evidence/emulator.log
+              exit 1
+            fi
+            adb devices -l >> native-evidence/adb-poll.txt
+            if [ "$(timeout 5 adb -s emulator-5554 shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)" = 1 ]; then break; fi
+            sleep 2
+          done
+          if [ "$(timeout 5 adb -s emulator-5554 shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)" != 1 ]; then
+            echo "::error::Emulator did not complete boot"
+            tail -100 native-evidence/emulator.log
+            exit 1
+          fi
+          echo "ANDROID_SERIAL=emulator-5554" >> "$GITHUB_ENV"
+          export ANDROID_SERIAL=emulator-5554
+          adb devices -l | tee native-evidence/adb-devices.txt
+          adb shell getconf PAGE_SIZE | tr -d '\r' | tee native-evidence/page-size.txt
+          grep -Fx 16384 native-evidence/page-size.txt
+          adb shell getprop ro.build.version.sdk | tr -d '\r' | tee native-evidence/api.txt
+          grep -Fx "$QUAL_API" native-evidence/api.txt
+          adb shell input keyevent 82
+          adb shell svc wifi disable
+          adb shell svc data disable
+          adb shell dumpsys webviewupdate > native-evidence/webview-provider.txt
+          adb shell cat /proc/meminfo > native-evidence/guest-memory-boot.txt
+          adb shell am kill-all
+          adb install runtime-inputs/app-debug.apk | tee native-evidence/install.txt
+          adb install -t runtime-inputs/app-debug-androidTest.apk | tee native-evidence/install-test.txt
+          adb shell am start -W -n com.wolfie.english/com.wolfie.english.MainActivity | tee native-evidence/launch.txt
+          grep -F 'Status: ok' native-evidence/launch.txt
+      - name: Verify installed WebView provider and isolate preinstalled browser defect
+        run: |
+          set -euo pipefail
+          adb shell dumpsys webviewupdate | tee native-evidence/webview-before.txt
+          adb shell pm list packages | grep -E 'webview|chrome|trichrome' | tee native-evidence/webview-packages.txt
+          adb shell dumpsys webviewupdate | grep -F 'Current WebView package' | tee native-evidence/webview-version.txt
+          grep -F '133.0.6943.137' native-evidence/webview-version.txt
+          # Never treat the old preinstalled provider as an independent provider comparison.
+          if grep -Fq '124.0.6367.219' native-evidence/webview-version.txt; then
+            echo 'Same WebView version; only OS/image comparison, not provider isolation' | tee native-evidence/provider-scope.txt
+          else
+            echo 'Distinct preinstalled WebView version' | tee native-evidence/provider-scope.txt
+          fi
+          adb shell am force-stop com.wolfie.english
+          adb shell am kill-all
+          adb shell cat /proc/meminfo > native-evidence/pre-ui-memory.txt
+      - name: Actual Android legacy migration and corruption recovery (synthetic progress)
+        run: |
+          set -euo pipefail
+          adb shell am force-stop com.wolfie.english
+          timeout 180 adb shell am instrument -w -e class 'com.wolfie.english.DeviceQualificationTest#actualAndroidVaultMigratesAndRecovers' com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/legacy-migration.txt
+          grep -F 'OK (1 test)' native-evidence/legacy-migration.txt
+      - name: Actual lesson UI creates persisted draft
+        run: |
+          set -euo pipefail
+          adb shell am force-stop com.wolfie.english
+          adb shell am kill-all
+          timeout 180 adb shell am instrument -w -e expectedContextCount 300 -e class 'com.wolfie.english.DeviceQualificationTest#actualContextLessonLoadsOfflineAudioAndPersistsDraft' com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/lesson-draft.txt
+          grep -F 'OK (1 test)' native-evidence/lesson-draft.txt
+          adb shell am force-stop com.wolfie.english
+          adb exec-out run-as com.wolfie.english cat shared_prefs/wolfie_english.xml > native-evidence/progress-before.xml
+      - name: Verify different signing certificate is rejected without modifying data
+        run: |
+          set -euo pipefail
+          wrong="$(find wrong-signer -name '*.apk' -type f | head -1)"
+          test -n "$wrong"
+          echo "c7406368af74e46061c82116fe83aaaa94b2d717300a8c887ceaa6b2f4571c18  $wrong" | sha256sum -c
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs "$wrong" > native-evidence/wrong-certificate.txt
+          grep 'Signer #1 certificate SHA-256 digest:' native-evidence/wrong-certificate.txt > native-evidence/wrong-signer.txt
+          if cmp -s native-evidence/wrong-signer.txt native-evidence/app-signature.txt; then echo 'Expected different signer';exit 1;fi
+          if adb install -r "$wrong" > native-evidence/wrong-install.txt 2>&1; then echo 'Unexpected signature mismatch acceptance';exit 1;fi
+          cat native-evidence/wrong-install.txt
+          grep -F INSTALL_FAILED_UPDATE_INCOMPATIBLE native-evidence/wrong-install.txt
+          adb exec-out run-as com.wolfie.english cat shared_prefs/wolfie_english.xml > native-evidence/progress-after-rejection.xml
+          cmp native-evidence/progress-before.xml native-evidence/progress-after-rejection.xml
+      - name: Reinstall exact APK with same signer and verify persistence after guest reboot
+        run: |
+          set -euo pipefail
+          adb install -r runtime-inputs/app-debug.apk | tee native-evidence/reinstall.txt
+          grep -F Success native-evidence/reinstall.txt
+          adb exec-out run-as com.wolfie.english cat shared_prefs/wolfie_english.xml > native-evidence/progress-after-reinstall.xml
+          cmp native-evidence/progress-before.xml native-evidence/progress-after-reinstall.xml
+          adb shell cat /proc/sys/kernel/random/boot_id | tr -d '\r' > native-evidence/boot-before.txt
+          adb reboot
+          timeout 180 adb wait-for-device
+          for i in $(seq 1 90); do
+            boot="$(timeout 5 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)"
+            new="$(timeout 5 adb shell cat /proc/sys/kernel/random/boot_id 2>/dev/null | tr -d '\r' || true)"
+            if [ "$boot" = 1 ] && [ -n "$new" ] && [ "$new" != "$(cat native-evidence/boot-before.txt)" ]; then printf '%s\n' "$new" > native-evidence/boot-after.txt;break;fi
+            sleep 2
+          done
+          test -s native-evidence/boot-after.txt
+          adb shell input keyevent 82
+          adb shell getconf PAGE_SIZE | tr -d '\r' | tee native-evidence/page-size-after-reboot.txt
+          grep -Fx 16384 native-evidence/page-size-after-reboot.txt
+          adb exec-out run-as com.wolfie.english cat shared_prefs/wolfie_english.xml > native-evidence/progress-after-reboot.xml
+          cmp native-evidence/progress-before.xml native-evidence/progress-after-reboot.xml
+          adb shell am start -W -n com.wolfie.english/com.wolfie.english.MainActivity | tee native-evidence/launch-after-reboot.txt
+          grep -F 'Status: ok' native-evidence/launch-after-reboot.txt
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET, pathlib,base64,gzip,hashlib,json
+          p=pathlib.Path('native-evidence')
+          def read(name):
+              raw=ET.parse(p/name).getroot().find("./string[@name='progress_v2']").text
+              prefix,hash_,b64=raw.split(':',2);assert prefix=='v2'
+              data=gzip.decompress(base64.b64decode(b64));assert hashlib.sha256(data).hexdigest()==hash_
+              doc=json.loads(data);assert doc['contextLessons']['mission-v2-002']['drafts']['w0']=='Native offline draft — проверка'
+              return hash_
+          files=['progress-before.xml','progress-after-rejection.xml','progress-after-reinstall.xml','progress-after-reboot.xml']
+          hashes=[read(f) for f in files];assert len(set(hashes))==1
+          result=dict(legacy_migration=True,wrong_signer_rejected=True,same_version_reinstall=True,guest_reboot=True,progress_sha256=hashes[0],exact_envelope_unchanged=True,source='3cb4171551efcb6c0972752608d702775d136bac',scope='actual Android16K emulator, synthetic fixture, same-version debug reinstall only; NOT higher-version QA update or physical user migration')
+          (p/'reinstall-result.json').write_text(json.dumps(result,indent=2));print(json.dumps(result))
+          PY
+      - name: Capture actual runtime diagnostics
+        if: always()
+        run: |
+          mkdir -p native-evidence
+          adb devices -l > native-evidence/adb-final.txt 2>&1 || true
+          timeout 20 adb logcat -b crash -d > native-evidence/crash.txt 2>&1 || true
+          timeout 20 adb shell dumpsys meminfo com.wolfie.english > native-evidence/meminfo.txt 2>&1 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CP85-Android-progress-reinstall-evidence
+          path: native-evidence/
+          if-no-files-found: warn

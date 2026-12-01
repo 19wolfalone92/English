@@ -1,0 +1,266 @@
+{
+  "revision": 119,
+  "previous_value": {
+    "checkpoint": "CP85-MIC-ROUTE-FAIL-SILENCE-GUARD",
+    "previous_revision": 118,
+    "version": "0.10.13",
+    "code": 39,
+    "release": "NO GO",
+    "feature_freeze": true,
+    "content_freeze": true,
+    "counts": {
+      "PASS": 7,
+      "FAIL": 3,
+      "PARTIAL": 17,
+      "NOT TESTED": 2,
+      "UNVERIFIED": 3,
+      "BLOCKED": 1
+    },
+    "ledger": {
+      "commit": "ac7049592af478df33ef1a6d1e8ae8327524ee20",
+      "path": "docs/recovery/cp85/revision112-ledger.json",
+      "blob": "75488e56e4f6b7cfc288acdb8e71afedf330cd9b",
+      "sha256": "72d5eecd803bc5ae0777188e9f5555103b7cfc7f0592167dbb7f5b90e0f96b52"
+    },
+    "baseline": {
+      "commit": "27c9d253325a13f22844222b9a07ab8aee6d8aec",
+      "path": "docs/recovery/cp85/cp84-recovery.json",
+      "blob": "df38976ac22dab7349bde97ea2acfc19eb03b6a0",
+      "sha256": "49f25f13768797a5a890f64a4f57c8d054a1c2fe4c98e41b4a3c4bafc47d98bb",
+      "artifacts": 42,
+      "wip": 9,
+      "cp81": 11,
+      "cp84": 8
+    },
+    "qualified": "0ddb15b089591da6fccac903d6fd34da62206097",
+    "qa": "1ad913578a9dade1835957312f91b242e1b5eff3",
+    "alternate16k": {
+      "commit": "147cdaaf82705eb8b2e1331d1379bc18624b3cfd",
+      "tree": "30ba3e1ee28bf79d192d8e1250babbe9f6b7c87a",
+      "blob": "c7e4b7f1de22d83f2004c7c6ba3f7b646afdd2fa",
+      "runs": [
+        46676275383
+      ],
+      "status": "completed",
+      "scope": "Exact c9909f9 universal APK; 6GiB Android36; real human PCM provider input, not mic; no physical ARM64, no claim of Android35/WebView124 recovery.",
+      "conclusion": "success",
+      "run": 46676275383,
+      "job": 142744889102,
+      "artifact": 15505475088,
+      "sha256": "bb7202d9cb1186de720aca14b2cc8e8121a640f5e110efbd402081338ee91eff",
+      "library_id": "libfile_f2d2530fbb948191a463859a4235d272",
+      "image": "system-images;android-36;google_apis_ps16k;x86_64",
+      "webview": "133.0.6943.137",
+      "page_size": 16384,
+      "gates": {
+        "native_gec": "PASS",
+        "separate_pid_and_pre_cancel": "PASS",
+        "gec_ui": "PASS",
+        "qwen_ui": "PASS",
+        "speech": "PASS",
+        "voice_fixture": "3/3 PASS"
+      },
+      "audit": {
+        "commit": "d045df7ff7dc66234fa2423ca1c7c1e6a70b89b0",
+        "tree": "a815804bf5c0d0fef1132359f4a83daed772dc23",
+        "run": 46678197170,
+        "job": 142751851148,
+        "artifact": 15504161671,
+        "sha256": "63f568a9dccaeb4b18a9b6bf6dc5d52b2179690b35574cfc6d39769ef3c31617",
+        "library_id": "libfile_ab4891876e808191af518379b2355979",
+        "metrics": {
+          "prefill_ms": [
+            26081,
+            26355,
+            25652
+          ],
+          "model_load_ms": [
+            323,
+            320,
+            345
+          ],
+          "decode_ms": [
+            929,
+            999,
+            929
+          ],
+          "min_guest_available_kib": [
+            3875608,
+            3979248,
+            4037472
+          ],
+          "sampled_max_rss_kib": {
+            "ui": 303712,
+            "text": 775600,
+            "speech": 409440
+          },
+          "system_server_unchanged": "3/3",
+          "samples": 72
+        }
+      }
+    },
+    "owner_lease": {
+      "commit": "3cb4171551efcb6c0972752608d702775d136bac",
+      "tree": "3b0ab620892e4b045a9740652a60580dd0f0e6b7",
+      "provider": "60b9301edfcb834f4c30c898ebe534b9a81755ac",
+      "bridge": "cc385edffdabc1f9c5b13336463899746cfea11d",
+      "workflow": "f0729a3f33c8485b4a5eb4837f336060601f939a",
+      "test": "7b753f6ab88ee685e0ec53fbef82986ced9b010c",
+      "ci": [
+        46677280596
+      ],
+      "status": "BUILD_PASS_RUNTIME_PASS",
+      "scope": "real Binder death cancellation during Qwen, then actual T5 recovery; test-only provider absent from product manifest",
+      "run": 46677280596,
+      "build_job": 142748537091,
+      "runtime_job": 142753608065,
+      "artifacts": [
+        [
+          15505570807,
+          "26e6b26e627771da2cc54ad95d41df1c1dd40428e78166aa9f9bf8a1e1c1ee42",
+          "libfile_7608e3ec2e78819184456098aaa50fbe"
+        ],
+        [
+          15503742466,
+          "8b26970e7ec65b1791d0956be842a97d65e5cd409f9d0cea520e2eccf94a1ca1",
+          "libfile_5bc9773547488191b283d04ec09ea326"
+        ],
+        [
+          15504956319,
+          "f22cec4ec33494be41f5a9111b9bf6c881039b85262abac06a3644d2f726bab2",
+          "libfile_c882c59e3a908191b8a2ed521349c26d"
+        ]
+      ],
+      "arm64_sha256": "af4c80f65a57907ab8b6f17add784b42e063cd3faee1c7e75a4f335597a3b7d9",
+      "arm64_bytes": 362981791,
+      "runtime_artifact": 15504597344,
+      "runtime_sha256": "4c5b5ac4eead43306a4a9de2bfd3dc6217758f4d9412072850387a4c079c5227",
+      "runtime_library_id": "libfile_f8ee8e7f21a8819194c990e4dd7f06c2",
+      "universal_sha256": "403fb71595a925656a1ea068afb7a57385a1260a54b9bbd01cc0edf269b1f8a5",
+      "test_sha256": "2bceb30fbb1ba38fa285a9594e62e7eab8f13561b932232eafd05cca91d6b635",
+      "cancellation": "real owner death during prefill; next GEC began 10.288s after death; no first token for cancelled request; full voice fixture PASS",
+      "arm64_certificate": "1348a9e1caedd4fcccdb107da344d1594509808ee0ff04caf7414fb1c6a54bf6",
+      "independent_audit": {
+        "run": 46681000051,
+        "job": 142762000498,
+        "artifact": 15503854234,
+        "sha256": "bd1af2b4b7e35a903aa90bd0776cf22a3fb9225263b9a04132214d9d1633041a",
+        "library_id": "libfile_9ef20c5aa2b08191b8a5533a5f72df0d",
+        "status": "PASS"
+      }
+    },
+    "profile4g": {
+      "commit": "f9655cb1c0130bbd99215869fbe6d9e9dc19be16",
+      "tree": "8e4d74a90f614ae6d5a24c73fc0be1a3927923ef",
+      "blob": "a344525f952cd43623c3ec84f668dca8c5aea312",
+      "runs": [
+        46678477383
+      ],
+      "status": "FAIL_2_OF_3",
+      "scope": "same API36/WebView133 exact APK, 4096MiB, 3 voice trials",
+      "job": 142752883564,
+      "artifact": 15505647610,
+      "sha256": "bca71859fe50a9475e57478cf067d676010ebe4de7647312bf4f079d81de6631",
+      "library_id": "libfile_82d53837a2e88191ad2470531226d334",
+      "failure": "Renderer SIGSEGV SEGV_MAPERR PID7449, WolfieRenderer gone, null WebView assertion; underlying cause not established; no proven LMK"
+    },
+    "virtual_mic": {
+      "commit": "52714ed8634f7ef9e66e4047e7bbb3945abbe452",
+      "tree": "3dbefb6ffe13d088a19cb37715514a7990356d21",
+      "run": 46679613361,
+      "job": 142757011209,
+      "status": "FAIL_SAFETY_GATE_BEFORE_MIC",
+      "artifact": 15504453403,
+      "sha256": "2700f5e557da495de939b810966b41ff6ffae98cb80e62da9f8bbf1382c46ac0",
+      "library_id": "libfile_200eaf15a1848191ad6a96a9d4dec487",
+      "retry": {
+        "commit": "5730668f2cddfc6bc96e13f736f3687a298e3ee2",
+        "run": 46680999650,
+        "job": 142761997864,
+        "status": "FAIL_SAFETY_GATE_PORT_MISMATCH",
+        "change": "localhost binding and ephemeral token; safety guard retained",
+        "artifact": 15504909699,
+        "sha256": "ca74c6f15e51101078eac5a96875d92ebf25528c47295ac249319e9284620e9e",
+        "library_id": "libfile_fd301c4b5e248191ad420f263412d68e"
+      },
+      "dynamic": {
+        "commit": "03640b67172508d717b177008d7e9fc04be0cf6f",
+        "tree": "6f441199eab6f64bf309593edd7d31d948fc686b",
+        "workflow_blob": "90b2b0b8daef0f28bff777225bc15b1c7f2c4626",
+        "script_blob": "263a9649daf3f1eed8ff9dd9f4888ff6daec8b86",
+        "ci": [
+          46688024167
+        ],
+        "status": "FAIL_AUDIO_SILENCE",
+        "scope": "latest owner lease exact APK; dynamically discover live gRPC port; require loopback owned by emulator, token, unauthenticated status rejection",
+        "jobs": [
+          [
+            142787308007,
+            "completed",
+            "failure"
+          ]
+        ],
+        "run": 46688024167,
+        "job": 142787308007,
+        "artifact": 15510162134,
+        "sha256": "b095ebac85edba4911e8857f926ba992be1d8370a974c5540bd846121c4ef9fd",
+        "library_id": "libfile_79cf422a792481918c8e4eea8fa6078a",
+        "cause": "Authenticated loopback gRPC safety passed; AudioRecord and Whisper completed, transcript [ Silence ]; audio path not qualified"
+      },
+      "pulse": {
+        "commit": "a6b80bc954784db5b9d0a443d85aa6cc504b4600",
+        "tree": "e472458b2da94cb4ab6b6c707f1753e9f7c7533e",
+        "workflow_blob": "214593ccb9e1bc97b135937bd9cc2e8b3bfbc43e",
+        "script_blob": "c5cc9d14c9eb62e7e31194c8696005875ebdb322",
+        "ci": [
+          46689126730
+        ],
+        "status": "FAIL_HOST_CAPTURE_ROUTE",
+        "scope": "private virtual PulseAudio monitor only; no physical host input; exact latest APK",
+        "run": 46689126730,
+        "job": 142791299239,
+        "artifact": 15510717799,
+        "sha256": "2d3e03668fa4426de4898300de6734261f80d29953212ba4dfc6dfef06bb9361",
+        "library_id": "libfile_b38e9a5a3b208191b354afd02a97a2b3",
+        "cause": "Private PulseAudio server and sources created; actual app recording started; no source-output on isolated monitor within 10 seconds, stopped before playback."
+      },
+      "audit": {
+        "commit": "f3987a6d755f3ec904dbf2a7a470fa04fdf4f9b0",
+        "run": 46690191079,
+        "status": "PENDING"
+      }
+    },
+    "library": "/Wolfie English/Engineering/CP85/",
+    "owner_signing": "BLOCKED",
+    "physical": "NOT TESTED",
+    "next": "Check isolated virtual mic and silence-guard CI, then update QA only after verified runtime; owner physical/education remain",
+    "qa_sync": {
+      "tree": "99070f37fa874ff65f6367c707ad637dad4f7f13",
+      "source": "3cb4171551efcb6c0972752608d702775d136bac",
+      "production_blobs": 144,
+      "differences": 0,
+      "signing_workflow_unchanged": true,
+      "request_marker": false
+    },
+    "silence_guard": {
+      "commit": "e2e8a0f514978b977c033cb35f315dc4219bbd90",
+      "tree": "6fc74cdef53d20f87dad430752a6df0b7892cd79",
+      "guard_blob": "4ffe9d80601da8f66c9656655b61852a9720dee0",
+      "engine_blob": "50a21e767cb07656a655193b0d7dead814704ab8",
+      "test_blob": "cb46d4763ea23db793f8a4ff4236fc148933efa8",
+      "run": 46689601523,
+      "status": "PENDING",
+      "scope": "Reject digital silence, constant DC, exact non-speech decoder markers; no arbitrary quiet threshold. Seven JVM tests plus real provider silence then actual human PCM in existing regression."
+    }
+  },
+  "verified_audio_audit": {
+    "commit": "f3987a6d755f3ec904dbf2a7a470fa04fdf4f9b0",
+    "run": 46690191079,
+    "status": "PASS",
+    "job": 142795131859,
+    "artifact": 15509133971,
+    "sha256": "0ddccde46ef133fb30c234d712fdc8f6e0318527b4ae1f8fc836a41d1eb78377",
+    "library_id": "libfile_b007fc5f6a4c81919f806923abd0f891",
+    "cause": "Both gRPC and isolated Pulse trials show repeated Android ranchu audio HAL pcm_readi I/O error (-1). No successful live mic waveform; virtual environment failure established, underlying HAL cause not fixed."
+  }
+}

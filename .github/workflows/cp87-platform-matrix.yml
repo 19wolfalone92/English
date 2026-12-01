@@ -8,8 +8,8 @@ jobs:
   runtime:
     strategy:
       fail-fast: false
+      max-parallel: 3
       matrix:
-        max-parallel: 3
         include:
           - label: api33-4k-4g
             api: 33

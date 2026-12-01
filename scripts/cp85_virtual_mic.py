@@ -97,7 +97,7 @@ def state(s,timeout=60):
   return v==s
  wait(poll,timeout)
 def click(id):assert js(f"(()=>{{const e=document.getElementById({json.dumps(id)});if(!e||e.disabled)return false;e.click();return true;}})()")
-def inject():
+def inject_grpc():
  pcm=fixture.read_bytes();assert 3200<=len(pcm)<=896000 and len(pcm)%2==0
  # Official AudioFormat fields: samplingRate=1, channels=2 (Mono=0),
  # format=3 (AUD_FMT_S16=1), mode=4 (blocking=0). AudioPacket format=1, audio=3.
@@ -112,6 +112,26 @@ def inject():
   start=time.monotonic();response=call(packets(),timeout=35,metadata=(('authorization','Bearer '+token),))
   return dict(fixture_sha256=hashlib.sha256(pcm).hexdigest(),fixture_seconds=len(pcm)/32000,elapsed_seconds=time.monotonic()-start,grpc_success=True)
  finally:channel.close()
+def inject_pulse():
+ pcm=fixture.read_bytes();assert 3200<=len(pcm)<=896000 and len(pcm)%2==0
+ assert subprocess.check_output(['pactl','get-default-source'],text=True).strip()=='wolfie_fixture.monitor'
+ sources=subprocess.check_output(['pactl','list','short','sources'],text=True)
+ assert {l.split()[1] for l in sources.splitlines()}=={'wolfie_fixture.monitor','wolfie_output.monitor'}
+ # Require the emulator host capture stream to exist and use our isolated source.
+ source_id=next(l.split()[0] for l in sources.splitlines() if l.split()[1]=='wolfie_fixture.monitor')
+ def connected():
+  r=subprocess.check_output(['pactl','list','short','source-outputs'],text=True)
+  return r if any(l.split()[1]==source_id for l in r.splitlines()) else None
+ outputs=wait(connected,10)
+ (out/'pulse-active-recording.txt').write_text(outputs)
+ # Do not route a physical device or arbitrary host sound to the emulator.
+ start=time.monotonic()
+ subprocess.run(['pacat','--playback','--raw','--format=s16le','--rate=16000','--channels=1','--device=wolfie_fixture','--latency-msec=40'],input=bytes(16000)+pcm+bytes(16000),check=True,timeout=40)
+ elapsed=time.monotonic()-start
+ assert elapsed>=len(pcm)/32000*.8,elapsed
+ return dict(fixture_sha256=hashlib.sha256(pcm).hexdigest(),fixture_seconds=len(pcm)/32000,elapsed_seconds=elapsed,transport='isolated PulseAudio monitor; real AudioRecord',host_virtual_only=True)
+def inject():
+ return inject_pulse() if os.environ.get('WOLFIE_AUDIO_TRANSPORT')=='pulse' else inject_grpc()
 try:
  wait(lambda:js("document.readyState==='complete' && !!document.querySelector('#local-tools-button') && !!window.WOLFIE_LOCAL"),30)
  click('local-tools-button');state('ready')
@@ -123,8 +143,9 @@ try:
  # No assignment to transcript: it must originate from the actual ASR path.
  time.sleep(.6);click('voice-end');state('recognized',90)
  transcript=js("document.querySelector('#voice-transcript').value")
+ (out/'transcript.txt').write_text(str(transcript))
+ (out/'injection-metrics.json').write_text(json.dumps(metrics,indent=2))
  assert isinstance(transcript,str) and 'gospel' in transcript.lower(),repr(transcript)
- (out/'transcript.txt').write_text(transcript)
  js("document.querySelector('#voice-topic').value='Why do we choose a and an by sound?';true")
  click('voice-process');state('complete',240)
  saved=json.loads(js("WolfieAndroid.loadProgress()"))['voiceLast']

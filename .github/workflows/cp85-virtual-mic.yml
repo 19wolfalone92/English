@@ -1,4 +1,4 @@
-name: CP85 exact APK virtual microphone end-to-end
+name: CP85 exact APK isolated PulseAudio virtual microphone
 on:
   push:
     branches: ['recovery/wolfie-cp76-evidence-20261130']
@@ -114,6 +114,30 @@ jobs:
           avail="$(awk '/^MemAvailable:/{print $2}' /proc/meminfo)"
           test "$avail" -ge 8388608
           printf 'Guest RAM 6144 MiB; 4GiB baseline remains FAIL; no production minimum or physical claim\n' > native-evidence/profile.txt
+      - name: Create isolated virtual host audio (public fixture only, no hardware input)
+        run: |
+          set -euo pipefail
+          sudo apt-get install -y --no-install-recommends pulseaudio pulseaudio-utils
+          dir="$(mktemp -d "$RUNNER_TEMP/wolfie-pulse.XXXXXX")"
+          chmod 700 "$dir"
+          umask 077
+          dd if=/dev/urandom of="$dir/cookie" bs=256 count=1 status=none
+          export PULSE_SERVER="unix:$dir/native" PULSE_COOKIE="$dir/cookie"
+          pulseaudio --daemonize=yes --exit-idle-time=-1 --use-pid-file=no -n \
+            --log-target="file:$dir/server.log" \
+            --load="module-native-protocol-unix socket=$dir/native auth-cookie=$dir/cookie" \
+            --load="module-null-sink sink_name=wolfie_fixture rate=16000 channels=1" \
+            --load="module-null-sink sink_name=wolfie_output rate=48000 channels=2"
+          pactl set-default-sink wolfie_output
+          pactl set-default-source wolfie_fixture.monitor
+          pactl list short sources | tee native-evidence/host-virtual-sources.txt
+          pactl list short sinks | tee native-evidence/host-virtual-sinks.txt
+          test "$(pactl get-default-source)" = wolfie_fixture.monitor
+          test "$(pactl list short sources | wc -l)" -eq 2
+          test "$(pactl list short sources | awk '{print $2}' | sort | paste -sd,)" = wolfie_fixture.monitor,wolfie_output.monitor
+          printf '%s\n' "PULSE_SERVER=$PULSE_SERVER" "PULSE_COOKIE=$PULSE_COOKIE" "PULSE_SOURCE=wolfie_fixture.monitor" "PULSE_SINK=wolfie_output" "QEMU_AUDIO_DRV=pa" "WOLFIE_PULSE_DIR=$dir" >> "$GITHUB_ENV"
+          "$ANDROID_HOME/emulator/emulator" -help-all > native-evidence/emulator-options.txt 2>&1 || true
+          grep -F -- '-allow-host-audio' native-evidence/emulator-options.txt
       - name: Require actual 16384-byte Android runtime and launch
         shell: bash
         run: |
@@ -130,7 +154,7 @@ jobs:
           adb start-server
           sed -i '/^hw.audioInput=/d' "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
           printf 'hw.audioInput=yes\n' >> "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
-          "$emulator" -avd wolfie16k -port 5554 -no-window -grpc 8556 -grpc-use-token -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 6144 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
+          "$emulator" -avd wolfie16k -port 5554 -no-window -allow-host-audio -grpc 8556 -grpc-use-token -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 6144 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
           pid=$!
           echo "$pid" > native-evidence/emulator.pid
           for i in $(seq 1 150); do
@@ -228,7 +252,7 @@ jobs:
           logger=$!
           trap 'kill "$logger" 2>/dev/null || true; adb forward --remove tcp:9222 || true' EXIT
           adb shell am start -W -n com.wolfie.english/com.wolfie.english.MainActivity
-          python3 scripts/cp85_virtual_mic.py runtime-inputs/human-0.pcm native-evidence
+          WOLFIE_AUDIO_TRANSPORT=pulse python3 scripts/cp85_virtual_mic.py runtime-inputs/human-0.pcm native-evidence
       - name: Capture actual runtime diagnostics
         if: always()
         shell: bash
@@ -239,6 +263,12 @@ jobs:
           timeout 20 adb logcat -d -t 3000 > native-evidence/logcat.txt 2>&1 || true
           timeout 20 adb logcat -b crash -d > native-evidence/crash.txt 2>&1 || true
           timeout 20 adb shell dumpsys meminfo com.wolfie.english > native-evidence/meminfo.txt 2>&1 || true
+          if [ -n "${WOLFIE_PULSE_DIR:-}" ]; then
+            pactl list short source-outputs > native-evidence/pulse-source-outputs-final.txt 2>&1 || true
+            cp "$WOLFIE_PULSE_DIR/server.log" native-evidence/pulse-server.log || true
+            pactl exit || true
+            rm -rf "$WOLFIE_PULSE_DIR"
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

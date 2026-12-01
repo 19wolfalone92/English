@@ -18,12 +18,13 @@ final class SpeechModelStore {
   JSONArray a=o.getJSONArray("files");if(a.length()<8||a.length()>4096)throw new IOException("Manifest count");
   Map<String,Entry> m=new TreeMap<>();long total=0;
   for(int i=0;i<a.length();i++){JSONObject r=a.getJSONObject(i);String n=r.getString("path"),sha=r.getString("sha256");long size=r.getLong("bytes");
-   if(!n.matches("(whisper|en_US-ljspeech-medium|en_GB-alba-medium)/[A-Za-z0-9._/-]+")||n.contains("..")||!sha.matches("[a-f0-9]{64}")||size<0||(total+=size)>TOTAL_LIMIT||m.put(n,new Entry(size,sha))!=null)throw new IOException("Manifest entry");
+   if(!n.matches("(whisper|en_US-ljspeech-medium|en_GB-alba-medium)/[A-Za-z0-9._/!+@ -]+")||Arrays.asList(n.split("/",-1)).contains("..")||Arrays.asList(n.split("/",-1)).contains(".")||Arrays.asList(n.split("/",-1)).contains("")||!sha.matches("[a-f0-9]{64}")||size<0||(total+=size)>TOTAL_LIMIT||m.put(n,new Entry(size,sha))!=null)throw new IOException("Manifest entry");
   }return m;
  }
  static File root(Context c){return new File(c.getFilesDir(),"speech-models-v1");}
  static boolean ready(Context c){return new File(root(c),".verified").isFile();}
  private static String hex(byte[] b){StringBuilder s=new StringBuilder();for(byte x:b)s.append(String.format(Locale.ROOT,"%02x",x&255));return s.toString();}
+ private static String sha(File f,long size)throws Exception{MessageDigest d=MessageDigest.getInstance("SHA-256");try(InputStream in=new FileInputStream(f)){byte[] b=new byte[65536];long n=0;int k;while((k=in.read(b))!=-1){n+=k;if(n>size)throw new IOException("Size");d.update(b,0,k);}if(n!=size)throw new IOException("Size");}return hex(d.digest());}
  private static void remove(File f){if(f.isDirectory()){File[] a=f.listFiles();if(a!=null)for(File x:a)remove(x);}f.delete();}
  static synchronized void install(Context c,InputStream input,BooleanSupplier stop)throws Exception{
   Map<String,Entry> expected=manifest(c);File dst=root(c);if(dst.exists()){verify(c);return;}
@@ -45,7 +46,7 @@ final class SpeechModelStore {
  static void verify(Context c)throws Exception{
   if(!ready(c))throw new IOException("Model pack absent");
   for(Map.Entry<String,Entry> x:manifest(c).entrySet()){File f=new File(root(c),x.getKey());Entry r=x.getValue();
-   if(!f.isFile()||f.length()!=r.size||!AudioCatalog.sha(f,TOTAL_LIMIT).equals(r.sha))throw new IOException("Installed speech model integrity");
+   if(!f.isFile()||f.length()!=r.size||!sha(f,r.size).equals(r.sha))throw new IOException("Installed speech model integrity");
   }
  }
 }

@@ -26,7 +26,7 @@ public final class LocalTools {
     private final OfflineSpeech speech;
     // Process-wide admission: an Activity recreation cannot enqueue a second heavy model.
     private static final AtomicBoolean busy=new AtomicBoolean();
-    private volatile boolean closed=false;private volatile String speechId;private volatile AtomicBoolean neuralStop=new AtomicBoolean(true),recordStop=new AtomicBoolean(true);private android.media.MediaPlayer player;private volatile AtomicBoolean gecStop=new AtomicBoolean(true);private String pendingDigest;
+    private volatile boolean closed=false;private volatile String speechId;private volatile AtomicBoolean neuralStop=new AtomicBoolean(true),recordStop=new AtomicBoolean(true);private android.media.MediaPlayer player;private File playerFile;private static final java.util.concurrent.ThreadPoolExecutor SPEECH_CANCEL=new java.util.concurrent.ThreadPoolExecutor(1,1,0L,java.util.concurrent.TimeUnit.MILLISECONDS,new java.util.concurrent.ArrayBlockingQueue<>(1),new java.util.concurrent.ThreadPoolExecutor.DiscardOldestPolicy());private volatile AtomicBoolean gecStop=new AtomicBoolean(true);private String pendingDigest;
     LocalTools(Activity activity,WebView web){this.activity=activity;this.web=web;audioRoot=new File(activity.getFilesDir(),"audio-packages");modelRoot=new File(activity.getFilesDir(),"local-models");speech=new OfflineSpeech(activity,this::event);}
     private void event(String type,String value){activity.runOnUiThread(()->{if(!closed&&!activity.isDestroyed())web.evaluateJavascript("if(window.WOLFIE_LOCAL_EVENT)window.WOLFIE_LOCAL_EVENT("+JSONObject.quote(type)+","+JSONObject.quote(value)+")",null);});}
     private interface Job{void run()throws Exception;}
@@ -80,7 +80,7 @@ public final class LocalTools {
             }
         },()->{if(!terminal.getAndSet(true))event("gec-fail:"+id,"");});
     }
-    private void releasePlayer(){if(player!=null){try{player.release();}catch(RuntimeException ignored){}player=null;}}
+    private void releasePlayer(){if(player!=null){try{player.release();}catch(RuntimeException ignored){}player=null;}if(playerFile!=null){playerFile.delete();playerFile=null;}}
     private String newSpeechId(){return UUID.randomUUID().toString().replace("-","");}
     private android.os.Bundle speechCall(String method,String id,android.os.Bundle data){return activity.getContentResolver().call(NeuralSpeechProvider.uri(activity),method,id,data);}
     @JavascriptInterface public synchronized void whisperStart(){
@@ -120,11 +120,11 @@ public final class LocalTools {
             try{android.os.Bundle args=new android.os.Bundle();args.putString("text",text);args.putString("voice","en-GB".equals(language)?"en_GB-alba-medium":"en_US-ljspeech-medium");
                 event("neural-speech-status","Piper синтезирует речь…");android.os.Bundle result=speechCall("tts",id,args);
                 if(stop.get()||result==null||!result.getBoolean("ok")||!f.isFile())throw new IOException("Piper failed");
-                success.set(true);activity.runOnUiThread(()->{try{if(closed||stop.get()){f.delete();return;}releasePlayer();player=new android.media.MediaPlayer();player.setDataSource(f.getAbsolutePath());player.setOnCompletionListener(p->{releasePlayer();f.delete();event("neural-speech-status","Воспроизведение завершено.");});player.prepare();player.start();event("neural-speech-status","Piper воспроизводит синтезированную речь.");}catch(Exception e){releasePlayer();f.delete();event("neural-speech-status","Воспроизведение недоступно.");}});
+                success.set(true);activity.runOnUiThread(()->{try{if(closed||stop.get()){f.delete();return;}releasePlayer();player=new android.media.MediaPlayer();playerFile=f;player.setDataSource(f.getAbsolutePath());player.setOnCompletionListener(p->{releasePlayer();f.delete();event("neural-speech-status","Воспроизведение завершено.");});player.setOnPreparedListener(p->{if(player==p&&!closed&&!stop.get()){p.start();event("neural-speech-status","Piper воспроизводит синтезированную речь.");}});player.setOnErrorListener((p,what,extra)->{if(player==p)releasePlayer();return true;});player.prepareAsync();}catch(Exception e){releasePlayer();f.delete();event("neural-speech-status","Воспроизведение недоступно.");}});
             }finally{if(!success.get())f.delete();}
         },()->{if(id.equals(speechId))speechId=null;if(!success.get())event("neural-speech-status","Синтез отменён или недоступен.");});
     }
-    @JavascriptInterface public synchronized void cancel(){engine.cancel();gecStop.set(true);neuralStop.set(true);recordStop.set(true);String id=speechId;activity.runOnUiThread(this::releasePlayer);if(id!=null)new Thread(()->{try{speechCall("cancel",id,null);}catch(RuntimeException ignored){}},"wolfie-speech-cancel").start();}
+    @JavascriptInterface public synchronized void cancel(){engine.cancel();gecStop.set(true);neuralStop.set(true);recordStop.set(true);String id=speechId;activity.runOnUiThread(this::releasePlayer);if(id!=null)SPEECH_CANCEL.execute(()->{try{speechCall("cancel",id,null);}catch(RuntimeException ignored){}});}
     @JavascriptInterface public void recognizeLocal(String language){if(!closed)speech.start(language);}
     @JavascriptInterface public void stopLocalSpeech(){speech.stop();}
     void pause(){speech.stop();cancel();}

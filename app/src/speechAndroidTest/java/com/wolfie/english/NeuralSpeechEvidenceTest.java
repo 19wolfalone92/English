@@ -43,6 +43,10 @@ public class NeuralSpeechEvidenceTest {
     assertTrue(a.save(new File(root,locale+"-"+i+".wav").getAbsolutePath()));Log.i("WolfieSpeechEvidence","TTS "+locale+" "+i+" ms="+ms+" samples="+a.getSamples().length+" rate="+a.getSampleRate());
    }
    try{e.synthesize(dir,locale+".onnx","Cancelled.",()->true);fail("cancel ignored");}catch(CancellationException ok){}
+   java.util.concurrent.atomic.AtomicInteger checks=new java.util.concurrent.atomic.AtomicInteger();
+   try{e.synthesize(dir,locale+".onnx","This is the first sentence. This is the second sentence.",()->checks.incrementAndGet()>=3);fail("active cancel ignored");}catch(CancellationException ok){assertTrue(checks.get()>=3);}
+   GeneratedAudio recovered=e.synthesize(dir,locale+".onnx","The lesson continues.",()->false);assertTrue(recovered.getSamples().length>0);
+   Log.i("WolfieSpeechEvidence","TTS cancellation and recovery "+locale+" checks="+checks.get());
   }
  }
 }

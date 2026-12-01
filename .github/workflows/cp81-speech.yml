@@ -2,7 +2,7 @@ name: CP81 real Whisper and dynamic Piper Android speech qualification
 on:
   push:
     branches: ['recovery/wolfie-speech-cp81-20261201']
-    paths: ['.github/workflows/cp81-speech.yml', 'app/src/speech/**', 'app/src/speechAndroidTest/**']
+    paths: ['.github/workflows/cp81-speech.yml']
   workflow_dispatch:
 jobs:
   native:

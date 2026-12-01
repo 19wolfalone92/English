@@ -26,6 +26,13 @@ public final class NeuralSpeechEngine {
         OfflineRecognizer r=new OfflineRecognizer(null,cfg);
         try{check(stop);OfflineStream s=r.createStream();try{s.acceptWaveform(samples,rate);r.decode(s);check(stop);return r.getResult(s).getText().trim();}finally{s.release();}}finally{r.release();}
     }
+    // Sherpa JNI resolves invoke(float[]) -> java.lang.Integer, not the erased
+    // Java lambda bridge invoke(Object). Keep an explicit typed method.
+    public static final class TtsCallback implements kotlin.jvm.functions.Function1<float[],Integer> {
+        private final BooleanSupplier stop;
+        TtsCallback(BooleanSupplier stop){this.stop=stop;}
+        @Override public Integer invoke(float[] samples){return stop.getAsBoolean()?0:1;}
+    }
     public synchronized GeneratedAudio synthesize(File dir,String modelName,String text,BooleanSupplier stop)throws IOException{
         check(stop);if(text==null||text.trim().isEmpty()||text.length()>500||text.contains("\u0000"))throw new IOException("Text limit");
         if(!modelName.equals("en_US-ljspeech-medium.onnx")&&!modelName.equals("en_GB-alba-medium.onnx"))throw new IOException("Unqualified voice");
@@ -34,7 +41,7 @@ public final class NeuralSpeechEngine {
         OfflineTtsModelConfig m=new OfflineTtsModelConfig();m.setVits(v);m.setNumThreads(2);m.setProvider("cpu");m.setDebug(false);
         OfflineTtsConfig c=new OfflineTtsConfig();c.setModel(m);c.setMaxNumSentences(2);
         OfflineTts t=new OfflineTts(null,c);
-        try{check(stop);GeneratedAudio a=t.generateWithCallback(text,0,1.0f,s->stop.getAsBoolean()?0:1);check(stop);
+        try{check(stop);GeneratedAudio a=t.generateWithCallback(text,0,1.0f,new TtsCallback(stop));check(stop);
             if(a.getSampleRate()<8000||a.getSampleRate()>48000||a.getSamples().length==0||a.getSamples().length>60*a.getSampleRate())throw new IOException("Invalid synthesized audio");
             double power=0;for(float x:a.getSamples()){if(!Float.isFinite(x)||Math.abs(x)>1.1f)throw new IOException("Invalid synthesized sample");power+=x*x;}if(power/a.getSamples().length<1e-8)throw new IOException("Silent synthesis");
             return a;

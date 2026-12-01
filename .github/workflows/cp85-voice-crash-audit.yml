@@ -1,4 +1,4 @@
-name: CP85 GEC runtime crash audit
+name: CP85 split runtime failure audit
 on:
   push:
     branches: ['recovery/wolfie-cp76-evidence-20261130']
@@ -16,8 +16,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15465703829/zip" -o voice.zip
-          echo '5a123dc8e319d6e860769f8e1ca3ab2fee7fc990f540e433994d06d5a1e0274b  voice.zip' | sha256sum -c
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15466758678/zip" -o voice.zip
+          echo '69060bfacf48f2402b21800286c11c230b2be71b149fd6d5c6517c0ef89aeca3  voice.zip' | sha256sum -c
           python3 - <<'PY'
           import zipfile,re
           with zipfile.ZipFile('voice.zip') as z:
@@ -25,7 +25,7 @@ jobs:
               print(z.namelist())
               for n in z.namelist():
                   b=n.split('/')[-1]
-                  if b in ('logcat.txt','crash.txt','voice-cycle.txt','voice-memory-series.txt','meminfo.txt','grounded-ui.txt','grounded-output.txt','instrumentation.txt'):
+                  if b in ('logcat.txt','crash.txt','voice-cycle.txt','voice-memory-series.txt','meminfo.txt','grounded-ui.txt','grounded-output.txt','instrumentation.txt','gec-ui.txt','gec-native.txt','webview-provider.txt','guest-memory-boot.txt','guest-memory-pre-gec-ui.txt','app-signature.txt','runtime-inputs.sha256'):
                       s=z.read(n).decode(errors='replace');lines=s.splitlines()
                       if b=='logcat.txt':
                           keep=set()

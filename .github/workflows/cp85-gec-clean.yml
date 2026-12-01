@@ -1,0 +1,70 @@
+name: CP85 clean GEC and immutable CoEdIT audit
+on:
+  push:
+    branches: ['recovery/wolfie-pedagogy-cp84-20261201']
+    paths: ['.github/workflows/cp85-gec-clean.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  gec:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch pinned original T5 and source only
+        run: |
+          set -euo pipefail
+          mkdir -p model corpus assessment-evidence
+          base=https://huggingface.co/visheratin/t5-efficient-tiny-grammar-correction/resolve/a98f126664317cf2e68d33234c7072fdd6b289f3
+          for n in encoder_model_quant.onnx init_decoder_quant.onnx tokenizer.json; do curl --fail --silent --show-error --location --retry 2 "$base/$n" -o "model/$n"; done
+          (cd model; printf '%s\n' 'ba0b3277cd0b956070d41d9fd57d36620171a4325e1a2a946afaee2354dd784d  encoder_model_quant.onnx' '472a1609d7cc004424826ed61dc99a59dc7ec07d9c43e9394fbeb3595734a596  init_decoder_quant.onnx' 'd7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335  tokenizer.json' | sha256sum -c)
+          mkdir -p clean-evidence
+          cp research/cp85_clean_gec.json clean-evidence/sources.json
+          sha256sum clean-evidence/sources.json | tee clean-evidence/input.sha256
+      - name: Run actual model on correct-input corpus
+        run: |
+          set -euo pipefail
+          python3 -m pip install onnxruntime==1.32.0 tokenizers==0.22.1 numpy==2.5.5
+          python3 scripts/cp85_gec_clean.py --model model --source clean-evidence/sources.json --out clean-evidence
+          sha256sum clean-evidence/predictions.jsonl | tee clean-evidence/predictions.sha256
+          python3 scripts/cp85_score_clean.py
+      - name: Audit immutable original CoEdIT and RAG predictions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for pair in 15452937242:ec4440e76d84f492ac4c09f4233d3fac5c8e71b32dcbef74eea59664bdce92be 15452808114:63151c85f70847b4594e7a39b8c047ce5ec650c322fe0a1fbd293c48a84149a6; do
+            id="${pair%:*}"; hash="${pair#*:}"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$RUNNER_TEMP/$id.zip"
+            echo "$hash  $RUNNER_TEMP/$id.zip" | sha256sum -c
+            mkdir -p "clean-evidence/prior-$id"
+            unzip -q "$RUNNER_TEMP/$id.zip" -d "clean-evidence/prior-$id"
+          done
+          python3 - <<'PY'
+          import json,pathlib
+          p=pathlib.Path('clean-evidence/prior-15452937242')
+          rows=[json.loads(l) for l in (p/'predictions.jsonl').read_text().splitlines()]
+          ref=json.loads((p/'references.json').read_text())
+          for i,r in enumerate(rows):
+              if i<12 or r['status']!='ok':print(json.dumps(dict(prediction=r,reference=ref[i]),ensure_ascii=False))
+          p=pathlib.Path('clean-evidence/prior-15452808114')
+          prompts=json.loads((p/'prompts.json').read_text())
+          for r in prompts['exam']:
+              if r['id'] in ('b1-01','b1-03','b1-04'):print(json.dumps(r,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP85-clean-GEC-audit
+          path: clean-evidence/
+          if-no-files-found: warn

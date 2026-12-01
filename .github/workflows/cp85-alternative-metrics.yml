@@ -1,0 +1,65 @@
+name: CP85 exact Android36 voice metrics and artifact audit
+on:
+  push:
+    branches: ['recovery/wolfie-cp76-evidence-20261130']
+    paths: ['.github/workflows/cp85-alternative-metrics.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch and verify exact original runtime archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15505475088/zip" -o evidence.zip
+          echo 'bb7202d9cb1186de720aca14b2cc8e8121a640f5e110efbd402081338ee91eff  evidence.zip' | sha256sum -c
+          mkdir -p metrics
+          python3 - <<'PY'
+          import zipfile,re,json,datetime,pathlib
+          z=zipfile.ZipFile('evidence.zip')
+          assert z.testzip() is None and len(z.namelist())==len(set(z.namelist()))
+          def read(n):return z.read(n).decode(errors='strict').strip()
+          assert read('page-size.txt')=='16384' and read('api.txt')=='36'
+          assert read('image-choice.txt')=='system-images;android-36;google_apis_ps16k;x86_64'
+          assert '133.0.6943.137' in read('webview-version.txt')
+          assert read('commit.txt')=='c9909f9f243f99fe4177e8894e424050e4700eff'
+          assert '81f8039a77a1d3dfd4cb86c86cb91da60ce3610397591274588a4e95d58eb7e9' in read('runtime-inputs.sha256')
+          assert set(read('gate-outcomes.txt').splitlines())=={'GEC_UI=success','QWEN_UI=success','SPEECH=success','VOICE=success'}
+          assert read('voice-trials/outcomes.txt').splitlines()==['TRIAL 1 PASS','TRIAL 2 PASS','TRIAL 3 PASS']
+          def time_ms(s):
+              t=datetime.datetime.strptime(s,'%H:%M:%S.%f');return ((t.hour*60+t.minute)*60+t.second)*1000+t.microsecond/1000
+          rows=[]
+          for i in (1,2,3):
+              p=f'voice-trials/{i}/'
+              assert read(p+'exit-code.txt')=='0' and 'OK (1 test)' in read(p+'instrumentation.txt')
+              assert read(p+'system-server-before.txt')==read(p+'system-server-after.txt')
+              stages=read(p+'stages.txt')
+              times={}
+              for l in stages.splitlines():
+                  m=re.match(r'\d\d-\d\d (\d\d:\d\d:\d\d\.\d+)\s+\d+\s+\d+\s+I WolfieNativeStage: ([\w-]+)$',l)
+                  if m:times[m[2]]=time_ms(m[1])
+              result=next(l for l in stages.splitlines() if 'Actual human PCM via provider (NOT MIC)' in l)
+              saved=json.loads(result.split('playback/save: ',1)[1]);assert saved['status']=='ungraded' and 'gospel' in saved['transcript']
+              mem=read(p+'memory-series.txt')
+              available=[int(x) for x in re.findall(r'MemAvailable:\s+(\d+) kB',mem)]
+              assert available
+              rss={}
+              for line in mem.splitlines():
+                  m=re.match(r'\s*(\d+)\s+(\d+)\s+(com\.wolfie\.english(?::[\w_]+)?)\s*$',line)
+                  if m:rss[m[3]]=max(rss.get(m[3],0),int(m[2]))
+              assert not re.search(r'Fatal signal .*\(.+\).*\(.wolfie.english\)|lowmemorykiller: Kill .com.wolfie.english',read(p+'live-logcat.txt'))
+              rows.append(dict(trial=i,model_load_ms=times['model-loaded']-times['load-model'],prefill_ms=times['prefill-ready']-times['prefill'],decode_ms=times['generation-return']-times['first-token'],min_guest_available_kib=min(available),sampled_process_max_rss_kib=rss,samples=len(available),saved_at=saved['at'],source=saved['source'],system_server_unchanged=True))
+          assert len({r['saved_at'] for r in rows})==3
+          result=dict(scope='same x86_64 APK c9909f9, Android36 16KiB 6144MiB, WebView133, fixture input NOT physical mic; sampled RSS is not simultaneous peak, no PSS or leak proof',apk_sha256='81f8039a77a1d3dfd4cb86c86cb91da60ce3610397591274588a4e95d58eb7e9',source_archive_sha256='bb7202d9cb1186de720aca14b2cc8e8121a640f5e110efbd402081338ee91eff',trials=rows)
+          pathlib.Path('metrics/summary.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CP85-Android36-voice-metrics
+          path: metrics/
+          if-no-files-found: error

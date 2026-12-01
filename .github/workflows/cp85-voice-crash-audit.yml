@@ -1,4 +1,4 @@
-name: CP85 exact runtime evidence and Qwen failure audit
+name: CP85 6GiB voice failure audit
 on:
   push:
     branches: ['recovery/wolfie-cp76-evidence-20261130']
@@ -16,8 +16,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15490760711/zip" -o voice.zip
-          echo '5cfbd9c4c00f6ba84c1d15325405b50c35e88cd8a8e6e8fc6a70ee29834964e0  voice.zip' | sha256sum -c
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15494829715/zip" -o voice.zip
+          echo '40f8aa7ee3a8af11d022afaddc3d3c1ecc9a8004deac758d5a9334169b94630f  voice.zip' | sha256sum -c
           python3 - <<'PY'
           import zipfile,re
           with zipfile.ZipFile('voice.zip') as z:
@@ -27,10 +27,10 @@ jobs:
                   b=n.split('/')[-1]
                   if b in ('logcat.txt','crash.txt','voice-cycle.txt','voice-memory-series.txt','meminfo.txt','grounded-ui.txt','grounded-output.txt','instrumentation.txt','gec-ui.txt','gec-native.txt','webview-provider.txt','guest-memory-boot.txt','guest-memory-pre-gec-ui.txt','app-signature.txt','runtime-inputs.sha256','grounded-ui.txt','guest-memory-pre-qwen.txt','gate-outcomes.txt','voice-cycle-output.txt','app-debug-cert.txt','voice-live-logcat.txt'):
                       s=z.read(n).decode(errors='replace');lines=s.splitlines()
-                      if b=='logcat.txt':
+                      if b in ('logcat.txt','voice-live-logcat.txt'):
                           keep=set()
                           for i,l in enumerate(lines):
-                              if re.search(r'FATAL EXCEPTION|Fatal signal|Abort message|lowmemorykiller|lmkd|NoSuchMethodError|DeadSystemException|ANR in|Process com.wolfie.english.*died|WolfieVoiceCycle|WolfieNativeStage|chromium.*CONSOLE|JNI DETECTED ERROR|OutOfMemoryError',l,re.I):
+                              if re.search(r'FATAL EXCEPTION|Fatal signal|Abort message|lowmemorykiller|lmkd|NoSuchMethodError|DeadSystemException|ANR in|Process com.wolfie.english.*died|WolfieVoiceCycle|WolfieTextProcess|WolfieMemoryGate|WolfieNativeStage|chromium.*CONSOLE|JNI DETECTED ERROR|OutOfMemoryError',l,re.I):
                                   keep.update(range(max(0,i-3),min(len(lines),i+22)))
                           print(b,'\n'.join(lines[i] for i in sorted(keep))[-45000:])
                       elif b=='voice-memory-series.txt':

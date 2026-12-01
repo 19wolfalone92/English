@@ -1,0 +1,11 @@
+# CP85 continuation — revision 94 evidence snapshot
+Status PARTIAL / HOLD. RELEASE 1.0.0 NO GO.
+Recovered revision89; original 33 IDs and statuses unchanged; 7 PASS, 17 PARTIAL, 3 FAIL, 2 NOT TESTED, 3 UNVERIFIED, 1 BLOCKED.
+- Run 46590803349 failed Qwen prefill. Independent immutable artifact audit 46605272762 proved LMK killed WebView and foreground Wolfie at RSS 778012 kB. Original evidence saved in Library.
+- Native memory reduction batch64/ubatch32, ctx1024 retained. App headroom and renderer recovery implemented. First build failed Lint on API26-only didCrash; removed optional logging call, no lint suppression or minSdk change. Run46606607365 compiled and installed on Android 16K, real native T5 passed; GecUiQualificationTest app process crashed SIGTRAP in Chromium MemoryInfra, libmonochrome. Independent audit46608074654. Do not equate renderer recovery to app process crash protection.
+- Actual Chromium lifecycle regression 46606157305 PASS, 16 checks across 360/700 viewport, simulated bridge only. Artifact15465423689, SHA256 04ed8a8bc41e6a4b9d32811caa393c2c8be50a4bab9df36e36e5c7f04a3c082e.
+- Portable frozen audio recovery 46607042032 PASS, 1227 source files including 1217 MP3 and 10 metadata, original APK removed before standalone restore, idempotency and negative tests passed. Permanent archive libfile_9219fadb6bb8819192371bcd7c7679d0. See PORTABLE_AUDIO.md.
+- Split build/runtime pipeline commit 500e5446073b5c99cb660c80776bf7be044d234b, tree 6338ef6e92aa218898c95a725d118d000c5b9cac, run46608369334 pending at this snapshot. Same-signer app/test APKs and exact PCM input persisted before runtime; rerun runtime only after build. No new runtime PASS claimed.
+- QA source parity 142/142 exact production/native-tokenizer/build.gradle blobs against qualified 0ddb15b0; owner signing prerequisite not performed. No physical target connection. Main/PR5 not merged. FEATURE/CONTENT FREEZE active.
+- Last qualified debug ARM64 remains 362977322 bytes, SHA256 aba8a1d2bc21570e83ba3fca7e611dd313316b97cde926101d09695d4e63f492; not QA; physically untested. All four engines ran in universal variant, not full automatic cycle.
+The full matrix is continuation-acceptance-33.csv; continuation-evidence.json records all source and artifact pointers. This snapshot does not replace original acceptance criteria.

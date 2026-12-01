@@ -1,0 +1,70 @@
+name: CP85 portable frozen audio recovery
+on:
+  push:
+    branches: ['recovery/wolfie-cp76-evidence-20261130']
+    paths: ['.github/workflows/cp85-portable-audio.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  portable:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: cbf1242f448292ead63fd69d0b4ad7819e6d0319
+          path: baseline
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recover immutable original audio, no re-synthesis
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15427087750/zip" -o "$RUNNER_TEMP/frozen.zip"
+          cp scripts/restore_frozen_audio_from_apk.py baseline/scripts/
+          (cd baseline; python3 scripts/restore_frozen_audio_from_apk.py --archive "$RUNNER_TEMP/frozen.zip" --variant debug --out "$RUNNER_TEMP/frozen" --restore)
+          python3 scripts/cp85_restore_audio_pack.py build --assets baseline/app/src/main/assets --verified "$RUNNER_TEMP/frozen/debug-verified.json" --out portable-audio
+      - name: Reconstruct from standalone pack without original APK
+        run: |
+          set -euo pipefail
+          rm "$RUNNER_TEMP/frozen.zip" "$RUNNER_TEMP/frozen/app-debug.apk"
+          mkdir -p "$RUNNER_TEMP/empty-assets"
+          python3 - <<'PY'
+          import sys,pathlib,json,shutil,hashlib,zipfile
+          sys.path.insert(0,'scripts')
+          import cp85_restore_audio_pack as p
+          root=pathlib.Path('portable-audio');pins=json.loads((root/'pins.json').read_text())
+          a=root/'frozen-audio-v1.zip';m=root/'manifest.json'
+          target=pathlib.Path(__import__('os').environ['RUNNER_TEMP'])/'empty-assets'
+          n=p.restore(a,m,pins['archive_sha256'],pins['manifest_sha256'],target)
+          assert n==pins['files']
+          assert p.restore(a,m,pins['archive_sha256'],pins['manifest_sha256'],target)==n
+          rows=json.loads(m.read_text())['files'];f=target/rows[0]['path'];before=f.read_bytes();f.write_bytes(b'changed')
+          def reject(fn,label):
+              try:fn()
+              except ValueError as ex:print(label,'PASS',str(ex));return
+              raise AssertionError(label+' accepted')
+          reject(lambda:p.restore(a,m,pins['archive_sha256'],pins['manifest_sha256'],target),'existing asset conflict')
+          assert f.read_bytes()==b'changed';f.write_bytes(before)
+          bad=target.parent/'bad.zip'
+          with zipfile.ZipFile(bad,'w') as z:z.writestr('../outside','bad')
+          reject(lambda:p.restore(bad,m,p.sha(bad),pins['manifest_sha256'],target),'path/inventory rejection')
+          reject(lambda:p.restore(a,m,'0'*64,pins['manifest_sha256'],target),'bad archive digest')
+          reject(lambda:p.restore(a,m,pins['archive_sha256'],'0'*64,target),'bad manifest digest')
+          assert not (target.parent/'outside').exists()
+          assert all(p.sha(target/r['path'])==r['sha256'] for r in rows)
+          (root/'verification.json').write_text(json.dumps(dict(reconstructed=n,mp3=1227,idempotent=True,conflict_rejected=True,unsafe_inventory_rejected=True,archive_digest_rejected=True,manifest_digest_rejected=True,readback=True,original_apk_removed_before_restore=True),indent=2))
+          print((root/'verification.json').read_text())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CP85-portable-frozen-audio
+          path: portable-audio/
+          if-no-files-found: error

@@ -36,7 +36,10 @@ def elf_load_segments(data, machine):
     return segments
 
 
-def verify(path):
+def verify(path, expected_abis=None):
+    expected_abis = set(MACHINES) if expected_abis is None else set(expected_abis)
+    if not expected_abis or not expected_abis <= set(MACHINES):
+        raise ValueError('invalid expected ABI set')
     errors, libraries, seen = [], [], set()
     with zipfile.ZipFile(path) as z, open(path, 'rb') as apk:
         for entry in z.infolist():
@@ -44,7 +47,7 @@ def verify(path):
             if not name.startswith('lib/') or not name.endswith('.so'):
                 continue
             parts = name.split('/')
-            if len(parts) != 3 or parts[1] not in MACHINES or not parts[2]:
+            if len(parts) != 3 or parts[1] not in expected_abis or not parts[2]:
                 errors.append(f'{name}: unexpected ABI/path')
                 continue
             if name in seen:
@@ -71,7 +74,7 @@ def verify(path):
             except (ValueError, OSError, zipfile.BadZipFile, struct.error) as exc:
                 errors.append(f'{name}: {exc}')
             libraries.append(row)
-    for abi in MACHINES:
+    for abi in expected_abis:
         for name in REQUIRED:
             if f'lib/{abi}/{name}' not in seen:
                 errors.append(f'missing lib/{abi}/{name}')
@@ -81,12 +84,13 @@ def verify(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--abi', action='append', choices=sorted(MACHINES), help='Explicit required ABI; default requires both original ABIs')
     parser.add_argument('apks', nargs='+')
     args = parser.parse_args()
     ok = True
     for path in args.apks:
         try:
-            result = verify(path)
+            result = verify(path, args.abi)
         except (OSError, ValueError, zipfile.BadZipFile, struct.error) as exc:
             result = {'apk': path, 'pass': False, 'errors': [str(exc)]}
         print(json.dumps(result, ensure_ascii=False))

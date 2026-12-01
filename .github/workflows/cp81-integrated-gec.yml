@@ -2,7 +2,7 @@ name: CP81 integrated GEC full APK and Unicode parity
 on:
   push:
     branches: ['recovery/wolfie-integrated-cp81-20261201']
-    paths: ['.github/workflows/cp81-integrated-gec.yml', 'app/**', 'native-tokenizer/**']
+    paths: ['.github/workflows/cp81-integrated-gec.yml']
   workflow_dispatch:
 jobs:
   native:

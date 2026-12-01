@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ <queries><package android:name="com.wolfie.english"/></queries>
+ <application>
+  <provider android:name="com.wolfie.english.LeaseProbeProvider" android:authorities="com.wolfie.english.test.lease-probe" android:exported="true" android:process=":lease_probe"/>
+ </application>
+</manifest>

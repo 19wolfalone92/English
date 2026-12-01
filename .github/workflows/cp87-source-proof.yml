@@ -1,0 +1,83 @@
+name: CP87 exact source patches and corpus overlap audit
+on:
+  push:
+    branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
+    paths: ['.github/workflows/cp87-source-proof.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '51fff63fe872cfce05d101fc053bfc0d1e18e626'
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Produce and verify two exact archives and patches
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          for pair in 'product:620196fc4d636c7a956634b934a508ae62f9632f:c919a0303660ac8af3d2a5307d5ede28d87e6c87' 'qualification:a49ed20789fb1cbcc2d3bae0a448c06f8a60f391:51fff63fe872cfce05d101fc053bfc0d1e18e626'; do
+            IFS=: read -r name base target <<< "$pair"
+            git rev-parse "$target" > "evidence/$name-commit.txt"
+            git rev-parse "$target^{tree}" > "evidence/$name-tree.txt"
+            git archive --format=zip --prefix="Wolfie-English-CP87-$name/" "$target" > "evidence/CP87-$name-source.zip"
+            git diff --binary --full-index "$base" "$target" > "evidence/CP87-$name.patch"
+            git worktree add --detach "$RUNNER_TEMP/$name" "$base"
+            git -C "$RUNNER_TEMP/$name" apply --check "$GITHUB_WORKSPACE/evidence/CP87-$name.patch"
+            git -C "$RUNNER_TEMP/$name" apply --index "$GITHUB_WORKSPACE/evidence/CP87-$name.patch"
+            git -C "$RUNNER_TEMP/$name" write-tree > "evidence/$name-reproduced-tree.txt"
+            cmp "evidence/$name-tree.txt" "evidence/$name-reproduced-tree.txt"
+            unzip -tq "evidence/CP87-$name-source.zip"
+          done
+          git diff --exit-code '620196fc4d636c7a956634b934a508ae62f9632f' '51fff63fe872cfce05d101fc053bfc0d1e18e626' -- app/src/main/assets > evidence/content-freeze.diff
+          git diff --exit-code 'c919a0303660ac8af3d2a5307d5ede28d87e6c87' '51fff63fe872cfce05d101fc053bfc0d1e18e626' -- app/src/main app/build.gradle native-tokenizer > evidence/product-parity.diff
+          sha256sum research/hybrid_holdout.json research/teacher_exam.json app/src/androidTest/assets/cp87-*-challenge.json > evidence/corpus-pins.sha256
+      - name: Exact normalized text overlap audit (not training provenance)
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json,re,unicodedata,pathlib,collections,itertools
+          from pathlib import Path
+          norm=lambda s:' '.join(re.findall(r"[^\W_]+",unicodedata.normalize("NFKC",s).casefold(),re.UNICODE))
+          sets={}
+          for group,file in [('development','teacher-cases.tsv'),('validation','teacher-validation.tsv'),('challenge','teacher-challenge.tsv'),('historical_holdout','teacher-holdout-100.tsv'),('historical_qualification','teacher-qualification-100.tsv')]:
+              rows=[x.split('\t') for x in Path('scripts',file).read_text().splitlines() if x.strip()]
+              sets[group]=[(str(i+1),r[2]) for i,r in enumerate(rows)]
+          for group,file,key in [('frozen_gec','research/hybrid_holdout.json','sentence'),('frozen_qwen','research/teacher_exam.json','task'),('new_gec','app/src/androidTest/assets/cp87-gec-challenge.json','input'),('new_qwen','app/src/androidTest/assets/cp87-qwen-challenge.json','task')]:
+              sets[group]=[(r['id'],r[key]) for r in json.loads(Path(file).read_text())]
+          corpus={str(p):' '+norm(p.read_text(encoding='utf-8'))+' ' for p in Path('app/src/main/assets').rglob('*') if p.is_file() and p.suffix in ('.js','.json','.html','.txt')}
+          matches=[]; cross=[]; duplicate=[]
+          for group,rows in sets.items():
+              lookup=collections.defaultdict(list)
+              for id,text in rows:
+                  n=norm(text)
+                  lookup[n].append(id)
+                  if n:
+                      for file,body in corpus.items():
+                          if ' '+n+' ' in body:matches.append(dict(group=group,id=id,file=file))
+              duplicate.extend(dict(group=group,ids=ids) for ids in lookup.values() if len(ids)>1)
+          for (a,ar),(b,br) in itertools.combinations(sets.items(),2):
+              am=collections.defaultdict(list);bm=collections.defaultdict(list)
+              for id,t in ar:am[norm(t)].append(id)
+              for id,t in br:bm[norm(t)].append(id)
+              for k in sorted(am.keys()&bm.keys()):cross.append(dict(a=a,b=b,a_ids=am[k],b_ids=bm[k]))
+          result=dict(scope='Exact full normalized input overlap only. Does not prove semantic independence or absence from pretrained model data. Prior frozen corpora were previously used; new challenge author is not an independent human examiner.',counts={g:len(v) for g,v in sets.items()},course_overlap=matches,cross_overlap=cross,within_duplicates=duplicate)
+          Path('evidence/overlap-audit.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
+          print({k:len(v) if isinstance(v,list) else v for k,v in result.items()})
+          PY
+      - name: Check final fingerprints
+        run: |
+          set -euo pipefail
+          cd evidence
+          find . -maxdepth 1 -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+          sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP87-source-patches-overlap
+          path: evidence/
+          if-no-files-found: error

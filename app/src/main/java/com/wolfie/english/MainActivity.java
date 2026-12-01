@@ -89,7 +89,7 @@ public final class MainActivity extends Activity {
                 retry.setText("Интерфейс остановлен. Нажми для безопасного перезапуска");
                 retry.setOnClickListener(v->recreate());
                 setContentView(retry);
-                android.util.Log.w("WolfieRenderer","Renderer gone; explicit restart required, crashed="+detail.didCrash());
+                android.util.Log.w("WolfieRenderer","Renderer gone; explicit restart required");
                 return true;
             }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {

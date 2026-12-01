@@ -17,6 +17,12 @@ public class SpeechProductIntegrationTest {
   SpeechModelStore.verify(c);assertTrue(SpeechModelStore.ready(c));
   String id=UUID.randomUUID().toString().replace("-","");
   File pcm=NeuralSpeechProvider.io(c,id,"pcm");
+  // Digital silence is a negative input, not speech. Confirm the provider
+  // refuses it, then uses the actual public human recording in the same process.
+  try(FileOutputStream out=new FileOutputStream(pcm)){out.write(new byte[32000]);}
+  Bundle silent=c.getContentResolver().call(NeuralSpeechProvider.uri(c),"asr",id,null);
+  assertNotNull(silent);assertFalse(silent.getBoolean("ok"));assertEquals("NoSpeechException",silent.getString("value"));assertTrue(pcm.delete());
+  android.util.Log.i("WolfieSpeechProduct","Digital silence rejected; actual human recording recovery follows.");
   try(InputStream in=new FileInputStream(new File(c.getFilesDir(),"cp84-human.pcm"));FileOutputStream out=new FileOutputStream(pcm)){byte[] b=new byte[8192];int n;while((n=in.read(b))!=-1)out.write(b,0,n);}
   Bundle asr=c.getContentResolver().call(NeuralSpeechProvider.uri(c),"asr",id,null);
   assertNotNull(asr);assertTrue(asr.getString("value"),asr.getBoolean("ok"));assertTrue(asr.getString("value").toLowerCase().contains("gospel"));pcm.delete();

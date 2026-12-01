@@ -16,15 +16,14 @@ public final class NeuralSpeechEngine {
     }
     private static void check(BooleanSupplier stop){if(stop.getAsBoolean()||Thread.currentThread().isInterrupted())throw new CancellationException();}
     public synchronized String recognize(File dir,float[] samples,int rate,BooleanSupplier stop)throws IOException{
-        check(stop);if(rate!=16000||samples==null||samples.length<1600||samples.length>480000)throw new IOException("Expected 0.1–30 seconds of 16kHz mono audio");
-        for(float x:samples)if(!Float.isFinite(x)||Math.abs(x)>1.001f)throw new IOException("Invalid PCM");
+        check(stop);SpeechInputGuard.validate(samples,rate,stop);
         OfflineWhisperModelConfig w=new OfflineWhisperModelConfig();
         w.setEncoder(require(dir,"tiny.en-encoder.int8.onnx").getAbsolutePath());
         w.setDecoder(require(dir,"tiny.en-decoder.int8.onnx").getAbsolutePath());w.setLanguage("en");w.setTask("transcribe");
         OfflineModelConfig m=new OfflineModelConfig();m.setWhisper(w);m.setTokens(require(dir,"tiny.en-tokens.txt").getAbsolutePath());m.setNumThreads(2);m.setProvider("cpu");m.setDebug(false);
         OfflineRecognizerConfig cfg=new OfflineRecognizerConfig();cfg.setModelConfig(m);cfg.getFeatConfig().setSampleRate(16000);cfg.getFeatConfig().setFeatureDim(80);
         OfflineRecognizer r=new OfflineRecognizer(null,cfg);
-        try{check(stop);OfflineStream s=r.createStream();try{s.acceptWaveform(samples,rate);r.decode(s);check(stop);return r.getResult(s).getText().trim();}finally{s.release();}}finally{r.release();}
+        try{check(stop);OfflineStream s=r.createStream();try{s.acceptWaveform(samples,rate);r.decode(s);check(stop);return SpeechInputGuard.requireTranscript(r.getResult(s).getText());}finally{s.release();}}finally{r.release();}
     }
     // Sherpa JNI resolves invoke(float[]) -> java.lang.Integer, not the erased
     // Java lambda bridge invoke(Object). Keep an explicit typed method.

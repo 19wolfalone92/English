@@ -1,4 +1,4 @@
-name: CP85 owner-death lease and full runtime qualification
+name: CP85 silence rejection and full owner-lease runtime regression
 on:
   push:
     branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
@@ -163,7 +163,7 @@ jobs:
           sha256sum speech-pack/speech-models-v1.zip | tee speech-pack/archive.sha256
       - uses: actions/upload-artifact@v4
         with:
-          name: Wolfie-CP85-owner-lease-model-pack
+          name: Wolfie-CP85-silence-guard-model-pack
           path: speech-pack/
           if-no-files-found: error
       - name: Build full integrated product candidate and instrumented tests
@@ -213,7 +213,7 @@ jobs:
           cat SHA256SUMS
       - uses: actions/upload-artifact@v4
         with:
-          name: Wolfie-CP85-owner-lease-runtime-inputs-NOT-QA
+          name: Wolfie-CP85-silence-guard-runtime-inputs-NOT-QA
           path: runtime-inputs/
           if-no-files-found: error
       - name: Build ARM64-only debug candidate from same source (structural qualification only)
@@ -246,13 +246,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: Wolfie-CP85-owner-lease-arm64-STRUCTURAL-NOT-QA
+          name: Wolfie-CP85-silence-guard-arm64-STRUCTURAL-NOT-QA
           path: arm64-evidence/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP85-owner-lease-build-evidence
+          name: Wolfie-CP85-silence-guard-build-evidence
           path: native-evidence/
           if-no-files-found: warn
   runtime:
@@ -273,11 +273,11 @@ jobs:
           log-accepted-android-sdk-licenses: 'false'
       - uses: actions/download-artifact@v4
         with:
-          name: Wolfie-CP85-owner-lease-runtime-inputs-NOT-QA
+          name: Wolfie-CP85-silence-guard-runtime-inputs-NOT-QA
           path: runtime-inputs
       - uses: actions/download-artifact@v4
         with:
-          name: Wolfie-CP85-owner-lease-model-pack
+          name: Wolfie-CP85-silence-guard-model-pack
           path: speech-pack
       - name: Verify identical source and exact input bytes (no recompilation)
         run: |
@@ -510,6 +510,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP85-owner-lease-runtime-evidence
+          name: Wolfie-CP85-silence-guard-runtime-evidence
           path: native-evidence/
           if-no-files-found: warn

@@ -1,0 +1,28 @@
+package com.wolfie.english;
+import android.content.Context;
+import android.os.Bundle;
+import androidx.test.ext.junit.runners.AndroidJUnit4;
+import androidx.test.platform.app.InstrumentationRegistry;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+import java.io.*;
+import java.util.UUID;
+import static org.junit.Assert.*;
+@RunWith(AndroidJUnit4.class)
+public class SpeechProductIntegrationTest {
+ @Test public void actualSeparateProcessSpeechAndVerifiedPack()throws Exception{
+  Context c=InstrumentationRegistry.getInstrumentation().getTargetContext();
+  File fixture=new File(c.getFilesDir(),"cp84-speech-pack.zip");
+  try(InputStream in=new FileInputStream(fixture)){SpeechModelStore.install(c,in,()->false);}
+  SpeechModelStore.verify(c);assertTrue(SpeechModelStore.ready(c));
+  String id=UUID.randomUUID().toString().replace("-","");
+  File pcm=NeuralSpeechProvider.io(c,id,"pcm");
+  try(InputStream in=new FileInputStream(new File(c.getFilesDir(),"cp84-human.pcm"));FileOutputStream out=new FileOutputStream(pcm)){byte[] b=new byte[8192];int n;while((n=in.read(b))!=-1)out.write(b,0,n);}
+  Bundle asr=c.getContentResolver().call(NeuralSpeechProvider.uri(c),"asr",id,null);
+  assertNotNull(asr);assertTrue(asr.getString("value"),asr.getBoolean("ok"));assertTrue(asr.getString("value").toLowerCase().contains("gospel"));pcm.delete();
+  Bundle args=new Bundle();args.putString("text","Please bring your ticket at nine.");args.putString("voice","en_GB-alba-medium");
+  Bundle tts=c.getContentResolver().call(NeuralSpeechProvider.uri(c),"tts",id,args);assertNotNull(tts);assertTrue(tts.getString("value"),tts.getBoolean("ok"));
+  File wav=NeuralSpeechProvider.io(c,id,"wav");assertTrue(wav.length()>1000);try(InputStream in=new FileInputStream(wav)){byte[] b=new byte[12];assertEquals(12,in.read(b));assertEquals("RIFF",new String(b,0,4,java.nio.charset.StandardCharsets.US_ASCII));assertEquals("WAVE",new String(b,8,4,java.nio.charset.StandardCharsets.US_ASCII));}
+  android.util.Log.i("WolfieSpeechProduct","ASR="+asr.getString("value")+"; TTS WAV bytes="+wav.length()+" sampleRate="+tts.getString("value"));wav.delete();
+ }
+}

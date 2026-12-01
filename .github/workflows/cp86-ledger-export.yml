@@ -1,0 +1,38 @@
+name: CP86 acceptance ledger export
+on:
+  push:
+    branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
+    paths: ['.github/workflows/cp86-ledger-export.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ledger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cd2b76595b954403f1637be160cd54de7f875fa2
+          persist-credentials: false
+      - run: |
+          set -euo pipefail
+          mkdir evidence
+          cp docs/recovery/cp86/acceptance-33.csv docs/recovery/cp86/revision123-ledger.json evidence/
+          python - <<'PY'
+          import csv,collections,json
+          rows=list(csv.DictReader(open('evidence/acceptance-33.csv')))
+          assert len(rows)==len(set(r['id'] for r in rows))==33
+          counts=collections.Counter(r['CP86_status'] for r in rows)
+          assert dict(counts)=={'PASS':7,'PARTIAL':18,'FAIL':4,'NOT TESTED':1,'UNVERIFIED':2,'BLOCKED':1}
+          print(counts)
+          open('evidence/acceptance-summary.json','w').write(json.dumps(counts,indent=2))
+          PY
+          git rev-parse HEAD > evidence/ledger-commit.txt
+          git rev-parse HEAD^{tree} > evidence/ledger-tree.txt
+          (cd evidence; sha256sum * > SHA256SUMS; sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Wolfie-CP86-original-33-criteria-ledger
+          path: evidence/
+          if-no-files-found: error

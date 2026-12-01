@@ -36,6 +36,18 @@ function persist(raw,restore=false){
  }catch(e){storageMessage('Не удалось сохранить прогресс. Экспортируй резервную копию перед выходом.');console.warn('Unable to save progress',e);return false;}
 }
 const save=()=>persist(JSON.stringify(store));
+// Explicit learner save only. Unverified model output is not a score.
+window.WOLFIE_GEC_HISTORY={
+ read(){return store.gecLast?JSON.parse(JSON.stringify(store.gecLast)):null;},
+ save(original,proposal){
+  if(typeof original!=='string'||typeof proposal!=='string'||!original.trim()||!proposal.trim()||original.length>500||proposal.length>1500)return false;
+  const before=store.gecLast;
+  store.gecLast={original,proposal,status:'unverified',at:Date.now()};
+  try{window.WOLFIE_PROGRESS.validate(JSON.stringify(store));if(save())return true;}catch{}
+  if(before===undefined)delete store.gecLast;else store.gecLast=before;
+  return false;
+ }
+};
 const dateKey=(d=new Date())=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
 const daysAgo=n=>{const d=new Date();d.setDate(d.getDate()-n);return dateKey(d)};
 const streak=()=>{let n=0,offset=(store.days[dateKey()]||0)>0?0:1;while((store.days[daysAgo(offset)]||0)>0&&n<3650){n++;offset++;}return n;};

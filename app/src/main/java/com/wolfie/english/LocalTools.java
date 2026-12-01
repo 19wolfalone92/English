@@ -19,18 +19,19 @@ import java.util.concurrent.atomic.AtomicBoolean;
 public final class LocalTools {
     private static final int AUDIO_REQUEST=1050, MODEL_REQUEST=1051;
     private static final String HOST="wolfie.local.invalid";
-    private static final ExecutorService WORK=Executors.newSingleThreadExecutor();
+    private static final ExecutorService WORK=new ThreadPoolExecutor(1,1,0L,TimeUnit.MILLISECONDS,new ArrayBlockingQueue<Runnable>(1));
     private final Activity activity;private final WebView web;
     private final File audioRoot,modelRoot;
     private final LocalModel engine=new LocalModel();
     private final OfflineSpeech speech;
-    private final AtomicBoolean busy=new AtomicBoolean();
+    // Process-wide admission: an Activity recreation cannot enqueue a second heavy model.
+    private static final AtomicBoolean busy=new AtomicBoolean();
     private volatile boolean closed=false;private volatile AtomicBoolean gecStop=new AtomicBoolean(true);private String pendingDigest;
     LocalTools(Activity activity,WebView web){this.activity=activity;this.web=web;audioRoot=new File(activity.getFilesDir(),"audio-packages");modelRoot=new File(activity.getFilesDir(),"local-models");speech=new OfflineSpeech(activity,this::event);}
     private void event(String type,String value){activity.runOnUiThread(()->{if(!closed&&!activity.isDestroyed())web.evaluateJavascript("if(window.WOLFIE_LOCAL_EVENT)window.WOLFIE_LOCAL_EVENT("+JSONObject.quote(type)+","+JSONObject.quote(value)+")",null);});}
     private interface Job{void run()throws Exception;}
     private void run(Job job){enqueue(job,()->{});}
-    private void enqueue(Job job,Runnable cleanup){if(closed||!busy.compareAndSet(false,true)){cleanup.run();event("status","Операция уже выполняется.");return;}try{WORK.execute(()->{try{if(!closed)job.run();}catch(Exception|LinkageError e){event("status","Ошибка: "+e.getClass().getSimpleName()+". Проверь файл и свободное место.");}finally{cleanup.run();busy.set(false);event("idle","");}});}catch(RejectedExecutionException e){cleanup.run();busy.set(false);event("status","Очередь недоступна.");}}
+    private void enqueue(Job job,Runnable cleanup){if(closed||!busy.compareAndSet(false,true)){cleanup.run();event("status","Операция уже выполняется.");return;}try{WORK.execute(()->{try{if(!closed)job.run();}catch(Exception|LinkageError e){event("status","Ошибка: "+e.getClass().getSimpleName()+". Проверь файл и свободное место.");}finally{try{cleanup.run();}finally{busy.set(false);event("idle","");}}});}catch(RejectedExecutionException e){try{cleanup.run();}finally{busy.set(false);event("status","Очередь недоступна.");}}}
     private void choose(int request,String mime){activity.runOnUiThread(()->{if(closed||busy.get())return;try{activity.startActivityForResult(new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(mime),request);}catch(Exception e){event("status","Выбор файла недоступен.");}});}
     @JavascriptInterface public void chooseAudio(){choose(AUDIO_REQUEST,"application/zip");}
     @JavascriptInterface public void chooseModel(String digest){if(!AudioCatalog.hash(digest)){event("status","Нужен проверенный SHA-256 из 64 строчных hex-символов.");return;}activity.runOnUiThread(()->{if(closed||busy.get())return;pendingDigest=digest;choose(MODEL_REQUEST,"*/*");});}
@@ -48,8 +49,8 @@ public final class LocalTools {
     @JavascriptInterface public void generate(String digest,String prompt){if(!AudioCatalog.hash(digest)){event("status","Выбери модель.");return;}if(closed||busy.get()){event("status","Операция уже выполняется.");return;}final GenerationControl.Ticket ticket;try{ticket=engine.prepare();}catch(IllegalStateException e){event("status","Генерация уже выполняется.");return;}enqueue(()->{File f=new File(modelRoot,digest+".gguf");ActivityManager am=(ActivityManager)activity.getSystemService(Activity.ACTIVITY_SERVICE);ActivityManager.MemoryInfo info=new ActivityManager.MemoryInfo();am.getMemoryInfo(info);if(info.lowMemory||info.availMem<f.length()+512L*1024*1024)throw new IOException("Insufficient available RAM");event("start","");int tokens=engine.generatePrepared(ticket,f,digest,prompt,128,text->event("token",text));event("status","Токенов: "+tokens+". Это непроверенный ответ модели, не оценка экзамена.");},()->engine.abandon(ticket));}
     /** Tagged stream for experimental review; never writes progress or grades. */
     @JavascriptInterface public void generateTutor(String digest,String prompt,String id){
-        if(id==null||!id.matches("t[0-9a-f]{24}"))return;
-        final String prefix="tutor-";
+        if(id==null||!id.matches("[tk][0-9a-f]{24}"))return;
+        final String prefix=id.startsWith("k")?"knowledge-":"tutor-";
         if(!AudioCatalog.hash(digest)||!LocalModel.available()||closed||busy.get()){event(prefix+"fail:"+id,"");return;}
         final GenerationControl.Ticket ticket;
         try{ticket=engine.prepare();}catch(IllegalStateException e){event(prefix+"fail:"+id,"");return;}
@@ -64,7 +65,7 @@ public final class LocalTools {
         },()->{engine.abandon(ticket);if(!terminal.getAndSet(true))event(prefix+"fail:"+id,"");});
     }
     @JavascriptInterface public boolean gecAvailable(){return GecModelStore.bundled(activity);}
-    @JavascriptInterface public void reviewGec(String input,String id){
+    @JavascriptInterface public synchronized void reviewGec(String input,String id){
         if(id==null||!id.matches("g[0-9a-f]{24}"))return;
         if(closed||busy.get()||!gecAvailable()||input==null||input.length()>1024){event("gec-fail:"+id,"");return;}
         final AtomicBoolean stop=new AtomicBoolean(false);gecStop=stop;
@@ -77,7 +78,7 @@ public final class LocalTools {
             }
         },()->{if(!terminal.getAndSet(true))event("gec-fail:"+id,"");});
     }
-    @JavascriptInterface public void cancel(){engine.cancel();gecStop.set(true);}
+    @JavascriptInterface public synchronized void cancel(){engine.cancel();gecStop.set(true);}
     @JavascriptInterface public void recognizeLocal(String language){if(!closed)speech.start(language);}
     @JavascriptInterface public void stopLocalSpeech(){speech.stop();}
     void pause(){speech.stop();cancel();}

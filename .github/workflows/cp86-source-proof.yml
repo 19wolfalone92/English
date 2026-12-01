@@ -1,0 +1,73 @@
+name: CP86 source recovery and red-green proof
+on:
+  push:
+    branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
+    paths: ['.github/workflows/cp86-source-proof.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '620196fc4d636c7a956634b934a508ae62f9632f'
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Produce exact source archive and verified binary-capable patch
+        run: |
+          set -euo pipefail
+          mkdir -p cp86-proof
+          test "$(git rev-parse HEAD)" = '620196fc4d636c7a956634b934a508ae62f9632f'
+          git rev-parse HEAD > cp86-proof/source-commit.txt
+          git rev-parse HEAD^{tree} > cp86-proof/source-tree.txt
+          git archive --format=zip --prefix=Wolfie-English-CP86/ HEAD > cp86-proof/Wolfie-English-CP86-source.zip
+          git diff --binary --full-index '15bd92cd9d7d3a2090cbd4c15b1ede852455352a' HEAD > cp86-proof/CP86.patch
+          git diff --name-status '15bd92cd9d7d3a2090cbd4c15b1ede852455352a' HEAD > cp86-proof/changed-paths.txt
+          git diff --exit-code 'e2e8a0f514978b977c033cb35f315dc4219bbd90' HEAD -- app/src/main/assets > cp86-proof/content-freeze.diff
+          git worktree add --detach "$RUNNER_TEMP/old" '15bd92cd9d7d3a2090cbd4c15b1ede852455352a'
+          git -C "$RUNNER_TEMP/old" apply --check "$GITHUB_WORKSPACE/cp86-proof/CP86.patch"
+          git -C "$RUNNER_TEMP/old" apply --index "$GITHUB_WORKSPACE/cp86-proof/CP86.patch"
+          git -C "$RUNNER_TEMP/old" write-tree > cp86-proof/reproduced-tree.txt
+          cmp cp86-proof/source-tree.txt cp86-proof/reproduced-tree.txt
+          git show '15bd92cd9d7d3a2090cbd4c15b1ede852455352a':app/src/main/java/com/wolfie/english/VerifiedModelPack.java > "$RUNNER_TEMP/VerifiedModelPack.java"
+      - name: Prove the same nine-test suite fails on old code and passes on corrected code
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --retry 2 https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.jar -o "$RUNNER_TEMP/junit.jar"
+          curl --fail --silent --show-error --location --retry 2 https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar -o "$RUNNER_TEMP/hamcrest.jar"
+          cp="$RUNNER_TEMP/junit.jar:$RUNNER_TEMP/hamcrest.jar"
+          mkdir -p "$RUNNER_TEMP/red" "$RUNNER_TEMP/green"
+          testpath=app/src/test/java/com/wolfie/english/VerifiedModelPackTest.java
+          javac --release 17 -cp "$cp" -d "$RUNNER_TEMP/red" "$RUNNER_TEMP/VerifiedModelPack.java" "$testpath"
+          set +e
+          java -cp "$RUNNER_TEMP/red:$cp" org.junit.runner.JUnitCore com.wolfie.english.VerifiedModelPackTest > cp86-proof/red.txt 2>&1
+          rc=$?
+          set -e
+          cat cp86-proof/red.txt
+          test "$rc" -ne 0
+          grep -F 'Tests run: 9,  Failures: 3' cp86-proof/red.txt
+          for name in rejectedLocalContenderCannotReleaseKernelLease repairThroughAncestorAliasAndCleanInterruptedStage cleanupNeverTraversesEntrySymlinkAndRemovesDanglingLink; do grep -F "$name" cp86-proof/red.txt; done
+          javac --release 17 -cp "$cp" -d "$RUNNER_TEMP/green" app/src/main/java/com/wolfie/english/VerifiedModelPack.java "$testpath"
+          java -cp "$RUNNER_TEMP/green:$cp" org.junit.runner.JUnitCore com.wolfie.english.VerifiedModelPackTest | tee cp86-proof/green.txt
+          grep -F 'OK (9 tests)' cp86-proof/green.txt
+      - name: Check and fingerprint proof
+        if: always()
+        run: |
+          set -euo pipefail
+          cd cp86-proof
+          if test -f Wolfie-English-CP86-source.zip; then unzip -tq Wolfie-English-CP86-source.zip; fi
+          find . -maxdepth 1 -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+          sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP86-source-patch-red-green
+          path: cp86-proof/
+          if-no-files-found: error

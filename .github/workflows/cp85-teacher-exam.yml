@@ -1,0 +1,52 @@
+name: CP85 original teacher exam and new source selection
+on:
+  push:
+    branches: ['recovery/wolfie-pedagogy-cp84-20261201']
+    paths: ['.github/workflows/cp85-teacher-exam.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  teacher:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch same original Qwen and verified host runtime
+        run: |
+          set -euo pipefail
+          mkdir -p research-models teacher-evidence
+          cd research-models
+          curl --fail --location --retry 2 --max-time 240 -o llama.zip https://github.com/ggml-org/llama.cpp/releases/download/b6500/llama-b6500-bin-ubuntu-x64.zip
+          echo '716803084e565fe779bc2d01ea576c418be141f8fabac97509bc6d7c3cd786b2  llama.zip' | sha256sum -c
+          unzip -q llama.zip -d runtime
+          curl --fail --location --retry 2 --max-time 300 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/872f8a96064a1242ac3a3359cad77c3042548405/qwen2.5-0.5b-instruct-q4_k_m.gguf' -o model.gguf
+          echo '74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db  model.gguf' | sha256sum -c
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Freeze source-only prompts; run real Qwen RAG and selector experiments
+        run: |
+          set -euo pipefail
+          server="$(find "$PWD/research-models/runtime" -type f -name llama-server | head -1)"
+          export LD_LIBRARY_PATH="$(dirname "$server"):${LD_LIBRARY_PATH:-}"
+          sha256sum research/teacher_exam.json research/cp85_retrieval_holdout.json | tee teacher-evidence/pins.sha256
+          node scripts/cp85_prepare_rag.mjs teacher-evidence/prompts.json
+          sha256sum teacher-evidence/prompts.json | tee teacher-evidence/prompts.sha256
+          python3 scripts/cp85_rag_experiment.py --server "$server" --model research-models/model.gguf --prompts teacher-evidence/prompts.json --out teacher-evidence
+          sha256sum teacher-evidence/predictions.json | tee teacher-evidence/predictions.sha256
+      - name: Score original unchanged keys after generation
+        run: |
+          python3 scripts/cp85_score_rag.py teacher-evidence
+          sha256sum -c teacher-evidence/predictions.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP85-teacher-exam
+          path: teacher-evidence/
+          if-no-files-found: warn

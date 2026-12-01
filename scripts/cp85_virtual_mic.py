@@ -2,8 +2,11 @@
 official emulator microphone RPC. No transcript injection, no fake native events.
 Not physical microphone evidence; fails closed if local-only debug interfaces unavailable."""
 import sys, pathlib, time, subprocess, json, hashlib, re, urllib.request, os, configparser
-import grpc, websocket
-fixture,out=map(pathlib.Path,sys.argv[1:]);out.mkdir(exist_ok=True)
+import grpc, websocket, ipaddress
+preflight=sys.argv[1]=='--preflight'
+if preflight: out=pathlib.Path(sys.argv[2]);fixture=None
+else: fixture,out=map(pathlib.Path,sys.argv[1:])
+out.mkdir(exist_ok=True)
 def adb(*args):return subprocess.check_output(['adb',*args],text=True).strip()
 def varint(n):
  b=bytearray()
@@ -18,6 +21,53 @@ def wait(fn,seconds=30):
   if v:return v
   time.sleep(.25)
  raise TimeoutError('Condition not met')
+def authenticated_local_endpoint():
+ # Read only live discovery metadata for this exact AVD. Never emit token or raw INI.
+ roots={pathlib.Path(os.environ.get('XDG_RUNTIME_DIR',f'/run/user/{os.getuid()}'))/'avd'/'running',
+        pathlib.Path.home()/'.android'/'avd'/'running',
+        pathlib.Path(os.environ.get('ANDROID_USER_HOME',str(pathlib.Path.home()/'.android')))/'avd'/'running'}
+ expected_pid=int((out/'emulator.pid').read_text().strip())
+ candidates={}
+ for root in roots:
+  for f in root.glob('pid_*.ini'):
+   if not re.fullmatch(r'pid_\d+\.ini',f.name):continue
+   n=int(f.stem.split('_')[1])
+   try:
+    cmd=pathlib.Path(f'/proc/{n}/cmdline').read_bytes().split(b'\0')
+    if n!=expected_pid and not any(b'qemu-system' in x for x in cmd):continue
+    if b'wolfie16k' not in cmd and b'@wolfie16k' not in cmd and n!=expected_pid:continue
+    parser=configparser.ConfigParser(interpolation=None);parser.read_string('[emulator]\n'+f.read_text());entry=parser['emulator']
+    port=int(entry.get('grpc.port','0'));token=entry.get('grpc.token','')
+    if 1024<=port<=65535 and token:candidates[n]=(port,token)
+   except (OSError,ValueError,configparser.Error):continue
+ assert len(candidates)==1,'Expected exactly one live authenticated emulator advertisement'
+ proc,(port,token)=next(iter(candidates.items()))
+ # Exact port, including IPv4-mapped IPv6 loopback. Reject wildcard/public binding.
+ rows=[]
+ for line in subprocess.check_output(['ss','-ltnp'],text=True).splitlines()[1:]:
+  fields=line.split()
+  if len(fields)<5 or not fields[3].endswith(':'+str(port)):continue
+  address=fields[3].rsplit(':',1)[0].strip('[]')
+  try:
+   ip=ipaddress.ip_address(address)
+   loop=ip.is_loopback or (isinstance(ip,ipaddress.IPv6Address) and ip.ipv4_mapped is not None and ip.ipv4_mapped.is_loopback)
+  except ValueError:loop=False
+  rows.append((address,loop, bool(re.search(r'pid='+str(proc)+r'(?:,|\))',line))))
+ assert rows and all(loop and owns for _,loop,owns in rows),'gRPC listener must be local and owned by discovered emulator'
+ # Verify rejected unauthenticated RPC and successful authenticated read-only status.
+ channel=grpc.insecure_channel('127.0.0.1:'+str(port))
+ try:
+  grpc.channel_ready_future(channel).result(timeout=10)
+  status=channel.unary_unary('/android.emulation.control.EmulatorController/getStatus',request_serializer=lambda x:x,response_deserializer=lambda x:x)
+  try:status(b'',timeout=5)
+  except grpc.RpcError as e:assert e.code() in (grpc.StatusCode.UNAUTHENTICATED,grpc.StatusCode.PERMISSION_DENIED),'Unexpected unauthenticated status'
+  else:raise AssertionError('Unauthenticated status accepted')
+  assert status(b'',timeout=5,metadata=(('authorization','Bearer '+token),)),'Authenticated status empty'
+ finally:channel.close()
+ (out/'grpc-safety.json').write_text(json.dumps(dict(port=port,process=proc,loopback_only=True,authenticated=True,unauthenticated_rejected=True),indent=2))
+ return port,token
+port,token=authenticated_local_endpoint()
+if preflight:print('Verified live local authenticated emulator gRPC');sys.exit(0)
 pid=wait(lambda:adb('shell','pidof','com.wolfie.english').split()[0] if adb('shell','pidof','com.wolfie.english') else None)
 socket=f'webview_devtools_remote_{pid}'
 wait(lambda: socket in adb('shell','cat','/proc/net/unix'))
@@ -55,21 +105,11 @@ def inject():
  data=bytes(9600)+pcm+bytes(9600)
  def packets():
   for i in range(0,len(data),640):yield raw(1,fmt)+raw(3,data[i:i+640])
- channel=grpc.insecure_channel('127.0.0.1:8556')
+ channel=grpc.insecure_channel('127.0.0.1:'+str(port))
  try:
   grpc.channel_ready_future(channel).result(timeout=10)
   call=channel.stream_unary('/android.emulation.control.EmulatorController/injectAudio',request_serializer=lambda x:x,response_deserializer=lambda x:x)
-  # Local emulator discovery only. Never print or persist the transient token.
-  discovery=pathlib.Path(os.environ.get('XDG_RUNTIME_DIR',f'/run/user/{os.getuid()}'))/'avd'/'running'
-  candidates=[]
-  for file in discovery.glob('pid_*.ini'):
-   parser=configparser.ConfigParser(interpolation=None)
-   parser.read_string('[emulator]\n'+file.read_text())
-   entry=parser['emulator']
-   if entry.get('grpc.port')=='8556' and entry.get('grpc.token'):
-    candidates.append(entry['grpc.token'])
-  assert len(candidates)==1,'Expected one authenticated local emulator'
-  start=time.monotonic();response=call(packets(),timeout=35,metadata=(('authorization','Bearer '+candidates[0]),))
+  start=time.monotonic();response=call(packets(),timeout=35,metadata=(('authorization','Bearer '+token),))
   return dict(fixture_sha256=hashlib.sha256(pcm).hexdigest(),fixture_seconds=len(pcm)/32000,elapsed_seconds=time.monotonic()-start,grpc_success=True)
  finally:channel.close()
 try:

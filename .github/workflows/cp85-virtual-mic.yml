@@ -30,7 +30,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          for pair in 15493567853:42c3332f74d42e39b5cab780970c8f974d0a9211a68ed9d3e5b0b9b2da8aaee3:runtime-inputs 15492563628:91d474c38c9b613f0f87ca87e8fad82975cc2f055527f7fe205c6b1679c59be9:speech-pack; do
+          for pair in 15505570807:26e6b26e627771da2cc54ad95d41df1c1dd40428e78166aa9f9bf8a1e1c1ee42:runtime-inputs 15504860695:9dc1a87c17b48fe30312f7f475f44ac865b353c0ab79cd91283fe77178b687b3:speech-pack; do
             IFS=: read -r id hash dest <<< "$pair"
             curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$RUNNER_TEMP/$id.zip"
             echo "$hash  $RUNNER_TEMP/$id.zip" | sha256sum -c
@@ -42,7 +42,7 @@ jobs:
           set -euo pipefail
           mkdir -p native-evidence
           (cd runtime-inputs; sha256sum -c SHA256SUMS)
-          test "$(cat runtime-inputs/commit.txt)" = "c9909f9f243f99fe4177e8894e424050e4700eff"
+          test "$(cat runtime-inputs/commit.txt)" = "3cb4171551efcb6c0972752608d702775d136bac"
           cp runtime-inputs/SHA256SUMS native-evidence/runtime-inputs.sha256
           cp runtime-inputs/commit.txt native-evidence/commit.txt
           sha256sum -c speech-pack/archive.sha256
@@ -130,7 +130,7 @@ jobs:
           adb start-server
           sed -i '/^hw.audioInput=/d' "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
           printf 'hw.audioInput=yes\n' >> "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
-          "$emulator" -avd wolfie16k -port 5554 -no-window -grpc localhost:8556 -grpc-use-token -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 6144 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
+          "$emulator" -avd wolfie16k -port 5554 -no-window -grpc 8556 -grpc-use-token -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 6144 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
           pid=$!
           echo "$pid" > native-evidence/emulator.pid
           for i in $(seq 1 150); do
@@ -218,11 +218,8 @@ jobs:
           set -euo pipefail
           python3 -m pip install grpcio==1.76.0 websocket-client==1.8.0
           ss -ltn | tee native-evidence/host-listeners.txt
-          python3 - <<'PY'
-          import subprocess
-          rows=[l.split() for l in subprocess.check_output(['ss','-ltn'],text=True).splitlines()[1:] if l.split()[3].endswith(':8556')]
-          assert rows and all(r[3] in ('127.0.0.1:8556','[::1]:8556') for r in rows),rows
-          PY
+          # The script verifies live discovery, process identity, token and loopback listener.
+          python3 scripts/cp85_virtual_mic.py --preflight native-evidence
           adb shell pm grant com.wolfie.english android.permission.RECORD_AUDIO
           adb shell am force-stop com.wolfie.english
           adb shell am kill-all

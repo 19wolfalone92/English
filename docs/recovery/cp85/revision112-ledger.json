@@ -1,0 +1,328 @@
+{
+  "revision": 112,
+  "previous_value": {
+    "checkpoint": "CP85-OWNER-LEASE-BUILD-PASS",
+    "previous_revision": 111,
+    "version": "0.10.13",
+    "code": 39,
+    "release": "NO GO",
+    "feature_freeze": true,
+    "content_freeze": true,
+    "counts": {
+      "PASS": 7,
+      "FAIL": 3,
+      "PARTIAL": 17,
+      "NOT TESTED": 2,
+      "UNVERIFIED": 3,
+      "BLOCKED": 1
+    },
+    "ledger": {
+      "commit": "5f2c4a42037e3b4ed61cc42320eb6c1ea8b977e8",
+      "path": "docs/recovery/cp85/revision107-ledger.json",
+      "blob": "b5a8dba82fcc1b78ac38d6a3d44c4d19e2844ba6",
+      "sha256": "d106a2ec1abebf6eae2a3b41fb1addaea21911796ab69bfc56856c1fb75091cc",
+      "previous": {
+        "commit": "c4b970f0928c956719bd689d6b28de128b0c16a4",
+        "path": "docs/recovery/cp85/revision96-ledger.json",
+        "blob": "7d6d2cf9e6bf0aab14c38807b6f528217c5dcd51",
+        "sha256": "d01c62571fa4c46d353ce76cf225721d4b6ad5e5ed7e538a7f4cb4ac4cec6d04"
+      }
+    },
+    "baseline": {
+      "commit": "27c9d253325a13f22844222b9a07ab8aee6d8aec",
+      "path": "docs/recovery/cp85/cp84-recovery.json",
+      "blob": "df38976ac22dab7349bde97ea2acfc19eb03b6a0",
+      "sha256": "49f25f13768797a5a890f64a4f57c8d054a1c2fe4c98e41b4a3c4bafc47d98bb",
+      "artifacts": 42,
+      "wip": 9,
+      "cp81": 11,
+      "cp84": 8
+    },
+    "qualified": "0ddb15b089591da6fccac903d6fd34da62206097",
+    "qa": "e43be1589d4f85767043520054bec7d776aa6193",
+    "text_isolation": {
+      "commit": "c9909f9f243f99fe4177e8894e424050e4700eff",
+      "tree": "239f75d83c7ab83264f4328aa85ee986379241bf",
+      "provider": "96111286649978652f27c10ed308a2a961569657",
+      "local_tools": "c12ba1a804de51df6114c171d9278df408926b4c",
+      "workflow_blob": "73875161ccce101c372d9177f3900904d79a5bb5",
+      "ci": [
+        46658729667
+      ],
+      "status": "BUILD_PASS_RUNTIME_FAIL",
+      "run": 46658729667,
+      "build_job": 142682156745,
+      "runtime_job": 142686340444,
+      "build_evidence": [
+        15494857530,
+        "f6f0cf69417807262dedb2d18137e790b98ffca5a7de78c03c21978a6bab99c8"
+      ],
+      "runtime_inputs": {
+        "artifact": 15493567853,
+        "archive_sha256": "42c3332f74d42e39b5cab780970c8f974d0a9211a68ed9d3e5b0b9b2da8aaee3",
+        "apk_sha256": "81f8039a77a1d3dfd4cb86c86cb91da60ce3610397591274588a4e95d58eb7e9",
+        "test_sha256": "e901459d7bd0e40ecac46df9c58c8d0b30f2d3d578f943fa5923467cb031c40c",
+        "library_id": "libfile_f07bf8ee6ba88191a338a7f5a844d973"
+      },
+      "arm64": {
+        "artifact": 15493548063,
+        "archive_sha256": "c41b4c37e4c9a764b3b6031aee4c0117c5d4755d0936953cfe12bea11afbb115",
+        "sha256": "e685ba25f002348b8604a516918ec77441e36944124f57ceb6dcd4150998701d",
+        "bytes": 362981791,
+        "certificate": "2247ff31a9747be28ad4148893f130279d93d6a25bed64b39717056797980fdd",
+        "library_id": "libfile_4dac467059788191b5ef4556c56c8daa"
+      },
+      "asset_diff": "Only local_tools.js changed; all curriculum assets and speech manifest identical",
+      "gates": {
+        "gec_native": "PASS",
+        "separate_pid_and_pre_cancel": "PASS",
+        "gec_ui": "PASS",
+        "qwen_ui": "FAIL_LMK",
+        "speech": "SKIPPED",
+        "voice": "SKIPPED"
+      },
+      "failure": {
+        "artifact": 15493339076,
+        "sha256": "a5b4ea4957ed842eb506232a714c035ec660d87fe03acd7352c020c5e41c7a67",
+        "library_id": "libfile_c6984e9cd1408191a62cd3790ff63e1e",
+        "cause": "4GiB guest LMK killed foreground UI PID7462 RSS234492KiB; text worker PID8241 entered generate/headroom; no native stage after admission before kill. GEC PID separation 5225/5249 proved.",
+        "host_available_mib": 10102
+      }
+    },
+    "profile6g": {
+      "commit": "39332bc4a7d3a0574d6dd0bff097252fa96566e3",
+      "tree": "1efb94036069f5ca4cede9181f973d9bc346ceb2",
+      "blob": "6641de3bf115f5be893058c705065a35136d74cc",
+      "runs": [
+        46661145916
+      ],
+      "status": "completed",
+      "guest_mib": 6144,
+      "host_gate_available_kib": 8388608,
+      "scope": "diagnostic only; 4096MiB runtime failure retained",
+      "conclusion": "failure",
+      "run": 46661145916,
+      "job": 142690706805,
+      "artifact": 15494829715,
+      "sha256": "40f8aa7ee3a8af11d022afaddc3d3c1ecc9a8004deac758d5a9334169b94630f",
+      "library_id": "libfile_9e4734b4410c8191b279370009613f05",
+      "gates": {
+        "gec_native": "PASS",
+        "isolation_cancel": "PASS",
+        "gec_ui": "PASS",
+        "qwen_ui": "PASS",
+        "speech": "PASS",
+        "voice": "FAIL_PROCESS_CRASH"
+      },
+      "audit_commit": "81ef4e801bfda362a7035a49a207dd360a84c7e8",
+      "audit": {
+        "run": 46675895919,
+        "job": 142743515006,
+        "cause": "UI PID7267 SIGTRAP MemoryInfra libmonochrome_64.so WebView 124.0.6367.219 while separate worker PID7462 in Qwen prefill, 4446416896 available bytes at admission; no LMK evidence for this crash"
+      }
+    },
+    "alternate16k": {
+      "commit": "147cdaaf82705eb8b2e1331d1379bc18624b3cfd",
+      "tree": "30ba3e1ee28bf79d192d8e1250babbe9f6b7c87a",
+      "blob": "c7e4b7f1de22d83f2004c7c6ba3f7b646afdd2fa",
+      "runs": [
+        46676275383
+      ],
+      "status": "completed",
+      "scope": "Exact c9909f9 universal APK; 6GiB Android36; real human PCM provider input, not mic; no physical ARM64, no claim of Android35/WebView124 recovery.",
+      "conclusion": "success",
+      "run": 46676275383,
+      "job": 142744889102,
+      "artifact": 15505475088,
+      "sha256": "bb7202d9cb1186de720aca14b2cc8e8121a640f5e110efbd402081338ee91eff",
+      "library_id": "libfile_f2d2530fbb948191a463859a4235d272",
+      "image": "system-images;android-36;google_apis_ps16k;x86_64",
+      "webview": "133.0.6943.137",
+      "page_size": 16384,
+      "gates": {
+        "native_gec": "PASS",
+        "separate_pid_and_pre_cancel": "PASS",
+        "gec_ui": "PASS",
+        "qwen_ui": "PASS",
+        "speech": "PASS",
+        "voice_fixture": "3/3 PASS"
+      },
+      "audit": {
+        "commit": "d045df7ff7dc66234fa2423ca1c7c1e6a70b89b0",
+        "tree": "a815804bf5c0d0fef1132359f4a83daed772dc23",
+        "run": 46678197170,
+        "job": 142751851148,
+        "artifact": 15504161671,
+        "sha256": "63f568a9dccaeb4b18a9b6bf6dc5d52b2179690b35574cfc6d39769ef3c31617",
+        "library_id": "libfile_ab4891876e808191af518379b2355979",
+        "metrics": {
+          "prefill_ms": [
+            26081,
+            26355,
+            25652
+          ],
+          "model_load_ms": [
+            323,
+            320,
+            345
+          ],
+          "decode_ms": [
+            929,
+            999,
+            929
+          ],
+          "min_guest_available_kib": [
+            3875608,
+            3979248,
+            4037472
+          ],
+          "sampled_max_rss_kib": {
+            "ui": 303712,
+            "text": 775600,
+            "speech": 409440
+          },
+          "system_server_unchanged": "3/3",
+          "samples": 72
+        }
+      }
+    },
+    "portable_audio": {
+      "commit": "14d81ba80166c1023708ecf57f8b58112508ec6d",
+      "tree": "e22d3b694704663651ac4ae8fe03c81b85fcccda",
+      "run": 46607042032,
+      "job": 142502338493,
+      "artifact": 15466681192,
+      "archive_sha256": "e3ccea74f7eda951fb629129182b431164471dcbb999bbf8be5fc54f0e2415be",
+      "inner_sha256": "d5295b8c044b84ae27da0a544d31caf9ead5b35355e6de01a0f36ab63f886fec",
+      "manifest_sha256": "189379e3536153a52282a484262ba0e47f04e635a32212386b7a71c488f2f915",
+      "files": 1227,
+      "mp3": 1217,
+      "bytes": 272316218,
+      "library_id": "libfile_9219fadb6bb8819192371bcd7c7679d0"
+    },
+    "voice_report": {
+      "commit": "a2eb0cac63bd366e5f65fdc531f82e8a72174355",
+      "tree": "96c009b53bd2679485324eb8f28e6fa5cf898f27",
+      "blobs": {
+        "docs/recovery/cp85/voice-acceptance-33.csv": "2bf882071a959ec2ac33d3174a4ced067d6aebb5",
+        "docs/recovery/cp85/voice-evidence.json": "419657bcb7e81bd8109446cd026d22545d9b0a36",
+        "docs/recovery/cp85/VOICE_CYCLE.md": "e313aecf06fb61ad6fda2bbd1f12f5e306e9ef2c"
+      }
+    },
+    "library": "/Wolfie English/Engineering/CP85/",
+    "library_count": 42,
+    "owner_signing": "BLOCKED",
+    "physical": "NOT TESTED",
+    "next": "Check exact Android36 4GiB and owner-death candidate runtime, preserve original failures.",
+    "owner_lease": {
+      "commit": "3cb4171551efcb6c0972752608d702775d136bac",
+      "tree": "3b0ab620892e4b045a9740652a60580dd0f0e6b7",
+      "provider": "60b9301edfcb834f4c30c898ebe534b9a81755ac",
+      "bridge": "cc385edffdabc1f9c5b13336463899746cfea11d",
+      "workflow": "f0729a3f33c8485b4a5eb4837f336060601f939a",
+      "test": "7b753f6ab88ee685e0ec53fbef82986ced9b010c",
+      "ci": [
+        46677280596
+      ],
+      "status": "BUILD_PASS_RUNTIME_PENDING",
+      "scope": "real Binder death cancellation during Qwen, then actual T5 recovery; test-only provider absent from product manifest",
+      "run": 46677280596,
+      "build_job": 142748537091,
+      "runtime_job": 142753608065,
+      "artifacts": [
+        [
+          15505570807,
+          "26e6b26e627771da2cc54ad95d41df1c1dd40428e78166aa9f9bf8a1e1c1ee42",
+          "libfile_7608e3ec2e78819184456098aaa50fbe"
+        ],
+        [
+          15503742466,
+          "8b26970e7ec65b1791d0956be842a97d65e5cd409f9d0cea520e2eccf94a1ca1",
+          "libfile_5bc9773547488191b283d04ec09ea326"
+        ],
+        [
+          15504956319,
+          "f22cec4ec33494be41f5a9111b9bf6c881039b85262abac06a3644d2f726bab2",
+          "libfile_c882c59e3a908191b8a2ed521349c26d"
+        ]
+      ],
+      "arm64_sha256": "af4c80f65a57907ab8b6f17add784b42e063cd3faee1c7e75a4f335597a3b7d9",
+      "arm64_bytes": 362981791
+    },
+    "profile4g": {
+      "commit": "f9655cb1c0130bbd99215869fbe6d9e9dc19be16",
+      "tree": "8e4d74a90f614ae6d5a24c73fc0be1a3927923ef",
+      "blob": "a344525f952cd43623c3ec84f668dca8c5aea312",
+      "runs": [
+        46678477383
+      ],
+      "status": "PENDING",
+      "scope": "same API36/WebView133 exact APK, 4096MiB, 3 voice trials"
+    }
+  },
+  "new_facts": {
+    "owner_lease": {
+      "commit": "3cb4171551efcb6c0972752608d702775d136bac",
+      "tree": "3b0ab620892e4b045a9740652a60580dd0f0e6b7",
+      "provider": "60b9301edfcb834f4c30c898ebe534b9a81755ac",
+      "bridge": "cc385edffdabc1f9c5b13336463899746cfea11d",
+      "workflow": "f0729a3f33c8485b4a5eb4837f336060601f939a",
+      "test": "7b753f6ab88ee685e0ec53fbef82986ced9b010c",
+      "ci": [
+        46677280596
+      ],
+      "status": "BUILD_PASS_RUNTIME_PASS",
+      "scope": "real Binder death cancellation during Qwen, then actual T5 recovery; test-only provider absent from product manifest",
+      "run": 46677280596,
+      "build_job": 142748537091,
+      "runtime_job": 142753608065,
+      "artifacts": [
+        [
+          15505570807,
+          "26e6b26e627771da2cc54ad95d41df1c1dd40428e78166aa9f9bf8a1e1c1ee42",
+          "libfile_7608e3ec2e78819184456098aaa50fbe"
+        ],
+        [
+          15503742466,
+          "8b26970e7ec65b1791d0956be842a97d65e5cd409f9d0cea520e2eccf94a1ca1",
+          "libfile_5bc9773547488191b283d04ec09ea326"
+        ],
+        [
+          15504956319,
+          "f22cec4ec33494be41f5a9111b9bf6c881039b85262abac06a3644d2f726bab2",
+          "libfile_c882c59e3a908191b8a2ed521349c26d"
+        ]
+      ],
+      "arm64_sha256": "af4c80f65a57907ab8b6f17add784b42e063cd3faee1c7e75a4f335597a3b7d9",
+      "arm64_bytes": 362981791,
+      "runtime_artifact": 15504597344,
+      "runtime_sha256": "4c5b5ac4eead43306a4a9de2bfd3dc6217758f4d9412072850387a4c079c5227",
+      "runtime_library_id": "libfile_f8ee8e7f21a8819194c990e4dd7f06c2",
+      "universal_sha256": "403fb71595a925656a1ea068afb7a57385a1260a54b9bbd01cc0edf269b1f8a5",
+      "test_sha256": "2bceb30fbb1ba38fa285a9594e62e7eab8f13561b932232eafd05cca91d6b635",
+      "cancellation": "real owner death during prefill; next GEC began 10.288s after death; no first token for cancelled request; full voice fixture PASS"
+    },
+    "profile4g": {
+      "commit": "f9655cb1c0130bbd99215869fbe6d9e9dc19be16",
+      "tree": "8e4d74a90f614ae6d5a24c73fc0be1a3927923ef",
+      "blob": "a344525f952cd43623c3ec84f668dca8c5aea312",
+      "runs": [
+        46678477383
+      ],
+      "status": "FAIL_2_OF_3",
+      "scope": "same API36/WebView133 exact APK, 4096MiB, 3 voice trials",
+      "job": 142752883564,
+      "artifact": 15505647610,
+      "sha256": "bca71859fe50a9475e57478cf067d676010ebe4de7647312bf4f079d81de6631",
+      "library_id": "libfile_82d53837a2e88191ad2470531226d334",
+      "failure": "Renderer gone; explicit restart required, followed by null WebView assertion; underlying renderer cause not established"
+    },
+    "virtual_mic": {
+      "commit": "52714ed8634f7ef9e66e4047e7bbb3945abbe452",
+      "tree": "3dbefb6ffe13d088a19cb37715514a7990356d21",
+      "run": 46679613361,
+      "job": 142757011209,
+      "status": "IN_PROGRESS"
+    }
+  }
+}

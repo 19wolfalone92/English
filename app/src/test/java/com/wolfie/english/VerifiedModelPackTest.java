@@ -81,4 +81,29 @@ public class VerifiedModelPackTest {
   assertEquals("External owner must be admitted after release",3,externalLease());
   p.verify(expected(),()->false);
  }
+
+ @Test public void repairThroughAncestorAliasAndCleanInterruptedStage()throws Exception{
+  File actual=temp.newFolder("actual-storage"), alias=new File(temp.getRoot(),"storage-alias");
+  Files.createSymbolicLink(alias.toPath(),actual.toPath());
+  VerifiedModelPack p=new VerifiedModelPack(alias,"speech-models-v1");
+  p.install(good(),expected(),()->false);
+  File a=new File(p.root(),"whisper/a");Files.write(a.toPath(),new byte[]{9});
+  reject(()->p.verify(expected(),()->false));
+  File stage=new File(alias,"speech-models-v1.stage-abandoned");assertTrue(stage.mkdir());
+  Files.write(new File(stage,"partial").toPath(),A);
+  p.install(good(),expected(),()->false);p.verify(expected(),()->false);
+  assertArrayEquals(A,Files.readAllBytes(a.toPath()));
+  assertFalse(stage.exists());
+  assertFalse(new File(alias,"speech-models-v1.repair-old").exists());
+ }
+ @Test public void cleanupNeverTraversesEntrySymlinkAndRemovesDanglingLink()throws Exception{
+  File outside=temp.newFolder("outside"), sentinel=new File(outside,"sentinel");
+  Files.write(sentinel.toPath(),B);
+  VerifiedModelPack p=pack();
+  File stage=new File(temp.getRoot(),"speech-models-v1.stage-abandoned");assertTrue(stage.mkdir());
+  Files.createSymbolicLink(new File(stage,"escape").toPath(),outside.toPath());
+  Files.createSymbolicLink(new File(stage,"dangling").toPath(),new File(outside,"missing").toPath());
+  p.install(good(),expected(),()->false);p.verify(expected(),()->false);
+  assertFalse(stage.exists());assertArrayEquals(B,Files.readAllBytes(sentinel.toPath()));
+ }
 }

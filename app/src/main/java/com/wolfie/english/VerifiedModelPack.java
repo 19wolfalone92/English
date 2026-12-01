@@ -86,12 +86,17 @@ final class VerifiedModelPack {
   }return hex(d.digest());
  }
  private static void remove(File f)throws IOException{
-  // Reject symlink traversal. The pack's own private directories contain regular files only.
-  if(f.isDirectory()&&f.getCanonicalFile().equals(f.getAbsoluteFile())){
+  // Resolve the parent separately: Android may expose the private files
+  // directory through /data/user/0 -> /data/data. An ancestor alias is
+  // not a symlink at this entry. Never recurse into an entry-level link.
+  File parent=f.getParentFile();
+  File expected=parent==null?f.getAbsoluteFile():new File(parent.getCanonicalFile(),f.getName());
+  if(f.isDirectory()&&f.getCanonicalFile().equals(expected)){
    File[] a=f.listFiles();if(a==null)throw new IOException("Cannot list "+f.getName());
    for(File x:a)remove(x);
   }
-  if(f.exists()&&!f.delete())throw new IOException("Cannot remove "+f.getName());
+  // delete() acts on the directory entry, including dangling symlinks.
+  if(!f.delete()&&f.exists())throw new IOException("Cannot remove "+f.getName());
  }
  private void cleanStages()throws IOException{
   File[] files=home.listFiles();if(files==null)throw new IOException("Cannot list pack storage");

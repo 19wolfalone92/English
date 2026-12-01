@@ -1,0 +1,47 @@
+name: CP84 immutable APK audit
+on:
+  push:
+    branches: [recovery/wolfie-cp76-evidence-20261130]
+    paths: ['.github/workflows/cp84-apk-audit.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch and hash exact qualified archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p audit
+          for pair in 15452244790:7671f1988e15374034879d412c26cd5eededb30dc881606c0538d2b7d984a6b7 15453117690:9556505c36a323510708b3a1867e09d404c3158b295230080f8001f0d1e9abb9 15453653730:e8c47f7221a42c6502f39123770688b8410b28d278a7b73168675a7444fec032; do
+            id="${pair%:*}"; hash="${pair#*:}"
+            curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$RUNNER_TEMP/$id.zip"
+            echo "$hash  $RUNNER_TEMP/$id.zip" | sha256sum -c
+            mkdir -p "audit/$id"
+            unzip -q "$RUNNER_TEMP/$id.zip" -d "audit/$id"
+            find "audit/$id" -name '*.apk' -exec sha256sum {} \;
+          done
+      - name: Verify APK certificates and inventory
+        run: |
+          set -euo pipefail
+          for id in 15452244790 15453117690 15453653730; do
+            apk="$(find "audit/$id" -name '*.apk' -type f | head -1)"
+            test -n "$apk"
+            echo "ARTIFACT $id"
+            sha256sum "$apk"
+            stat -c 'APK_BYTES %s' "$apk"
+            "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk"
+            "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -P 16 -v 4 "$apk" > /dev/null
+            "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$apk" | head -5
+          done | tee audit/result.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CP84-APK-audit
+          path: audit/result.txt

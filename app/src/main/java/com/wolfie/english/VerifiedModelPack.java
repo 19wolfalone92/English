@@ -16,10 +16,26 @@ final class VerifiedModelPack {
   final long size; final String sha;
   Entry(long size,String sha){this.size=size;this.sha=sha;}
  }
+ // POSIX process-associated record locks can be lost when ANY descriptor
+ // for the inode is closed in the owning process. Reject local contention
+ // before opening a second descriptor, including across pack instances.
+ private static final Set<String> LOCAL_LEASES=new HashSet<>();
+ private static void reserveLocal(String key)throws IOException{
+  synchronized(LOCAL_LEASES){if(!LOCAL_LEASES.add(key))throw new IOException("Pack busy");}
+ }
+ private static void releaseLocal(String key){synchronized(LOCAL_LEASES){LOCAL_LEASES.remove(key);}}
  static final class Lease implements AutoCloseable {
-  private final RandomAccessFile file; private final FileLock lock;
-  Lease(RandomAccessFile file,FileLock lock){this.file=file;this.lock=lock;}
-  public void close()throws IOException{try{lock.release();}finally{file.close();}}
+  private final RandomAccessFile file; private final FileLock lock; private final String key;
+  private boolean closed;
+  Lease(RandomAccessFile file,FileLock lock,String key){this.file=file;this.lock=lock;this.key=key;}
+  public synchronized void close()throws IOException{
+   if(closed)return;
+   try{lock.release();}finally{
+    // Do not admit a second local reader until the descriptor is closed.
+    // On a close failure retain the local reservation (fail closed).
+    file.close();closed=true;releaseLocal(key);
+   }
+  }
  }
  private final File home,root,backup,lockFile; private final String prefix;
  VerifiedModelPack(File home,String name){
@@ -31,13 +47,20 @@ final class VerifiedModelPack {
  boolean ready(){return new File(root,".verified").isFile();}
  Lease acquire()throws IOException{
   if(!home.isDirectory())throw new IOException("Pack storage unavailable");
-  RandomAccessFile f=new RandomAccessFile(lockFile,"rw");
+  File canonicalLock=lockFile.getCanonicalFile();
+  String key=canonicalLock.getPath();
+  reserveLocal(key);
+  RandomAccessFile f=null;
   try{
+   f=new RandomAccessFile(canonicalLock,"rw");
    FileLock lock=f.getChannel().tryLock();
    if(lock==null)throw new IOException("Pack busy");
-   return new Lease(f,lock);
-  }catch(IOException|RuntimeException e){
-   try{f.close();}catch(IOException ignored){}
+   return new Lease(f,lock,key);
+  }catch(IOException|RuntimeException|Error e){
+   // A local reservation must not leak on ordinary cross-process contention.
+   // If close itself fails, retain the reservation rather than allow overlap.
+   if(f!=null){try{f.close();}catch(IOException close){e.addSuppressed(close);throw e;}}
+   releaseLocal(key);
    if(e instanceof OverlappingFileLockException)throw new IOException("Pack busy",e);
    throw e;
   }

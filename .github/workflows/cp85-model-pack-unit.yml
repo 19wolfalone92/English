@@ -1,4 +1,4 @@
-name: CP85 transactional model pack JVM tests
+name: CP86 transactional model pack JVM tests
 on:
   push:
     branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
@@ -25,7 +25,7 @@ jobs:
           cp="$RUNNER_TEMP/junit.jar:$RUNNER_TEMP/hamcrest.jar"
           javac --release 17 -cp "$cp" -d model-pack-evidence/classes app/src/main/java/com/wolfie/english/VerifiedModelPack.java app/src/test/java/com/wolfie/english/VerifiedModelPackTest.java
           java -cp "model-pack-evidence/classes:$cp" org.junit.runner.JUnitCore com.wolfie.english.VerifiedModelPackTest | tee model-pack-evidence/tests.txt
-          grep -F 'OK (6 tests)' model-pack-evidence/tests.txt
+          grep -F 'OK (7 tests)' model-pack-evidence/tests.txt
           git rev-parse HEAD > model-pack-evidence/commit.txt
       - uses: actions/upload-artifact@v4
         if: always()

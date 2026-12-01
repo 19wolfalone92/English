@@ -50,4 +50,35 @@ public class VerifiedModelPackTest {
   try(VerifiedModelPack.Lease ignored=p.openVerified(expected(),()->false)){reject(()->p.install(good(),expected(),()->false));reject(()->p.verify(expected(),()->false));}
   p.verify(expected(),()->false);
  }
+
+ // A separate JVM is necessary: FileLock.isValid() and the JVM overlap
+ // table alone cannot detect release of a POSIX kernel record lock.
+ public static final class LeaseProbe {
+  public static void main(String[] args)throws Exception{
+   VerifiedModelPack p=new VerifiedModelPack(new File(args[0]),"speech-models-v1");
+   try(VerifiedModelPack.Lease ignored=p.acquire()){System.exit(3);}
+   catch(IOException busy){if(!"Pack busy".equals(busy.getMessage()))throw busy;System.exit(0);}
+  }
+ }
+ private int externalLease()throws Exception{
+  String cp=new File(LeaseProbe.class.getProtectionDomain().getCodeSource().getLocation().toURI()).getPath()
+   +File.pathSeparator+new File(VerifiedModelPack.class.getProtectionDomain().getCodeSource().getLocation().toURI()).getPath();
+  File javaBin=new File(new File(System.getProperty("java.home"),"bin"),"java");
+  Process child=new ProcessBuilder(javaBin.getPath(),"-cp",cp,LeaseProbe.class.getName(),temp.getRoot().getCanonicalPath()).redirectErrorStream(true).start();
+  if(!child.waitFor(15,java.util.concurrent.TimeUnit.SECONDS)){child.destroyForcibly();throw new IOException("External lease probe timed out");}
+  String output=new String(child.getInputStream().readAllBytes(),java.nio.charset.StandardCharsets.UTF_8);
+  int code=child.exitValue();assertTrue("External lease probe failed: "+output,code==0||code==3);return code;
+ }
+ @Test public void rejectedLocalContenderCannotReleaseKernelLease()throws Exception{
+  VerifiedModelPack p=pack();p.install(good(),expected(),()->false);
+  VerifiedModelPack alias=new VerifiedModelPack(new File(temp.getRoot(),"."),"speech-models-v1");
+  try(VerifiedModelPack.Lease ignored=p.openVerified(expected(),()->false)){
+   assertEquals("External owner must be excluded before contention",0,externalLease());
+   reject(()->alias.install(good(),expected(),()->false));
+   reject(()->p.verify(expected(),()->false));
+   assertEquals("Local rejection must not release process-associated kernel lock",0,externalLease());
+  }
+  assertEquals("External owner must be admitted after release",3,externalLease());
+  p.verify(expected(),()->false);
+ }
 }

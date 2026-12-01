@@ -1,0 +1,34 @@
+name: CP85 browser voice lifecycle regression
+on:
+  push:
+    branches: ['recovery/wolfie-cp76-evidence-20261130']
+    paths: ['.github/workflows/cp85-voice-browser.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: b2fcfd8484154a02ff541f55e55cedaf527fe711
+          path: candidate
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python3 -m pip install playwright==1.51.0
+          python3 -m playwright install chromium
+      - run: |
+          python3 scripts/cp85_voice_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CP85-voice-browser-regression
+          path: voice-ui-evidence/
+          if-no-files-found: warn

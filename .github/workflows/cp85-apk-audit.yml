@@ -1,0 +1,71 @@
+name: CP85 independent APK and model-pack audit
+on:
+  push:
+    branches: [recovery/wolfie-cp76-evidence-20261130]
+    paths: ['.github/workflows/cp85-apk-audit.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: android-actions/setup-android@07976c6290703d34c16d382cb36445f98bb43b1f
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
+          log-accepted-android-sdk-licenses: 'false'
+      - name: Fetch and hash exact qualified archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p audit
+          for pair in 15457983446:421310c6eb56e2efc79d6ccf78ee476ef62076bf326a6fc340aca68412978ab0 15458324154:0c98eb20b94f04a9a61c5313a83c7601568585bfdd96b32147b9f2e57e10604d 15457878571:71dc795fe17ff35ece6ea9035ac01d5332a3195724b37c562f365be886dbd2a1; do
+            id="${pair%:*}"; hash="${pair#*:}"
+            curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$RUNNER_TEMP/$id.zip"
+            echo "$hash  $RUNNER_TEMP/$id.zip" | sha256sum -c
+            mkdir -p "audit/$id"
+            unzip -q "$RUNNER_TEMP/$id.zip" -d "audit/$id"
+          done
+      - name: Verify APK certificates and archive content
+        run: |
+          set -euo pipefail
+          for id in 15457983446 15458324154; do
+            apk="$(find "audit/$id" -name '*.apk' -type f | head -1)"
+            test -n "$apk"
+            echo "ARTIFACT $id"
+            sha256sum "$apk"
+            stat -c 'APK_BYTES %s' "$apk"
+            "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk"
+            "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -P 16 -v 4 "$apk" > /dev/null
+            "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$apk" | head -5
+          done | tee audit/result.txt
+          python3 - <<'PY'
+          import zipfile,pathlib,hashlib,json
+          root=pathlib.Path('audit');p=next((root/'15457878571').rglob('speech-models-v1.zip'))
+          pack=(root/'15457878571'/'manifest.json').read_bytes()
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              rows=json.loads(pack)['files']
+              assert len(rows)==len(z.namelist())==721
+              assert len(set(z.namelist()))==len(rows)
+              for r in rows:
+                  b=z.read(r['path']);assert len(b)==r['bytes'] and hashlib.sha256(b).hexdigest()==r['sha256']
+          for id in ('15457983446','15458324154'):
+              apk=next((root/id).rglob('*.apk'))
+              with zipfile.ZipFile(apk) as z:
+                  assert z.testzip() is None and len(z.namelist())==len(set(z.namelist()))
+                  assert z.read('assets/speech-model-manifest.json')==pack
+                  libs=[n for n in z.namelist() if n.startswith('lib/') and n.endswith('.so')]
+                  abis={n.split('/')[1] for n in libs}
+                  assert abis==({'arm64-v8a'} if id=='15457983446' else {'arm64-v8a','x86_64'})
+                  for abi in abis:
+                      assert f'lib/{abi}/libsherpa-onnx-jni.so' in libs and f'lib/{abi}/libonnxruntime.so' in libs
+                  print(id,'ABI',sorted(abis),'libraries',len(libs),'model manifest parity PASS')
+          print('Speech package SHA256',hashlib.file_digest(p.open('rb'),'sha256').hexdigest(),'bytes',p.stat().st_size)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CP85-APK-audit
+          path: audit/result.txt

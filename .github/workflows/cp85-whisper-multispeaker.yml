@@ -1,0 +1,206 @@
+name: CP85 multi-speaker real human Whisper qualification
+on:
+  push:
+    branches: ['recovery/wolfie-speech-cp81-20261201']
+    paths: ['.github/workflows/cp85-whisper-multispeaker.yml']
+  workflow_dispatch:
+jobs:
+  native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - uses: android-actions/setup-android@07976c6290703d34c16d382cb36445f98bb43b1f
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
+          log-accepted-android-sdk-licenses: 'false'
+      - name: Provision emulator only (no llama build)
+        run: sdkmanager --install 'emulator'
+      - name: Install missing emulator host runtime dependency and verify dynamic linkage
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libpulse0
+          qemu="$ANDROID_HOME/emulator/qemu/linux-x86_64/qemu-system-x86_64"
+          test -x "$qemu"
+          mkdir -p native-evidence
+          libroot="$ANDROID_HOME/emulator/lib64"
+          test -d "$libroot"
+          bundled="$(find "$libroot" -type d -print | sort | paste -sd: -)"
+          LD_LIBRARY_PATH="$bundled${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" ldd "$qemu" | tee native-evidence/qemu-ldd.txt
+          if grep -F 'not found' native-evidence/qemu-ldd.txt; then
+            echo "::error::Unresolved emulator dynamic dependency"
+            exit 1
+          fi
+          test -c /dev/kvm
+          sudo chmod a+rw /dev/kvm
+          test -r /dev/kvm && test -w /dev/kvm
+          "$ANDROID_HOME/emulator/emulator" -accel-check | tee native-evidence/prebuild-accel-check.txt
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Provision one pinned speech backend and original source inputs
+        run: |
+          set -euo pipefail
+          mkdir -p speechProbe/libs speech-fixtures/whisper native-evidence
+          curl --fail --silent --show-error --location --retry 2 https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.12.20/sherpa-onnx-static-link-onnxruntime-1.12.20.aar -o speechProbe/libs/sherpa-onnx.aar
+          printf '%s  %s\n' c8a88a8390ea699b24c49a31c56e8b2e3515c5cd5a2a49f8555a3b3fd68d253a speechProbe/libs/sherpa-onnx.aar | sha256sum -c
+          base=https://huggingface.co/csukuangfj/sherpa-onnx-whisper-tiny.en/resolve/d026532c022fa99fd789d6b32446a1df7b6bfc43
+          for n in tiny.en-encoder.int8.onnx tiny.en-decoder.int8.onnx tiny.en-tokens.txt; do curl --fail --silent --show-error --location --retry 2 "$base/$n" -o "speech-fixtures/whisper/$n"; done
+          (cd speech-fixtures/whisper; printf '%s\n' '0ce578b827c94a961aacb8fa14b02f096504b337e5c94be37c36238cbe3e8bc6  tiny.en-encoder.int8.onnx' '06c0e6ff6348d427e51839219d1c886c18cfdf411e629e33f5e1679bff9c1527  tiny.en-decoder.int8.onnx' | sha256sum -c)
+          find speech-fixtures -type f -print0 | sort -z | xargs -0 sha256sum > native-evidence/model-inputs.sha256
+      - name: Freeze multi-speaker human audio before inference (LibriSpeech test-clean CC BY 4.0)
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --retry 2 --max-time 240 https://www.openslr.org/resources/12/test-clean.tar.gz -o "$RUNNER_TEMP/test-clean.tar.gz"
+          echo "39fde525e59672dc6d1551919b1478f724438a95aa55f874b576be21967e6c23  $RUNNER_TEMP/test-clean.tar.gz" | sha256sum -c
+          python3 -m pip install soundfile numpy
+          python3 scripts/cp85_whisper_fixtures.py "$RUNNER_TEMP/test-clean.tar.gz" speech-fixtures native-evidence
+      - name: Build minimal isolated APK with only shared speech backend
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD | tee native-evidence/commit.txt
+          gradle --no-daemon :speechProbe:assembleDebug :speechProbe:assembleDebugAndroidTest 2>&1 | tee native-evidence/gradle.log
+          clazz="$(find speechProbe/build -type f -name 'NeuralSpeechEngine$TtsCallback.class' | head -1)"
+          test -s "$clazz"
+          javap -p -s "$clazz" | tee native-evidence/callback-abi.txt
+          grep -F 'descriptor: ([F)Ljava/lang/Integer;' native-evidence/callback-abi.txt
+          apk=speechProbe/build/outputs/apk/debug/speechProbe-debug.apk
+          python3 speechProbe/verify_speech_apk.py "$apk" | tee native-evidence/native-elf.jsonl
+          "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -P 16 -v 4 "$apk" > native-evidence/zipalign.txt
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" > native-evidence/cert.txt
+          sha256sum "$apk" | tee native-evidence/apk.sha256
+      - name: Create and independently verify genuine 16 KiB AVD
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p native-evidence
+          export ANDROID_USER_HOME="$RUNNER_TEMP/wolfie-android-user"
+          export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+          # Legacy tools resolve ANDROID_SDK_HOME as the parent of .android.
+          unset ANDROID_SDK_HOME
+          mkdir -p "$ANDROID_AVD_HOME"
+          printf '%s\n' "ANDROID_USER_HOME=$ANDROID_USER_HOME" "ANDROID_AVD_HOME=$ANDROID_AVD_HOME" >> "$GITHUB_ENV"
+          printf 'HOME=%s\nANDROID_USER_HOME=%s\nANDROID_AVD_HOME=%s\nANDROID_SDK_HOME=%s\n' "$HOME" "$ANDROID_USER_HOME" "$ANDROID_AVD_HOME" "${ANDROID_SDK_HOME:-unset}" | tee native-evidence/avd-env.txt
+          image='system-images;android-35;google_apis_playstore_ps16k;x86_64'
+          sdkmanager --sdk_root="$ANDROID_HOME" --install "$image" 2>&1 | tee native-evidence/image-install.txt
+          image_dir="$ANDROID_HOME/system-images/android-35/google_apis_playstore_ps16k/x86_64"
+          test -f "$image_dir/package.xml"
+          test -s "$image_dir/system.img"
+          manager="$(realpath "$(command -v avdmanager)")"
+          printf '%s\n' "$manager" | tee native-evidence/avdmanager-path.txt
+          cat "$(dirname "$manager")/../source.properties" | tee native-evidence/cmdline-tools-version.txt
+          printf 'no\n' | "$manager" create avd -n wolfie16k -k "$image" -p "$ANDROID_AVD_HOME/wolfie16k.avd" --force 2>&1 | tee native-evidence/avd-create.txt
+          find "$ANDROID_USER_HOME" "$HOME/.android" -maxdepth 3 -name 'wolfie16k*' -print 2>/dev/null | tee native-evidence/avd-locations.txt || true
+          test -s "$ANDROID_AVD_HOME/wolfie16k.ini"
+          test -s "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
+          cp "$ANDROID_AVD_HOME/wolfie16k.ini" native-evidence/avd.ini
+          cp "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini" native-evidence/avd-config.ini
+          grep -Fx "path=$ANDROID_AVD_HOME/wolfie16k.avd" native-evidence/avd.ini
+          grep -F 'system-images/android-35/google_apis_playstore_ps16k/x86_64' native-evidence/avd-config.ini
+          "$manager" list avd | tee native-evidence/avdmanager-list.txt
+          "$ANDROID_HOME/emulator/emulator" -list-avds | tee native-evidence/avds-created.txt
+          grep -Fx wolfie16k native-evidence/avds-created.txt
+      - name: Require actual 16384-byte Android runtime and launch
+        shell: bash
+        run: |
+          set -euo pipefail
+          emulator="$ANDROID_HOME/emulator/emulator"
+          "$emulator" -version | tee native-evidence/emulator-version.txt
+          "$emulator" -accel-check | tee native-evidence/accel-check.txt
+          ls -l /dev/kvm | tee native-evidence/kvm.txt
+          unset ANDROID_SDK_HOME
+          test -s "$ANDROID_AVD_HOME/wolfie16k.ini"
+          test -s "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
+          "$emulator" -list-avds | tee native-evidence/avds.txt
+          grep -Fx wolfie16k native-evidence/avds.txt
+          adb start-server
+          free -m | tee native-evidence/host-memory.txt
+          awk '/MemAvailable:/ {exit !($2 >= 6500000)}' /proc/meminfo
+          "$emulator" -avd wolfie16k -port 5554 -no-window -no-audio -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 4096 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
+          pid=$!
+          echo "$pid" > native-evidence/emulator.pid
+          for i in $(seq 1 150); do
+            if ! kill -0 "$pid" 2>/dev/null; then
+              echo "::error::Emulator process terminated before boot"
+              tail -100 native-evidence/emulator.log
+              exit 1
+            fi
+            adb devices -l >> native-evidence/adb-poll.txt
+            if [ "$(timeout 5 adb -s emulator-5554 shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)" = 1 ]; then break; fi
+            sleep 2
+          done
+          if [ "$(timeout 5 adb -s emulator-5554 shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)" != 1 ]; then
+            echo "::error::Emulator did not complete boot"
+            tail -100 native-evidence/emulator.log
+            exit 1
+          fi
+          echo "ANDROID_SERIAL=emulator-5554" >> "$GITHUB_ENV"
+          export ANDROID_SERIAL=emulator-5554
+          adb devices -l | tee native-evidence/adb-devices.txt
+          adb shell getconf PAGE_SIZE | tr -d '\r' | tee native-evidence/page-size.txt
+          grep -Fx 16384 native-evidence/page-size.txt
+          adb shell getprop ro.build.version.sdk | tr -d '\r' | tee native-evidence/api.txt
+          grep -Fx 35 native-evidence/api.txt
+          adb shell input keyevent 82
+          adb shell svc wifi disable
+          adb shell svc data disable
+          adb shell cat /proc/meminfo | tee native-evidence/guest-boot-memory.txt
+          adb shell pidof system_server | tee native-evidence/system-server-before.txt
+          for i in $(seq 1 5); do
+            timeout 10 adb shell cmd package list packages >/dev/null
+            timeout 10 adb shell dumpsys activity activities >/dev/null
+            sleep 3
+          done
+          adb shell pidof system_server | tee native-evidence/system-server-stable.txt
+          cmp native-evidence/system-server-before.txt native-evidence/system-server-stable.txt
+          adb install speechProbe/build/outputs/apk/debug/speechProbe-debug.apk | tee native-evidence/install.txt
+          adb install -t speechProbe/build/outputs/apk/androidTest/debug/speechProbe-debug-androidTest.apk | tee native-evidence/install-test.txt
+          grep -F Success native-evidence/install.txt
+          grep -F Success native-evidence/install-test.txt
+          adb shell pidof system_server | tee native-evidence/system-server-after-install.txt
+          cmp native-evidence/system-server-before.txt native-evidence/system-server-after-install.txt
+      - name: Actual multi-speaker Whisper inference on Android 16K
+        run: |
+          set -euo pipefail
+          pkg=com.wolfie.speechprobe
+          adb push speech-fixtures /data/local/tmp/wolfie-speech
+          adb shell chmod -R a+rX /data/local/tmp/wolfie-speech
+          adb shell "run-as $pkg sh -c 'mkdir -p files/speech-fixtures; cp -R /data/local/tmp/wolfie-speech/. files/speech-fixtures/'"
+          adb shell am kill-all
+          adb logcat -c
+          (while true; do date -u; timeout 10 adb shell dumpsys meminfo "$pkg" || true; adb shell ps -A -T | grep "$pkg" || true; sleep 3; done) > native-evidence/memory-series.txt 2>&1 &
+          monitor=$!
+          trap 'kill "$monitor" 2>/dev/null || true' EXIT
+          timeout 600 adb shell am instrument -w -e class 'com.wolfie.english.NeuralSpeechEvidenceTest#actualWhisper' "$pkg.test/androidx.test.runner.AndroidJUnitRunner" | tee native-evidence/multi-asr.txt
+          grep -F 'OK (1 test)' native-evidence/multi-asr.txt
+          adb exec-out run-as "$pkg" cat files/speech-fixtures/results.json > native-evidence/results.json
+          adb logcat -d -s WolfieSpeechEvidence:I | tee native-evidence/speech-output.txt
+          python3 scripts/cp85_whisper_score.py native-evidence
+      - name: Capture actual runtime diagnostics
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p native-evidence
+          adb devices -l > native-evidence/adb-final.txt 2>&1 || true
+          if [ -f native-evidence/emulator.log ]; then tail -100 native-evidence/emulator.log; fi
+          timeout 20 adb logcat -b crash -d > native-evidence/crash.txt 2>&1 || true
+          timeout 20 adb logcat -d -t 3000 > native-evidence/logcat.txt 2>&1 || true
+          timeout 20 adb shell dumpsys meminfo com.wolfie.speechprobe > native-evidence/meminfo.txt 2>&1 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP85-Whisper-multispeaker
+          path: native-evidence/
+          if-no-files-found: warn

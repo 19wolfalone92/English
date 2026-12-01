@@ -1,0 +1,39 @@
+name: CP85 independent ARM64 and renderer evidence audit
+on:
+  push:
+    branches: [recovery/wolfie-cp76-evidence-20261130]
+    paths: ['.github/workflows/cp85-final-artifact-audit.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch exact immutable archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p audit
+          for pair in 15503742466:8b26970e7ec65b1791d0956be842a97d65e5cd409f9d0cea520e2eccf94a1ca1 15505647610:bca71859fe50a9475e57478cf067d676010ebe4de7647312bf4f079d81de6631; do
+            id=${pair%%:*}
+            curl -fsSL --retry 3 -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/19wolfalone92/English/actions/artifacts/$id/zip" -o "$id.zip"
+            echo "${pair#*:}  $id.zip" | sha256sum -c
+            mkdir "$id"
+            unzip -q "$id.zip" -d "$id"
+          done
+          apk=$(find 15503742466 -type f -name '*.apk' -print -quit)
+          test -n "$apk"
+          echo "af4c80f65a57907ab8b6f17add784b42e063cd3faee1c7e75a4f335597a3b7d9  $apk" | sha256sum -c
+          stat -c '%s' "$apk" | tee audit/arm64-bytes.txt
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" | tee audit/arm64-cert.txt
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$apk" | grep -E '^package:|^native-code:' | tee audit/arm64-package.txt
+          grep -R -h -E 'Renderer gone|lmkd.*Kill|lowmemorykiller.*Kill|SIGTRAP|SIGSEGV|Fatal signal|AssertionError' 15505647610/voice-trials/1/ > audit/trial1-diagnostics.txt || true
+          head -c 16000 audit/trial1-diagnostics.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CP85-final-independent-audit
+          path: audit/

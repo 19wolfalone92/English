@@ -130,7 +130,7 @@ jobs:
           adb start-server
           sed -i '/^hw.audioInput=/d' "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
           printf 'hw.audioInput=yes\n' >> "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
-          "$emulator" -avd wolfie16k -port 5554 -no-window -grpc 8556 -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 6144 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
+          "$emulator" -avd wolfie16k -port 5554 -no-window -grpc localhost:8556 -grpc-use-token -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 6144 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
           pid=$!
           echo "$pid" > native-evidence/emulator.pid
           for i in $(seq 1 150); do

@@ -1,7 +1,7 @@
 """Exact debug APK, actual UI and AudioRecord. Public human fixture injected via
 official emulator microphone RPC. No transcript injection, no fake native events.
 Not physical microphone evidence; fails closed if local-only debug interfaces unavailable."""
-import sys, pathlib, time, subprocess, json, hashlib, re, urllib.request
+import sys, pathlib, time, subprocess, json, hashlib, re, urllib.request, os, configparser
 import grpc, websocket
 fixture,out=map(pathlib.Path,sys.argv[1:]);out.mkdir(exist_ok=True)
 def adb(*args):return subprocess.check_output(['adb',*args],text=True).strip()
@@ -59,7 +59,17 @@ def inject():
  try:
   grpc.channel_ready_future(channel).result(timeout=10)
   call=channel.stream_unary('/android.emulation.control.EmulatorController/injectAudio',request_serializer=lambda x:x,response_deserializer=lambda x:x)
-  start=time.monotonic();response=call(packets(),timeout=35)
+  # Local emulator discovery only. Never print or persist the transient token.
+  discovery=pathlib.Path(os.environ.get('XDG_RUNTIME_DIR',f'/run/user/{os.getuid()}'))/'avd'/'running'
+  candidates=[]
+  for file in discovery.glob('pid_*.ini'):
+   parser=configparser.ConfigParser(interpolation=None)
+   parser.read_string('[emulator]\n'+file.read_text())
+   entry=parser['emulator']
+   if entry.get('grpc.port')=='8556' and entry.get('grpc.token'):
+    candidates.append(entry['grpc.token'])
+  assert len(candidates)==1,'Expected one authenticated local emulator'
+  start=time.monotonic();response=call(packets(),timeout=35,metadata=(('authorization','Bearer '+candidates[0]),))
   return dict(fixture_sha256=hashlib.sha256(pcm).hexdigest(),fixture_seconds=len(pcm)/32000,elapsed_seconds=time.monotonic()-start,grpc_success=True)
  finally:channel.close()
 try:

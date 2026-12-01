@@ -1,0 +1,35 @@
+name: CP84 Piper crash audit
+on:
+  push:
+    branches: ['recovery/wolfie-speech-cp81-20261201']
+    paths: ['.github/workflows/cp84-speech-crash-audit.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read exact speech evidence archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15453571278/zip" -o speech.zip
+          echo 'c1e955fc7a4d98ef8aaf4e8f7807ad31507e0d0f59e7ebe35e63e6a4e723a57b  speech.zip' | sha256sum -c
+          python3 - <<'PY'
+          import zipfile,re
+          with zipfile.ZipFile('speech.zip') as z:
+              assert z.testzip() is None
+              print(z.namelist())
+              for n in z.namelist():
+                  b=n.split('/')[-1]
+                  if b in ('crash.txt','live-logcat.txt','logcat.txt'):
+                      s=z.read(n).decode(errors='replace');lines=s.splitlines();keep=set()
+                      for i,l in enumerate(lines):
+                          if re.search(r'WolfieSpeechProbe|lowmemorykiller.*wolfie|FATAL EXCEPTION|Fatal signal|Abort message|sherpa.*(error|fail)|SIGSEGV|SIGABRT|UnsatisfiedLinkError|JNI DETECTED ERROR|espeak|Process com.wolfie.speechprobe.*died',l,re.I):keep.update(range(max(0,i-3),min(len(lines),i+25)))
+                      print(b,'\n'.join(lines[i] for i in sorted(keep))[-40000:])
+                  elif b in ('fixture-manifest.json','memory-piperSmoke.txt','series-piperSmoke.txt','piperSmoke.txt','page-size.txt','system-server-before.txt','system-server-after-install.txt'):
+                      print(b,z.read(n).decode(errors='replace')[-6000:])
+          PY

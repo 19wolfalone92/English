@@ -143,6 +143,48 @@ jobs:
           open('app/src/androidTest/assets/gec-parity.json','w').write(json.dumps(rows,ensure_ascii=False))
           open('native-evidence/gec-parity.json','w').write(json.dumps(rows,ensure_ascii=False))
           PY
+      - name: Provision one pinned speech backend and original source inputs
+        run: |
+          set -euo pipefail
+          mkdir -p app/libs speech-fixtures/whisper native-evidence
+          curl --fail --silent --show-error --location --retry 2 https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.12.20/sherpa-onnx-static-link-onnxruntime-1.12.20.aar -o app/libs/sherpa-onnx.aar
+          printf '%s  %s\n' c8a88a8390ea699b24c49a31c56e8b2e3515c5cd5a2a49f8555a3b3fd68d253a app/libs/sherpa-onnx.aar | sha256sum -c
+          base=https://huggingface.co/csukuangfj/sherpa-onnx-whisper-tiny.en/resolve/d026532c022fa99fd789d6b32446a1df7b6bfc43
+          for n in tiny.en-encoder.int8.onnx tiny.en-decoder.int8.onnx tiny.en-tokens.txt; do curl --fail --silent --show-error --location --retry 2 "$base/$n" -o "speech-fixtures/whisper/$n"; done
+          (cd speech-fixtures/whisper; printf '%s\n' '0ce578b827c94a961aacb8fa14b02f096504b337e5c94be37c36238cbe3e8bc6  tiny.en-encoder.int8.onnx' '06c0e6ff6348d427e51839219d1c886c18cfdf411e629e33f5e1679bff9c1527  tiny.en-decoder.int8.onnx' | sha256sum -c)
+          for pair in en_US-ljspeech-medium:3dfb4b759d8be032a4903a9538d128b0fda2a06ab1de6cbc2d93a97e2dd83dba en_GB-alba-medium:fcd45962906933eec4431d3688f7d74aaac8713c87c6717f91fd3b23463aa1a1; do
+            voice="${pair%:*}"; sha="${pair#*:}"; archive="$RUNNER_TEMP/$voice.tar.bz2"
+            curl --fail --silent --show-error --location --retry 2 "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-$voice.tar.bz2" -o "$archive"
+            printf '%s  %s\n' "$sha" "$archive" | sha256sum -c
+            python3 - "$archive" <<'PY'
+          import tarfile,sys
+          with tarfile.open(sys.argv[1]) as t:t.extractall('speech-fixtures',filter='data')
+          PY
+            mv "speech-fixtures/vits-piper-$voice" "speech-fixtures/$voice"
+            test -s "speech-fixtures/$voice/$voice.onnx"
+            test -s "speech-fixtures/$voice/tokens.txt"
+            test -d "speech-fixtures/$voice/espeak-ng-data"
+          done
+          find speech-fixtures -type f -print0 | sort -z | xargs -0 sha256sum > native-evidence/model-inputs.sha256
+      - name: Verify and isolate only supported-ABI Sherpa native runtime (no pickFirst)
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y patchelf
+          mv app/libs/sherpa-onnx.aar "$RUNNER_TEMP/sherpa-original.aar"
+          python3 scripts/cp85_isolate_sherpa.py "$RUNNER_TEMP/sherpa-original.aar" app/libs/sherpa-onnx.aar native-evidence/sherpa-linkage.json
+          sha256sum app/libs/sherpa-onnx.aar > native-evidence/sherpa-transformed.sha256
+      - name: Create immutable separate verified speech model pack
+        run: |
+          set -euo pipefail
+          python3 scripts/cp84_build_speech_pack.py
+          sha256sum speech-pack/speech-models-v1.zip | tee speech-pack/archive.sha256
+          echo 'f5788e7d4d3a364e0181e404bf2e3013207dc62308cdb7cec18e279d92414235  speech-pack/speech-models-v1.zip' | sha256sum -c
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Wolfie-CP85-QA-speech-model-pack
+          path: speech-pack/
+          if-no-files-found: error
       - name: Require owner-provided QA signing material
         shell: bash
         env:
@@ -171,10 +213,17 @@ jobs:
           WOLFIE_QA_KEY_ALIAS: ${{ secrets.WOLFIE_QA_KEY_ALIAS }}
           WOLFIE_QA_KEY_PASSWORD: ${{ secrets.WOLFIE_QA_KEY_PASSWORD }}
         run: gradle --no-daemon -PwolfieAbi=arm64-v8a -PwolfieLlamaSource="$GITHUB_WORKSPACE/research-models/llama-source" :app:verifyQaSigningConfiguration :app:assembleQa
-      - name: Verify packaged lessons and audio in QA
+      - name: Verify packaged lessons, speech backend and audio in QA
         run: |
           python3 scripts/verify_context_apk.py app/build/outputs/apk/qa/app-qa.apk
           python3 scripts/verify_native_apk.py --abi arm64-v8a app/build/outputs/apk/qa/app-qa.apk
+          python3 - <<'PY'
+          import zipfile,pathlib
+          with zipfile.ZipFile('app/build/outputs/apk/qa/app-qa.apk') as z:
+              assert z.testzip() is None
+              assert z.read('assets/speech-model-manifest.json')==pathlib.Path('speech-pack/manifest.json').read_bytes()
+              assert 'lib/arm64-v8a/libsherpa-onnx-jni.so' in z.namelist()
+          PY
       - name: Verify signature and checksum
         env:
           WOLFIE_EXPECTED_CERT_SHA256: ${{ vars.WOLFIE_QA_CERT_SHA256 }}

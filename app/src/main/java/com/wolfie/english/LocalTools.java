@@ -17,7 +17,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 
 /** Android integration candidate. All files remain in private storage. No external URL fetching. */
 public final class LocalTools {
-    private static final int AUDIO_REQUEST=1050, MODEL_REQUEST=1051;
+    private static final int AUDIO_REQUEST=1050, MODEL_REQUEST=1051, SPEECH_REQUEST=1052;
     private static final String HOST="wolfie.local.invalid";
     private static final ExecutorService WORK=new ThreadPoolExecutor(1,1,0L,TimeUnit.MILLISECONDS,new ArrayBlockingQueue<Runnable>(1));
     private final Activity activity;private final WebView web;
@@ -26,16 +26,18 @@ public final class LocalTools {
     private final OfflineSpeech speech;
     // Process-wide admission: an Activity recreation cannot enqueue a second heavy model.
     private static final AtomicBoolean busy=new AtomicBoolean();
-    private volatile boolean closed=false;private volatile AtomicBoolean gecStop=new AtomicBoolean(true);private String pendingDigest;
+    private volatile boolean closed=false;private volatile String speechId;private volatile AtomicBoolean neuralStop=new AtomicBoolean(true),recordStop=new AtomicBoolean(true);private android.media.MediaPlayer player;private File playerFile;private static final java.util.concurrent.ThreadPoolExecutor SPEECH_CANCEL=new java.util.concurrent.ThreadPoolExecutor(1,1,0L,java.util.concurrent.TimeUnit.MILLISECONDS,new java.util.concurrent.ArrayBlockingQueue<>(1),new java.util.concurrent.ThreadPoolExecutor.DiscardOldestPolicy());private volatile AtomicBoolean gecStop=new AtomicBoolean(true);private String pendingDigest;
     LocalTools(Activity activity,WebView web){this.activity=activity;this.web=web;audioRoot=new File(activity.getFilesDir(),"audio-packages");modelRoot=new File(activity.getFilesDir(),"local-models");speech=new OfflineSpeech(activity,this::event);}
     private void event(String type,String value){activity.runOnUiThread(()->{if(!closed&&!activity.isDestroyed())web.evaluateJavascript("if(window.WOLFIE_LOCAL_EVENT)window.WOLFIE_LOCAL_EVENT("+JSONObject.quote(type)+","+JSONObject.quote(value)+")",null);});}
     private interface Job{void run()throws Exception;}
     private void run(Job job){enqueue(job,()->{});}
     private void enqueue(Job job,Runnable cleanup){if(closed||!busy.compareAndSet(false,true)){cleanup.run();event("status","Операция уже выполняется.");return;}try{WORK.execute(()->{try{if(!closed)job.run();}catch(Exception|LinkageError e){event("status","Ошибка: "+e.getClass().getSimpleName()+". Проверь файл и свободное место.");}finally{try{cleanup.run();}finally{busy.set(false);event("idle","");}}});}catch(RejectedExecutionException e){try{cleanup.run();}finally{busy.set(false);event("status","Очередь недоступна.");}}}
     private void choose(int request,String mime){activity.runOnUiThread(()->{if(closed||busy.get())return;try{activity.startActivityForResult(new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(mime),request);}catch(Exception e){event("status","Выбор файла недоступен.");}});}
+    @JavascriptInterface public void chooseSpeechPack(){choose(SPEECH_REQUEST,"application/zip");}
+    @JavascriptInterface public boolean speechPackReady(){return SpeechModelStore.ready(activity);}
     @JavascriptInterface public void chooseAudio(){choose(AUDIO_REQUEST,"application/zip");}
     @JavascriptInterface public void chooseModel(String digest){if(!AudioCatalog.hash(digest)){event("status","Нужен проверенный SHA-256 из 64 строчных hex-символов.");return;}activity.runOnUiThread(()->{if(closed||busy.get())return;pendingDigest=digest;choose(MODEL_REQUEST,"*/*");});}
-    boolean result(int code,int result,Intent data){if(code!=AUDIO_REQUEST&&code!=MODEL_REQUEST)return false;String digest=pendingDigest;pendingDigest=null;if(result!=Activity.RESULT_OK||data==null||data.getData()==null){event("status","Выбор отменён.");return true;}Uri uri=data.getData();run(()->{try(InputStream in=activity.getContentResolver().openInputStream(uri)){if(in==null)throw new IOException("No input");if(code==AUDIO_REQUEST){AudioPackageStore store=new AudioPackageStore(audioRoot);store.recoverStaging();File zip=store.copyArchive(in);try{AudioPackageStore.Installed installed=store.install(zip,new AndroidAudioManifest());event("status","Пакет проверен. Выбери активную версию в списке.");}finally{zip.delete();}}else{if(!AudioCatalog.hash(digest))throw new IOException("Digest lost; select again");File model=LocalModel.importModel(in,modelRoot,digest);event("status","Модель сохранена: "+model.length()+" байт. Формат inference ещё не подтверждён.");}}event("refresh",inventory());});return true;}
+    boolean result(int code,int result,Intent data){if(code!=AUDIO_REQUEST&&code!=MODEL_REQUEST&&code!=SPEECH_REQUEST)return false;String digest=pendingDigest;pendingDigest=null;if(result!=Activity.RESULT_OK||data==null||data.getData()==null){event("status","Выбор отменён.");return true;}Uri uri=data.getData();run(()->{try(InputStream in=activity.getContentResolver().openInputStream(uri)){if(in==null)throw new IOException("No input");if(code==SPEECH_REQUEST){SpeechModelStore.install(activity,in,()->closed);event("neural-speech-status","Пакет Whisper/Piper проверен и установлен.");}else if(code==AUDIO_REQUEST){AudioPackageStore store=new AudioPackageStore(audioRoot);store.recoverStaging();File zip=store.copyArchive(in);try{AudioPackageStore.Installed installed=store.install(zip,new AndroidAudioManifest());event("status","Пакет проверен. Выбери активную версию в списке.");}finally{zip.delete();}}else{if(!AudioCatalog.hash(digest))throw new IOException("Digest lost; select again");File model=LocalModel.importModel(in,modelRoot,digest);event("status","Модель сохранена: "+model.length()+" байт. Формат inference ещё не подтверждён.");}}event("refresh",inventory());});return true;}
     private JSONObject readManifest(File dir)throws Exception{File m=new File(dir,"manifest.json");if(!m.getCanonicalFile().equals(m.getAbsoluteFile())||m.length()<1||m.length()>1024*1024)throw new IOException("Manifest limit");byte[] raw;try(InputStream in=new FileInputStream(m)){raw=ProgressCodec.readBounded(in,1024*1024);}return new JSONObject(new String(raw,StandardCharsets.UTF_8));}
     private void verifyVersion(AudioCatalog catalog,String module,String digest)throws Exception{File dir=catalog.directory(module,digest),m=new File(dir,"manifest.json");if(!AudioCatalog.sha(m,1024*1024).equals(digest))throw new IOException("Manifest identity");JSONObject doc=readManifest(dir);if(!module.equals(doc.getString("module")))throw new IOException("Module mismatch");JSONArray rows=doc.getJSONArray("tracks");if(rows.length()<1||rows.length()>300)throw new IOException("Track count");HashSet<String> seen=new HashSet<>();for(int i=0;i<rows.length();i++){JSONObject t=rows.getJSONObject(i);String id=t.getString("id"),file=t.getString("file");if(!id.matches("mission-v2-[0-9]{3}")||!seen.add(id)||!file.equals(id+".mp3")||!AudioCatalog.hash(t.getString("text_sha256")))throw new IOException("Track identity");File f=new File(dir,file);if(!f.getCanonicalFile().equals(f.getAbsoluteFile())||f.length()!=t.getLong("bytes")||!AudioCatalog.sha(f,16*1024*1024).equals(t.getString("sha256")))throw new IOException("Track integrity");}}
     @JavascriptInterface public void activateAudio(String module,String digest){run(()->{AudioCatalog c=new AudioCatalog(audioRoot);verifyVersion(c,module,digest);c.activate(module,digest);event("refresh",inventory());event("status","Версия активирована.");});}
@@ -78,7 +80,51 @@ public final class LocalTools {
             }
         },()->{if(!terminal.getAndSet(true))event("gec-fail:"+id,"");});
     }
-    @JavascriptInterface public synchronized void cancel(){engine.cancel();gecStop.set(true);}
+    private void releasePlayer(){if(player!=null){try{player.release();}catch(RuntimeException ignored){}player=null;}if(playerFile!=null){playerFile.delete();playerFile=null;}}
+    private String newSpeechId(){return UUID.randomUUID().toString().replace("-","");}
+    private android.os.Bundle speechCall(String method,String id,android.os.Bundle data){return activity.getContentResolver().call(NeuralSpeechProvider.uri(activity),method,id,data);}
+    @JavascriptInterface public synchronized void whisperStart(){
+        if(closed||busy.get()||!speechPackReady()){event("neural-speech-status","Установите проверенный речевой пакет; дождитесь завершения операции.");return;}
+        if(activity.checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)!=android.content.pm.PackageManager.PERMISSION_GRANTED){
+            activity.runOnUiThread(()->activity.requestPermissions(new String[]{android.Manifest.permission.RECORD_AUDIO},1053));
+            event("neural-speech-status","Разрешите микрофон и нажмите запись ещё раз.");return;
+        }
+        final String id=newSpeechId();final AtomicBoolean stop=new AtomicBoolean(),end=new AtomicBoolean();speechId=id;neuralStop=stop;recordStop=end;
+        final AtomicBoolean success=new AtomicBoolean();
+        enqueue(()->{
+            File f=NeuralSpeechProvider.io(activity,id,"pcm");android.media.AudioRecord rec=null;
+            try{
+                int min=android.media.AudioRecord.getMinBufferSize(16000,android.media.AudioFormat.CHANNEL_IN_MONO,android.media.AudioFormat.ENCODING_PCM_16BIT);
+                if(min<=0)throw new IOException("Microphone configuration");
+                rec=new android.media.AudioRecord(android.media.MediaRecorder.AudioSource.VOICE_RECOGNITION,16000,android.media.AudioFormat.CHANNEL_IN_MONO,android.media.AudioFormat.ENCODING_PCM_16BIT,Math.max(min,8192));
+                if(rec.getState()!=android.media.AudioRecord.STATE_INITIALIZED)throw new IOException("Microphone unavailable");
+                rec.startRecording();event("neural-speech-status","Запись Whisper: не более 30 секунд.");
+                try(FileOutputStream out=new FileOutputStream(f)){byte[] b=new byte[4096];int total=0;long until=android.os.SystemClock.elapsedRealtime()+30000;
+                  while(!stop.get()&&!end.get()&&total<960000&&android.os.SystemClock.elapsedRealtime()<until){int n=rec.read(b,0,Math.min(b.length,960000-total));if(n<0)throw new IOException("Microphone read");if(n>0){out.write(b,0,n);total+=n;}}
+                  out.getFD().sync();}
+                rec.stop();rec.release();rec=null;if(stop.get())return;
+                event("neural-speech-status","Локальный Whisper распознаёт речь…");
+                android.os.Bundle result=speechCall("asr",id,null);
+                if(stop.get()||result==null||!result.getBoolean("ok"))throw new IOException("Whisper failed");
+                success.set(true);event("neural-speech-transcript",result.getString("value",""));event("neural-speech-status","Распознавание завершено; проверьте текст.");
+            }finally{if(rec!=null){try{rec.stop();}catch(RuntimeException ignored){}rec.release();}f.delete();}
+        },()->{if(id.equals(speechId))speechId=null;if(!success.get())event("neural-speech-status","Распознавание отменено или недоступно.");});
+    }
+    @JavascriptInterface public void whisperStop(){recordStop.set(true);}
+    @JavascriptInterface public synchronized void piperSpeak(String text,String language){
+        if(closed||busy.get()||!speechPackReady()||text==null||text.trim().isEmpty()||text.length()>500){event("neural-speech-status","Нужен речевой пакет и английский текст до 500 символов.");return;}
+        final String id=newSpeechId();final AtomicBoolean stop=new AtomicBoolean();speechId=id;neuralStop=stop;final AtomicBoolean success=new AtomicBoolean();
+        activity.runOnUiThread(this::releasePlayer);
+        enqueue(()->{
+            File f=NeuralSpeechProvider.io(activity,id,"wav");
+            try{android.os.Bundle args=new android.os.Bundle();args.putString("text",text);args.putString("voice","en-GB".equals(language)?"en_GB-alba-medium":"en_US-ljspeech-medium");
+                event("neural-speech-status","Piper синтезирует речь…");android.os.Bundle result=speechCall("tts",id,args);
+                if(stop.get()||result==null||!result.getBoolean("ok")||!f.isFile())throw new IOException("Piper failed");
+                success.set(true);activity.runOnUiThread(()->{try{if(closed||stop.get()){f.delete();return;}releasePlayer();player=new android.media.MediaPlayer();playerFile=f;player.setDataSource(f.getAbsolutePath());player.setOnCompletionListener(p->{releasePlayer();f.delete();event("neural-speech-status","Воспроизведение завершено.");});player.setOnPreparedListener(p->{if(player==p&&!closed&&!stop.get()){p.start();event("neural-speech-status","Piper воспроизводит синтезированную речь.");}});player.setOnErrorListener((p,what,extra)->{if(player==p)releasePlayer();return true;});player.prepareAsync();}catch(Exception e){releasePlayer();f.delete();event("neural-speech-status","Воспроизведение недоступно.");}});
+            }finally{if(!success.get())f.delete();}
+        },()->{if(id.equals(speechId))speechId=null;if(!success.get())event("neural-speech-status","Синтез отменён или недоступен.");});
+    }
+    @JavascriptInterface public synchronized void cancel(){engine.cancel();gecStop.set(true);neuralStop.set(true);recordStop.set(true);String id=speechId;activity.runOnUiThread(this::releasePlayer);if(id!=null)SPEECH_CANCEL.execute(()->{try{speechCall("cancel",id,null);}catch(RuntimeException ignored){}});}
     @JavascriptInterface public void recognizeLocal(String language){if(!closed)speech.start(language);}
     @JavascriptInterface public void stopLocalSpeech(){speech.stop();}
     void pause(){speech.stop();cancel();}

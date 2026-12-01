@@ -1,0 +1,444 @@
+{
+  "revision": 120,
+  "previous_value": {
+    "checkpoint": "CP85-RANCHU-AUDIO-HAL-FAIL",
+    "previous_revision": 119,
+    "version": "0.10.13",
+    "code": 39,
+    "release": "NO GO",
+    "feature_freeze": true,
+    "content_freeze": true,
+    "counts": {
+      "PASS": 7,
+      "FAIL": 3,
+      "PARTIAL": 17,
+      "NOT TESTED": 2,
+      "UNVERIFIED": 3,
+      "BLOCKED": 1
+    },
+    "ledger": {
+      "commit": "9943c591cc6a37b68ecbcc3db34490cbfbc89800",
+      "path": "docs/recovery/cp85/revision119-ledger.json",
+      "blob": "7390a5a0af56eddada69606dd1216dbf66c05315",
+      "sha256": "a8d75397fec2b0f487208cee56a05b03d7efa24641c7654946d6ba429088c8ef"
+    },
+    "baseline": {
+      "commit": "27c9d253325a13f22844222b9a07ab8aee6d8aec",
+      "path": "docs/recovery/cp85/cp84-recovery.json",
+      "blob": "df38976ac22dab7349bde97ea2acfc19eb03b6a0",
+      "sha256": "49f25f13768797a5a890f64a4f57c8d054a1c2fe4c98e41b4a3c4bafc47d98bb",
+      "artifacts": 42,
+      "wip": 9,
+      "cp81": 11,
+      "cp84": 8
+    },
+    "qualified": "0ddb15b089591da6fccac903d6fd34da62206097",
+    "qa": "1ad913578a9dade1835957312f91b242e1b5eff3",
+    "alternate16k": {
+      "commit": "147cdaaf82705eb8b2e1331d1379bc18624b3cfd",
+      "tree": "30ba3e1ee28bf79d192d8e1250babbe9f6b7c87a",
+      "blob": "c7e4b7f1de22d83f2004c7c6ba3f7b646afdd2fa",
+      "runs": [
+        46676275383
+      ],
+      "status": "completed",
+      "scope": "Exact c9909f9 universal APK; 6GiB Android36; real human PCM provider input, not mic; no physical ARM64, no claim of Android35/WebView124 recovery.",
+      "conclusion": "success",
+      "run": 46676275383,
+      "job": 142744889102,
+      "artifact": 15505475088,
+      "sha256": "bb7202d9cb1186de720aca14b2cc8e8121a640f5e110efbd402081338ee91eff",
+      "library_id": "libfile_f2d2530fbb948191a463859a4235d272",
+      "image": "system-images;android-36;google_apis_ps16k;x86_64",
+      "webview": "133.0.6943.137",
+      "page_size": 16384,
+      "gates": {
+        "native_gec": "PASS",
+        "separate_pid_and_pre_cancel": "PASS",
+        "gec_ui": "PASS",
+        "qwen_ui": "PASS",
+        "speech": "PASS",
+        "voice_fixture": "3/3 PASS"
+      },
+      "audit": {
+        "commit": "d045df7ff7dc66234fa2423ca1c7c1e6a70b89b0",
+        "tree": "a815804bf5c0d0fef1132359f4a83daed772dc23",
+        "run": 46678197170,
+        "job": 142751851148,
+        "artifact": 15504161671,
+        "sha256": "63f568a9dccaeb4b18a9b6bf6dc5d52b2179690b35574cfc6d39769ef3c31617",
+        "library_id": "libfile_ab4891876e808191af518379b2355979"
+      }
+    },
+    "owner_lease": {
+      "commit": "3cb4171551efcb6c0972752608d702775d136bac",
+      "tree": "3b0ab620892e4b045a9740652a60580dd0f0e6b7",
+      "provider": "60b9301edfcb834f4c30c898ebe534b9a81755ac",
+      "bridge": "cc385edffdabc1f9c5b13336463899746cfea11d",
+      "workflow": "f0729a3f33c8485b4a5eb4837f336060601f939a",
+      "test": "7b753f6ab88ee685e0ec53fbef82986ced9b010c",
+      "ci": [
+        46677280596
+      ],
+      "status": "BUILD_PASS_RUNTIME_PASS",
+      "scope": "real Binder death cancellation during Qwen, then actual T5 recovery; test-only provider absent from product manifest",
+      "run": 46677280596,
+      "build_job": 142748537091,
+      "runtime_job": 142753608065,
+      "artifacts": [
+        [
+          15505570807,
+          "26e6b26e627771da2cc54ad95d41df1c1dd40428e78166aa9f9bf8a1e1c1ee42",
+          "libfile_7608e3ec2e78819184456098aaa50fbe"
+        ],
+        [
+          15503742466,
+          "8b26970e7ec65b1791d0956be842a97d65e5cd409f9d0cea520e2eccf94a1ca1",
+          "libfile_5bc9773547488191b283d04ec09ea326"
+        ],
+        [
+          15504956319,
+          "f22cec4ec33494be41f5a9111b9bf6c881039b85262abac06a3644d2f726bab2",
+          "libfile_c882c59e3a908191b8a2ed521349c26d"
+        ]
+      ],
+      "arm64_sha256": "af4c80f65a57907ab8b6f17add784b42e063cd3faee1c7e75a4f335597a3b7d9",
+      "arm64_bytes": 362981791,
+      "runtime_artifact": 15504597344,
+      "runtime_sha256": "4c5b5ac4eead43306a4a9de2bfd3dc6217758f4d9412072850387a4c079c5227",
+      "runtime_library_id": "libfile_f8ee8e7f21a8819194c990e4dd7f06c2",
+      "universal_sha256": "403fb71595a925656a1ea068afb7a57385a1260a54b9bbd01cc0edf269b1f8a5",
+      "test_sha256": "2bceb30fbb1ba38fa285a9594e62e7eab8f13561b932232eafd05cca91d6b635",
+      "cancellation": "real owner death during prefill; next GEC began 10.288s after death; no first token for cancelled request; full voice fixture PASS",
+      "arm64_certificate": "1348a9e1caedd4fcccdb107da344d1594509808ee0ff04caf7414fb1c6a54bf6",
+      "independent_audit": {
+        "run": 46681000051,
+        "job": 142762000498,
+        "artifact": 15503854234,
+        "sha256": "bd1af2b4b7e35a903aa90bd0776cf22a3fb9225263b9a04132214d9d1633041a",
+        "library_id": "libfile_9ef20c5aa2b08191b8a5533a5f72df0d",
+        "status": "PASS"
+      }
+    },
+    "profile4g": {
+      "commit": "f9655cb1c0130bbd99215869fbe6d9e9dc19be16",
+      "tree": "8e4d74a90f614ae6d5a24c73fc0be1a3927923ef",
+      "blob": "a344525f952cd43623c3ec84f668dca8c5aea312",
+      "runs": [
+        46678477383
+      ],
+      "status": "FAIL_2_OF_3",
+      "scope": "same API36/WebView133 exact APK, 4096MiB, 3 voice trials",
+      "job": 142752883564,
+      "artifact": 15505647610,
+      "sha256": "bca71859fe50a9475e57478cf067d676010ebe4de7647312bf4f079d81de6631",
+      "library_id": "libfile_82d53837a2e88191ad2470531226d334",
+      "failure": "Renderer SIGSEGV SEGV_MAPERR PID7449, WolfieRenderer gone, null WebView assertion; underlying cause not established; no proven LMK"
+    },
+    "virtual_mic": {
+      "dynamic": {
+        "commit": "03640b67172508d717b177008d7e9fc04be0cf6f",
+        "tree": "6f441199eab6f64bf309593edd7d31d948fc686b",
+        "workflow_blob": "90b2b0b8daef0f28bff777225bc15b1c7f2c4626",
+        "script_blob": "263a9649daf3f1eed8ff9dd9f4888ff6daec8b86",
+        "ci": [
+          46688024167
+        ],
+        "status": "FAIL_AUDIO_SILENCE",
+        "scope": "latest owner lease exact APK; dynamically discover live gRPC port; require loopback owned by emulator, token, unauthenticated status rejection",
+        "jobs": [
+          [
+            142787308007,
+            "completed",
+            "failure"
+          ]
+        ],
+        "run": 46688024167,
+        "job": 142787308007,
+        "artifact": 15510162134,
+        "sha256": "b095ebac85edba4911e8857f926ba992be1d8370a974c5540bd846121c4ef9fd",
+        "library_id": "libfile_79cf422a792481918c8e4eea8fa6078a",
+        "cause": "Authenticated loopback gRPC safety passed; AudioRecord and Whisper completed, transcript [ Silence ]; audio path not qualified"
+      },
+      "pulse": {
+        "commit": "a6b80bc954784db5b9d0a443d85aa6cc504b4600",
+        "tree": "e472458b2da94cb4ab6b6c707f1753e9f7c7533e",
+        "workflow_blob": "214593ccb9e1bc97b135937bd9cc2e8b3bfbc43e",
+        "script_blob": "c5cc9d14c9eb62e7e31194c8696005875ebdb322",
+        "ci": [
+          46689126730
+        ],
+        "status": "FAIL_HOST_CAPTURE_ROUTE",
+        "scope": "private virtual PulseAudio monitor only; no physical host input; exact latest APK",
+        "run": 46689126730,
+        "job": 142791299239,
+        "artifact": 15510717799,
+        "sha256": "2d3e03668fa4426de4898300de6734261f80d29953212ba4dfc6dfef06bb9361",
+        "library_id": "libfile_b38e9a5a3b208191b354afd02a97a2b3",
+        "cause": "Private PulseAudio server and sources created; actual app recording started; no source-output on isolated monitor within 10 seconds, stopped before playback."
+      },
+      "audit": {
+        "commit": "f3987a6d755f3ec904dbf2a7a470fa04fdf4f9b0",
+        "run": 46690191079,
+        "status": "PASS",
+        "job": 142795131859,
+        "artifact": 15509133971,
+        "sha256": "0ddccde46ef133fb30c234d712fdc8f6e0318527b4ae1f8fc836a41d1eb78377",
+        "library_id": "libfile_b007fc5f6a4c81919f806923abd0f891",
+        "cause": "Both gRPC and isolated Pulse trials show repeated Android ranchu audio HAL pcm_readi I/O error (-1). No successful live mic waveform; virtual environment failure established, underlying HAL cause not fixed."
+      }
+    },
+    "library": "/Wolfie English/Engineering/CP85/",
+    "owner_signing": "BLOCKED",
+    "physical": "NOT TESTED",
+    "next": "Check silence guard build/runtime; virtual HAL I/O error documented; physical mic, QA, independent educator required.",
+    "qa_sync": {
+      "tree": "99070f37fa874ff65f6367c707ad637dad4f7f13",
+      "source": "3cb4171551efcb6c0972752608d702775d136bac",
+      "production_blobs": 144,
+      "differences": 0,
+      "signing_workflow_unchanged": true,
+      "request_marker": false
+    },
+    "silence_guard": {
+      "commit": "e2e8a0f514978b977c033cb35f315dc4219bbd90",
+      "tree": "6fc74cdef53d20f87dad430752a6df0b7892cd79",
+      "guard_blob": "4ffe9d80601da8f66c9656655b61852a9720dee0",
+      "engine_blob": "50a21e767cb07656a655193b0d7dead814704ab8",
+      "test_blob": "cb46d4763ea23db793f8a4ff4236fc148933efa8",
+      "run": 46689601523,
+      "status": "PENDING",
+      "scope": "Reject digital silence, constant DC, exact non-speech decoder markers; no arbitrary quiet threshold. Seven JVM tests plus real provider silence then actual human PCM in existing regression."
+    }
+  },
+  "silence_guard": {
+    "commit": "e2e8a0f514978b977c033cb35f315dc4219bbd90",
+    "tree": "6fc74cdef53d20f87dad430752a6df0b7892cd79",
+    "run": 46689601523,
+    "build_job": 142793014585,
+    "runtime_job": 142797776887,
+    "status": "BUILD_PASS_RUNTIME_PASS",
+    "arm64": {
+      "artifact": 15512195354,
+      "archive_sha256": "fcbf317e90fc67efa7798997fb26b6e0f271fb82c2209d6b49e92b6fc192966e",
+      "sha256": "64f43c92b1f5a85599b7d3a668446c443477ca36b901f0f7409dab9d8fc5e816",
+      "bytes": 362981839,
+      "certificate": "71f35b3581c8378875767a378a97b886e9fb097c6a8798d37831e8c751ad885c",
+      "library_id": "libfile_169b049ca0448191814d89cb9ea463e9"
+    },
+    "inputs": {
+      "artifact": 15510893547,
+      "sha256": "9ba09b17105fb45f0e52491e6165a1bf3fe560145dafac67fe5f337f0acc9e8a",
+      "library_id": "libfile_95c1345fe5a48191b0b4bc386a993931",
+      "universal_sha256": "928124b909c68e6e025e909e3d10e469c5e98d25680146d1f41a8fa67271e5bd",
+      "test_sha256": "e9e6424cc0ee806cbe7cc800c27f30d6a03f57924b8f292b32bc081c03febeb7"
+    },
+    "build_evidence": {
+      "artifact": 15510443757,
+      "sha256": "00370653144594b7648bb4ea1aa43fcd719aba6338252a689dc01b6a1fc8fadb",
+      "library_id": "libfile_d67fd26f34a88191bfff1cd09fe81845"
+    },
+    "runtime": {
+      "artifact": 15511366182,
+      "sha256": "b087039635f98f0d76a695ca92630cd223af2cc8d1d1632a5b2d355c9027757d",
+      "library_id": "libfile_be1193a6404c8191ae8117ae2c982028",
+      "page_size": 16384,
+      "api": 36,
+      "guest_mib": 6144,
+      "tests": 7,
+      "real_silence_rejected": true,
+      "real_asr_recovery": true,
+      "piper_wav_bytes": 78892,
+      "piper_sample_rate": 22050,
+      "fixture_voice": "PASS",
+      "physical": false,
+      "microphone": false
+    },
+    "model_pack": {
+      "artifact": 15510819592,
+      "archive_sha256": "d274b64327ac670ac874bc41ab3e0e143db1f1b48778be7ae1257fc53d749707",
+      "inner_sha256": "f5788e7d4d3a364e0181e404bf2e3013207dc62308cdb7cec18e279d92414235",
+      "prior_identical_library_id": "libfile_d47e4ef2766c8191be46225c0729b67f"
+    },
+    "audit": {
+      "commit": "aaa3ddf5a8bfd0b0f64e2c7539197402f3b45d88",
+      "tree": "285c0659f14a8d1571a2c4dec6a2ce3e45940154",
+      "run": 46691269457,
+      "job": 142799027835,
+      "artifact": 15511129025,
+      "sha256": "ea7401133f36576d25c95a7ec3c51d171fd192d33504ffe3bab5cc395452f56a",
+      "library_id": "libfile_fa0a9a71737881918953110fcc6ff98f",
+      "status": "PASS",
+      "asset_diff": "only teacher_voice.js, curriculum and model assets byte-identical"
+    }
+  },
+  "reinstall": {
+    "commit": "95aa2ee0a9348a358a9faa1b8c1245e12272f7fe",
+    "tree": "fb721b953a06b4c334adaf0bfc1fa3c23ea49773",
+    "blob": "be2367c8d87dc2ae5493c4caefb0d306f2c8ed63",
+    "run": 46691031967,
+    "job": 142798169171,
+    "artifact": 15510454435,
+    "sha256": "c6ba254d4b82e87334cd55744386b606e8190c1e9850ab324844862aee812bca",
+    "library_id": "libfile_9ea3bc5616bc819190e20293e0967bf0",
+    "status": "PASS",
+    "source": "3cb4171551efcb6c0972752608d702775d136bac",
+    "progress_sha256": "476d41a733c5690711f5f8f2c50476debbd4774f1163ca2abf9ace49217ef038",
+    "scope": "real Android 16K legacy migration, corrupt recovery, actual lesson draft, wrong-signer rejected, same-version reinstall, reboot, exact progress unchanged; synthetic data, not physical owner migration or higher version QA update"
+  },
+  "qa": {
+    "commit": "70b0aaf758704bdd7f1d5ecf63ad4df625951897",
+    "tree": "0072ec7e98f86def98588cb71d61f121678bb874",
+    "source": "e2e8a0f514978b977c033cb35f315dc4219bbd90",
+    "production_blobs": 145,
+    "differences": 0,
+    "signing_workflow_unchanged": true,
+    "request_marker": false,
+    "owner_signing": "BLOCKED"
+  },
+  "counts": {
+    "PASS": 7,
+    "FAIL": 3,
+    "PARTIAL": 18,
+    "NOT TESTED": 1,
+    "UNVERIFIED": 3,
+    "BLOCKED": 1
+  },
+  "library_count": 56,
+  "matrix": [
+    {
+      "id": "A",
+      "status": "PASS"
+    },
+    {
+      "id": "B",
+      "status": "FAIL"
+    },
+    {
+      "id": "C",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "D",
+      "status": "NOT TESTED"
+    },
+    {
+      "id": "E",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "F",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "G",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "H",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "I",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "J",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "K",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "L",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "M",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "N",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "O",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "R01",
+      "status": "PASS"
+    },
+    {
+      "id": "R02",
+      "status": "PASS"
+    },
+    {
+      "id": "R03",
+      "status": "PASS"
+    },
+    {
+      "id": "R04",
+      "status": "PASS"
+    },
+    {
+      "id": "R05",
+      "status": "PASS"
+    },
+    {
+      "id": "R06",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "R07",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "R08",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "R09",
+      "status": "PASS"
+    },
+    {
+      "id": "R10",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "ASR",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "AI01",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "AI02",
+      "status": "FAIL"
+    },
+    {
+      "id": "AI03",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "AI04",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "AI05",
+      "status": "FAIL"
+    },
+    {
+      "id": "AI06",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "AI07",
+      "status": "PARTIAL"
+    }
+  ],
+  "release": "NO GO",
+  "scope": "actual CI evidence; no physical or permanent-signing claim"
+}

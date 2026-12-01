@@ -1,0 +1,53 @@
+package com.wolfie.english;
+import org.junit.*;
+import org.junit.rules.TemporaryFolder;
+import java.io.*;
+import java.nio.file.Files;
+import java.security.MessageDigest;
+import java.util.*;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.zip.*;
+import static org.junit.Assert.*;
+public class VerifiedModelPackTest {
+ @Rule public TemporaryFolder temp=new TemporaryFolder();
+ private static final byte[] A={1,2,3,4},B={5,6,7};
+ private static String sha(byte[] b)throws Exception{StringBuilder s=new StringBuilder();for(byte x:MessageDigest.getInstance("SHA-256").digest(b))s.append(String.format("%02x",x&255));return s.toString();}
+ private static Map<String,VerifiedModelPack.Entry> expected()throws Exception{
+  Map<String,VerifiedModelPack.Entry> m=new TreeMap<>();m.put("whisper/a",new VerifiedModelPack.Entry(A.length,sha(A)));m.put("piper/b",new VerifiedModelPack.Entry(B.length,sha(B)));return m;
+ }
+ private static InputStream zip(String[] names,byte[][] payload)throws Exception{
+  ByteArrayOutputStream bytes=new ByteArrayOutputStream();try(ZipOutputStream z=new ZipOutputStream(bytes)){for(int i=0;i<names.length;i++){z.putNextEntry(new ZipEntry(names[i]));z.write(payload[i]);z.closeEntry();}}
+  return new ByteArrayInputStream(bytes.toByteArray());
+ }
+ private static InputStream good()throws Exception{return zip(new String[]{"whisper/a","piper/b"},new byte[][]{A,B});}
+ private VerifiedModelPack pack(){return new VerifiedModelPack(temp.getRoot(),"speech-models-v1");}
+ private static void reject(Throwing f)throws Exception{try{f.run();fail("Accepted invalid operation");}catch(IOException expected){}}
+ interface Throwing{void run()throws Exception;}
+ @Test public void initialInstallAndIdempotence()throws Exception{VerifiedModelPack p=pack();p.install(good(),expected(),()->false);assertTrue(p.ready());p.verify(expected(),()->false);p.install(new ByteArrayInputStream(new byte[0]),expected(),()->false);assertArrayEquals(A,Files.readAllBytes(new File(p.root(),"whisper/a").toPath()));}
+ @Test public void repairCorruptActiveDirectoryOnlyAfterValidReplacement()throws Exception{
+  VerifiedModelPack p=pack();p.install(good(),expected(),()->false);File a=new File(p.root(),"whisper/a");Files.write(a.toPath(),new byte[]{9});
+  reject(()->p.verify(expected(),()->false));assertFalse(p.ready());
+  reject(()->p.install(zip(new String[]{"whisper/a","piper/b"},new byte[][]{A,A}),expected(),()->false));
+  assertArrayEquals(new byte[]{9},Files.readAllBytes(a.toPath()));assertFalse(p.ready());
+  p.install(good(),expected(),()->false);p.verify(expected(),()->false);assertArrayEquals(A,Files.readAllBytes(a.toPath()));assertFalse(new File(temp.getRoot(),"speech-models-v1.repair-old").exists());
+ }
+ @Test public void rejectsWrongPathMissingMemberAndOversize()throws Exception{
+  VerifiedModelPack p=pack();
+  reject(()->p.install(zip(new String[]{"../outside"},new byte[][]{A}),expected(),()->false));assertFalse(new File(temp.getRoot(),"outside").exists());
+  reject(()->p.install(zip(new String[]{"whisper/a"},new byte[][]{A}),expected(),()->false));assertFalse(p.ready());
+  reject(()->p.install(zip(new String[]{"whisper/a","piper/b"},new byte[][]{A,new byte[100]}),expected(),()->false));assertFalse(p.ready());
+ }
+ @Test public void cancellationAndRestartCleanStaging()throws Exception{
+  VerifiedModelPack p=pack();AtomicBoolean stop=new AtomicBoolean(true);reject(()->p.install(good(),expected(),stop::get));assertFalse(p.ready());
+  File stale=new File(temp.getRoot(),"speech-models-v1.stage-interrupted");assertTrue(stale.mkdir());Files.write(new File(stale,"partial").toPath(),A);
+  stop.set(false);p.install(good(),expected(),stop::get);assertFalse(stale.exists());p.verify(expected(),()->false);
+ }
+ @Test public void verifiedBackupRecoveredAfterInterruptedRename()throws Exception{
+  VerifiedModelPack p=pack();p.install(good(),expected(),()->false);File backup=new File(temp.getRoot(),"speech-models-v1.repair-old");assertTrue(p.root().renameTo(backup));assertFalse(p.ready());p.install(new ByteArrayInputStream(new byte[0]),expected(),()->false);p.verify(expected(),()->false);assertFalse(backup.exists());
+ }
+ @Test public void leasePreventsConcurrentMutation()throws Exception{
+  VerifiedModelPack p=pack();p.install(good(),expected(),()->false);
+  try(VerifiedModelPack.Lease ignored=p.openVerified(expected(),()->false)){reject(()->p.install(good(),expected(),()->false));reject(()->p.verify(expected(),()->false));}
+  p.verify(expected(),()->false);
+ }
+}

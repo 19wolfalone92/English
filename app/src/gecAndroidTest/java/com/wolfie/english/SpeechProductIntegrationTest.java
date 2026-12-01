@@ -15,6 +15,17 @@ public class SpeechProductIntegrationTest {
   File fixture=new File(c.getFilesDir(),"cp84-speech-pack.zip");
   try(InputStream in=new FileInputStream(fixture)){SpeechModelStore.install(c,in,()->false);}
   SpeechModelStore.verify(c);assertTrue(SpeechModelStore.ready(c));
+  // Exercise repair with the actual pinned model ZIP, not synthetic model weights.
+  File tokens=new File(SpeechModelStore.root(c),"whisper/tiny.en-tokens.txt");
+  assertTrue(tokens.isFile());
+  try(FileOutputStream out=new FileOutputStream(tokens)){out.write(0);}
+  try{SpeechModelStore.verify(c);fail("Corrupt model accepted");}catch(IOException expected){}
+  assertFalse(SpeechModelStore.ready(c));
+  try(InputStream in=new ByteArrayInputStream(new byte[0])){try{SpeechModelStore.install(c,in,()->false);fail("Truncated replacement accepted");}catch(IOException expected){}}
+  assertFalse(SpeechModelStore.ready(c));
+  try(InputStream in=new FileInputStream(fixture)){SpeechModelStore.install(c,in,()->false);}
+  SpeechModelStore.verify(c);assertTrue(SpeechModelStore.ready(c));
+  android.util.Log.i("WolfieSpeechProduct","Corrupt pinned pack rejected; invalid replacement rejected; actual pinned pack repaired and verified.");
   String id=UUID.randomUUID().toString().replace("-","");
   File pcm=NeuralSpeechProvider.io(c,id,"pcm");
   // Digital silence is a negative input, not speech. Confirm the provider

@@ -23,8 +23,8 @@ public final class NeuralSpeechProvider extends ContentProvider {
   if("cancel".equals(method)){synchronized(LOCK){if(id.equals(active)&&stopped!=null)stopped.set(true);}return reply(true,"");}
   if(!"asr".equals(method)&&!"tts".equals(method))return reply(false,"Unknown operation");
   AtomicBoolean stop=new AtomicBoolean();synchronized(LOCK){if(active!=null)return reply(false,"Speech engine busy");active=id;stopped=stop;}
-  try{
-   SpeechModelStore.verify(c);if(stop.get())return reply(false,"Cancelled");
+  try(VerifiedModelPack.Lease lease=SpeechModelStore.openVerified(c,stop::get)){
+   if(stop.get())return reply(false,"Cancelled");
    NeuralSpeechEngine e=new NeuralSpeechEngine();File root=SpeechModelStore.root(c);
    if("asr".equals(method)){
     File f=io(c,id,"pcm");if(f.length()<3200||f.length()>960000||f.length()%2!=0)throw new IOException("PCM size");

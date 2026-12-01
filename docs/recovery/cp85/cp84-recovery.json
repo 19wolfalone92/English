@@ -1,0 +1,539 @@
+{
+  "revision83": {
+    "checkpoint": "CP81-EXPORTED-GEC",
+    "previous_revision": 82,
+    "version": "0.10.12",
+    "code": 38,
+    "release": "NO GO",
+    "status": "PARTIAL/HOLD",
+    "feature_freeze": true,
+    "content_freeze": true,
+    "HEAD": "feaf8fa87aa308ebce9326c3fc8ae0f6b11d8930",
+    "tree": "6521bb794ee2a5f02270a51015181b530dab0a9a",
+    "remote_HEAD": "402b3f925bb875b533e4e2db7977a1f2ed437a57",
+    "counts": {
+      "PASS": 7,
+      "FAIL": 3,
+      "PARTIAL": 17,
+      "NOT TESTED": 2,
+      "UNVERIFIED": 3,
+      "BLOCKED": 1
+    },
+    "new_PASS": 0,
+    "test_certificate_sha256": "263c2e87aeefa7636ac6a3f5fe0a1b684838c37799f0f3ef2c0f5fbcb65e5364",
+    "artifact_name_prefix": "Wolfie-0.10.12-",
+    "artifact_schema": [
+      "name suffix/full",
+      "library ID suffix",
+      "file ID suffix",
+      "SHA256 b64url"
+    ],
+    "artifacts": [
+      [
+        "final-report.md",
+        "aa78419bb5848191b8637a58eea432be",
+        "00000000c5d482109c0f59698e733843",
+        "bbL2jWOAEX9vZcpeT3U1_tLl-FT18o3XNPr0oU0PYOU"
+      ],
+      [
+        "engineering-verified.zip",
+        "a4711b4c3c288191980de9d35539a1a3",
+        "00000000077c8210baf5d5cc4ec0b3b8",
+        "Q8-K3qrYG8mqqxXiBpOipk-wZ_scmvuPTgY5rT1xodQ"
+      ],
+      [
+        "acceptance-final.csv",
+        "000ebde470048191997d991bedb52ce4",
+        "00000000c6008210bfb3660c313dec91",
+        "nGPPJXMKPtS5kji5LznKuSUpEF-ku3d8yxHdldUn5Bc"
+      ],
+      [
+        "canonical-acceptance-33.csv",
+        "1b7d504af89081918de1b09cfda0e935",
+        "000000009f6c81f4b1c6d0526a8a11b6",
+        "QWUy-KdyO8ZsajN5xbHB2qx4egSxYIZ-VlcaAmc9yL0"
+      ],
+      [
+        "blockers.csv",
+        "a7f33ec7aa908191a43b71c64aab7e98",
+        "0000000013ec82439cf0739ca82120b6",
+        "EgKIvxA4zf2hikLXWgb19-Z1f1518kxepboS0kpcBIc"
+      ],
+      [
+        "education.csv",
+        "ebb4ff78891c8191a1024b4fa17287f9",
+        "000000001a7c81f488128cee55c62341",
+        "19lMIE6y_tzaabJXk9b9y0zvK8flfjOPB6c0M-rOJj8"
+      ],
+      [
+        "exams-8.csv",
+        "433dbdf714b48191a31f106c1a2eed5d",
+        "000000008aec8246bb0b265e503775a9",
+        "wdirFQULzcRyUzGdLq0yHfncjiYvw1i6R86qXgWOT6A"
+      ],
+      [
+        "mechanics-30.csv",
+        "af1ad2dc51448191be727f56c95b1622",
+        "00000000f52c81f4988ae1db732f131b",
+        "gElPmRS-uYh0_9gK-EjG2fGHPtl9c7_kXNGIIZG8UT0"
+      ],
+      [
+        "LLM-results.json",
+        "726824bdc22c8191bd8c3116bad5467d",
+        "000000000b1881f49768f182282e78eb",
+        "6osjlvfQVIKk3EwrYM3Jrd2OnsG1A0XdWhQTW6-QbDo"
+      ],
+      [
+        "TTS-results.json",
+        "902e6c70fcb08191abdfdb941da775be",
+        "00000000b7c081f48963a4122e5722a0",
+        "8b7DeZa2vxo2NOye3XqDmrAqhdyXBtH8-ebITsCs4u4"
+      ],
+      [
+        "ASR-results.json",
+        "613fc75e75888191a6ce1559d7c20b4e",
+        "00000000622881f4aac44b8da1324a8a",
+        "nBnLRqmo13zY_QHt08xXFTEs2ABf829gpMkGIXt4uAE"
+      ],
+      [
+        "Android-report.md",
+        "367a942914808191af6962cbd17657dc",
+        "00000000d4c08210b6beaa31f49bd489",
+        "su9Zqv4wkUfTHZWUmOAvGQ9VtyyF9_DhfSeZ8mlaZ1U"
+      ],
+      [
+        "security-report.md",
+        "769221b25bdc81918a5655b01a25575c",
+        "000000002a0881f4a9ee7ab2ea8e00fd",
+        "59hjEBy6tAHoeURSFjxND-uZv4sLzdK9mXZnp0DHSz8"
+      ],
+      [
+        "performance.json",
+        "7719f577a4288191b746abeb461d3c93",
+        "00000000bba8821081031c997cef4e02",
+        "GHVaLDF12LC0jG7u2YXAzQnsFdTQ2hlKoL3GLP0jWF4"
+      ],
+      [
+        "CI-status.json",
+        "3064ebc225e48191820ffb524be3e738",
+        "00000000f1dc81f4be70be9e154eaa6b",
+        "nEr2N99gCXkzS_RYA_2lOTmzQ2_MZVH-UW5mq0SaC64"
+      ],
+      [
+        "test-logs.zip",
+        "9395ada9e9148191a5180e8f89c252b0",
+        "0000000091f08210b4e8b0ec8d3091b6",
+        "kPKal2kEqjHeqfslIDVGyiRUfvOaTVrXcG07RqA_FQs"
+      ],
+      [
+        "source.zip",
+        "c4018fe37fe88191b8a2da57b8244ac8",
+        "000000006e4881f49d3a0e9edbc18ac0",
+        "fy38suZoP5xAgbg5BKBY-eAMCTLxyIp42lMFiRpvnH8"
+      ],
+      [
+        "=Wolfie-0.10.12.bundle",
+        "5ce2320a72b4819187d2adea8cff39ae",
+        "00000000ed2881f4aeacf0d79c8bf7f2",
+        "WYUtB5h673-6klB5atD2ZuBVACpw8qjJx1H2u8WKfc0"
+      ],
+      [
+        "combined.patch",
+        "896add0ab41c819186a352ff919365f0",
+        "00000000c6108210b54870f3c9441d03",
+        "1uUK0Ag8x1qwJmkKv4ryaka9MQeprhN6t5g4y7Jhroo"
+      ],
+      [
+        "incremental.patch",
+        "e7ae4d29378481919ed7598d40707713",
+        "000000000f9881f489301b218825f3e3",
+        "cn4zgfJFCMeGEp-MQe65b4GBSwHRinSJKPvZ9S_8nkk"
+      ],
+      [
+        "=SHA256SUMS.json",
+        "fe5b74841f8c8191b6033268c4afd1c0",
+        "00000000bc508210bff1ee9db947f823",
+        "TLc59Ky3v4iu9aOI2SENHjwMCID0wtqaAyPyh8-MLuU"
+      ],
+      [
+        "preview-UNSIGNED.apk",
+        "a40ddc664f508191ab2a075d2b06b79d",
+        "000000001abc81f4908b49071a5ad899",
+        "HEKIVM7ywY0-RDH2bZHdmaz2N-pB-J7LaR-zGPkN_l4"
+      ],
+      [
+        "debug-UNSIGNED.apk",
+        "d61e2ba6b81c8191852b3aa74782ed9c",
+        "00000000516c82109e411f0a757abe1f",
+        "9V3iPEolQE0FdrYF_gd-kU4ugUKyPFMYkPShWrIe3qg"
+      ],
+      [
+        "ASR-silero-vad.onnx",
+        "9d3d3fad02408191a60f80b465edcc32",
+        "0000000007b881f4a7b5a5f870f8588d",
+        "TL9Um4Mm9g-A8lNtnu_rRQqavoM2WgmAMciXGfG-F9I"
+      ],
+      [
+        "ASR-tiny.en.bin",
+        "91d58bea9ca4819194b7a62a47c8e534",
+        "00000000ca2881f4a086a575474b7614",
+        "Glr64GpNuRyXXJqdeL5cwRDuTqAirVfVVJLkVQ6Tayo"
+      ],
+      [
+        "GEC-decoder_model.onnx",
+        "a48da070bedc819194debad86e3c99c0",
+        "000000007b3481f4a051357440ce18a0",
+        "61Kp9ssybLGQi0hsBOCJ39GGaOkebr8_Sfz849YOaww"
+      ],
+      [
+        "GEC-encoder_model_quant.onnx",
+        "a66acd185d80819188fa4fd0ddf48a90",
+        "00000000ad1881f4b51c232e1940d24c",
+        "ugsyd80LlWBw1B2f1X02YgFxpDJeGiqUavruI1TdeE0"
+      ],
+      [
+        "GEC-init_decoder_quant.onnx",
+        "8ab1fd50358c8191888700c242aba7b8",
+        "000000001bb881f49bd5677d5c2d5d79",
+        "RyoWCdfMAEQkgm7WHcmaWdx-wH2cQ-k5T76zWVc0pZY"
+      ],
+      [
+        "Kokoro-int8.onnx",
+        "0939b491d9848191b8c6ac3b65295d12",
+        "000000006c948210b05a4a8642dc5d23",
+        "rjFaebYj8kRwDkr7kkbEaiYGZ4LgSboXS_O6Qzlw7pw"
+      ],
+      [
+        "Kokoro-voices.bin",
+        "9808e3d6dd1081918c0219ece04b6ada",
+        "00000000c05081f484444538acab5824",
+        "vKYQuDCOjZnzLm_kGX5-wBZ5Jk7-0MrJFA_pwp8fv30"
+      ],
+      [
+        "Qwen2.5-0.5B-Q4_K_M.gguf",
+        "8e3d880fffe08191b8cef849972ab5de",
+        "0000000009348210926a2cab36a311d3",
+        "dKTajJ_bzRW9H20B1iFBDTHG_ACYb162h4JOe5PXqds"
+      ],
+      [
+        "RECOVERY.md",
+        "744db09d01f481918dcb3db11d63f3cd",
+        "000000007f5081f4ab1466f4da01fd04",
+        "zl83ijCembzanekq22DyM482NFS6I4-QitNBQor738g"
+      ],
+      [
+        "TTS-en_GB-alba-medium.onnx",
+        "5f5ee07fb3f081919dbddc1573a7f56e",
+        "000000005dd4821092e46b8572534275",
+        "H52oCbbaHvQZC7XdbM5PSvgDJ0U56c-eBpMIUVC6w9c"
+      ],
+      [
+        "TTS-en_US-ljspeech-medium.onnx",
+        "768973c6606c8191a56d38d7ab02d8e7",
+        "00000000cf5881f48fcfa676eb2265d4",
+        "b1KnUeI0mr56dnNesJ3Bh1KYx36iNC_9L-95_4G4fyI"
+      ],
+      [
+        "expert-review-kit.zip",
+        "0aabbca16bb4819188982515df2c4650",
+        "00000000d94081f48c4c9d8287281935",
+        "dUtBl5C_kKxdCcqixIBi4-mJKp7uqoYubESa0Qo0_FA"
+      ],
+      [
+        "mechanism-crosswalk.csv",
+        "40cdc40dc6c481919d9c852b24dd6bdc",
+        "000000007df482108e2146ac984c1c7f",
+        "nkErTy1zNwYK6CCmSyLVw8tF7iB-QUqG6K7LyEDPI1w"
+      ],
+      [
+        "model-inputs.json",
+        "65246daa5b8081918ccd71a4df9d2b66",
+        "00000000df4881f4b5256d6602e4ca33",
+        "iWauBW0mEmoZqWx15uI1e-cCfcrlCiP_7kiCcF6CUwg"
+      ],
+      [
+        "preview-TEST-SIGNED.apk",
+        "4644b8db1e0c8191a3a119ffa0e2c4be",
+        "00000000e13081f498649a59423bd02a",
+        "8xKfaQ6kBRGQ3LL1V4MX7tr2NYirwYlzwQXZsC5Cus4"
+      ],
+      [
+        "debug-TEST-SIGNED.apk",
+        "ca48f7b1123c8191bfab04658fe65fe1",
+        "00000000dea881f493d265fb40920fba",
+        "UZMn4j1DQjH2gQb0ZFk2-zaxZsRqgsS19NqacjyoXAo"
+      ],
+      [
+        "=Wolfie-CP72-signing-report.md",
+        "208c433f0ec08191b3b0c63c017fafb8",
+        "0000000071ec821082802368c858de37",
+        "wvRbQ2YN9m3ORwSEmno-GVNIjWt8TOf-6v1wZW6Fkgk"
+      ],
+      [
+        "=Wolfie-CP72-acceptance-final.csv",
+        "4fbeeec1ade88191a8ec44bb07ba2c28",
+        "00000000010081f4a00d89388cf0555a",
+        "Bk8_M99XGu1BGZuAvnTDat-7z_FnEOrHjWuP3LBfNHg"
+      ],
+      [
+        "=Wolfie-CP72-signing-evidence.zip",
+        "131b73f4e478819197b206890d65ca5d",
+        "0000000062548210b56598cbd801a591",
+        "nUbKbZvO_NIgqZkW9n-egeuvv4p21LvpYrgnVaiWCD4"
+      ]
+    ],
+    "next": "Qwen optimization; speech; QA; human/device.",
+    "last_verified": "Export SHA/cert PASS",
+    "wip": {
+      "folder": "/Wolfie English/Engineering/CP73-WIP",
+      "version": "0.10.13",
+      "code": 39,
+      "uncommitted": false,
+      "scope": "9/9; QA manifests PASS",
+      "ids": [
+        "000000005fa08243934ce7ee7af18689",
+        "00000000974c81f487b803919351433e",
+        "00000000822881f49bdca4d3d6c08118",
+        "00000000ff348210a2a13c01f7b53904",
+        "00000000690881f49afb418a80d8d092",
+        "000000008ba48210b37bd1e114619eb1",
+        "000000000a8481f4b61bf582f83451a7",
+        "00000000639c8210bc98768750c43274",
+        "00000000c5c8824390be51f414921705"
+      ],
+      "model_format": "T5 exact; GGUF actual; speech blocked",
+      "sha256_b64url": [
+        "qlJQ899ET3P4aYM8ngy--0rLNbS1G3hDFdQ36BiZb4k",
+        "WIDGyknJJ3YamIcY_laA_gJPlkdNB31qcgBJmnkQI_g",
+        "rIdccBmULfru07CtK6HbDnRj5G8qQ3IdtrPiJZp7t9w",
+        "jBtD33_bhPENULh34V3RTqH1YqLz1kl6OBnctKAZLpc",
+        "NMaF_s5JnKOJO0NbDYdLMAdyoG3XO1KZNXExBkDTeFE",
+        "U41kgZGTGCWx-nQwyf-WlqqPxnyOgfwUOwDSmpJbzMg",
+        "RN1_kmuE1HzJ4_sBsVppIqaZdusKcKsjKJIIvqEOpWI",
+        "CRWDq3fkMKxY8nZWdPek95D6vIc6RgX2twMXg1HI_Ec",
+        "-5Hhil3sehln47rVYPzYWuEZUxbeGbGwGTJG1caX3Eg"
+      ],
+      "sizes": [
+        4269,
+        3366,
+        3850,
+        1979,
+        11499,
+        18942,
+        16309,
+        6832,
+        5745
+      ],
+      "recovery": "239/239; exact tree; ClientError",
+      "git": {
+        "branch": "feature/wolfie-cp74-recovery-20261130",
+        "baseline_commit": "793f01d0a14ee23444672028644f06cd36845ec1",
+        "commit": "cbf1242f448292ead63fd69d0b4ad7819e6d0319",
+        "tree": "259847427a28326f5d95b91e4c1a20eb20da9c49",
+        "evidence": "c1506063d0a6b8357b9d4d1fd132a3caa0b21fbe",
+        "ci": [
+          46531697333,
+          46532975761,
+          46532447235
+        ],
+        "delta": "Exported GEC debug verified; Qwen/speech/QA open",
+        "qa": "45483b0ef477e192910e60bc199fd224f5e54174",
+        "native": "e527766179f129e22bf46f1ffef363351a77a0d7"
+      }
+    }
+  },
+  "folders": {
+    "CP81": [
+      {
+        "name": "Wolfie-0.10.13-CP81-integrated-GEC-debug-NOT-QA.zip",
+        "id": "libfile_a894cfd0e42881918117b67cc8008e5d",
+        "bytes": 314228675
+      },
+      {
+        "name": "CP81-frozen-JFLEG.zip",
+        "id": "libfile_1ce823bcf4dc81919c2a06b60087b08e",
+        "bytes": 64223
+      },
+      {
+        "name": "CP81-Qwen-actual-inference-evidence.zip",
+        "id": "libfile_508342989e108191a7def164eeefed42",
+        "bytes": 1441194
+      },
+      {
+        "name": "CP81-speech-retry-evidence.zip",
+        "id": "libfile_e58a6ee1d5648191ac7221fe8592d9b5",
+        "bytes": 135082
+      },
+      {
+        "name": "CP81-integrated-GEC-evidence.zip",
+        "id": "libfile_6a95545bd9588191b606990e15dd56df",
+        "bytes": 105096
+      },
+      {
+        "name": "CP81-original-teacher-exam.zip",
+        "id": "libfile_d76526043f34819183beb65b7edbc28f",
+        "bytes": 8075
+      },
+      {
+        "name": "Wolfie-CP79-Qwen-cancelled-evidence.zip",
+        "id": "libfile_85d3764233b481918b228b77b4f947ff",
+        "bytes": 88570
+      },
+      {
+        "name": "Wolfie-CP79-Android-GEC-evidence.zip",
+        "id": "libfile_85367614ac8481918ab5e09f94282578",
+        "bytes": 89107
+      },
+      {
+        "name": "Wolfie-CP79-immutable-artifact-audit.zip",
+        "id": "libfile_c889fecdec888191a4c279e350210bb1",
+        "bytes": 84411
+      },
+      {
+        "name": "Wolfie-CP79-GEC-pinned-inputs.zip",
+        "id": "libfile_b413b90ecab081918c045175f33e3394",
+        "bytes": 100014765
+      },
+      {
+        "name": "Wolfie-0.10.13-debug-CI.zip",
+        "id": "libfile_ab54e2f8ea548191be12ee80ccf8c885",
+        "bytes": 253523867
+      }
+    ],
+    "CP84": [
+      {
+        "name": "CP84-RAG-experiment.zip",
+        "id": "libfile_46eef9dde7148191b5eb5fa3617fb873",
+        "bytes": 17094
+      },
+      {
+        "name": "CP84-CoEdIT-holdout.zip",
+        "id": "libfile_85bffe79b1288191b8d9c71f0ab9ee7d",
+        "bytes": 45142
+      },
+      {
+        "name": "CP84-universal-debug-NOT-QA.zip",
+        "id": "libfile_2b9114827cfc8191b9f826aa78a63216",
+        "bytes": 313073883
+      },
+      {
+        "name": "CP84-arm64-debug-NOT-QA.zip",
+        "id": "libfile_cafa6b2fe1508191a10e5198cfe5cab6",
+        "bytes": 292916083
+      },
+      {
+        "name": "CP84-isolated-Whisper-Piper-evidence.zip",
+        "id": "libfile_1c62dc4cbe188191bfcc517f0a48c3e2",
+        "bytes": 741504
+      },
+      {
+        "name": "CP84-integrated-evidence.zip",
+        "id": "libfile_43636a8bda848191be6e0e55b606ef82",
+        "bytes": 119710
+      },
+      {
+        "name": "CP84-Qwen-optimized-evidence.zip",
+        "id": "libfile_83a5cc1cb518819186a622b96cc70c91",
+        "bytes": 1123022
+      },
+      {
+        "name": "CP84-pedagogy-retrieval-evidence.zip",
+        "id": "libfile_a2998594cdf88191ba17b69611da39c9",
+        "bytes": 1524
+      }
+    ],
+    "CP73-WIP": [
+      {
+        "name": "SIGNING_SETUP.md",
+        "id": "libfile_4f69cfb733a481918952c8932b53bf2e",
+        "bytes": 5745
+      },
+      {
+        "name": "upgrade-qualification.yml",
+        "id": "libfile_6f494be3d6cc81918ac0807820dc2762",
+        "bytes": 16309
+      },
+      {
+        "name": "release-candidate.yml",
+        "id": "libfile_05758ec20e348191bea0a0b797080939",
+        "bytes": 6832
+      },
+      {
+        "name": "device-qualification.yml",
+        "id": "libfile_32d6ef8cc5bc8191af0d81a0c106bdd5",
+        "bytes": 18942
+      },
+      {
+        "name": "CMakeLists.txt",
+        "id": "libfile_63e0b61a620881918f4852fa745a0407",
+        "bytes": 1979
+      },
+      {
+        "name": "android.yml",
+        "id": "libfile_3ef7e9c4f4dc8191bec5a99663f82ba9",
+        "bytes": 11499
+      },
+      {
+        "name": "build.gradle",
+        "id": "libfile_a8c9622294088191923dba10a81f1b3d",
+        "bytes": 3850
+      },
+      {
+        "name": "native-baseline.jsonl",
+        "id": "libfile_4ba1a72a369c819199a788de376712d3",
+        "bytes": 3366
+      },
+      {
+        "name": "verify_native_apk.py",
+        "id": "libfile_4e4312d1aefc8191b6430d8ce500db2c",
+        "bytes": 4269
+      }
+    ]
+  },
+  "runs": [
+    {
+      "id": 46579361234,
+      "job": 142409727600,
+      "sha": "9ef38e7c02cfba674b488e90d3e95105e608d4b2",
+      "status": "failure",
+      "artifacts": [
+        [
+          15454391198,
+          "89cb1090275aab297eb8bcd48655235aa3a7da694b084516e847437987d3dd1a"
+        ],
+        [
+          15454287372,
+          "ffc67c17b3086e1ef27be068035a84d486cc16fcb8db74b606d38c356d80aa20"
+        ]
+      ]
+    },
+    {
+      "id": 46578402618,
+      "job": 142406564022,
+      "sha": "9b3b4fe850b96619674aedab618c1bd380d391a6",
+      "status": "success",
+      "artifacts": [
+        [
+          15453543904,
+          "99509a642cedde388cc57b89a8b67b13b6822bb2de96c0ec34cbe806a3077242"
+        ],
+        [
+          15453653730,
+          "e8c47f7221a42c6502f39123770688b8410b28d278a7b73168675a7444fec032"
+        ],
+        [
+          15453523924,
+          "c550984e2fdc2bd4bd0bcfd8f0993a5752dfdc9f477513801f19f16111c21139"
+        ]
+      ]
+    },
+    {
+      "id": 46579440843,
+      "job": 142409988736,
+      "status": "success",
+      "artifact": 15453988628
+    }
+  ],
+  "root_cause": "mergeDebugNativeLibs: duplicate libonnxruntime.so from Sherpa and Microsoft ORT AAR",
+  "scope": "Library metadata verified; original archives not rehashed here"
+}

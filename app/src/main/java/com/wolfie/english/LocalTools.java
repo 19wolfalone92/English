@@ -124,7 +124,7 @@ public final class LocalTools {
             event("neural-speech-status","Разрешите микрофон и нажмите запись ещё раз.");if(!turn.isEmpty())event("voice-asr-fail:"+turn,"Permission required");return;
         }
         final String id=newSpeechId();final AtomicBoolean stop=new AtomicBoolean(),end=new AtomicBoolean();speechId=id;neuralStop=stop;recordStop=end;
-        final AtomicBoolean success=new AtomicBoolean();
+        final AtomicBoolean success=new AtomicBoolean(),noSpeech=new AtomicBoolean();
         enqueue(()->{
             File f=NeuralSpeechProvider.io(activity,id,"pcm");android.media.AudioRecord rec=null;
             try{
@@ -139,10 +139,12 @@ public final class LocalTools {
                 rec.stop();rec.release();rec=null;if(stop.get())return;
                 event("neural-speech-status","Локальный Whisper распознаёт речь…");
                 android.os.Bundle result=speechCall("asr",id,null);
-                if(stop.get()||result==null||!result.getBoolean("ok"))throw new IOException("Whisper failed");
+                if(stop.get())return;
+                if(result!=null&&!result.getBoolean("ok")&&"NoSpeechException".equals(result.getString("value",""))){noSpeech.set(true);return;}
+                if(result==null||!result.getBoolean("ok"))throw new IOException("Whisper failed");
                 success.set(true);event("neural-speech-transcript",result.getString("value",""));if(!turn.isEmpty())event("voice-asr-done:"+turn,result.getString("value",""));event("neural-speech-status","Распознавание завершено; проверьте текст.");
             }finally{if(rec!=null){try{rec.stop();}catch(RuntimeException ignored){}rec.release();}f.delete();}
-        },()->{if(id.equals(speechId))speechId=null;if(!success.get()){event("neural-speech-status","Распознавание отменено или недоступно.");if(!turn.isEmpty())event("voice-asr-fail:"+turn,"Cancelled or unavailable");}});
+        },()->{if(id.equals(speechId))speechId=null;if(!success.get()){event("neural-speech-status",noSpeech.get()?"Речь не обнаружена. Проверьте микрофон и повторите запись.":"Распознавание отменено или недоступно.");if(!turn.isEmpty())event("voice-asr-fail:"+turn,noSpeech.get()?"No speech":"Cancelled or unavailable");}});
     }
     @JavascriptInterface public void whisperStop(){recordStop.set(true);}
     @JavascriptInterface public void piperSpeak(String text,String language){piperSpeakTagged(text,language,"");}

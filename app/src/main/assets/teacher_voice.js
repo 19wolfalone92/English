@@ -42,7 +42,7 @@ function event(type,value){if(!root)return false;if(type==='voice-abort'){if(tur
  const t=turn;
  if(type==='voice-asr-recording:'+t.id){state('recording','Идёт запись Whisper…');return true;}
  if(type==='voice-asr-done:'+t.id){if(typeof value!=='string'||!value.trim()||value.length>500){finish('Распознанный текст пуст или превышает лимит.');return true;}q('voice-transcript').value=value;finish('Проверь распознанный текст и подтверди его.','recognized');return true;}
- if(type==='voice-asr-fail:'+t.id||type==='voice-tts-fail:'+t.id){finish('Речевая операция не завершена.');return true;}
+ if(type==='voice-asr-fail:'+t.id||type==='voice-tts-fail:'+t.id){finish(value==='No speech'?'Речь не обнаружена. Проверь микрофон и повтори запись.':'Речевая операция не завершена.');return true;}
  if(type==='gec-done:'+t.gec&&t.stage==='gec'){if(typeof value!=='string'||!value.trim()||value.length>1500){finish('Недопустимый результат T5.');return true;}t.proposal=value;q('voice-answer').append(txt('p','T5 (непроверенная рекомендация): '+value));t.stage='gec-idle';state('gec-idle','Грамматический результат получен.');return true;}
  if(type==='gec-fail:'+t.gec&&t.stage==='gec'){finish('T5 не завершила коррекцию.');return true;}
  if(type==='knowledge-start:'+t.llm&&t.stage==='llm'){t.started=true;return true;}

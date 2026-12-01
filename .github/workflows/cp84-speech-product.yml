@@ -1,4 +1,4 @@
-name: CP84 isolated-process speech integrated candidate
+name: CP85 isolated native runtime integrated candidate
 on:
   push:
     branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
@@ -169,6 +169,14 @@ jobs:
           (root/'manifest.json').write_text(json.dumps(manifest,indent=2));pathlib.Path('native-evidence/fixture-manifest.json').write_text(json.dumps(manifest,indent=2))
           print('Human fixtures',len(manifest),'distinct speakers',len(speakers))
           PY
+      - name: Isolate exact pinned Sherpa native runtime (no pickFirst)
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y patchelf
+          mv app/libs/sherpa-onnx.aar "$RUNNER_TEMP/sherpa-original.aar"
+          python3 scripts/cp85_isolate_sherpa.py "$RUNNER_TEMP/sherpa-original.aar" app/libs/sherpa-onnx.aar native-evidence/sherpa-linkage.json
+          sha256sum app/libs/sherpa-onnx.aar > native-evidence/sherpa-transformed.sha256
       - name: Create immutable separate verified speech model pack
         run: |
           set -euo pipefail
@@ -176,7 +184,7 @@ jobs:
           sha256sum speech-pack/speech-models-v1.zip | tee speech-pack/archive.sha256
       - uses: actions/upload-artifact@v4
         with:
-          name: Wolfie-CP84-speech-model-pack
+          name: Wolfie-CP85-speech-model-pack
           path: speech-pack/
           if-no-files-found: error
       - name: Build full integrated product candidate and instrumented tests
@@ -334,13 +342,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP84-speech-product-evidence
+          name: Wolfie-CP85-speech-product-evidence
           path: native-evidence/
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: Wolfie-CP84-speech-product-universal-debug-NOT-QA
+          name: Wolfie-CP85-speech-product-universal-debug-NOT-QA
           path: |
             app/build/outputs/apk/debug/app-debug.apk
             native-evidence/apk.sha256
@@ -377,6 +385,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: Wolfie-CP84-speech-product-arm64-debug-NOT-QA
+          name: Wolfie-CP85-speech-product-arm64-debug-NOT-QA
           path: arm64-evidence/
           if-no-files-found: error

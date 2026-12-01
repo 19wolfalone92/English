@@ -85,9 +85,9 @@ public final class NeuralTextProvider extends ContentProvider {
    if("gec".equals(method)){
     String input=args.getString("input");
     if(input==null||input.length()>1024)return reply(false,"Invalid input");
-    File dir=GecModelStore.ensure(c,op.stopped::get);
-    try(GecEngine gec=new GecEngine(dir)){
-     String value=gec.propose(input,op.stopped::get);
+    long operation=PerfTrace.now();long store=PerfTrace.now();File dir=GecModelStore.ensure(c,op.stopped::get);PerfTrace.end("gec_store",store);
+    long load=PerfTrace.now();try(GecEngine gec=new GecEngine(dir)){
+     PerfTrace.end("gec_load",load);long inference=PerfTrace.now();String value=gec.propose(input,op.stopped::get);PerfTrace.end("gec_inference",inference);PerfTrace.end("gec_complete",operation);
      return op.ownerDead.get()?reply(false,"Client disconnected"):op.stopped.get()?reply(false,"Cancelled"):reply(true,value);
     }
    }
@@ -98,10 +98,10 @@ public final class NeuralTextProvider extends ContentProvider {
    requireHeadroom(c,f);
    LocalModel model=new LocalModel();GenerationControl.Ticket ticket;
    synchronized(LOCK){if(op.stopped.get())return reply(false,op.ownerDead.get()?"Client disconnected":"Cancelled");op.model=model;ticket=model.prepare();}
-   int count=model.generatePrepared(ticket,f,digest,prompt,limit,t->{if(op.stopped.get())return;token(sink,t);});
+   long operation=PerfTrace.now();AtomicBoolean first=new AtomicBoolean(true);int count=model.generatePrepared(ticket,f,digest,prompt,limit,t->{if(op.stopped.get())return;if(first.getAndSet(false))PerfTrace.end("qwen_first_text",operation);token(sink,t);});
    if(op.ownerDead.get())return reply(false,"Client disconnected");
    if(op.stopped.get()||model.wasCancelled(ticket)||count<=0)return reply(false,"Cancelled or empty");
-   Bundle result=reply(true,"");result.putInt("tokens",count);return result;
+   PerfTrace.end("qwen_complete",operation);PerfTrace.count("qwen_tokens",count);Bundle result=reply(true,"");result.putInt("tokens",count);return result;
   }catch(Exception|LinkageError ex){return reply(false,op.ownerDead.get()?"Client disconnected":ex.getClass().getSimpleName());}
   finally{if(linked&&owner!=null){try{owner.unlinkToDeath(death,0);}catch(java.util.NoSuchElementException ignored){}}synchronized(LOCK){if(active==op)active=null;}}
  }

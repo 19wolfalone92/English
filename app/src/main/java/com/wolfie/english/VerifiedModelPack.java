@@ -79,10 +79,10 @@ final class VerifiedModelPack {
   if(!f.getCanonicalPath().startsWith(dir.getCanonicalPath()+File.separator))throw new IOException("Model path escape");
   return f;
  }
- private static String hex(byte[] b){StringBuilder s=new StringBuilder();for(byte x:b)s.append(String.format(Locale.ROOT,"%02x",x&255));return s.toString();}
- private static String sha(File f,long size,BooleanSupplier stop)throws Exception{
-  MessageDigest d=MessageDigest.getInstance("SHA-256");try(InputStream in=new FileInputStream(f)){
-   byte[] b=new byte[65536];long n=0;int k;while((k=in.read(b))!=-1){checkCancelled(stop);n+=k;if(n>size)throw new IOException("Model size");d.update(b,0,k);}if(n!=size)throw new IOException("Model size");
+ private static String hex(byte[] b){char[] out=new char[b.length*2];String digits="0123456789abcdef";for(int i=0;i<b.length;i++){int v=b[i]&255;out[2*i]=digits.charAt(v>>>4);out[2*i+1]=digits.charAt(v&15);}return new String(out);}
+ private static String sha(File f,long size,BooleanSupplier stop,MessageDigest d,byte[] b)throws Exception{
+  d.reset();try(InputStream in=new FileInputStream(f)){
+   long n=0;int k;while((k=in.read(b))!=-1){checkCancelled(stop);n+=k;if(n>size)throw new IOException("Model size");d.update(b,0,k);}if(n!=size)throw new IOException("Model size");
   }return hex(d.digest());
  }
  private static void remove(File f)throws IOException{
@@ -113,9 +113,11 @@ final class VerifiedModelPack {
  private static void verifyAt(File dir,Map<String,Entry> expected,BooleanSupplier stop,boolean marker)throws Exception{
   checkCancelled(stop);
   if(!dir.isDirectory()||(marker&&!new File(dir,".verified").isFile()))throw new IOException("Model pack absent");
+  // A single digest and 64 KiB buffer per verification, never cache a successful hash.
+  MessageDigest d=MessageDigest.getInstance("SHA-256");byte[] b=new byte[65536];
   for(Map.Entry<String,Entry> x:expected.entrySet()){
    checkCancelled(stop);File f=member(dir,x.getKey());Entry r=x.getValue();
-   if(!f.isFile()||f.length()!=r.size||!sha(f,r.size,stop).equals(r.sha))throw new IOException("Installed speech model integrity");
+   if(!f.isFile()||f.length()!=r.size||!sha(f,r.size,stop,d,b).equals(r.sha))throw new IOException("Installed speech model integrity");
   }
  }
  void verify(Map<String,Entry> expected,BooleanSupplier stop)throws Exception{

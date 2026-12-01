@@ -28,6 +28,14 @@ public class GecUiQualificationTest {
    js(s,"document.querySelector('#hybrid-gec').click();true");
    waitFor(s,"!document.querySelector('#hybrid-gec').disabled && document.querySelector('#hybrid-gec-result').textContent.includes('We have three small dogs.')");
    assertEquals("true",js(s,"WolfieAndroid.loadProgress()===window.cp84ProgressBefore"));
+   js(s,"document.querySelector(\'#hybrid-gec-save\').click();true");
+   waitFor(s,"JSON.parse(WolfieAndroid.loadProgress()).gecLast.proposal===\'We have three small dogs.\'");
+   assertEquals("true",js(s,"JSON.parse(WolfieAndroid.loadProgress()).gecLast.status===\'unverified\'"));
+  }
+  try(ActivityScenario<MainActivity> s=ActivityScenario.launch(MainActivity.class)){
+   waitFor(s,"document.querySelector(\'#local-tools-button\') && window.WOLFIE_HYBRID_UI");
+   js(s,"document.querySelector(\'#local-tools-button\').click();true");
+   waitFor(s,"document.querySelector(\'#hybrid-gec-history\').textContent.includes(\'We have three small dogs.\')");
   }
  }
 }

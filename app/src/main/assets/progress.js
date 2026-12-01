@@ -11,6 +11,7 @@ function validate(raw){
  let count=0;
  function safe(x,depth=0){if(depth>32||++count>300000)throw Error('Слишком сложная структура.');if(x!==null&&typeof x==='object'){for(const k of Object.keys(x)){if(['__proto__','constructor','prototype'].includes(k))throw Error('Недопустимый ключ.');safe(x[k],depth+1);}}}
  safe(v);
+ if(own(v,'gecLast')){const g=v.gecLast;if(!map(g)||Object.keys(g).sort().join(',')!=='at,original,proposal,status'||typeof g.original!=='string'||!g.original.trim()||g.original.length>500||typeof g.proposal!=='string'||!g.proposal.trim()||g.proposal.length>1500||g.status!=='unverified'||!integer(g.at))throw Error('Некорректный сохранённый разбор GEC.');}
  if(own(v,'schemaVersion')&&![1,2].includes(v.schemaVersion))throw Error('Неподдерживаемая версия прогресса.');
  for(const k of ['items','finished','days','study','settings','selfReviews','contextLessons'])if(own(v,k)&&!map(v[k]))throw Error('Некорректный раздел '+k);
  for(const k of ['xp','correct','attempts'])if(own(v,k)&&!integer(v[k]))throw Error('Некорректный счётчик '+k);

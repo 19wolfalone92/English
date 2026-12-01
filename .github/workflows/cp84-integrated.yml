@@ -1,4 +1,4 @@
-name: CP84 integrated optimized JNI and GEC qualification
+name: CP84 consolidated grounded teacher and optimized GEC
 on:
   push:
     branches: ['recovery/wolfie-integrated-cp81-20261201']
@@ -230,6 +230,23 @@ jobs:
           timeout 420 adb shell am instrument -w -e class 'com.wolfie.english.GecIntegrationTest,com.wolfie.english.GecUiQualificationTest' com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/instrumentation.txt
           grep -F 'OK (2 tests)' native-evidence/instrumentation.txt
           adb logcat -d -s WolfieGecIntegration:I | tee native-evidence/gec-output.txt
+      - name: Provision exact original GGUF for real grounded teacher UI
+        run: |
+          set -euo pipefail
+          digest=74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db
+          curl --fail --silent --show-error --location --retry 2 --max-time 240 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/872f8a96064a1242ac3a3359cad77c3042548405/qwen2.5-0.5b-instruct-q4_k_m.gguf' -o "$RUNNER_TEMP/model.gguf"
+          printf '%s  %s\n' "$digest" "$RUNNER_TEMP/model.gguf" | sha256sum -c
+          adb push "$RUNNER_TEMP/model.gguf" /data/local/tmp/wolfie-cp84.gguf
+          adb shell chmod 644 /data/local/tmp/wolfie-cp84.gguf
+          adb shell "run-as com.wolfie.english sh -c 'mkdir -p files/local-models; cp /data/local/tmp/wolfie-cp84.gguf files/local-models/$digest.gguf'"
+          adb shell rm -f /data/local/tmp/wolfie-cp84.gguf
+      - name: Actual optimized Qwen grounded source selection through WebView
+        run: |
+          set -euo pipefail
+          adb shell am force-stop com.wolfie.english
+          timeout 420 adb shell am instrument -w -e class com.wolfie.english.GroundedTeacherUiTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/grounded-ui.txt
+          grep -F 'OK (1 test)' native-evidence/grounded-ui.txt
+          adb logcat -d -s WolfieGroundedEvidence:I WolfieNativeStage:I | tee native-evidence/grounded-output.txt
       - name: Capture actual runtime diagnostics
         if: always()
         shell: bash
@@ -242,13 +259,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP84-integrated-evidence
+          name: Wolfie-CP84-consolidated-evidence
           path: native-evidence/
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: Wolfie-CP84-universal-debug-NOT-QA
+          name: Wolfie-CP84-consolidated-universal-debug-NOT-QA
           path: |
             app/build/outputs/apk/debug/app-debug.apk
             native-evidence/apk.sha256
@@ -285,6 +302,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: Wolfie-CP84-arm64-debug-NOT-QA
+          name: Wolfie-CP84-consolidated-arm64-debug-NOT-QA
           path: arm64-evidence/
           if-no-files-found: error

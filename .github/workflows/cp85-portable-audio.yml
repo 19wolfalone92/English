@@ -1,4 +1,4 @@
-name: CP85 portable frozen audio recovery
+name: CP85 portable frozen audio recovery (exact inventory)
 on:
   push:
     branches: ['recovery/wolfie-cp76-evidence-20261130']
@@ -60,7 +60,7 @@ jobs:
           reject(lambda:p.restore(a,m,pins['archive_sha256'],'0'*64,target),'bad manifest digest')
           assert not (target.parent/'outside').exists()
           assert all(p.sha(target/r['path'])==r['sha256'] for r in rows)
-          (root/'verification.json').write_text(json.dumps(dict(reconstructed=n,mp3=1227,idempotent=True,conflict_rejected=True,unsafe_inventory_rejected=True,archive_digest_rejected=True,manifest_digest_rejected=True,readback=True,original_apk_removed_before_restore=True),indent=2))
+          (root/'verification.json').write_text(json.dumps(dict(reconstructed=n,mp3=pins['mp3'],idempotent=True,conflict_rejected=True,unsafe_inventory_rejected=True,archive_digest_rejected=True,manifest_digest_rejected=True,readback=True,original_apk_removed_before_restore=True),indent=2))
           print((root/'verification.json').read_text())
           PY
       - uses: actions/upload-artifact@v4

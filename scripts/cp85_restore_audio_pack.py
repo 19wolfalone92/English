@@ -18,7 +18,7 @@ def manifest(raw):
   require(valid(r['path']) and r['path'] not in names and 0<r['bytes']<=16*1024*1024 and re.fullmatch('[a-f0-9]{64}',r['sha256']),'entry')
   names.add(r['path'])
  require({n.split('/')[0] for n in names}==GROUPS,'groups')
- require(sum(n.endswith('.mp3') for n in names)==1227,'frozen MP3 count')
+ require(len(names)==1227,'frozen original inventory count')
  require(sum(r['bytes'] for r in rows)<=1024*1024*1024,'total size')
  return rows
 def build(assets,verified,out):
@@ -31,7 +31,7 @@ def build(assets,verified,out):
    b=(assets/r['path']).read_bytes();require(len(b)==r['bytes'] and hashlib.sha256(b).hexdigest()==r['sha256'],'source mismatch')
    info=zipfile.ZipInfo(r['path'],date_time=(1980,1,1,0,0,0));info.external_attr=0o100644<<16;z.writestr(info,b)
  (out/'manifest.json').write_bytes(raw)
- pins={'archive_sha256':sha(archive),'manifest_sha256':hashlib.sha256(raw).hexdigest(),'archive_bytes':archive.stat().st_size,'files':len(rows),'mp3':1227,'source_commit':'cbf1242f448292ead63fd69d0b4ad7819e6d0319'}
+ pins={'archive_sha256':sha(archive),'manifest_sha256':hashlib.sha256(raw).hexdigest(),'archive_bytes':archive.stat().st_size,'files':len(rows),'mp3':sum(r['path'].endswith('.mp3') for r in rows),'source_commit':'cbf1242f448292ead63fd69d0b4ad7819e6d0319'}
  (out/'pins.json').write_text(json.dumps(pins,indent=2)+'\n');return pins
 def restore(archive,m,archive_digest,manifest_digest,assets):
  require(sha(archive)==archive_digest,'archive digest')

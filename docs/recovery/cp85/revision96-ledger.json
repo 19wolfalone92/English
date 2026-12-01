@@ -1,0 +1,283 @@
+{
+  "revision": 96,
+  "checkpoint": {
+    "checkpoint": "CP85-SPLIT-BUILD-VERIFIED",
+    "previous_revision": 95,
+    "version": "0.10.13",
+    "code": 39,
+    "release": "NO GO",
+    "feature_freeze": true,
+    "content_freeze": true,
+    "counts": {
+      "PASS": 7,
+      "FAIL": 3,
+      "PARTIAL": 17,
+      "NOT TESTED": 2,
+      "UNVERIFIED": 3,
+      "BLOCKED": 1
+    },
+    "baseline": {
+      "commit": "27c9d253325a13f22844222b9a07ab8aee6d8aec",
+      "path": "docs/recovery/cp85/cp84-recovery.json",
+      "blob": "df38976ac22dab7349bde97ea2acfc19eb03b6a0",
+      "sha256": "49f25f13768797a5a890f64a4f57c8d054a1c2fe4c98e41b4a3c4bafc47d98bb",
+      "artifacts": 42,
+      "wip": 9,
+      "cp81": 11,
+      "cp84": 8
+    },
+    "qualified": "0ddb15b089591da6fccac903d6fd34da62206097",
+    "speech": "500e5446073b5c99cb660c80776bf7be044d234b",
+    "qa": "e43be1589d4f85767043520054bec7d776aa6193",
+    "ci": [
+      46578402618,
+      46579361234,
+      46579440843,
+      46587799668,
+      46588388424,
+      46587987612,
+      46588879100,
+      46589189705,
+      46589508222,
+      46589661946
+    ],
+    "next": "Check split build then exact APK runtime; rerun failed runtime only; permanent QA/physical/education.",
+    "speech_tree": "6338ef6e92aa218898c95a725d118d000c5b9cac",
+    "gec_clean": {
+      "commit": "d7e9ea1d8fddb893daf5e7354b0eec030c4b1c62",
+      "run": 46587987612,
+      "job": 142438482900,
+      "artifact": 15457812598,
+      "sha256": "1431ccad9af293cb075bbfc89fd1449945ff04cbca00974a809f76ad7b09e7bd",
+      "changed": 2,
+      "total": 40
+    },
+    "retrieval": {
+      "commit": "8da1473ce6c8473a4b9ad0df06ed42644b9922bb",
+      "run": 46588879100,
+      "job": 142441458399,
+      "original": "12/12",
+      "novel": "19/20"
+    },
+    "apk": {
+      "run": 46588388424,
+      "job": 142439811260,
+      "artifact": 15457983446,
+      "sha256": "aba8a1d2bc21570e83ba3fca7e611dd313316b97cde926101d09695d4e63f492",
+      "bytes": 362977322,
+      "archive_sha256": "421310c6eb56e2efc79d6ccf78ee476ef62076bf326a6fc340aca68412978ab0",
+      "universal": 15458324154,
+      "evidence": 15459190939,
+      "pack": 15457878571
+    },
+    "teacher_exam": {
+      "commit": "6ede63176916e6a8e7c791cd111f2a2ca10191d0",
+      "run": 46589661946,
+      "job": 142444084417,
+      "artifact": 15459245496,
+      "sha256": "6bd674cad7a8e8bc5f6c29630a32385fc12af05918ecb30238c5d026ee74ab3b",
+      "keyed": "10/12",
+      "open": 6,
+      "selector": "19/20"
+    },
+    "qa_tree": "868ef825e0ccde5c4c89a257a2838cef5d15983e",
+    "qa_workflow_blob": "3b8efced26ef557a49a976874122e86d26716468",
+    "qualified_tree": "5064682ea3320694aacb6ef78d9bd73d63001025",
+    "apk_audit": {
+      "run": 46590350406,
+      "job": 142446380454,
+      "artifact": 15459082457,
+      "sha256": "bfa7bc9c0e5b6a163e2ddddd3e45d3ef1ffe8b0e7fee9277d425bb82e2d249a7",
+      "arm64_certificate": "2566dfc5784dbd76390296dba3c62d05c41faea7c0081ecba4818982c50899fc",
+      "universal_certificate": "21a032c6896cf0e6a485c6b6a3cc383bfb9f3b5bd87fa07dbec35e20c78b8c90",
+      "universal_sha256": "c7406368af74e46061c82116fe83aaaa94b2d717300a8c887ceaa6b2f4571c18",
+      "universal_bytes": 437110971,
+      "library_id": "libfile_eb1bfe5afc7c8191b9e6ff17128f905a"
+    },
+    "speech_pack": {
+      "artifact": 15457878571,
+      "archive_sha256": "71dc795fe17ff35ece6ea9035ac01d5332a3195724b37c562f365be886dbd2a1",
+      "inner_sha256": "f5788e7d4d3a364e0181e404bf2e3013207dc62308cdb7cec18e279d92414235",
+      "files": 721,
+      "bytes": 197284063,
+      "library_id": "libfile_d47e4ef2766c8191be46225c0729b67f"
+    },
+    "asr": {
+      "commit": "986d41c26beb5cf4be9a36eaf0479a188fd3e9fb",
+      "run": 46589508222,
+      "job": 142443569063,
+      "artifact": 15458802459,
+      "sha256": "adfb8f32e72fec261b1d0fdfb6c0e092c589c892a48d28702b9d659e951ffda9",
+      "speakers": 12,
+      "recordings": 28,
+      "words": 253,
+      "errors": 13,
+      "wer": 0.05138339920948617,
+      "library_id": "libfile_715ae42a0dc88191b832da54b8ef1988"
+    },
+    "voice_failure": {
+      "commit": "9676c93104eeed3c0d5f8efd75b816a558e4435c",
+      "run": 46589189705,
+      "job": 142442499687,
+      "artifact": 15459425842,
+      "sha256": "1b4955e80e3a2854fcd81a17658decfa08290ca0835378f896fd9e7d0313c38a",
+      "audit_run": 46590577193,
+      "library_id": "libfile_0ba4568882f481918edead144edbb801",
+      "cause": "Repeated null selector; Chromium MemoryInfra SIGTRAP observed; causal link not independently isolated."
+    },
+    "voice_retry": {
+      "commit": "733d6f28203c7033ada4eb58f3f38ac7901004e2",
+      "tree": "77e9840c6181b36b3c2f4affbabe5fe4b972f0ef",
+      "run": 46590803349,
+      "job": 142447893904,
+      "status": "completed",
+      "conclusion": "failure",
+      "artifact": 15459751286,
+      "sha256": "96994b7f120e15bd6facec7a634b577c3bb92e5cd75123e16f0f87894dea230b",
+      "audit_run": 46605272762,
+      "audit_job": 142496350608,
+      "audit_commit": "d64e625378e05001db3c83997c3a66b9f79f0002",
+      "cause": "lowmemorykiller killed WebView and foreground Wolfie at prefill, RSS 778012 kB",
+      "library_id": "libfile_dc288894c698819182b5dea333aebf8f"
+    },
+    "library": "/Wolfie English/Engineering/CP85/",
+    "library_count": 22,
+    "pr5": "OPEN_UNMERGED",
+    "physical": "NOT TESTED",
+    "owner_signing": "BLOCKED",
+    "report": {
+      "commit": "9c11a4e5f0c58c3437ebf12eb54a050a09e8a8b9",
+      "tree": "151a6a93416cb9aa46b7a232a835745c8c0f493e",
+      "matrix_blob": "8a891f6f6d7e330f3ee16c46365e4a1ca7f85b0a",
+      "evidence_blob": "2960795dfdebf2925b7ce220de5f88b27c07cf0e",
+      "report_blob": "7c039fa8923d04cb953d3749d2a4c7eb900b6a4e"
+    },
+    "bounded_memory": {
+      "commit": "b2fcfd8484154a02ff541f55e55cedaf527fe711",
+      "tree": "58573affe81043d986a2ba6d16671123f5c3a333",
+      "ci": [
+        46605702278
+      ],
+      "batch": 64,
+      "ubatch": 32,
+      "context": 1024,
+      "status": "BUILD_PASS_RUNTIME_FAIL",
+      "first_result": "FAIL_LINT_NewApi_didCrash",
+      "first_artifacts": [
+        [
+          15465742395,
+          "sha256:b4409c0e103e91e422f6428a9334595caae6aefd618b0b2b661679bd21d24471"
+        ],
+        [
+          15465259009,
+          "sha256:0c49ba8c360b9e2cb290c4cd30d08c408bf68e9c1aab3c2447f6e3ff8b7ac259"
+        ]
+      ],
+      "retry_commit": "863bf95d9203b6f342c32889d165fd6d7ca5b96f",
+      "retry_tree": "d99926a42dd706cd0560ec1790dc769ff74c7a82",
+      "retry_ci": [
+        46606607365
+      ],
+      "retry_run": 46606607365,
+      "retry_job": 142500878591,
+      "artifact": 15465703829,
+      "artifact_sha256": "5a123dc8e319d6e860769f8e1ca3ab2fee7fc990f540e433994d06d5a1e0274b",
+      "audit_run": 46608074654,
+      "audit_job": 142505869467,
+      "cause": "GecIntegrationTest passed; GecUiQualificationTest app process SIGTRAP in Chromium MemoryInfra libmonochrome; Qwen not reached",
+      "library_id": "libfile_cdf28b479fb481919b556fef08b63fa7"
+    },
+    "browser_voice": {
+      "commit": "fb85c1bc34352b6e7c8d6fc712265ac8901506fd",
+      "tree": "50a19d031007e75dced0da3322a5257e76423444",
+      "run": 46606157305,
+      "job": 142499338870,
+      "artifact": 15465423689,
+      "sha256": "04ed8a8bc41e6a4b9d32811caa393c2c8be50a4bab9df36e36e5c7f04a3c082e",
+      "library_id": "libfile_17846ae41ed48191a89f25bf997c149b",
+      "scope": "16 checks across 2 real Chromium viewports, simulated native bridge; no inference claim"
+    },
+    "portable_audio": {
+      "commit": "14d81ba80166c1023708ecf57f8b58112508ec6d",
+      "tree": "e22d3b694704663651ac4ae8fe03c81b85fcccda",
+      "run": 46607042032,
+      "job": 142502338493,
+      "artifact": 15466681192,
+      "archive_sha256": "e3ccea74f7eda951fb629129182b431164471dcbb999bbf8be5fc54f0e2415be",
+      "inner_sha256": "d5295b8c044b84ae27da0a544d31caf9ead5b35355e6de01a0f36ab63f886fec",
+      "manifest_sha256": "189379e3536153a52282a484262ba0e47f04e635a32212386b7a71c488f2f915",
+      "files": 1227,
+      "mp3": 1217,
+      "bytes": 272316218,
+      "library_id": "libfile_9219fadb6bb8819192371bcd7c7679d0"
+    },
+    "split": {
+      "commit": "500e5446073b5c99cb660c80776bf7be044d234b",
+      "tree": "6338ef6e92aa218898c95a725d118d000c5b9cac",
+      "ci": [
+        46608369334
+      ],
+      "workflow_blob": "e04e36f4a7482d03d588cba9d3972a5c4511c098",
+      "test_blob": "8635c49bba35c5b1999e8f3fe2d0029b23576f48",
+      "status": "BUILD_PASS_RUNTIME_FAIL",
+      "jobs": [
+        [
+          "build",
+          142506875397,
+          "completed",
+          "success"
+        ],
+        [
+          "runtime",
+          142509821202,
+          "completed",
+          "failure"
+        ]
+      ],
+      "artifacts": [
+        [
+          15465879306,
+          "sha256:cfc17dd656b402776a982954ea1079bbf025bd3af409b4992845698cefb8b9d8"
+        ]
+      ],
+      "arm64": {
+        "artifact": 15466448644,
+        "sha256": "3a6ed00135e655d94c89fd12f733a6df2318ebf5338d8c5aa64e85719f73e9a9",
+        "bytes": 362981723,
+        "archive_sha256": "216ebfa1b6afdd5bbae34f59706d609baf844b8342f3126b08ff7b99a0eb229d"
+      },
+      "runtime_inputs": {
+        "artifact": 15466393746,
+        "sha256": "0158025bea2862662d8050525a54007c31df86543491307ed644a4e0a7c4f5cd",
+        "apk_sha256": "5dc9080dfda23588bb85e309e1938ef63a321a5011951cc95153861e640529b6"
+      },
+      "failure": {
+        "artifact": 15466758678,
+        "sha256": "69060bfacf48f2402b21800286c11c230b2be71b149fd6d5c6517c0ef89aeca3",
+        "audit_run": 46651496935,
+        "cause": "WebView 124 Trichrome SIGSEGV ThreadPoolForeg fault 0x18; native T5 PASS; 2.5GB MemAvailable before UI; not proven LMK"
+      }
+    },
+    "continuation_report": {
+      "commit": "13d41a4a87c21f328315d3c0f753703441153498",
+      "tree": "2f0738561584c5b2e82ffa9d7b1fb733102ee66b",
+      "matrix_blob": "1c8d552465b4b8a908aa824eeafc10bd31561421",
+      "evidence_blob": "d816b7828970560a6a5baa931b619e3f680f7ec9",
+      "report_blob": "7beed2aa538d80bcaf91b6e7961dcaa1778e532f"
+    },
+    "exact_retry": {
+      "commit": "bf3e55ed92bf7db0c8209b49380aa7b1982a7e65",
+      "tree": "cc8b654e5cf29520ae8e9a053e36e29afbc4fd62",
+      "ci": [
+        46651647544
+      ],
+      "status": "PENDING"
+    }
+  },
+  "library": {
+    "arm64": "libfile_75e74d4ea8848191b0231b383ccde9b8",
+    "runtime_inputs": "libfile_934437ca8b048191af2fcbf75900cd37",
+    "runtime_failure": "libfile_25e44abbb6fc81919c86180dec2e0d74",
+    "build_evidence": "libfile_ce66f60c5dc48191ab6124ed18943bf3"
+  }
+}

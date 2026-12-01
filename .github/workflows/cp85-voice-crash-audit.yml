@@ -1,0 +1,40 @@
+name: CP85 voice-cycle crash root cause
+on:
+  push:
+    branches: ['recovery/wolfie-cp76-evidence-20261130']
+    paths: ['.github/workflows/cp85-voice-crash-audit.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read exact immutable failure archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15459425842/zip" -o voice.zip
+          echo '1b4955e80e3a2854fcd81a17658decfa08290ca0835378f896fd9e7d0313c38a  voice.zip' | sha256sum -c
+          python3 - <<'PY'
+          import zipfile,re
+          with zipfile.ZipFile('voice.zip') as z:
+              assert z.testzip() is None
+              print(z.namelist())
+              for n in z.namelist():
+                  b=n.split('/')[-1]
+                  if b in ('logcat.txt','crash.txt','voice-cycle.txt','voice-memory-series.txt','meminfo.txt'):
+                      s=z.read(n).decode(errors='replace');lines=s.splitlines()
+                      if b=='logcat.txt':
+                          keep=set()
+                          for i,l in enumerate(lines):
+                              if re.search(r'FATAL EXCEPTION|Fatal signal|Abort message|lowmemorykiller|lmkd|NoSuchMethodError|DeadSystemException|ANR in|Process com.wolfie.english.*died|WolfieVoiceCycle|WolfieNativeStage|chromium.*CONSOLE|JNI DETECTED ERROR|OutOfMemoryError',l,re.I):
+                                  keep.update(range(max(0,i-3),min(len(lines),i+22)))
+                          print(b,'\n'.join(lines[i] for i in sorted(keep))[-45000:])
+                      elif b=='voice-memory-series.txt':
+                          rows=[l for l in lines if re.search(r'TOTAL PSS|TOTAL RSS|Native Heap|Dalvik Heap|MEMINFO|^\w{3} \w{3}',l)]
+                          print(b,'\n'.join(rows[-160:]))
+                      else:print(b,s[-8000:])
+          PY

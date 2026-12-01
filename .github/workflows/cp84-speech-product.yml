@@ -1,4 +1,4 @@
-name: CP85 reproducible build and independent runtime qualification
+name: CP85 private text process isolation and full runtime qualification
 on:
   push:
     branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
@@ -163,7 +163,7 @@ jobs:
           sha256sum speech-pack/speech-models-v1.zip | tee speech-pack/archive.sha256
       - uses: actions/upload-artifact@v4
         with:
-          name: Wolfie-CP85-split-model-pack
+          name: Wolfie-CP85-text-isolation-model-pack
           path: speech-pack/
           if-no-files-found: error
       - name: Build full integrated product candidate and instrumented tests
@@ -211,7 +211,7 @@ jobs:
           cat SHA256SUMS
       - uses: actions/upload-artifact@v4
         with:
-          name: Wolfie-CP85-split-runtime-inputs-NOT-QA
+          name: Wolfie-CP85-text-isolation-runtime-inputs-NOT-QA
           path: runtime-inputs/
           if-no-files-found: error
       - name: Build ARM64-only debug candidate from same source (structural qualification only)
@@ -244,13 +244,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: Wolfie-CP85-split-arm64-STRUCTURAL-NOT-QA
+          name: Wolfie-CP85-text-isolation-arm64-STRUCTURAL-NOT-QA
           path: arm64-evidence/
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP85-split-build-evidence
+          name: Wolfie-CP85-text-isolation-build-evidence
           path: native-evidence/
           if-no-files-found: warn
   runtime:
@@ -271,11 +271,11 @@ jobs:
           log-accepted-android-sdk-licenses: 'false'
       - uses: actions/download-artifact@v4
         with:
-          name: Wolfie-CP85-split-runtime-inputs-NOT-QA
+          name: Wolfie-CP85-text-isolation-runtime-inputs-NOT-QA
           path: runtime-inputs
       - uses: actions/download-artifact@v4
         with:
-          name: Wolfie-CP85-split-model-pack
+          name: Wolfie-CP85-text-isolation-model-pack
           path: speech-pack
       - name: Verify identical source and exact input bytes (no recompilation)
         run: |
@@ -402,6 +402,14 @@ jobs:
           timeout 420 adb shell am instrument -w -e class com.wolfie.english.GecIntegrationTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/gec-native.txt
           grep -F 'OK (1 test)' native-evidence/gec-native.txt
           adb logcat -d -s WolfieGecIntegration:I | tee native-evidence/gec-output.txt
+      - name: Qualify actual isolated text process and pre-admission cancellation
+        run: |
+          set -euo pipefail
+          adb shell am force-stop com.wolfie.english
+          adb shell am kill-all
+          timeout 240 adb shell am instrument -w -e class com.wolfie.english.NeuralTextIsolationTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/text-isolation.txt
+          grep -F 'OK (1 test)' native-evidence/text-isolation.txt
+          adb logcat -d -s WolfieTextIsolation:I WolfieTextProcess:I | tee native-evidence/text-isolation-output.txt
       - name: Qualify real T5 WebView bridge in fresh process
         run: |
           set -euo pipefail
@@ -435,7 +443,7 @@ jobs:
           adb shell am force-stop com.wolfie.english
           timeout 420 adb shell am instrument -w -e class com.wolfie.english.GroundedTeacherUiTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/grounded-ui.txt
           grep -F 'OK (1 test)' native-evidence/grounded-ui.txt
-          adb logcat -d -s WolfieGroundedEvidence:I WolfieNativeStage:I WolfieMemoryGate:I | tee native-evidence/grounded-output.txt
+          adb logcat -d -s WolfieGroundedEvidence:I WolfieNativeStage:I WolfieMemoryGate:I WolfieTextProcess:I | tee native-evidence/grounded-output.txt
           grep -F prefill-batch64-ubatch32 native-evidence/grounded-output.txt
       - name: Verify actual installed separate-process speech against product APK
         run: |
@@ -466,7 +474,7 @@ jobs:
           trap 'kill "$monitor" "$logpid" 2>/dev/null || true' EXIT
           timeout 420 adb shell am instrument -w -e class com.wolfie.english.VoiceTutorQualificationTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/voice-cycle.txt
           grep -F 'OK (1 test)' native-evidence/voice-cycle.txt
-          adb logcat -d -s WolfieVoiceCycle:I | tee native-evidence/voice-cycle-output.txt
+          adb logcat -d -s WolfieVoiceCycle:I WolfieTextProcess:I WolfieNativeStage:I | tee native-evidence/voice-cycle-output.txt
           adb shell dumpsys meminfo com.wolfie.english > native-evidence/voice-memory-after.txt
           adb shell pidof system_server > native-evidence/system-server-post-voice.txt
           cmp native-evidence/system-server-pre-qwen.txt native-evidence/system-server-post-voice.txt
@@ -483,6 +491,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP85-split-runtime-evidence
+          name: Wolfie-CP85-text-isolation-runtime-evidence
           path: native-evidence/
           if-no-files-found: warn

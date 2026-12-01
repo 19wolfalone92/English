@@ -8,9 +8,11 @@ import java.security.MessageDigest;
 public final class LocalModel {
     private static final long MAX_BYTES=3L*1024*1024*1024;
     private static final long MIN_FREE=128L*1024*1024;
-    private static final boolean AVAILABLE;
-    static { boolean ok=false; try {System.loadLibrary("wolfie_llm");ok=true;} catch(LinkageError e){} AVAILABLE=ok; }
-    public static boolean available(){return AVAILABLE;}
+    private static final class NativeBackend {
+        static final boolean AVAILABLE;
+        static { boolean ok=false; try {System.loadLibrary("wolfie_llm");ok=true;} catch(LinkageError e){} AVAILABLE=ok; }
+    }
+    public static boolean available(){return NativeBackend.AVAILABLE;}
     public interface Sink { void onText(String text); }
     private final GenerationControl control=new GenerationControl();
     public GenerationControl.Ticket prepare(){return control.prepare();}
@@ -52,7 +54,7 @@ public final class LocalModel {
         control.start(ticket);
         try{
         if(control.isCancelled())return 0;
-        if(!AVAILABLE)throw new IOException("Native inference unavailable");if(prompt==null||prompt.trim().isEmpty()||prompt.getBytes(StandardCharsets.UTF_8).length>4096||prompt.contains("<|"))throw new IllegalArgumentException("Invalid prompt");
+        if(!available())throw new IOException("Native inference unavailable");if(prompt==null||prompt.trim().isEmpty()||prompt.getBytes(StandardCharsets.UTF_8).length>4096||prompt.contains("<|"))throw new IllegalArgumentException("Invalid prompt");
         if(maxTokens<1||maxTokens>256||sink==null)throw new IllegalArgumentException("Generation limits");
         if(control.isCancelled())return 0;
         verify(model,expected,control::isCancelled);if(control.isCancelled())return 0;

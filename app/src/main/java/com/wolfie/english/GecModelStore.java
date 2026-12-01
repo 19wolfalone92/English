@@ -6,7 +6,8 @@ import java.util.function.BooleanSupplier;
 /** No external storage, no network. All three original inputs verified before publication. */
 final class GecModelStore {
  private GecModelStore(){}
- static boolean bundled(Context c){try{for(String n:GecEngine.NAMES)try(InputStream ignored=c.getAssets().open("gec/"+n)){}return ExactTokenizer.available();}catch(IOException|LinkageError e){return false;}}
+ static boolean packaged(Context c){try{for(String n:GecEngine.NAMES)try(InputStream ignored=c.getAssets().open("gec/"+n)){}return true;}catch(IOException|LinkageError e){return false;}}
+ static boolean bundled(Context c){return packaged(c)&&ExactTokenizer.available();}
  static synchronized File ensure(Context c,BooleanSupplier cancelled)throws Exception{
   File dest=new File(c.getFilesDir(),"gec-models");
   if(dest.isDirectory()){boolean ok=true;try{for(int i=0;i<GecEngine.NAMES.length;i++)GecEngine.verify(new File(dest,GecEngine.NAMES[i]),GecEngine.SHA[i]);}catch(Exception e){ok=false;}if(ok)return dest;throw new IOException("Installed GEC model corrupt; repair required");}

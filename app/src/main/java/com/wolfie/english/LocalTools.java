@@ -22,11 +22,10 @@ public final class LocalTools {
     private static final ExecutorService WORK=new ThreadPoolExecutor(1,1,0L,TimeUnit.MILLISECONDS,new ArrayBlockingQueue<Runnable>(1));
     private final Activity activity;private final WebView web;
     private final File audioRoot,modelRoot;
-    private final LocalModel engine=new LocalModel();
     private final OfflineSpeech speech;
     // Process-wide admission: an Activity recreation cannot enqueue a second heavy model.
     private static final AtomicBoolean busy=new AtomicBoolean();
-    private volatile boolean closed=false;private volatile String speechId;private volatile AtomicBoolean neuralStop=new AtomicBoolean(true),recordStop=new AtomicBoolean(true);private android.media.MediaPlayer player;private File playerFile;private static final java.util.concurrent.ThreadPoolExecutor SPEECH_CANCEL=new java.util.concurrent.ThreadPoolExecutor(1,1,0L,java.util.concurrent.TimeUnit.MILLISECONDS,new java.util.concurrent.ArrayBlockingQueue<>(1),new java.util.concurrent.ThreadPoolExecutor.DiscardOldestPolicy());private volatile AtomicBoolean gecStop=new AtomicBoolean(true);private String pendingDigest;
+    private volatile boolean closed=false;private volatile String speechId;private volatile AtomicBoolean neuralStop=new AtomicBoolean(true),recordStop=new AtomicBoolean(true);private android.media.MediaPlayer player;private File playerFile;private static final java.util.concurrent.ThreadPoolExecutor SPEECH_CANCEL=new java.util.concurrent.ThreadPoolExecutor(1,1,0L,java.util.concurrent.TimeUnit.MILLISECONDS,new java.util.concurrent.ArrayBlockingQueue<>(1),new java.util.concurrent.ThreadPoolExecutor.DiscardOldestPolicy());private volatile AtomicBoolean textStop=new AtomicBoolean(true);private volatile String textId;private static final ThreadPoolExecutor TEXT_CANCEL=new ThreadPoolExecutor(1,1,0L,TimeUnit.MILLISECONDS,new ArrayBlockingQueue<>(1),new ThreadPoolExecutor.DiscardOldestPolicy());private String pendingDigest;
     LocalTools(Activity activity,WebView web){this.activity=activity;this.web=web;audioRoot=new File(activity.getFilesDir(),"audio-packages");modelRoot=new File(activity.getFilesDir(),"local-models");speech=new OfflineSpeech(activity,this::event);}
     private void event(String type,String value){activity.runOnUiThread(()->{if(!closed&&!activity.isDestroyed())web.evaluateJavascript("if(window.WOLFIE_LOCAL_EVENT)window.WOLFIE_LOCAL_EVENT("+JSONObject.quote(type)+","+JSONObject.quote(value)+")",null);});}
     private interface Job{void run()throws Exception;}
@@ -42,56 +41,75 @@ public final class LocalTools {
     private void verifyVersion(AudioCatalog catalog,String module,String digest)throws Exception{File dir=catalog.directory(module,digest),m=new File(dir,"manifest.json");if(!AudioCatalog.sha(m,1024*1024).equals(digest))throw new IOException("Manifest identity");JSONObject doc=readManifest(dir);if(!module.equals(doc.getString("module")))throw new IOException("Module mismatch");JSONArray rows=doc.getJSONArray("tracks");if(rows.length()<1||rows.length()>300)throw new IOException("Track count");HashSet<String> seen=new HashSet<>();for(int i=0;i<rows.length();i++){JSONObject t=rows.getJSONObject(i);String id=t.getString("id"),file=t.getString("file");if(!id.matches("mission-v2-[0-9]{3}")||!seen.add(id)||!file.equals(id+".mp3")||!AudioCatalog.hash(t.getString("text_sha256")))throw new IOException("Track identity");File f=new File(dir,file);if(!f.getCanonicalFile().equals(f.getAbsoluteFile())||f.length()!=t.getLong("bytes")||!AudioCatalog.sha(f,16*1024*1024).equals(t.getString("sha256")))throw new IOException("Track integrity");}}
     @JavascriptInterface public void activateAudio(String module,String digest){run(()->{AudioCatalog c=new AudioCatalog(audioRoot);verifyVersion(c,module,digest);c.activate(module,digest);event("refresh",inventory());event("status","Версия активирована.");});}
     @JavascriptInterface public void removeAudio(String module,String digest){run(()->{AudioCatalog c=new AudioCatalog(audioRoot);if(digest.equals(c.active(module)))c.deactivate(module);new AudioPackageStore(audioRoot).remove(module,digest);event("refresh",inventory());event("status","Версия удалена. Прогресс не изменён.");});}
-    @JavascriptInterface public String inventory(){try{JSONObject out=new JSONObject();JSONArray a=new JSONArray();for(String[] row:new AudioCatalog(audioRoot).versions())a.put(new JSONObject().put("module",row[0]).put("digest",row[1]).put("state",row[2]));JSONArray models=new JSONArray();File[] fs=modelRoot.listFiles();if(fs!=null)for(File f:fs)if(f.isFile()&&f.getName().matches("[0-9a-f]{64}\\.gguf"))models.put(new JSONObject().put("digest",f.getName().substring(0,64)).put("bytes",f.length()));return out.put("audio",a).put("models",models).put("native",LocalModel.available()).toString();}catch(Exception e){return "{}";}}
+    @JavascriptInterface public String inventory(){try{JSONObject out=new JSONObject();JSONArray a=new JSONArray();for(String[] row:new AudioCatalog(audioRoot).versions())a.put(new JSONObject().put("module",row[0]).put("digest",row[1]).put("state",row[2]));JSONArray models=new JSONArray();File[] fs=modelRoot.listFiles();if(fs!=null)for(File f:fs)if(f.isFile()&&f.getName().matches("[0-9a-f]{64}\\.gguf"))models.put(new JSONObject().put("digest",f.getName().substring(0,64)).put("bytes",f.length()));return out.put("audio",a).put("models",models).put("native",packagedLlm()).toString();}catch(Exception e){return "{}";}}
     private static final class Track{File file;String digest;Track(File f,String d){file=f;digest=d;}}
     private Track resolve(String id,String expected)throws Exception{if(!id.matches("mission-v2-[0-9]{3}")||!AudioCatalog.hash(expected))return null;AudioCatalog c=new AudioCatalog(audioRoot);Track match=null;for(String[] v:c.versions()){if(!"active".equals(v[2]))continue;File dir=c.directory(v[0],v[1]);if(!AudioCatalog.sha(new File(dir,"manifest.json"),1024*1024).equals(v[1]))continue;JSONArray tracks=readManifest(dir).getJSONArray("tracks");for(int i=0;i<tracks.length();i++){JSONObject t=tracks.getJSONObject(i);if(!id.equals(t.getString("id"))||!expected.equals(t.getString("text_sha256"))||!(id+".mp3").equals(t.getString("file")))continue;File f=new File(dir,id+".mp3");if(!f.getCanonicalFile().equals(f.getAbsoluteFile())||f.length()!=t.getLong("bytes")||!AudioCatalog.sha(f,16*1024*1024).equals(t.getString("sha256")))continue;if(match!=null)return null;match=new Track(f,t.getString("sha256"));}}return match;}
     @JavascriptInterface public String audioUrl(String id,String textDigest){try{return resolve(id,textDigest)!=null?"https://"+HOST+"/audio/"+id+"/"+textDigest:"";}catch(Exception e){return "";}}
     private WebResourceResponse error(int status,String reason){return new WebResourceResponse("text/plain","UTF-8",status,reason,Collections.emptyMap(),new ByteArrayInputStream(new byte[0]));}
     WebResourceResponse intercept(WebResourceRequest r){Uri u=r.getUrl();if(!HOST.equals(u.getHost()))return null;try{if(!"https".equals(u.getScheme())||u.getPort()!=-1||u.getQuery()!=null||!"GET".equals(r.getMethod()))return error(403,"Forbidden");List<String> p=u.getPathSegments();if(p.size()!=3||!"audio".equals(p.get(0)))return error(404,"Not Found");Track t=resolve(p.get(1),p.get(2));if(t==null)return error(404,"Not Found");String range=null;for(Map.Entry<String,String> h:r.getRequestHeaders().entrySet())if(h.getKey().equalsIgnoreCase("Range"))range=h.getValue();AudioRange slice;try{slice=AudioRange.parse(range,t.file.length());}catch(IOException e){return error(416,"Range Not Satisfiable");}Map<String,String> headers=new HashMap<>();headers.put("Accept-Ranges","bytes");headers.put("Cache-Control","no-store");headers.put("Content-Length",Long.toString(slice.length()));if(slice.partial)headers.put("Content-Range","bytes "+slice.start+"-"+slice.end+"/"+slice.total);return new WebResourceResponse("audio/mpeg",null,slice.partial?206:200,slice.partial?"Partial Content":"OK",headers,slice.open(t.file));}catch(Exception e){return error(404,"Not Found");}}
-    // Admit model work only if model bytes plus allocator/renderer reserve remain
-    // above Android's own low-memory threshold. This is a conservative safety
-    // guard, not a device performance or educational acceptance criterion.
-    private static void requireLlmHeadroom(File model,ActivityManager.MemoryInfo info)throws IOException{
-        if(!model.isFile())throw new IOException("Model unavailable");
-        long reserve=768L*1024*1024;
-        long required=model.length()+reserve+Math.max(0L,info.threshold);
-        android.util.Log.i("WolfieMemoryGate","available="+info.availMem+" threshold="+info.threshold+" model="+model.length()+" required="+required+" low="+info.lowMemory);
-        if(info.lowMemory||info.availMem<required)throw new IOException("Insufficient available RAM");
+    // Availability here is packaging only. JNI loading and inference stay in the private worker.
+    private boolean packagedLlm(){
+        try(java.util.zip.ZipFile apk=new java.util.zip.ZipFile(activity.getApplicationInfo().sourceDir)){
+            for(String abi:android.os.Build.SUPPORTED_ABIS)if(apk.getEntry("lib/"+abi+"/libwolfie_llm.so")!=null)return true;
+        }catch(IOException ignored){}
+        return false;
     }
     void memoryPressure(){
         if(busy.get()){cancel();event("voice-abort","");event("status","Операция отменена: недостаточно свободной памяти. Повтори после освобождения памяти.");}
     }
-    @JavascriptInterface public void generate(String digest,String prompt){if(!AudioCatalog.hash(digest)){event("status","Выбери модель.");return;}if(closed||busy.get()){event("status","Операция уже выполняется.");return;}final GenerationControl.Ticket ticket;try{ticket=engine.prepare();}catch(IllegalStateException e){event("status","Генерация уже выполняется.");return;}enqueue(()->{File f=new File(modelRoot,digest+".gguf");ActivityManager am=(ActivityManager)activity.getSystemService(Activity.ACTIVITY_SERVICE);ActivityManager.MemoryInfo info=new ActivityManager.MemoryInfo();am.getMemoryInfo(info);requireLlmHeadroom(f,info);event("start","");int tokens=engine.generatePrepared(ticket,f,digest,prompt,128,text->event("token",text));event("status","Токенов: "+tokens+". Это непроверенный ответ модели, не оценка экзамена.");},()->engine.abandon(ticket));}
+    private android.os.Bundle textCall(String method,String id,android.os.Bundle data){
+        return activity.getContentResolver().call(NeuralTextProvider.uri(activity),method,id,data);
+    }
+    private android.os.Binder textSink(AtomicBoolean stop,java.util.function.Consumer<String> sink){
+        return new android.os.Binder(){
+            @Override protected boolean onTransact(int code,android.os.Parcel data,android.os.Parcel reply,int flags)throws android.os.RemoteException{
+                if(code!=NeuralTextProvider.TOKEN)return super.onTransact(code,data,reply,flags);
+                data.enforceInterface(NeuralTextProvider.DESCRIPTOR);
+                if(android.os.Binder.getCallingUid()!=android.os.Process.myUid())throw new SecurityException("Unexpected token caller");
+                String value=data.readString();
+                if(value==null||value.length()>4096)throw new IllegalArgumentException("Token limit");
+                if(!stop.get()&&!closed)sink.accept(value);
+                reply.writeNoException();return true;
+            }
+        };
+    }
+    private android.os.Bundle generateText(String op,String digest,String prompt,int limit,AtomicBoolean stop,java.util.function.Consumer<String> sink)throws IOException{
+        if(stop.get())throw new InterruptedIOException("Cancelled");
+        android.os.Bundle args=new android.os.Bundle();args.putString("digest",digest);args.putString("prompt",prompt);args.putInt("limit",limit);args.putBinder("sink",textSink(stop,sink));
+        android.os.Bundle result=textCall("generate",op,args);
+        if(stop.get()||result==null||!result.getBoolean("ok"))throw new IOException("Text generation failed");
+        return result;
+    }
+    @JavascriptInterface public synchronized void generate(String digest,String prompt){
+        if(!AudioCatalog.hash(digest)||!packagedLlm()||closed||busy.get()){event("status","Выбери модель; дождись завершения предыдущей операции.");return;}
+        final String op=newSpeechId();final AtomicBoolean stop=new AtomicBoolean();textId=op;textStop=stop;
+        enqueue(()->{event("start","");android.os.Bundle result=generateText(op,digest,prompt,128,stop,t->event("token",t));event("status","Токенов: "+result.getInt("tokens")+". Это непроверенный ответ модели, не оценка экзамена.");},()->{if(op.equals(textId))textId=null;});
+    }
     /** Tagged stream for experimental review; never writes progress or grades. */
-    @JavascriptInterface public void generateTutor(String digest,String prompt,String id){
+    @JavascriptInterface public synchronized void generateTutor(String digest,String prompt,String id){
         if(id==null||!id.matches("[tk][0-9a-f]{24}"))return;
         final String prefix=id.startsWith("k")?"knowledge-":"tutor-";
-        if(!AudioCatalog.hash(digest)||!LocalModel.available()||closed||busy.get()){event(prefix+"fail:"+id,"");return;}
-        final GenerationControl.Ticket ticket;
-        try{ticket=engine.prepare();}catch(IllegalStateException e){event(prefix+"fail:"+id,"");return;}
+        if(!AudioCatalog.hash(digest)||!packagedLlm()||closed||busy.get()){event(prefix+"fail:"+id,"");return;}
+        final String op=newSpeechId();final AtomicBoolean stop=new AtomicBoolean();textId=op;textStop=stop;
         final AtomicBoolean terminal=new AtomicBoolean();
         enqueue(()->{
-            File f=new File(modelRoot,digest+".gguf");ActivityManager am=(ActivityManager)activity.getSystemService(Activity.ACTIVITY_SERVICE);
-            ActivityManager.MemoryInfo info=new ActivityManager.MemoryInfo();am.getMemoryInfo(info);
-            requireLlmHeadroom(f,info);
             event(prefix+"start:"+id,"");
-            int tokens=engine.generatePrepared(ticket,f,digest,prompt,256,t->event(prefix+"token:"+id,t));
-            terminal.set(true);event(prefix+((engine.wasCancelled(ticket)||tokens<=0)?"fail:":"done:")+id,"");
-        },()->{engine.abandon(ticket);if(!terminal.getAndSet(true))event(prefix+"fail:"+id,"");});
+            generateText(op,digest,prompt,256,stop,t->event(prefix+"token:"+id,t));
+            if(!stop.get()){terminal.set(true);event(prefix+"done:"+id,"");}
+        },()->{if(op.equals(textId))textId=null;if(!terminal.getAndSet(true))event(prefix+"fail:"+id,"");});
     }
-    @JavascriptInterface public boolean gecAvailable(){return GecModelStore.bundled(activity);}
+    @JavascriptInterface public boolean gecAvailable(){return GecModelStore.packaged(activity);}
     @JavascriptInterface public synchronized void reviewGec(String input,String id){
         if(id==null||!id.matches("g[0-9a-f]{24}"))return;
         if(closed||busy.get()||!gecAvailable()||input==null||input.length()>1024){event("gec-fail:"+id,"");return;}
-        final AtomicBoolean stop=new AtomicBoolean(false);gecStop=stop;
+        final String op=newSpeechId();final AtomicBoolean stop=new AtomicBoolean();textId=op;textStop=stop;
         final AtomicBoolean terminal=new AtomicBoolean(false);
         enqueue(()->{
-            File dir=GecModelStore.ensure(activity,stop::get);
-            try(GecEngine gec=new GecEngine(dir)){
-                String answer=gec.propose(input,stop::get);
-                if(!stop.get()){terminal.set(true);event("gec-done:"+id,answer);}
-            }
-        },()->{if(!terminal.getAndSet(true))event("gec-fail:"+id,"");});
+            if(stop.get())return;
+            android.os.Bundle args=new android.os.Bundle();args.putString("input",input);
+            android.os.Bundle result=textCall("gec",op,args);
+            if(!stop.get()&&result!=null&&result.getBoolean("ok")){terminal.set(true);event("gec-done:"+id,result.getString("value",""));}
+        },()->{if(op.equals(textId))textId=null;if(!terminal.getAndSet(true))event("gec-fail:"+id,"");});
     }
     private void releasePlayer(){if(player!=null){try{player.release();}catch(RuntimeException ignored){}player=null;}if(playerFile!=null){playerFile.delete();playerFile=null;}}
     private String newSpeechId(){return UUID.randomUUID().toString().replace("-","");}
@@ -142,7 +160,7 @@ public final class LocalTools {
             }finally{if(!success.get())f.delete();}
         },()->{if(id.equals(speechId))speechId=null;if(!success.get()){event("neural-speech-status","Синтез отменён или недоступен.");if(!turn.isEmpty())event("voice-tts-fail:"+turn,"Cancelled or unavailable");}});
     }
-    @JavascriptInterface public synchronized void cancel(){engine.cancel();gecStop.set(true);neuralStop.set(true);recordStop.set(true);String id=speechId;activity.runOnUiThread(this::releasePlayer);if(id!=null)SPEECH_CANCEL.execute(()->{try{speechCall("cancel",id,null);}catch(RuntimeException ignored){}});}
+    @JavascriptInterface public synchronized void cancel(){textStop.set(true);neuralStop.set(true);recordStop.set(true);String tid=textId; if(tid!=null)TEXT_CANCEL.execute(()->{try{textCall("cancel",tid,null);}catch(RuntimeException ignored){}});String id=speechId;activity.runOnUiThread(this::releasePlayer);if(id!=null)SPEECH_CANCEL.execute(()->{try{speechCall("cancel",id,null);}catch(RuntimeException ignored){}});}
     @JavascriptInterface public void recognizeLocal(String language){if(!closed)speech.start(language);}
     @JavascriptInterface public void stopLocalSpeech(){speech.stop();}
     void pause(){event("voice-abort","");speech.stop();cancel();}

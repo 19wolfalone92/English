@@ -1,0 +1,100 @@
+package com.wolfie.english;
+
+import android.app.ActivityManager;
+import android.content.*;
+import android.database.Cursor;
+import android.net.Uri;
+import android.os.*;
+import java.io.*;
+import java.util.LinkedHashSet;
+import java.util.concurrent.atomic.AtomicBoolean;
+
+/** Private text worker. WebView never loads the Qwen/ONNX execution runtimes.
+ * One admitted heavy operation; synchronous bounded token callback; no network or progress writes.
+ * Cancellation before admission and during generation is fail-closed. */
+public final class NeuralTextProvider extends ContentProvider {
+ private static final Object LOCK=new Object();
+ private static final LinkedHashSet<String> CANCELLED=new LinkedHashSet<>();
+ private static Operation active;
+ static final String DESCRIPTOR="com.wolfie.english.NeuralTextSink";
+ static final int TOKEN=IBinder.FIRST_CALL_TRANSACTION;
+ private static final class Operation {
+  final String id; final AtomicBoolean stopped=new AtomicBoolean();
+  LocalModel model;
+  Operation(String id){this.id=id;}
+ }
+ static Uri uri(Context c){return Uri.parse("content://"+c.getPackageName()+".neural-text");}
+ static Bundle reply(boolean ok,String value){Bundle b=new Bundle();b.putBoolean("ok",ok);b.putString("value",value);return b;}
+ @Override public boolean onCreate(){return true;}
+ private static void cancel(String id){
+  synchronized(LOCK){
+   if(active!=null&&id.equals(active.id)){active.stopped.set(true);if(active.model!=null)active.model.cancel();}
+   else {CANCELLED.add(id);while(CANCELLED.size()>32)CANCELLED.remove(CANCELLED.iterator().next());}
+  }
+ }
+ @Override public void onTrimMemory(int level){
+  super.onTrimMemory(level);
+  if(level==ComponentCallbacks2.TRIM_MEMORY_RUNNING_CRITICAL||level>=ComponentCallbacks2.TRIM_MEMORY_COMPLETE){
+   synchronized(LOCK){if(active!=null){active.stopped.set(true);if(active.model!=null)active.model.cancel();}}
+  }
+ }
+ private static void token(IBinder sink,String value){
+  if(value==null||value.length()>4096)throw new IllegalArgumentException("Token limit");
+  Parcel data=Parcel.obtain(),response=Parcel.obtain();
+  try{data.writeInterfaceToken(DESCRIPTOR);data.writeString(value);
+   if(!sink.transact(TOKEN,data,response,0))throw new IllegalStateException("Sink unavailable");
+   response.readException();
+  }catch(RemoteException ex){throw new IllegalStateException("Sink disconnected");}
+  finally{data.recycle();response.recycle();}
+ }
+ private static void requireHeadroom(Context c,File model)throws IOException{
+  if(!model.isFile())throw new IOException("Model unavailable");
+  ActivityManager am=(ActivityManager)c.getSystemService(Context.ACTIVITY_SERVICE);
+  ActivityManager.MemoryInfo info=new ActivityManager.MemoryInfo();am.getMemoryInfo(info);
+  long required=model.length()+768L*1024*1024+Math.max(0L,info.threshold);
+  android.util.Log.i("WolfieMemoryGate","available="+info.availMem+" threshold="+info.threshold+" model="+model.length()+" required="+required+" low="+info.lowMemory);
+  if(info.lowMemory||info.availMem<required)throw new IOException("Insufficient available RAM");
+ }
+ @Override public Bundle call(String method,String id,Bundle args){
+  Context c=getContext();
+  if(c==null||Binder.getCallingUid()!=android.os.Process.myUid()||id==null||!id.matches("[0-9a-f]{32}"))return reply(false,"Rejected");
+  if("identity".equals(method)){Bundle b=reply(true,"");b.putInt("pid",android.os.Process.myPid());return b;}
+  if("cancel".equals(method)){cancel(id);return reply(true,"");}
+  if(!"gec".equals(method)&&!"generate".equals(method))return reply(false,"Unknown operation");
+  Operation op=new Operation(id);
+  synchronized(LOCK){
+   if(CANCELLED.remove(id))return reply(false,"Cancelled");
+   if(active!=null)return reply(false,"Text engine busy");
+   active=op;
+  }
+  android.util.Log.i("WolfieTextProcess","operation="+method+" pid="+android.os.Process.myPid());
+  try{
+   if(args==null||op.stopped.get())return reply(false,"Cancelled or missing input");
+   if("gec".equals(method)){
+    String input=args.getString("input");
+    if(input==null||input.length()>1024)return reply(false,"Invalid input");
+    File dir=GecModelStore.ensure(c,op.stopped::get);
+    try(GecEngine gec=new GecEngine(dir)){
+     String value=gec.propose(input,op.stopped::get);
+     return op.stopped.get()?reply(false,"Cancelled"):reply(true,value);
+    }
+   }
+   String digest=args.getString("digest"),prompt=args.getString("prompt");
+   int limit=args.getInt("limit",0);IBinder sink=args.getBinder("sink");
+   if(!AudioCatalog.hash(digest)||prompt==null||limit<1||limit>256||sink==null)return reply(false,"Invalid generation arguments");
+   File f=new File(new File(c.getFilesDir(),"local-models"),digest+".gguf");
+   requireHeadroom(c,f);
+   LocalModel model=new LocalModel();GenerationControl.Ticket ticket;
+   synchronized(LOCK){if(op.stopped.get())return reply(false,"Cancelled");op.model=model;ticket=model.prepare();}
+   int count=model.generatePrepared(ticket,f,digest,prompt,limit,t->{if(op.stopped.get())return;token(sink,t);});
+   if(op.stopped.get()||model.wasCancelled(ticket)||count<=0)return reply(false,"Cancelled or empty");
+   Bundle result=reply(true,"");result.putInt("tokens",count);return result;
+  }catch(Exception|LinkageError ex){return reply(false,ex.getClass().getSimpleName());}
+  finally{synchronized(LOCK){if(active==op)active=null;}}
+ }
+ @Override public Cursor query(Uri u,String[] p,String s,String[] a,String o){throw new UnsupportedOperationException();}
+ @Override public String getType(Uri u){return null;}
+ @Override public Uri insert(Uri u,ContentValues v){throw new UnsupportedOperationException();}
+ @Override public int delete(Uri u,String s,String[] a){throw new UnsupportedOperationException();}
+ @Override public int update(Uri u,ContentValues v,String s,String[] a){throw new UnsupportedOperationException();}
+}

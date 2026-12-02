@@ -45,7 +45,7 @@ jobs:
           from nltk.translate.gleu_score import corpus_gleu
           root=pathlib.Path('jfleg-external/test');ev=pathlib.Path('evidence')
           src=(root/'test.src').read_text().splitlines();refs=[(root/f'test.ref{i}').read_text().splitlines() for i in range(4)]
-          assert len(src)==754 and all(len(r)==len(src) for r in refs)
+          assert len(src)==747 and all(len(r)==len(src) for r in refs)
           def norm(s):return ' '.join(unicodedata.normalize('NFKC',s).casefold().split())
           course='\n'.join(norm(p.read_text(errors='replace')) for folder in ['data','research','app/src/main/assets','app/src/androidTest/assets'] for p in pathlib.Path(folder).rglob('*') if p.is_file() and p.suffix in ('.js','.json','.txt','.md','.tsv','.csv'))
           selection=[dict(index=i,input=src[i],references=[r[i] for r in refs],local_exact_substring=norm(src[i]) in course) for i in np.linspace(0,len(src)-1,50,dtype=int)]

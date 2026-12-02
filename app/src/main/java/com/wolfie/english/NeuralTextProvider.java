@@ -8,6 +8,7 @@ import android.os.*;
 import java.io.*;
 import java.util.LinkedHashSet;
 import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.ScheduledThreadPoolExecutor;
 
 /** Private text worker. WebView never loads the Qwen/ONNX execution runtimes.
  * One admitted heavy operation; synchronous bounded token callback; no network or progress writes.
@@ -16,6 +17,27 @@ public final class NeuralTextProvider extends ContentProvider {
  private static final Object LOCK=new Object();
  private static final LinkedHashSet<String> CANCELLED=new LinkedHashSet<>();
  private static Operation active;
+ private static boolean quarantined;
+ private static final ScheduledThreadPoolExecutor GEC_TIMER=new ScheduledThreadPoolExecutor(1,r->{Thread t=new Thread(r,"wolfie-gec-deadline");t.setDaemon(true);return t;});
+ static {GEC_TIMER.setRemoveOnCancelPolicy(true);}
+ private static boolean textWorker(Context c){
+  String expected=c.getPackageName()+":neural_text";
+  if(Build.VERSION.SDK_INT>=28)return expected.equals(android.app.Application.getProcessName());
+  try(InputStream in=new FileInputStream("/proc/self/cmdline")){
+   ByteArrayOutputStream name=new ByteArrayOutputStream();int n;
+   while(name.size()<256&&(n=in.read())>0)name.write(n);
+   return expected.equals(name.toString("UTF-8"));
+  }catch(IOException ex){return false;}
+ }
+ private static void expireGec(Operation op){
+  synchronized(LOCK){
+   if(active!=op)return;
+   // Fail closed; do not admit work into a process with unresolved native execution.
+   quarantined=true;op.stopped.set(true);
+   android.util.Log.e("WolfieGecDeadline","Native GEC deadline exceeded; terminating only text worker pid="+android.os.Process.myPid());
+   android.os.Process.killProcess(android.os.Process.myPid());
+  }
+ }
  static final String DESCRIPTOR="com.wolfie.english.NeuralTextSink";
  static final int TOKEN=IBinder.FIRST_CALL_TRANSACTION;
  private static final class Operation {
@@ -67,12 +89,13 @@ public final class NeuralTextProvider extends ContentProvider {
   if(!"gec".equals(method)&&!"generate".equals(method))return reply(false,"Unknown operation");
   Operation op=new Operation(id);
   synchronized(LOCK){
+   if(quarantined)return reply(false,"Text worker quarantined");
    if(CANCELLED.remove(id))return reply(false,"Cancelled");
    if(active!=null)return reply(false,"Text engine busy");
    active=op;
   }
   android.util.Log.i("WolfieTextProcess","operation="+method+" pid="+android.os.Process.myPid());
-  IBinder owner=null;boolean linked=false;
+  IBinder owner=null;boolean linked=false;GecDeadline deadline=null;
   IBinder.DeathRecipient death=()->disconnect(op);
   try{
    if(args==null||op.stopped.get())return reply(false,"Cancelled or missing input");
@@ -86,6 +109,11 @@ public final class NeuralTextProvider extends ContentProvider {
     String input=args.getString("input");
     if(input==null||input.length()>1024)return reply(false,"Invalid input");
     long operation=PerfTrace.now();long store=PerfTrace.now();File dir=GecModelStore.ensure(c,op.stopped::get);PerfTrace.end("gec_store",store);
+    if(!textWorker(c))return reply(false,"Unexpected text process");
+    // Only the private debuggable instrumentation caller can shorten the timer.
+    // QA/release always use the reviewed production bound; model-store publication is outside the kill window.
+    boolean test=(c.getApplicationInfo().flags&android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE)!=0&&args.getBoolean("cp89_test_deadline",false);
+    deadline=new GecDeadline(GEC_TIMER,test?1L:GecDeadline.LIMIT_MS,()->expireGec(op));
     long load=PerfTrace.now();try(GecEngine gec=new GecEngine(dir)){
      PerfTrace.end("gec_load",load);long inference=PerfTrace.now();String value=gec.propose(input,op.stopped::get);PerfTrace.end("gec_inference",inference);PerfTrace.end("gec_complete",operation);
      return op.ownerDead.get()?reply(false,"Client disconnected"):op.stopped.get()?reply(false,"Cancelled"):reply(true,value);
@@ -103,7 +131,12 @@ public final class NeuralTextProvider extends ContentProvider {
    if(op.stopped.get()||model.wasCancelled(ticket)||count<=0)return reply(false,"Cancelled or empty");
    PerfTrace.end("qwen_complete",operation);PerfTrace.count("qwen_tokens",count);Bundle result=reply(true,"");result.putInt("tokens",count);return result;
   }catch(Exception|LinkageError ex){return reply(false,op.ownerDead.get()?"Client disconnected":ex.getClass().getSimpleName());}
-  finally{if(linked&&owner!=null){try{owner.unlinkToDeath(death,0);}catch(java.util.NoSuchElementException ignored){}}synchronized(LOCK){if(active==op)active=null;}}
+  finally{
+   // Invalidate the operation under LOCK before cancelling the timer: a stale expiry cannot kill its successor.
+   synchronized(LOCK){if(active==op)active=null;}
+   if(deadline!=null)deadline.close();
+   if(linked&&owner!=null){try{owner.unlinkToDeath(death,0);}catch(java.util.NoSuchElementException ignored){}}
+  }
  }
  @Override public Cursor query(Uri u,String[] p,String s,String[] a,String o){throw new UnsupportedOperationException();}
  @Override public String getType(Uri u){return null;}

@@ -58,7 +58,7 @@ public final class LocalTools {
         if(busy.get()){cancel();event("voice-abort","");event("status","Операция отменена: недостаточно свободной памяти. Повтори после освобождения памяти.");}
     }
     private android.os.Bundle textCall(String method,String id,android.os.Bundle data){
-        return activity.getContentResolver().call(NeuralTextProvider.uri(activity),method,id,data);
+        return NeuralTextClient.call(activity,method,id,data);
     }
     private android.os.Binder textSink(AtomicBoolean stop,java.util.function.Consumer<String> sink){
         return new android.os.Binder(){
@@ -113,8 +113,10 @@ public final class LocalTools {
         enqueue(()->{
             if(stop.get())return;
             android.os.Bundle args=new android.os.Bundle();args.putString("input",input);args.putBinder("owner",new android.os.Binder());
-            android.os.Bundle result=textCall("gec",op,args);
+            android.os.Bundle result;
+            try{result=textCall("gec",op,args);}catch(RuntimeException ex){result=null;}
             if(!stop.get()&&result!=null&&result.getBoolean("ok")){terminal.set(true);event("gec-done:"+id,result.getString("value",""));}
+            else if(!stop.get()&&result==null)event("status","Грамматический модуль остановлен. Исходная фраза не изменена; повтори проверку вручную.");
         },()->{if(op.equals(textId))textId=null;if(!terminal.getAndSet(true))event("gec-fail:"+id,"");});
     }
     private void releasePlayer(){if(player!=null){try{player.release();}catch(RuntimeException ignored){}player=null;}if(playerFile!=null){playerFile.delete();playerFile=null;}}

@@ -12,7 +12,7 @@ import static org.junit.Assert.*;
 @RunWith(AndroidJUnit4.class)
 public class NeuralTextLeaseTest {
  private static String id(){return UUID.randomUUID().toString().replace("-","");}
- private static Bundle call(Context c,String m,String id,Bundle args){return c.getContentResolver().call(NeuralTextProvider.uri(c),m,id,args);}
+ private static Bundle call(Context c,String m,String id,Bundle args){return NeuralTextClient.call(c,m,id,args);}
  private static final Uri PROBE=Uri.parse("content://com.wolfie.english.test.lease-probe");
  @Test public void actualRemoteOwnerDeathCancelsQwenAndAllowsRecovery()throws Exception{
   Context c=InstrumentationRegistry.getInstrumentation().getTargetContext();

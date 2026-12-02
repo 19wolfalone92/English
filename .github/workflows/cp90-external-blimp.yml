@@ -183,9 +183,9 @@ jobs:
                 std::unique_ptr<llama_sampler,decltype(&llama_sampler_free)> sampler(nullptr,llama_sampler_free);
                 if(constrained){
                   const char* grammar=R"gbnf(root ::= "{" ws "\"choice\"" ws ":" ws choice ws "}"
-ws ::= " "?
-choice ::= "1" | "2"
-)gbnf";
+          ws ::= " "?
+          choice ::= "1" | "2"
+          )gbnf";
                   sampler.reset(llama_sampler_chain_init(llama_sampler_chain_default_params()));
                   if(!sampler)throw std::runtime_error("chain");
                   auto* g=llama_sampler_init_grammar(llama_model_get_vocab(model.get()),grammar,"root");if(!g)throw std::runtime_error("grammar");llama_sampler_chain_add(sampler.get(),g);

@@ -1,0 +1,247 @@
+name: CP89 Android native bounded KV snapshot differential
+on:
+  push:
+    branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
+    paths: ['.github/workflows/cp89-qwen-snapshot-android.yml']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 7417b5a7c9f1e94887f403519a917fa95d09f6fc
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ggml-org/llama.cpp
+          ref: a7a98e0fffed794396b3fbad4dcdbbc184963645
+          path: native-source
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@07976c6290703d34c16d382cb36445f98bb43b1f
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0 emulator'
+          log-accepted-android-sdk-licenses: 'false'
+      - name: Install pinned native toolchain and emulator system
+        run: |
+          set -euo pipefail
+          sdkmanager --install 'ndk;27.2.12479018' 'cmake;3.22.1' 'system-images;android-36;google_apis_ps16k;x86_64' 'cmdline-tools;22.0'
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libpulse0
+          test -c /dev/kvm
+          sudo chmod a+rw /dev/kvm
+      - name: Prepare frozen prompts and verified original Qwen model
+        run: |
+          set -euo pipefail
+          mkdir evidence
+          git -C native-source rev-parse HEAD | tee evidence/native-commit.txt
+          test "$(cat evidence/native-commit.txt)" = a7a98e0fffed794396b3fbad4dcdbbc184963645
+          lscpu > evidence/cpu.txt
+          free -m > evidence/host-memory.txt
+          curl --fail --silent --show-error --location --retry 2 --max-time 240 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/872f8a96064a1242ac3a3359cad77c3042548405/qwen2.5-0.5b-instruct-q4_k_m.gguf' -o "$RUNNER_TEMP/model.gguf"
+          printf '%s  %s\n' 74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db "$RUNNER_TEMP/model.gguf" | sha256sum -c | tee evidence/model-verified.txt
+          python - <<'PY'
+          import json,pathlib
+          a=json.loads(pathlib.Path('app/src/androidTest/assets/cp88-qwen-ab.json').read_text())
+          assert len(a)==6
+          seq=[0,0,1,2,3,4,5,5,1]
+          lines=[]
+          for i,j in enumerate(seq):
+              r=a[j];assert '\n' not in r['full'] and '\t' not in r['full']
+              lines.append(f"{i+1}:{r['id']}\t{r['key']}\t{r['full']}")
+          pathlib.Path('evidence/frozen-prompts.tsv').write_text('\n'.join(lines)+'\n')
+          PY
+      - name: Build exact upstream native comparison harness
+        run: |
+          set -euo pipefail
+          mkdir harness
+          cat > harness/CMakeLists.txt <<'CMAKE'
+          cmake_minimum_required(VERSION 3.16)
+          project(wolfie_prefix_ab LANGUAGES C CXX)
+          set(CMAKE_CXX_STANDARD 17)
+          set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
+          set(GGML_NATIVE OFF CACHE BOOL "" FORCE)
+          set(GGML_OPENMP OFF CACHE BOOL "" FORCE)
+          set(GGML_CUDA OFF CACHE BOOL "" FORCE)
+          set(LLAMA_CURL OFF CACHE BOOL "" FORCE)
+          set(LLAMA_BUILD_TOOLS OFF CACHE BOOL "" FORCE)
+          set(LLAMA_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+          set(LLAMA_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
+          add_subdirectory(../native-source llama)
+          add_executable(wolfie_prefix_ab main.cpp)
+          target_link_libraries(wolfie_prefix_ab PRIVATE llama log)
+          target_link_options(wolfie_prefix_ab PRIVATE "-Wl,-z,max-page-size=16384" "-Wl,-z,common-page-size=16384")
+          CMAKE
+          cat > harness/main.cpp <<'CPP'
+          #include <llama.h>
+          #include <sys/resource.h>
+          #include <algorithm>
+          #include <chrono>
+          #include <fstream>
+          #include <iostream>
+          #include <memory>
+          #include <stdexcept>
+          #include <string>
+          #include <vector>
+          using Clock=std::chrono::steady_clock;
+          static double ms(Clock::time_point t){return std::chrono::duration<double,std::milli>(Clock::now()-t).count();}
+          static std::string hex(const std::string& s){const char* h="0123456789abcdef";std::string r;for(unsigned char c:s){r+=h[c>>4];r+=h[c&15];}return r;}
+          static std::vector<llama_token> tokenize(llama_model* m,const std::string& user){
+              auto v=llama_model_get_vocab(m);auto tmpl=llama_model_chat_template(m,nullptr);if(!tmpl)throw std::runtime_error("template");
+              llama_chat_message msgs[]={{"system","You are an English tutor. Give concise explanations in Russian or English as requested. Do not claim to grade exams."},{"user",user.c_str()}};
+              std::vector<char> f(16384);int n=llama_chat_apply_template(tmpl,msgs,2,true,f.data(),f.size());if(n<=0||n>(int)f.size())throw std::runtime_error("format");
+              std::vector<llama_token> tok(768);n=llama_tokenize(v,f.data(),n,tok.data(),tok.size(),true,true);if(n<=0||n+128>1024)throw std::runtime_error("context");tok.resize(n);return tok;
+          }
+          static void run(llama_context* ctx,llama_token* tok,int n,int batch){
+              for(int i=0;i<n;i+=batch)if(llama_decode(ctx,llama_batch_get_one(tok+i,std::min(batch,n-i)))!=0)throw std::runtime_error("decode");
+              llama_synchronize(ctx);
+          }
+          int main(int argc,char** argv){
+            try{
+              if(argc!=4)throw std::runtime_error("args: model prompt-tsv mode");
+              std::string mode=argv[3];bool cache=mode=="cache64";int batch=mode=="batch128"?128:64;
+              if(!cache&&mode!="batch128"&&mode!="baseline64")throw std::runtime_error("mode");
+              llama_backend_init();auto mp=llama_model_default_params();mp.n_gpu_layers=0;mp.use_mmap=true;
+              std::unique_ptr<llama_model,decltype(&llama_model_free)> model(llama_model_load_from_file(argv[1],mp),llama_model_free);if(!model)throw std::runtime_error("model");
+              auto cp=llama_context_default_params();cp.n_ctx=1024;cp.n_batch=batch;cp.n_ubatch=batch/2;cp.n_threads=2;cp.n_threads_batch=2;
+              std::unique_ptr<llama_context,decltype(&llama_free)> ctx(nullptr,llama_free);
+              std::vector<llama_token> prev;std::vector<uint8_t> snapshot;constexpr size_t cap=16*1024*1024;
+              std::ifstream in(argv[2]);std::string line;if(!in)throw std::runtime_error("input");
+              std::cout<<"case\tkey\tmode\tprompt_tokens\treused\tcontext_ms\tprefill_ms\tfirst_ms\ttotal_ms\tgenerated\ttokens\toutput_hex\trestore_ms\tsave_ms\tsnapshot_bytes\n";
+              int rows=0;while(std::getline(in,line)){
+                auto a=line.find('\t'),b=line.find('\t',a+1);if(a==std::string::npos||b==std::string::npos)throw std::runtime_error("tsv");
+                auto id=line.substr(0,a),key=line.substr(a+1,b-a-1),prompt=line.substr(b+1);auto tok=tokenize(model.get(),prompt);
+                auto start=Clock::now();ctx.reset(llama_init_from_model(model.get(),cp));if(!ctx)throw std::runtime_error("ctx");
+                double context=ms(start);size_t common=0;double restore=0,save=0;
+                if(cache&&!prev.empty()&&!snapshot.empty()){
+                  // Never reuse generated tokens or final prompt logits. Recompute final prompt token.
+                  while(common<prev.size()&&common+1<tok.size()&&prev[common]==tok[common])++common;
+                  // Preserve the exact original prefill chunk boundaries; never reuse an incomplete chunk.
+                  common=(common/(size_t)batch)*(size_t)batch;
+                  if(common>0){auto st=Clock::now();
+                    if(llama_state_seq_set_data(ctx.get(),snapshot.data(),snapshot.size(),0)!=snapshot.size())throw std::runtime_error("KV restore");
+                    if(!llama_memory_seq_rm(llama_get_memory(ctx.get()),0,(llama_pos)common,-1))throw std::runtime_error("KV partial remove");
+                    restore=ms(st);
+                  }
+                }
+                auto prefill=Clock::now();run(ctx.get(),tok.data()+common,(int)(tok.size()-common),batch);double pp=ms(prefill);
+                std::unique_ptr<llama_sampler,decltype(&llama_sampler_free)> sampler(llama_sampler_init_greedy(),llama_sampler_free);if(!sampler)throw std::runtime_error("sampler");
+                std::vector<llama_token> generated;std::string output;double first=-1;
+                for(int i=0;i<128;i++){auto t=llama_sampler_sample(sampler.get(),ctx.get(),-1);if(first<0)first=ms(start);if(llama_vocab_is_eog(llama_model_get_vocab(model.get()),t))break;generated.push_back(t);
+                  char p[4096];int n=llama_token_to_piece(llama_model_get_vocab(model.get()),t,p,sizeof(p),0,false);if(n<0||n>(int)sizeof(p))throw std::runtime_error("piece");output.append(p,n);if(i+1<128)run(ctx.get(),&t,1,1);
+                }
+                if(cache){
+                  auto st=Clock::now();size_t keep=((tok.size()-1)/(size_t)batch)*(size_t)batch;
+                  if(!llama_memory_seq_rm(llama_get_memory(ctx.get()),0,(llama_pos)keep,-1))throw std::runtime_error("KV trim before snapshot");
+                  size_t size=llama_state_seq_get_size(ctx.get(),0);if(size==0||size>cap)throw std::runtime_error("KV snapshot cap");
+                  snapshot.resize(size);if(llama_state_seq_get_data(ctx.get(),snapshot.data(),snapshot.size(),0)!=size)throw std::runtime_error("KV snapshot size");
+                  save=ms(st);
+                }
+                double total=ms(start);
+                std::cout<<id<<'\t'<<key<<'\t'<<mode<<'\t'<<tok.size()<<'\t'<<common<<'\t'<<context<<'\t'<<pp<<'\t'<<first<<'\t'<<total<<'\t'<<generated.size()<<'\t';
+                for(size_t i=0;i<generated.size();i++){if(i)std::cout<<',';std::cout<<generated[i];}std::cout<<'\t'<<hex(output)<<'\t'<<restore<<'\t'<<save<<'\t'<<snapshot.size()<<'\n'<<std::flush;
+                prev=tok;++rows;ctx.reset();
+              }
+              if(rows!=9)throw std::runtime_error("row count");
+              ctx.reset();model.reset();llama_backend_free();struct rusage usage{};getrusage(RUSAGE_SELF,&usage);std::cerr<<"PEAK_RSS_KIB="<<usage.ru_maxrss<<'\n';return 0;
+            }catch(const std::exception& e){std::cerr<<"FAIL "<<e.what()<<'\n';return 1;}
+          }
+          CPP
+          ndk="$ANDROID_HOME/ndk/27.2.12479018"
+          "$ANDROID_HOME/cmake/3.22.1/bin/cmake" -S harness -B bench-build -G Ninja -DCMAKE_MAKE_PROGRAM="$ANDROID_HOME/cmake/3.22.1/bin/ninja" -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE="$ndk/build/cmake/android.toolchain.cmake" -DANDROID_ABI=x86_64 -DANDROID_PLATFORM=android-24 -DANDROID_STL=c++_shared -DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON 2>&1 | tee evidence/configure.txt
+          "$ANDROID_HOME/cmake/3.22.1/bin/cmake" --build bench-build --target wolfie_prefix_ab -j 4 2>&1 | tee evidence/build.txt
+          test -x bench-build/wolfie_prefix_ab
+          cp harness/main.cpp evidence/harness.cpp
+          cp bench-build/CMakeCache.txt evidence/
+      - name: Launch genuine Android 16KiB 4GiB guest and verify executable alignment
+        run: |
+          set -euo pipefail
+          export ANDROID_USER_HOME="$RUNNER_TEMP/wolfie-android-user"
+          export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          printf '%s\n' "ANDROID_USER_HOME=$ANDROID_USER_HOME" "ANDROID_AVD_HOME=$ANDROID_AVD_HOME" >> "$GITHUB_ENV"
+          unset ANDROID_SDK_HOME
+          printf 'no\n' | "$ANDROID_HOME/cmdline-tools/22.0/bin/avdmanager" create avd -n wolfie16k -k 'system-images;android-36;google_apis_ps16k;x86_64' -p "$ANDROID_AVD_HOME/wolfie16k.avd" --force
+          grep -Fx 'target=android-36' "$ANDROID_AVD_HOME/wolfie16k.ini"
+          qemu="$ANDROID_HOME/emulator/qemu/linux-x86_64/qemu-system-x86_64"
+          bundled="$(find "$ANDROID_HOME/emulator/lib64" -type d -print | sort | paste -sd: -)"
+          LD_LIBRARY_PATH="$bundled" ldd "$qemu" > evidence/qemu-ldd.txt
+          if grep -F 'not found' evidence/qemu-ldd.txt; then exit 1; fi
+          "$ANDROID_HOME/emulator/emulator" -accel-check | tee evidence/accel.txt
+          adb start-server
+          "$ANDROID_HOME/emulator/emulator" -avd wolfie16k -port 5554 -no-window -no-audio -no-snapshot -gpu swiftshader -no-boot-anim -memory 4096 -cores 2 -partition-size 8192 -accel on > evidence/emulator.log 2>&1 &
+          for i in $(seq 1 150); do if [ "$(timeout 5 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)" = 1 ]; then break; fi; sleep 2; done
+          test "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1
+          adb shell getconf PAGE_SIZE | tr -d '\r' | tee evidence/page-size.txt
+          grep -Fx 16384 evidence/page-size.txt
+          adb shell getprop ro.build.version.sdk | tr -d '\r' | tee evidence/api.txt
+          grep -Fx 36 evidence/api.txt
+          adb shell getprop ro.product.cpu.abi | tee evidence/abi.txt
+          adb shell pidof system_server > evidence/system-server-before.txt
+          adb shell svc wifi disable
+          adb shell svc data disable
+          ndk="$ANDROID_HOME/ndk/27.2.12479018/toolchains/llvm/prebuilt/linux-x86_64"
+          "$ndk/bin/llvm-readelf" -lW bench-build/wolfie_prefix_ab > evidence/elf.txt
+          python - <<'PY'
+          from pathlib import Path
+          lines=[l.split() for l in Path('evidence/elf.txt').read_text().splitlines() if l.strip().startswith('LOAD ')]
+          assert lines and all(int(l[-1],16)>=16384 and int(l[1],16)%16384==int(l[2],16)%16384 for l in lines)
+          PY
+          adb shell mkdir -p /data/local/tmp/wolfie-prefix
+          adb push bench-build/wolfie_prefix_ab /data/local/tmp/wolfie-prefix/
+          adb push "$ndk/sysroot/usr/lib/x86_64-linux-android/libc++_shared.so" /data/local/tmp/wolfie-prefix/
+          adb push "$RUNNER_TEMP/model.gguf" /data/local/tmp/wolfie-prefix/
+          adb push evidence/frozen-prompts.tsv /data/local/tmp/wolfie-prefix/
+          adb shell chmod 755 /data/local/tmp/wolfie-prefix/wolfie_prefix_ab
+          adb shell sha256sum /data/local/tmp/wolfie-prefix/model.gguf | tee evidence/guest-model.sha256
+          grep -F 74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db evidence/guest-model.sha256
+      - name: Execute identical prompts in independent processes on same runner
+        run: |
+          set -euo pipefail
+          for pair in baseline64:before cache64:cache baseline64:after; do
+            mode="$(echo "$pair" | cut -d: -f1)"; name="$(echo "$pair" | cut -d: -f2)"
+            timeout 720 adb shell "cd /data/local/tmp/wolfie-prefix && LD_LIBRARY_PATH=/data/local/tmp/wolfie-prefix ./wolfie_prefix_ab model.gguf frozen-prompts.tsv $mode" > "evidence/$name.tsv" 2> "evidence/$name.stderr"
+            adb shell pidof system_server > "evidence/system-server-$name.txt"
+            cmp evidence/system-server-before.txt "evidence/system-server-$name.txt"
+          done
+          python - <<'PY'
+          import csv,json,pathlib,statistics,collections
+          p=pathlib.Path('evidence')
+          data={k:list(csv.DictReader((p/f'{k}.tsv').open(),delimiter='\t')) for k in ['before','cache','after']}
+          assert all(len(v)==9 for v in data.values())
+          out={}
+          for k,v in data.items():
+              assert [r['case'] for r in v]==[r['case'] for r in data['before']]
+              matches=[r['tokens']==b['tokens'] and r['output_hex']==b['output_hex'] for r,b in zip(v,data['before'])]
+              strict=0;valid=0;decoded=[]
+              for r in v:
+                  text=bytes.fromhex(r['output_hex']).decode('utf-8',errors='replace')
+                  try:
+                      obj=json.loads(text);valid+=isinstance(obj,dict) and set(obj)=={'id'};strict+=isinstance(obj,dict) and set(obj)=={'id'} and obj['id']==(None if r['key']=='null' else r['key'])
+                  except (ValueError,TypeError):pass
+                  decoded.append({'case':r['case'],'output':text,'key':r['key']})
+              out[k]={'rows':len(v),'token_and_text_parity':sum(matches),'strict':strict,'valid_json':valid,'median_prefill_ms':statistics.median(float(r['prefill_ms']) for r in v),'median_first_ms':statistics.median(float(r['first_ms']) for r in v),'median_total_ms':statistics.median(float(r['total_ms']) for r in v),'reused_tokens':[int(r['reused']) for r in v],'prompt_tokens':[int(r['prompt_tokens']) for r in v],'peak_rss_kib':int(next(l.split('=')[-1].strip() for l in (p/f'{k}.stderr').read_text().splitlines() if l.startswith('PEAK_RSS_KIB='))),'max_snapshot_bytes':max(int(r['snapshot_bytes']) for r in v),'median_restore_ms':statistics.median(float(r['restore_ms']) for r in v),'median_save_ms':statistics.median(float(r['save_ms']) for r in v),'outputs':decoded}
+          out['scope']='Android x86_64 16KiB 4GiB native executable, fresh context per request, bounded <=16MiB RAM-only snapshots, exact full chunks, verified model and frozen prompts; not application or physical ARM64. Repeated exact requests explicitly identifiable; cold model load excluded. No production change or physical claim.'
+          (p/'summary.json').write_text(json.dumps(out,ensure_ascii=False,indent=2))
+          print(json.dumps({k:{a:b for a,b in v.items() if a!='outputs'} for k,v in out.items() if isinstance(v,dict)},indent=2))
+          PY
+      - name: Preserve guest crash and resource diagnostics
+        if: always()
+        run: |
+          mkdir -p evidence
+          timeout 20 adb logcat -b crash -d > evidence/crash.txt 2>&1 || true
+          timeout 20 adb shell cat /proc/meminfo > evidence/memory-final.txt 2>&1 || true
+          timeout 20 adb shell pidof system_server > evidence/system-server-final.txt 2>&1 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP89-Qwen-Android-snapshot-AB
+          path: evidence/
+          if-no-files-found: warn

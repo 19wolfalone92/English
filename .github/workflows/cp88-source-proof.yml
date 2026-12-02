@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: '21bee5aeeb53096584796d9c8c9277bad4d64de1'
+          ref: '9d5e4056d0c93019b4fb9fe0f43c9ff01a788c20'
           fetch-depth: 0
           persist-credentials: false
       - name: Reproduce exact source and immutable training corpus

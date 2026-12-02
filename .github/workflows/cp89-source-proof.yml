@@ -1,0 +1,44 @@
+name: CP89 corrected source and immutable content proof
+on:
+  push:
+    branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
+    paths: ['.github/workflows/cp89-source-proof.yml']
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 7417b5a7c9f1e94887f403519a917fa95d09f6fc
+          fetch-depth: 0
+          persist-credentials: false
+      - run: |
+          set -euo pipefail
+          mkdir evidence
+          git rev-parse HEAD > evidence/source-commit.txt
+          git rev-parse HEAD^{tree} > evidence/source-tree.txt
+          test "$(cat evidence/source-tree.txt)" = 05db73684ef7616522bcd44cb2910eec7f63678c
+          git archive --format=zip --prefix=Wolfie-English-0.10.17/ HEAD > evidence/CP89-0.10.17-source.zip
+          git diff --binary --full-index 61eb634fb30a17001818883d76a4f24613130cb8 HEAD > evidence/CP89-source.patch
+          git worktree add --detach "$RUNNER_TEMP/base" 61eb634fb30a17001818883d76a4f24613130cb8
+          git -C "$RUNNER_TEMP/base" apply --check "$GITHUB_WORKSPACE/evidence/CP89-source.patch"
+          git -C "$RUNNER_TEMP/base" apply --index "$GITHUB_WORKSPACE/evidence/CP89-source.patch"
+          git -C "$RUNNER_TEMP/base" write-tree > evidence/replayed-tree.txt
+          cmp evidence/source-tree.txt evidence/replayed-tree.txt
+          git diff --exit-code 61eb634fb30a17001818883d76a4f24613130cb8 HEAD -- data research app/src/main/assets app/src/androidTest/assets app/src/main/cpp > evidence/content-freeze.diff
+          if grep -R -F 'getContentResolver().call(NeuralTextProvider.uri' app/src/main/java app/src/gecAndroidTest/java; then exit 1; fi
+          grep -F 'acquireUnstableContentProviderClient' app/src/main/java/com/wolfie/english/NeuralTextClient.java > evidence/unstable-client-proof.txt
+          node scripts/test_recovery_cp88.mjs | tee evidence/recovery-host.txt
+          node scripts/test_hybrid_102.mjs | tee evidence/hybrid-host.txt
+          node scripts/test_voice_gec_guard_cp87.mjs | tee evidence/gec-guard-host.txt
+          unzip -tq evidence/CP89-0.10.17-source.zip
+          (cd evidence; sha256sum * > SHA256SUMS; sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP89-corrected-source-proof
+          path: evidence/
+          if-no-files-found: error

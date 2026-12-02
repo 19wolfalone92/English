@@ -25,7 +25,7 @@ function advance(){if(!turn||b()?.operationBusy?.())return;
   const r=window.WOLFIE_TEACHER.analyze(turn.original);turn.rule=r.status==='supported-pattern'?r:null;
   // Explicit learner topic is the retrieval question; unrelated transcript words must not distort it.
   const question=turn.topic||turn.original+(turn.rule?'\n'+turn.rule.title:'');
-  const session=window.WOLFIE_KNOWLEDGE.prepare(question,!turn.topic&&turn.rule?{topic:turn.rule.title,level:turn.rule.level}:{});
+  const session=window.WOLFIE_KNOWLEDGE.prepare(question,!turn.topic&&turn.rule?{topic:turn.rule.title,level:turn.rule.level,verifiedRule:turn.rule.ruleId,verifiedSentence:turn.original}:{});
   if(session.status!=='ready'){finish('Недостаточно проверенных материалов. Уточни тему.','abstain');return;}
   turn.session=session;turn.stage='llm';state('llm','Qwen выбирает учебный источник…');b().generateTutor(turn.digest,session.prompt,turn.llm);
  }else if(turn.stage==='llm-idle'){

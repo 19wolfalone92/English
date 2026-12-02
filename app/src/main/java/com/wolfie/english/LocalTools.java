@@ -21,6 +21,7 @@ public final class LocalTools {
     private static final String HOST="wolfie.local.invalid";
     private static final ExecutorService WORK=new ThreadPoolExecutor(1,1,0L,TimeUnit.MILLISECONDS,new ArrayBlockingQueue<Runnable>(1));
     private final Activity activity;private final WebView web;
+    private final String cacheScope=UUID.randomUUID().toString().replace("-","");private final android.os.Binder cacheOwner=new android.os.Binder();private volatile boolean cacheUsedByUi;
     private final File audioRoot,modelRoot;
     private final OfflineSpeech speech;
     // Process-wide admission: an Activity recreation cannot enqueue a second heavy model.
@@ -75,7 +76,7 @@ public final class LocalTools {
     }
     private android.os.Bundle generateText(String op,String digest,String prompt,int limit,AtomicBoolean stop,java.util.function.Consumer<String> sink)throws IOException{
         if(stop.get())throw new InterruptedIOException("Cancelled");
-        android.os.Bundle args=new android.os.Bundle();args.putString("digest",digest);args.putString("prompt",prompt);args.putInt("limit",limit);args.putBinder("sink",textSink(stop,sink));
+        android.os.Bundle args=new android.os.Bundle();args.putString("digest",digest);args.putString("prompt",prompt);args.putInt("limit",limit);args.putBinder("sink",textSink(stop,sink));if(LocalModel.KV_CACHE_QUALIFIED){cacheUsedByUi=true;args.putString("cache_scope",cacheScope);args.putBinder("cache_owner",cacheOwner);}
         android.os.Bundle result=textCall("generate",op,args);
         if(stop.get()||result==null||!result.getBoolean("ok"))throw new IOException("Text generation failed");
         return result;
@@ -170,7 +171,7 @@ public final class LocalTools {
             }finally{if(!success.get())f.delete();}
         },()->{if(id.equals(speechId))speechId=null;if(!success.get()){event("neural-speech-status","Синтез отменён или недоступен.");if(!turn.isEmpty())event("voice-tts-fail:"+turn,"Cancelled or unavailable");}});
     }
-    @JavascriptInterface public synchronized void cancel(){importStop.set(true);textStop.set(true);neuralStop.set(true);recordStop.set(true);String tid=textId; if(tid!=null)TEXT_CANCEL.execute(()->{try{textCall("cancel",tid,null);}catch(RuntimeException ignored){}});String id=speechId;activity.runOnUiThread(this::releasePlayer);if(id!=null)SPEECH_CANCEL.execute(()->{try{speechCall("cancel",id,null);}catch(RuntimeException ignored){}});}
+    @JavascriptInterface public synchronized void cancel(){importStop.set(true);textStop.set(true);neuralStop.set(true);recordStop.set(true);String tid=textId; boolean clear=cacheUsedByUi;cacheUsedByUi=false;if(tid!=null||clear)TEXT_CANCEL.execute(()->{try{if(tid!=null)textCall("cancel",tid,null);if(clear){android.os.Bundle a=new android.os.Bundle();a.putString("cache_scope",cacheScope);a.putBinder("cache_owner",cacheOwner);textCall("clear-cache",newSpeechId(),a);}}catch(RuntimeException ignored){}});String id=speechId;activity.runOnUiThread(this::releasePlayer);if(id!=null)SPEECH_CANCEL.execute(()->{try{speechCall("cancel",id,null);}catch(RuntimeException ignored){}});}
     @JavascriptInterface public void recognizeLocal(String language){if(!closed)speech.start(language);}
     @JavascriptInterface public void stopLocalSpeech(){speech.stop();}
     void pause(){event("voice-abort","");speech.stop();cancel();}

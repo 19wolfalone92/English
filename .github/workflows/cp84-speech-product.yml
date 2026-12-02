@@ -1,4 +1,4 @@
-name: CP89 GEC deadline containment and complete runtime regression
+name: CP90 guarded KV integration and neural quality qualification
 on:
   push:
     branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
@@ -34,6 +34,10 @@ jobs:
           sha256sum app/src/androidTest/assets/cp88-*.json | tee native-evidence/cp88-frozen-exams.sha256
           node --check app/src/main/assets/teacher_voice.js
           node --check app/src/main/assets/teacher_hybrid.js
+          node scripts/test_knowledge_cp90.mjs | tee native-evidence/cp90-grounded-route.txt
+          g++ -std=c++17 -O2 -Wall -Wextra -Werror scripts/native_test/kv_snapshot_test.cpp -o "$RUNNER_TEMP/kv-test"
+          "$RUNNER_TEMP/kv-test" | tee native-evidence/cp90-kv-host.txt
+          sha256sum app/src/androidTest/assets/cp90-neural-challenge.json > native-evidence/cp90-challenge.sha256
       - name: Fetch exact reviewed llama.cpp
         uses: actions/checkout@v4
         with:
@@ -272,7 +276,7 @@ jobs:
   runtime:
     needs: build
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 80
     permissions:
       contents: read
       actions: read
@@ -420,8 +424,9 @@ jobs:
           set -euo pipefail
           adb logcat -v threadtime -s WolfiePerf:I WolfieNativeStage:I > native-evidence/cp87-neural-stage.log 2>&1 &
           echo "$!" > native-evidence/cp87-logger.pid
-          (while true; do date -u; timeout 10 adb shell ps -A -o PID,RSS,NAME | grep com.wolfie.english || true; for pid in $(timeout 10 adb shell pidof com.wolfie.english com.wolfie.english:neural_text com.wolfie.english:neural_speech 2>/dev/null | tr -d '\r'); do timeout 10 adb shell dumpsys meminfo "$pid" || true; done; timeout 10 adb shell cat /proc/meminfo || true; sleep 10; done) > native-evidence/cp87-process-memory.log 2>&1 &
+          (while true; do date -u; timeout 10 adb shell ps -A -o PID,RSS,NAME | grep com.wolfie.english || true; for pid in $(timeout 10 adb shell ps -A -o PID,NAME 2>/dev/null | tr -d '\r' | awk '$2 ~ /com[.]wolfie[.]english|sandboxed_process|privileged_process/ && $1 ~ /^[0-9]+$/ {print $1}'); do timeout 10 adb shell dumpsys meminfo "$pid" || true; done; timeout 10 adb shell cat /proc/meminfo || true; sleep 10; done) > native-evidence/cp87-process-memory.log 2>&1 &
           echo "$!" > native-evidence/cp87-memory.pid
+          timeout 20 adb shell dumpsys activity processes > native-evidence/process-associations-start.txt 2>&1 || true
       - name: Qualify real T5 and exact Unicode tokenizer in isolated instrumentation process
         run: |
           set -euo pipefail
@@ -561,6 +566,18 @@ jobs:
           adb logcat -d -s WolfieGecDeadline:I > native-evidence/cp89-gec-deadline-events.txt
           grep -F 'Native GEC deadline exceeded; terminating only text worker' native-evidence/cp89-gec-deadline-events.txt
           grep -F 'worker PID changed; main PID and progress unchanged; explicit actual GEC retry PASS' native-evidence/cp89-gec-deadline-events.txt
+      - name: Actual integrated cache token parity, lifecycle and constrained rule selection (debug opt-in only)
+        run: |
+          set -euo pipefail
+          adb shell am force-stop com.wolfie.english
+          timeout 3000 adb shell am instrument -w -e class com.wolfie.english.Cp90KvQualificationTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/cp90-kv-qualification.txt
+          grep -F 'OK (1 test)' native-evidence/cp90-kv-qualification.txt
+      - name: Preserve every CP90 prediction including failures
+        if: always()
+        run: |
+          mkdir -p native-evidence
+          timeout 20 adb exec-out run-as com.wolfie.english cat files/cp90-neural.jsonl > native-evidence/cp90-neural.jsonl 2>/dev/null || true
+          timeout 20 adb logcat -d -s WolfieNativeStage:I WolfiePerf:I > native-evidence/cp90-native-stages.txt 2>&1 || true
       - name: Export actual exam predictions and speech outputs even after failure
         if: always()
         run: |
@@ -579,10 +596,11 @@ jobs:
           timeout 20 adb logcat -b all -d -t 3000 > native-evidence/logcat.txt 2>&1 || true
           timeout 20 adb logcat -b crash -d > native-evidence/crash.txt 2>&1 || true
           timeout 20 adb shell dumpsys meminfo com.wolfie.english > native-evidence/meminfo.txt 2>&1 || true
+          timeout 20 adb shell dumpsys activity processes > native-evidence/process-associations-end.txt 2>&1 || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP89-deadline-neural-runtime-evidence
+          name: Wolfie-CP90-neural-runtime-evidence
           path: native-evidence/
           if-no-files-found: warn
 
@@ -773,8 +791,9 @@ jobs:
           adb shell 'run-as com.wolfie.english du -sk files' > native-evidence/private-storage-before.txt
           adb logcat -v threadtime -s WolfiePerf:I WolfieNativeStage:I WolfieSoak:I > native-evidence/soak-stage.log 2>&1 &
           echo "$!" > native-evidence/cp87-logger.pid
-          (while true; do date -u; timeout 10 adb shell ps -A -o PID,RSS,NAME | grep com.wolfie.english || true; for pid in $(timeout 10 adb shell pidof com.wolfie.english com.wolfie.english:neural_text com.wolfie.english:neural_speech 2>/dev/null | tr -d '\r'); do timeout 10 adb shell dumpsys meminfo "$pid" || true; done; timeout 10 adb shell cat /proc/meminfo || true; timeout 10 adb shell dumpsys cpuinfo | grep com.wolfie.english || true; sleep 15; done) > native-evidence/soak-memory-cpu.log 2>&1 &
+          (while true; do date -u; timeout 10 adb shell ps -A -o PID,RSS,NAME | grep com.wolfie.english || true; for pid in $(timeout 10 adb shell ps -A -o PID,NAME 2>/dev/null | tr -d '\r' | awk '$2 ~ /com[.]wolfie[.]english|sandboxed_process|privileged_process/ && $1 ~ /^[0-9]+$/ {print $1}'); do timeout 10 adb shell dumpsys meminfo "$pid" || true; done; timeout 10 adb shell cat /proc/meminfo || true; timeout 10 adb shell dumpsys cpuinfo | grep com.wolfie.english || true; sleep 15; done) > native-evidence/soak-memory-cpu.log 2>&1 &
           echo "$!" > native-evidence/cp87-memory.pid
+          timeout 20 adb shell dumpsys activity processes > native-evidence/process-associations-start.txt 2>&1 || true
           timeout 6600 adb shell am instrument -w -e class 'com.wolfie.english.Cp87NeuralQualificationTest#actualContinuousHundredVoiceCycles' com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/soak-instrumentation.txt
           grep -F 'OK (1 test)' native-evidence/soak-instrumentation.txt
           adb shell pidof system_server > native-evidence/system-server-post-soak.txt
@@ -797,9 +816,10 @@ jobs:
           timeout 20 adb logcat -b all -d -t 3000 > native-evidence/logcat.txt 2>&1 || true
           timeout 20 adb logcat -b crash -d > native-evidence/crash.txt 2>&1 || true
           timeout 20 adb shell dumpsys meminfo com.wolfie.english > native-evidence/meminfo.txt 2>&1 || true
+          timeout 20 adb shell dumpsys activity processes > native-evidence/process-associations-end.txt 2>&1 || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP89-deadline-soak-evidence
+          name: Wolfie-CP90-soak-evidence
           path: native-evidence/
           if-no-files-found: warn

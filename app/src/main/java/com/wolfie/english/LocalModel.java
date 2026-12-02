@@ -15,6 +15,15 @@ public final class LocalModel {
     public static boolean available(){return NativeBackend.AVAILABLE;}
     public interface Sink { void onText(String text); }
     private final GenerationControl control=new GenerationControl();
+    // Set only by private debug instrumentation. Release activation requires a later qualification decision.
+    static final boolean KV_CACHE_QUALIFIED=false;
+    private static volatile boolean cacheTouched;
+    private MessageDigest tokenTrace;private String traceHash;private int reusedTokens,snapshotBytes;
+    @SuppressWarnings("unused") private void traceNativeToken(int v){tokenTrace.update((byte)(v>>>24));tokenTrace.update((byte)(v>>>16));tokenTrace.update((byte)(v>>>8));tokenTrace.update((byte)v);}
+    @SuppressWarnings("unused") private void traceCacheStats(int reused,int bytes){reusedTokens=reused;snapshotBytes=bytes;}
+    String traceHash(){return traceHash;} int reusedTokens(){return reusedTokens;} int snapshotBytes(){return snapshotBytes;}
+    static void clearCache(){if(cacheTouched&&available())clearCacheNative();}
+    private static native void clearCacheNative();
     public GenerationControl.Ticket prepare(){return control.prepare();}
     public void cancel(){control.cancel();}
     public boolean isCancelled(){return control.isCancelled();}
@@ -51,15 +60,22 @@ public final class LocalModel {
         return generatePrepared(ticket,model,expected,prompt,maxTokens,sink);
     }
     public int generatePrepared(GenerationControl.Ticket ticket,File model,String expected,String prompt,int maxTokens,Sink sink)throws Exception{
-        control.start(ticket);
+        return generatePrepared(ticket,model,expected,prompt,maxTokens,sink,null,false,0);
+    }
+    int generatePrepared(GenerationControl.Ticket ticket,File model,String expected,String prompt,int maxTokens,Sink sink,String scope,boolean trace,int ordinalChoices)throws Exception{
+        control.start(ticket);boolean success=false;
+        if(scope!=null)cacheTouched=true;
         try{
         if(control.isCancelled())return 0;
         if(!available())throw new IOException("Native inference unavailable");if(prompt==null||prompt.trim().isEmpty()||prompt.getBytes(StandardCharsets.UTF_8).length>4096||prompt.contains("<|"))throw new IllegalArgumentException("Invalid prompt");
         if(maxTokens<1||maxTokens>256||sink==null)throw new IllegalArgumentException("Generation limits");
         if(control.isCancelled())return 0;
         long verify=PerfTrace.now();verify(model,expected,control::isCancelled);PerfTrace.end("qwen_verify",verify);if(control.isCancelled())return 0;
-        return generateNative(model.getAbsolutePath().getBytes(StandardCharsets.UTF_8),prompt.getBytes(StandardCharsets.UTF_8),maxTokens,sink);
-        }catch(InterruptedIOException e){if(control.isCancelled())return 0;throw e;}finally{control.finish(ticket);}
+        if(scope!=null&&!scope.matches("[0-9a-f]{32}"))throw new IOException("Cache scope");
+        tokenTrace=trace?MessageDigest.getInstance("SHA-256"):null;traceHash=null;reusedTokens=snapshotBytes=0;
+        int result=generateNative(model.getAbsolutePath().getBytes(StandardCharsets.UTF_8),prompt.getBytes(StandardCharsets.UTF_8),maxTokens,sink,scope==null?null:scope.getBytes(StandardCharsets.UTF_8),expected.getBytes(StandardCharsets.UTF_8),trace,ordinalChoices);
+        if(trace)traceHash=hex(tokenTrace.digest());success=result>0&&!control.isCancelled();return result;
+        }catch(InterruptedIOException e){if(control.isCancelled())return 0;throw e;}finally{tokenTrace=null;if(!success||control.isCancelled())clearCache();control.finish(ticket);}
     }
-    private native int generateNative(byte[] modelPath,byte[] prompt,int maxTokens,Sink sink);
+    private native int generateNative(byte[] modelPath,byte[] prompt,int maxTokens,Sink sink,byte[] scope,byte[] digest,boolean trace,int ordinalChoices);
 }

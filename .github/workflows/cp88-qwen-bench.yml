@@ -1,0 +1,63 @@
+name: CP88 pinned Qwen CPU prefill batch tuning (host only)
+on:
+  push:
+    branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
+    paths: ['.github/workflows/cp88-qwen-bench.yml']
+permissions:
+  contents: read
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ggml-org/llama.cpp
+          ref: a7a98e0fffed794396b3fbad4dcdbbc184963645
+          persist-credentials: false
+      - name: Verify native source and exact existing model
+        run: |
+          set -euo pipefail
+          mkdir evidence
+          git rev-parse HEAD | tee evidence/native-commit.txt
+          test "$(git rev-parse HEAD)" = a7a98e0fffed794396b3fbad4dcdbbc184963645
+          lscpu > evidence/cpu.txt
+          free -m > evidence/host-memory.txt
+          curl --fail --silent --show-error --location --retry 2 --max-time 240 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/872f8a96064a1242ac3a3359cad77c3042548405/qwen2.5-0.5b-instruct-q4_k_m.gguf' -o "$RUNNER_TEMP/model.gguf"
+          printf '%s  %s\n' 74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db "$RUNNER_TEMP/model.gguf" | sha256sum -c | tee evidence/model-verified.txt
+      - name: Build exact upstream CPU benchmark
+        run: |
+          set -euo pipefail
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=ON -DGGML_CUDA=OFF -DLLAMA_CURL=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF -DLLAMA_BUILD_TOOLS=ON 2>&1 | tee evidence/configure.txt
+          cmake --build build --target llama-bench -j 4 2>&1 | tee evidence/build.txt
+          test -x build/bin/llama-bench
+          cp build/CMakeCache.txt evidence/
+          build/bin/llama-bench --help > evidence/benchmark-help.txt 2>&1
+      - name: Compare controlled settings on one runner with complete samples
+        run: |
+          set -euo pipefail
+          for pair in 64:32 128:64 256:128; do
+            b="${pair%:*}"; u="${pair#*:}"
+            for t in 2 4; do
+              /usr/bin/time -v -o "evidence/rss-$b-$u-$t.txt" build/bin/llama-bench -m "$RUNNER_TEMP/model.gguf" -ngl 0 -b "$b" -ub "$u" -t "$t" -p 256,512 -n 32 -r 3 -o json > "evidence/result-$b-$u-$t.json" 2> "evidence/stderr-$b-$u-$t.txt"
+            done
+          done
+          python - <<'PY'
+          import json, pathlib
+          p=pathlib.Path('evidence')
+          rows=[]
+          for f in sorted(p.glob('result-*.json')):
+              a=json.loads(f.read_text()); assert len(a)==3,(f,len(a))
+              for r in a:
+                  assert r['avg_ts']>0 and len(r['samples_ns'])==3
+                  rows.append({k:r[k] for k in ('n_batch','n_ubatch','n_threads','n_prompt','n_gen','avg_ns','avg_ts','samples_ns','samples_ts')})
+          assert len(rows)==18
+          (p/'summary.json').write_text(json.dumps(rows,indent=2))
+          print('18 benchmark rows, 54 measured samples, host CPU only')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP88-Qwen-CPU-benchmark
+          path: evidence/
+          if-no-files-found: warn

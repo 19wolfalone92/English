@@ -96,7 +96,7 @@ public final class MainActivity extends Activity {
                 retry.setText("Интерфейс остановлен. Восстановить сохранённый урок и черновик. Незавершённый разбор не будет запущен автоматически.");
                 retry.setOnClickListener(v->{retry.setEnabled(false);recreate();});
                 setContentView(retry);
-                android.util.Log.w("WolfieRenderer","Renderer gone; crash="+detail.didCrash()+"; write lease closed; explicit restart required");
+                android.util.Log.w("WolfieRenderer","Renderer gone; crash="+(android.os.Build.VERSION.SDK_INT>=26&&detail.didCrash())+"; write lease closed; explicit restart required");
                 return true;
             }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {

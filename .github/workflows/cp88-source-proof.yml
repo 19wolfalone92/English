@@ -1,0 +1,47 @@
+name: CP88 source identity and frozen course proof
+on:
+  push:
+    branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
+    paths: ['.github/workflows/cp88-source-proof.yml']
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '21bee5aeeb53096584796d9c8c9277bad4d64de1'
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Reproduce exact source and immutable training corpus
+        run: |
+          set -euo pipefail
+          mkdir evidence
+          git rev-parse HEAD > evidence/source-commit.txt
+          git rev-parse HEAD^{tree} > evidence/source-tree.txt
+          git archive --format=zip --prefix=Wolfie-English-0.10.16/ HEAD > evidence/CP88-0.10.16-source.zip
+          git diff --binary --full-index '7ae2e99085d7502c6924c23e4ea940eadf57fdd1' HEAD > evidence/CP88-source.patch
+          git worktree add --detach "$RUNNER_TEMP/base" '7ae2e99085d7502c6924c23e4ea940eadf57fdd1'
+          git -C "$RUNNER_TEMP/base" apply --check "$GITHUB_WORKSPACE/evidence/CP88-source.patch"
+          git -C "$RUNNER_TEMP/base" apply --index "$GITHUB_WORKSPACE/evidence/CP88-source.patch"
+          git -C "$RUNNER_TEMP/base" write-tree > evidence/reproduced-tree.txt
+          cmp evidence/source-tree.txt evidence/reproduced-tree.txt
+          git diff --exit-code '7ae2e99085d7502c6924c23e4ea940eadf57fdd1' HEAD -- data research > evidence/content-freeze.diff
+          git diff --name-only '7ae2e99085d7502c6924c23e4ea940eadf57fdd1' HEAD -- app/src/main/assets > evidence/changed-executable-assets.txt
+          printf '%s\n' app/src/main/assets/app.js app/src/main/assets/context.js app/src/main/assets/foundations.js app/src/main/assets/local_tools.js app/src/main/assets/progress.js app/src/main/assets/study.js app/src/main/assets/teacher_voice.js > "$RUNNER_TEMP/expected"
+          cmp "$RUNNER_TEMP/expected" evidence/changed-executable-assets.txt
+          node scripts/test_recovery_cp88.mjs | tee evidence/recovery-host.txt
+          node scripts/test_hybrid_102.mjs | tee evidence/hybrid-host.txt
+          node scripts/test_voice_gec_guard_cp87.mjs | tee evidence/voice-guard-host.txt
+          node scripts/test_progress_99.mjs "$RUNNER_TEMP/base/app/src/main/assets" app/src/main/assets | tee evidence/progress-compatibility.txt
+          sha256sum app/src/androidTest/assets/cp88-*.json > evidence/frozen-exams.sha256
+          unzip -tq evidence/CP88-0.10.16-source.zip
+          (cd evidence; sha256sum * > SHA256SUMS; sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP88-source-proof
+          path: evidence/
+          if-no-files-found: error

@@ -35,6 +35,19 @@ function reviewDeterministic(original){
  return {status:'composed-pattern',original,correction:chunks.join(''),ruleId:'independent-clause-composition',explanation:clauses.filter(c=>c.result.status==='supported-pattern').map(c=>c.result.explanation).join(' ')+' Остальные фрагменты не проверены полностью.',clauses,scope:'local-clause-patterns-only'};
 }
 const known=r=>r?.status==='supported-pattern'||r?.status==='composed-pattern';
+// Voice history is automatic, unlike explicit text-mode review. Preserve the
+// original unless an existing independently checked rule supports a correction.
+// A lexical heuristic is never sufficient to promote a neural proposal.
+function reviewVoiceGec(original,candidate){
+ if(!validText(original,500)||!validText(candidate,1500))return {status:'invalid',gradeAllowed:false};
+ const norm=s=>s.normalize('NFC').trim().replace(/\s+/gu,' ');
+ const rule=reviewDeterministic(original);
+ const supported=known(rule)&&validText(rule.correction,500)&&semanticScreen(original,rule.correction).passes;
+ const screen=semanticScreen(original,candidate);
+ if(supported)return {status:norm(candidate)===norm(rule.correction)?'corroborated':'rule-supported',proposal:rule.correction,rule,gradeAllowed:false};
+ const unchanged=norm(candidate)===norm(original);
+ return {status:unchanged?'unchanged':screen.passes?'unverified':'semantic-risk',proposal:original,gradeAllowed:false};
+}
 function prepare(original,profile={}){
  if(!validText(original,500))return {status:'unsupported',reason:'Введите одно предложение до 500 символов.'};
  original=original.trim();const deterministic=reviewDeterministic(original);
@@ -60,5 +73,5 @@ function review(session,raw){
 }
 // Sessions are isolated from cancelled or late model output. A truncated JSON response is rejected.
 function createSessionManager(){let active=null;return {begin(id,session){if(active||!/^t[0-9a-f]{24}$/.test(id)||session?.status!=='ready')return false;active={id,session,raw:'',started:false};return true;},start(id){if(active?.id!==id)return false;active.started=true;return true;},token(id,chunk){if(active?.id!==id||!active.started||typeof chunk!=='string')return false;if(active.raw.length+chunk.length>3000){active.raw='';active.started=false;return false;}active.raw+=chunk;return true;},finish(id,ok){if(active?.id!==id)return null;const a=active;active=null;return ok&&a.started?review(a.session,a.raw):{status:'unavailable',deterministic:a.session.deterministic,gradeAllowed:false};},cancel(){active=null;},busy(){return active!==null;}};}
-window.WOLFIE_HYBRID={prepare,review,semanticScreen,reviewDeterministic,createSessionManager};
+window.WOLFIE_HYBRID={prepare,review,semanticScreen,reviewDeterministic,reviewVoiceGec,createSessionManager};
 })();

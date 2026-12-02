@@ -1,4 +1,4 @@
-name: CP87 instrumented integrated product and neural exam
+name: CP87 guarded voice history full integration and active-duration soak
 on:
   push:
     branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
@@ -24,6 +24,14 @@ jobs:
         with:
           packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
           log-accepted-android-sdk-licenses: 'false'
+      - name: Verify automatic voice GEC policy and unchanged hybrid protocol
+        run: |
+          set -euo pipefail
+          mkdir -p native-evidence
+          node scripts/test_voice_gec_guard_cp87.mjs | tee native-evidence/voice-gec-guard.txt
+          node scripts/test_hybrid_102.mjs | tee native-evidence/hybrid-protocol.txt
+          node --check app/src/main/assets/teacher_voice.js
+          node --check app/src/main/assets/teacher_hybrid.js
       - name: Fetch exact reviewed llama.cpp
         uses: actions/checkout@v4
         with:
@@ -331,9 +339,9 @@ jobs:
           mkdir -p "$ANDROID_AVD_HOME"
           printf '%s\n' "ANDROID_USER_HOME=$ANDROID_USER_HOME" "ANDROID_AVD_HOME=$ANDROID_AVD_HOME" >> "$GITHUB_ENV"
           printf 'HOME=%s\nANDROID_USER_HOME=%s\nANDROID_AVD_HOME=%s\nANDROID_SDK_HOME=%s\n' "$HOME" "$ANDROID_USER_HOME" "$ANDROID_AVD_HOME" "${ANDROID_SDK_HOME:-unset}" | tee native-evidence/avd-env.txt
-          image='system-images;android-35;google_apis_playstore_ps16k;x86_64'
+          image='system-images;android-36;google_apis_ps16k;x86_64'
           sdkmanager --sdk_root="$ANDROID_HOME" --install "$image" 2>&1 | tee native-evidence/image-install.txt
-          image_dir="$ANDROID_HOME/system-images/android-35/google_apis_playstore_ps16k/x86_64"
+          image_dir="$ANDROID_HOME/system-images/android-36/google_apis_ps16k/x86_64"
           test -f "$image_dir/package.xml"
           test -s "$image_dir/system.img"
           manager="$(realpath "$(command -v avdmanager)")"
@@ -346,7 +354,7 @@ jobs:
           cp "$ANDROID_AVD_HOME/wolfie16k.ini" native-evidence/avd.ini
           cp "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini" native-evidence/avd-config.ini
           grep -Fx "path=$ANDROID_AVD_HOME/wolfie16k.avd" native-evidence/avd.ini
-          grep -F 'system-images/android-35/google_apis_playstore_ps16k/x86_64' native-evidence/avd-config.ini
+          grep -F 'system-images/android-36/google_apis_ps16k/x86_64' native-evidence/avd-config.ini
           "$manager" list avd | tee native-evidence/avdmanager-list.txt
           "$ANDROID_HOME/emulator/emulator" -list-avds | tee native-evidence/avds-created.txt
           grep -Fx wolfie16k native-evidence/avds-created.txt
@@ -394,7 +402,7 @@ jobs:
           adb shell getconf PAGE_SIZE | tr -d '\r' | tee native-evidence/page-size.txt
           grep -Fx 16384 native-evidence/page-size.txt
           adb shell getprop ro.build.version.sdk | tr -d '\r' | tee native-evidence/api.txt
-          grep -Fx 35 native-evidence/api.txt
+          grep -Fx 36 native-evidence/api.txt
           adb shell input keyevent 82
           adb shell svc wifi disable
           adb shell svc data disable
@@ -551,7 +559,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP87-neural-exam-runtime-evidence
+          name: Wolfie-CP87-guarded-neural-runtime-evidence
           path: native-evidence/
           if-no-files-found: warn
 
@@ -627,9 +635,9 @@ jobs:
           mkdir -p "$ANDROID_AVD_HOME"
           printf '%s\n' "ANDROID_USER_HOME=$ANDROID_USER_HOME" "ANDROID_AVD_HOME=$ANDROID_AVD_HOME" >> "$GITHUB_ENV"
           printf 'HOME=%s\nANDROID_USER_HOME=%s\nANDROID_AVD_HOME=%s\nANDROID_SDK_HOME=%s\n' "$HOME" "$ANDROID_USER_HOME" "$ANDROID_AVD_HOME" "${ANDROID_SDK_HOME:-unset}" | tee native-evidence/avd-env.txt
-          image='system-images;android-35;google_apis_playstore_ps16k;x86_64'
+          image='system-images;android-36;google_apis_ps16k;x86_64'
           sdkmanager --sdk_root="$ANDROID_HOME" --install "$image" 2>&1 | tee native-evidence/image-install.txt
-          image_dir="$ANDROID_HOME/system-images/android-35/google_apis_playstore_ps16k/x86_64"
+          image_dir="$ANDROID_HOME/system-images/android-36/google_apis_ps16k/x86_64"
           test -f "$image_dir/package.xml"
           test -s "$image_dir/system.img"
           manager="$(realpath "$(command -v avdmanager)")"
@@ -642,7 +650,7 @@ jobs:
           cp "$ANDROID_AVD_HOME/wolfie16k.ini" native-evidence/avd.ini
           cp "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini" native-evidence/avd-config.ini
           grep -Fx "path=$ANDROID_AVD_HOME/wolfie16k.avd" native-evidence/avd.ini
-          grep -F 'system-images/android-35/google_apis_playstore_ps16k/x86_64' native-evidence/avd-config.ini
+          grep -F 'system-images/android-36/google_apis_ps16k/x86_64' native-evidence/avd-config.ini
           "$manager" list avd | tee native-evidence/avdmanager-list.txt
           "$ANDROID_HOME/emulator/emulator" -list-avds | tee native-evidence/avds-created.txt
           grep -Fx wolfie16k native-evidence/avds-created.txt
@@ -690,7 +698,7 @@ jobs:
           adb shell getconf PAGE_SIZE | tr -d '\r' | tee native-evidence/page-size.txt
           grep -Fx 16384 native-evidence/page-size.txt
           adb shell getprop ro.build.version.sdk | tr -d '\r' | tee native-evidence/api.txt
-          grep -Fx 35 native-evidence/api.txt
+          grep -Fx 36 native-evidence/api.txt
           adb shell input keyevent 82
           adb shell svc wifi disable
           adb shell svc data disable
@@ -733,7 +741,7 @@ jobs:
           timeout 300 adb shell am instrument -w -e class com.wolfie.english.SpeechProductIntegrationTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/speech-product.txt
           grep -F 'OK (1 test)' native-evidence/speech-product.txt
           adb logcat -d -s WolfieSpeechProduct:I | tee native-evidence/speech-product-output.txt
-      - name: One continuous 100-cycle real voice session (60-minute minimum)
+      - name: One continuous minimum 100 real voice cycles AND 60 minutes active session
         run: |
           set -euo pipefail
           adb shell am force-stop com.wolfie.english
@@ -769,6 +777,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP87-soak-evidence
+          name: Wolfie-CP87-guarded-soak-evidence
           path: native-evidence/
           if-no-files-found: warn

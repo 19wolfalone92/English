@@ -26,6 +26,8 @@ public class VoiceTutorQualificationTest {
    waitFor(s,"document.querySelector('#voice-tutor').dataset.voiceState==='complete'");
    assertEquals("true",js(s,"JSON.parse(WolfieAndroid.loadProgress()).voiceLast.transcript==="+org.json.JSONObject.quote(transcript)));
    assertEquals("true",js(s,"JSON.parse(WolfieAndroid.loadProgress()).voiceLast.status==='ungraded'"));
+   // This human PCM fixture contains no independently supported grammatical error.
+   assertEquals("true",js(s,"JSON.parse(WolfieAndroid.loadProgress()).voiceLast.proposal==="+org.json.JSONObject.quote(transcript)));
    assertEquals("true",js(s,"['rule:article-sound','rule:phonetic-article'].includes(JSON.parse(WolfieAndroid.loadProgress()).voiceLast.source)"));
    android.util.Log.i("WolfieVoiceCycle","Actual human PCM via provider (NOT MIC); WebView GEC/Qwen/Piper playback/save: "+js(s,"JSON.parse(WolfieAndroid.loadProgress()).voiceLast"));
   }

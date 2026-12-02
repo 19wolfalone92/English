@@ -73,7 +73,9 @@ public class Cp87NeuralQualificationTest {
   try(ActivityScenario<MainActivity>s=ActivityScenario.launch(MainActivity.class)){
    waitFor(s,"document.readyState==='complete' && document.querySelector('#local-tools-button') && window.WOLFIE_VOICE && window.WOLFIE_LOCAL");
    js(s,"document.querySelector('#local-tools-button').click();true");waitFor(s,"document.querySelector('#voice-process') && document.querySelector('#local-model-select').options.length>0");
-   for(int i=1;i<=100;i++){
+   // Both gates must pass: 100 cycles AND 60 minutes of active work.
+   for(int i=1;i<=100||SystemClock.elapsedRealtime()-session<3600000;i++){
+    assertTrue("Bounded session cycle limit",i<=240);
     long start=SystemClock.elapsedRealtime();JSONObject row=new JSONObject().put("cycle",i);
     try{
      String transcript=asr(c,new File(c.getFilesDir(),"cp84-human.pcm"));assertTrue(transcript.contains("gospel"));

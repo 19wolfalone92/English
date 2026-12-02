@@ -1,0 +1,37 @@
+name: CP88 acceptance export and original criteria continuity
+on:
+  push:
+    branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
+    paths: ['.github/workflows/cp88-acceptance-export.yml']
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 7c22694ed1cdeeb36e5c4791a3ce58b239642d94
+          persist-credentials: false
+      - run: |
+          set -euo pipefail
+          mkdir evidence
+          cp docs/recovery/cp88/acceptance-33.csv evidence/CP88-acceptance-33.csv
+          cp docs/recovery/cp88/revision126-ledger.json evidence/revision126-ledger.json
+          python - <<'PY'
+          import csv,collections,json,pathlib
+          a=list(csv.DictReader(open('docs/recovery/cp87/acceptance-33.csv')))
+          b=list(csv.DictReader(open('evidence/CP88-acceptance-33.csv')))
+          assert len(a)==len(b)==33 and len({x['id'] for x in b})==33
+          assert all(all(x[k]==y[k] for k in x) for x,y in zip(a,b))
+          c=collections.Counter(x['CP88_status'] for x in b)
+          assert c=={'PASS':7,'PARTIAL':18,'FAIL':4,'NOT TESTED':1,'UNVERIFIED':2,'BLOCKED':1}
+          pathlib.Path('evidence/matrix-verification.json').write_text(json.dumps({'original_fields_preserved':True,'criteria':len(b),'counts':dict(c)},indent=2))
+          PY
+          (cd evidence; sha256sum * > SHA256SUMS; sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Wolfie-CP88-acceptance-export
+          path: evidence/
+          if-no-files-found: error

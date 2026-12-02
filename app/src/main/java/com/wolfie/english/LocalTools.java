@@ -94,7 +94,13 @@ public final class LocalTools {
         final AtomicBoolean terminal=new AtomicBoolean();
         enqueue(()->{
             event(prefix+"start:"+id,"");
-            generateText(op,digest,prompt,256,stop,t->event(prefix+"token:"+id,t));
+            // The knowledge UI parses a complete bounded JSON object; streaming each
+            // piece through WebView adds JNI/DOM scheduling with no visible benefit.
+            if(id.startsWith("k")){
+                StringBuilder answer=new StringBuilder();
+                generateText(op,digest,prompt,256,stop,t->{synchronized(answer){if(answer.length()+t.length()>500)throw new IllegalArgumentException("Knowledge answer limit");answer.append(t);}});
+                if(!stop.get()){synchronized(answer){event(prefix+"token:"+id,answer.toString());}}
+            }else generateText(op,digest,prompt,256,stop,t->event(prefix+"token:"+id,t));
             if(!stop.get()){terminal.set(true);event(prefix+"done:"+id,"");}
         },()->{if(op.equals(textId))textId=null;if(!terminal.getAndSet(true))event(prefix+"fail:"+id,"");});
     }

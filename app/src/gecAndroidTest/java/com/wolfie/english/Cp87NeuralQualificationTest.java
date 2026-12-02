@@ -65,6 +65,12 @@ public class Cp87NeuralQualificationTest {
   for(String voice:voices){String op=id();Bundle args=new Bundle();args.putString("voice",voice);args.putString("text",phrase);long start=SystemClock.elapsedRealtime();Bundle v=c.getContentResolver().call(NeuralSpeechProvider.uri(c),"tts",op,args);File wav=NeuralSpeechProvider.io(c,op,"wav");boolean ok=v!=null&&v.getBoolean("ok")&&wav.isFile()&&wav.length()>44;JSONObject row=new JSONObject().put("group","tts").put("id",voice).put("input",phrase).put("ok",ok).put("bytes",wav.length()).put("ms",SystemClock.elapsedRealtime()-start);if(ok){File dest=new File(c.getFilesDir(),"cp87-"+voice+".wav");if(!wav.renameTo(dest))throw new IOException("TTS output rename");}else{failures++;wav.delete();}write(report,row);}
   assertEquals("All cases must execute actual inference; semantic scores separate",0,failures);
  }
+ @Test public void actualNewBlindGecAndPromptAB()throws Exception{
+  Context c=ctx();File report=new File(c.getFilesDir(),"cp88-exam.jsonl");if(report.exists()&&!report.delete())throw new IOException("Report exists");int failures=0;
+  JSONArray g=asset("cp88-gec-blind.json");for(int i=0;i<g.length();i++){JSONObject x=g.getJSONObject(i),row=runGec(c,"cp88_blind_"+x.getString("kind"),x.getString("id"),x.getString("input"),x.getString("key"));write(report,row);if(!row.getBoolean("ok"))failures++;}
+  JSONArray q=asset("cp88-qwen-ab.json");for(int i=0;i<q.length();i++){JSONObject x=q.getJSONObject(i);String[] variants=i%2==0?new String[]{"full","compact"}:new String[]{"compact","full"};for(String v:variants){JSONObject row=runQwen(c,"cp88_ab_"+v,new JSONObject().put("id",x.getString("id")).put("task",x.getString(v)).put("key",x.getString("key")));write(report,row);if(!row.getBoolean("ok"))failures++;}}
+  assertEquals("Actual execution only; exact-answer scoring separate",0,failures);
+ }
  private static String js(ActivityScenario<MainActivity>s,String code)throws Exception{return DeviceQualificationTest.js(s,code);}
  private static void waitFor(ActivityScenario<MainActivity>s,String expr)throws Exception{long end=SystemClock.elapsedRealtime()+240000;do{if("true".equals(js(s,"Boolean("+expr+")")))return;String state=js(s,"document.querySelector('#voice-tutor')?.dataset.voiceState");if(java.util.Arrays.asList("\"failed\"","\"abstain\"","\"save-failed\"").contains(state))fail("Voice terminal failure: "+state);Thread.sleep(250);}while(SystemClock.elapsedRealtime()<end);fail("Voice condition timeout");}
  @Test public void actualContinuousHundredVoiceCycles()throws Exception{

@@ -28,6 +28,7 @@ public final class MainActivity extends Activity {
     private WebView webView;
     private LocalTools localTools;
     private ProgressVault progress;
+    private final RendererWriteGate rendererWrites=new RendererWriteGate();
     private String pendingBackup;
     private static final int EXPORT_REQUEST=1043, IMPORT_REQUEST=1044;
     private TextToSpeech tts;
@@ -73,23 +74,29 @@ public final class MainActivity extends Activity {
         webView.getSettings().setAllowUniversalAccessFromFileURLs(false);
         webView.addJavascriptInterface(new Bridge(), "WolfieAndroid");
         localTools=new LocalTools(this,webView);
+        final LocalTools installedTools=localTools;
+        final WebView installedView=webView;
         webView.addJavascriptInterface(localTools,"WolfieLocal");
         webView.setWebViewClient(new WebViewClient() {
             @Override public android.webkit.WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
-                return localTools.intercept(request);
+                return rendererWrites.isOpen()?installedTools.intercept(request):null;
             }
             @Override public boolean onRenderProcessGone(WebView view, android.webkit.RenderProcessGoneDetail detail) {
-                if(view!=webView)return false;
-                if(localTools!=null)localTools.close();
+                if(view!=installedView)return false;
+                if(view!=webView)return true;
+                rendererWrites.close(); // finish or reject outstanding writes before retiring this renderer
+                pendingBackup=null;
+                if(tts!=null)tts.stop();
+                installedTools.close();
                 view.removeJavascriptInterface("WolfieLocal");view.removeJavascriptInterface("WolfieAndroid");
                 if(view.getParent() instanceof android.view.ViewGroup)((android.view.ViewGroup)view.getParent()).removeView(view);
                 view.destroy();webView=null;
                 // Do not automatically replay a heavy turn or spin in a crash loop.
                 android.widget.Button retry=new android.widget.Button(MainActivity.this);
-                retry.setText("Интерфейс остановлен. Нажми для безопасного перезапуска");
-                retry.setOnClickListener(v->recreate());
+                retry.setText("Интерфейс остановлен. Восстановить сохранённый урок и черновик. Незавершённый разбор не будет запущен автоматически.");
+                retry.setOnClickListener(v->{retry.setEnabled(false);recreate();});
                 setContentView(retry);
-                android.util.Log.w("WolfieRenderer","Renderer gone; explicit restart required");
+                android.util.Log.w("WolfieRenderer","Renderer gone; crash="+detail.didCrash()+"; write lease closed; explicit restart required");
                 return true;
             }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
@@ -140,9 +147,9 @@ public final class MainActivity extends Activity {
     private final class Bridge {
         @JavascriptInterface public String loadProgress() { return progress.load(); }
         @JavascriptInterface public String progressStatus() { return progress.status(); }
-        @JavascriptInterface public void saveProgress(String data) { progress.save(data,false); }
-        @JavascriptInterface public boolean saveProgressVerified(String data) { return progress.save(data,false); }
-        @JavascriptInterface public boolean restoreProgress(String data) { return progress.save(data,true); }
+        @JavascriptInterface public void saveProgress(String data) { rendererWrites.write(()->progress.save(data,false)); }
+        @JavascriptInterface public boolean saveProgressVerified(String data) { return rendererWrites.write(()->progress.save(data,false)); }
+        @JavascriptInterface public boolean restoreProgress(String data) { return rendererWrites.write(()->progress.save(data,true)); }
         @JavascriptInterface public String progressHash(String data) {
             if(data==null)return "";
             byte[] raw=data.getBytes(StandardCharsets.UTF_8);
@@ -151,6 +158,7 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public void exportProgress(String data) {
             if(data==null||data.getBytes(StandardCharsets.UTF_8).length>10_000_000){runOnUiThread(()->backupStatus("Backup too large"));return;}
             runOnUiThread(()->{
+                if(!rendererWrites.isOpen())return;
                 pendingBackup=data;
                 Intent intent=new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)
                     .setType("application/json").putExtra(Intent.EXTRA_TITLE,"wolfie-progress.json");
@@ -160,6 +168,7 @@ public final class MainActivity extends Activity {
         }
         @JavascriptInterface public void importProgress() {
             runOnUiThread(()->{
+                if(!rendererWrites.isOpen())return;
                 Intent intent=new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*");
                 try{startActivityForResult(intent,IMPORT_REQUEST);}
                 catch(ActivityNotFoundException e){backupStatus("Document picker unavailable");}
@@ -167,6 +176,7 @@ public final class MainActivity extends Activity {
         }
         @JavascriptInterface public void setDarkMode(boolean dark) {
             runOnUiThread(() -> {
+                if(!rendererWrites.isOpen())return;
                 setSystemBarIconMode(dark);
                 int background = dark ? Color.rgb(12, 21, 37) : Color.rgb(245, 248, 255);
                 if(webView!=null)webView.setBackgroundColor(background);
@@ -181,7 +191,7 @@ public final class MainActivity extends Activity {
             if (text == null || text.length() > 250 || !ttsInitialized || tts == null) return;
             Locale locale = speechLocale(languageTag);
             runOnUiThread(() -> {
-                if (configureTts(locale)) tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "wolfie-speech");
+                if (rendererWrites.isOpen()&&configureTts(locale)) tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "wolfie-speech");
             });
         }
         @JavascriptInterface public boolean isSpeechAvailable() { return isSpeechAvailableFor("en-US"); }
@@ -194,6 +204,7 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public void recognizeSpeechFor(String languageTag) {
             Locale locale = speechLocale(languageTag);
             runOnUiThread(() -> {
+                if(!rendererWrites.isOpen())return;
                 Intent voice = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
                 voice.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
                 voice.putExtra(RecognizerIntent.EXTRA_LANGUAGE, locale.toLanguageTag());
@@ -211,6 +222,7 @@ public final class MainActivity extends Activity {
 
     @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
+        if(!rendererWrites.isOpen())return;
         if(localTools!=null&&localTools.result(requestCode,resultCode,data))return;
         if (requestCode == EXPORT_REQUEST || requestCode == IMPORT_REQUEST) {
             if(resultCode!=RESULT_OK||data==null||data.getData()==null){pendingBackup=null;backupStatus("Cancelled");return;}
@@ -262,6 +274,7 @@ public final class MainActivity extends Activity {
         super.onPause();
     }
     @Override protected void onDestroy() {
+        rendererWrites.close();
         if(localTools!=null)localTools.close();
         if (webView != null) { webView.removeJavascriptInterface("WolfieLocal"); webView.removeJavascriptInterface("WolfieAndroid"); webView.destroy(); webView=null; }
         if (tts != null) { tts.stop(); tts.shutdown(); }

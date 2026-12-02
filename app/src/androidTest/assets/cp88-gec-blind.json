@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cp88-g01",
+    "kind": "clean",
+    "input": "The envelope was sealed before noon.",
+    "key": "The envelope was sealed before noon."
+  },
+  {
+    "id": "cp88-g02",
+    "kind": "clean",
+    "input": "Neither of the lamps is working.",
+    "key": "Neither of the lamps is working."
+  },
+  {
+    "id": "cp88-g03",
+    "kind": "clean",
+    "input": "They had already left when the ferry arrived.",
+    "key": "They had already left when the ferry arrived."
+  },
+  {
+    "id": "cp88-g04",
+    "kind": "clean",
+    "input": "I wish I lived closer to the coast.",
+    "key": "I wish I lived closer to the coast."
+  },
+  {
+    "id": "cp88-g05",
+    "kind": "clean",
+    "input": "Could you tell me where the pharmacy is?",
+    "key": "Could you tell me where the pharmacy is?"
+  },
+  {
+    "id": "cp88-g06",
+    "kind": "clean",
+    "input": "We need some information about the permit.",
+    "key": "We need some information about the permit."
+  },
+  {
+    "id": "cp88-g07",
+    "kind": "error",
+    "input": "The carpenter have finished the shelf.",
+    "key": "The carpenter has finished the shelf."
+  },
+  {
+    "id": "cp88-g08",
+    "kind": "error",
+    "input": "We was waiting near the canal.",
+    "key": "We were waiting near the canal."
+  },
+  {
+    "id": "cp88-g09",
+    "kind": "error",
+    "input": "Did she took the green umbrella?",
+    "key": "Did she take the green umbrella?"
+  },
+  {
+    "id": "cp88-g10",
+    "kind": "error",
+    "input": "She is interested on marine biology.",
+    "key": "She is interested in marine biology."
+  },
+  {
+    "id": "cp88-g11",
+    "kind": "error",
+    "input": "I look forward to meet your colleagues.",
+    "key": "I look forward to meeting your colleagues."
+  },
+  {
+    "id": "cp88-g12",
+    "kind": "error",
+    "input": "If I had known the address, I would have went there.",
+    "key": "If I had known the address, I would have gone there."
+  }
+]

@@ -38,6 +38,9 @@ extern "C" JNIEXPORT jint JNICALL Java_com_wolfie_english_LocalModel_generateNat
   llama_chat_message msgs[]={{"system","You are an English tutor. Give concise explanations in Russian or English as requested. Do not claim to grade exams."},{"user",user.c_str()}};
   std::vector<char> formatted(16384);int n=llama_chat_apply_template(tmpl,msgs,2,true,formatted.data(),formatted.size());if(n<=0||n>static_cast<int>(formatted.size()))throw std::runtime_error("chat template unsupported or too large");
   std::vector<llama_token> tokens(768);n=llama_tokenize(vocab,formatted.data(),n,tokens.data(),tokens.size(),true,true);if(n<=0||n+maxTokens>1024)throw std::runtime_error("context limit");tokens.resize(n);
+#ifdef __ANDROID__
+  __android_log_print(ANDROID_LOG_INFO,"WolfieNativeStage","prompt-tokens=%d ctx=%u batch=%u ubatch=%u threads=%u",n,(unsigned)cp.n_ctx,(unsigned)cp.n_batch,(unsigned)cp.n_ubatch,threads);
+#endif
   W_STAGE("prefill-batch64-ubatch32");W_STAGE("prefill");for(int i=0;i<n;i+=64){if(abort_decode(&state))return 0;if(llama_decode(ctx.get(),llama_batch_get_one(tokens.data()+i,std::min(64,n-i)))!=0)throw std::runtime_error("prompt decode failed");}
   W_STAGE("prefill-ready");std::unique_ptr<llama_sampler,decltype(&llama_sampler_free)> sampler(llama_sampler_init_greedy(),llama_sampler_free);if(!sampler)throw std::runtime_error("sampler failed");Utf8Stream stream;int count=0;
   while(count<maxTokens&&!abort_decode(&state)){

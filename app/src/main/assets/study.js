@@ -22,7 +22,7 @@ const icons={
 };
 const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function mount(view,api){
- const {unit,store,save,onExit,onExam,speak,voiceAvailable,voiceLocale,getReviewItems,onReview}=api;
+ const {unit,store,save,onExit,onExam,speak,voiceAvailable,voiceLocale,getReviewItems,onReview,resumeStage=null,resumeContext=false}=api;
  store.study=store.study||{};
  const log=store.study[unit.id]||(store.study[unit.id]={done:{},answers:{},time:{},assessment:{}});
  log.done=log.done||{};log.answers=log.answers||{};log.time=log.time||{};log.assessment=log.assessment||{};
@@ -33,7 +33,7 @@ function mount(view,api){
  const measured=key=>Number.isSafeInteger(log.activeTimeMsV1[key])&&log.activeTimeMsV1[key]>=0?log.activeTimeMsV1[key]:0;
  const displayTime=ms=>Math.floor(ms/60000)+' мин ' + Math.floor(ms/1000)%60+' с';
  function panel(key,title,html){
-  stop();if(key!=='speaking')window.WOLFIE_SPEECH_CALLBACK=null;
+  stop();window.WOLFIE_RECOVERY?.setLesson('legacy-stage',unit.id,key);if(key!=='speaking')window.WOLFIE_SPEECH_CALLBACK=null;
   view.innerHTML='<div class="study-wrap"><button id="study-back" class="secondary" type="button">← План дня</button><h1>'+title+'</h1><div class="study-panel-content">'+html+'</div><p class="study-time">Оценка активного времени: <b id="study-clock">'+displayTime(measured(key))+'</b></p></div>';
   view.querySelector('#study-back').onclick=home;
   const marker=view.querySelector('#study-clock');
@@ -42,7 +42,7 @@ function mount(view,api){
  }
  function complete(key){log.done[key]=true;log.completedAt=log.completedAt||{};log.completedAt[key]=Date.now();save();home();}
  function home(){
-  stop();window.WOLFIE_SPEECH_CALLBACK=null;
+  stop();window.WOLFIE_RECOVERY?.setLesson('legacy-study',unit.id);window.WOLFIE_SPEECH_CALLBACK=null;
   const done=learningStages.filter(x=>log.done[x.key]).length;
   const examEnabled=done===learningStages.length;
   const examDone=!!log.done.exam;
@@ -61,7 +61,7 @@ function mount(view,api){
   view.querySelectorAll('[data-study]').forEach(b=>b.onclick=()=>open(b.dataset.study));
  }
  function open(key){if(key==='exam'){if(!learningStages.every(x=>log.done[x.key]))return;stop();onExam();return;}window.WOLFIE_STUDY_TASKS.open({key,unit,log,view,panel,complete,esc,save,speak,voiceAvailable,voiceLocale,getReviewItems,onReview});}
- home();
+ if(resumeContext&&pack){window.WOLFIE_CONTEXT.mount(view,{pack,store,save,score:onReview,onExit:home,speak,getReviewItems});}else if(learningStages.some(x=>x.key===resumeStage))open(resumeStage);else home();
 }
 window.WOLFIE_STUDY={mount,stages};
 })();

@@ -1,4 +1,4 @@
-name: CP87 guarded voice history full integration and active-duration soak
+name: CP88 recovery, bounded UI delivery, prompt AB and active-duration soak
 on:
   push:
     branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
@@ -30,6 +30,8 @@ jobs:
           mkdir -p native-evidence
           node scripts/test_voice_gec_guard_cp87.mjs | tee native-evidence/voice-gec-guard.txt
           node scripts/test_hybrid_102.mjs | tee native-evidence/hybrid-protocol.txt
+          node scripts/test_recovery_cp88.mjs | tee native-evidence/cp88-transaction-host.txt
+          sha256sum app/src/androidTest/assets/cp88-*.json | tee native-evidence/cp88-frozen-exams.sha256
           node --check app/src/main/assets/teacher_voice.js
           node --check app/src/main/assets/teacher_hybrid.js
       - name: Fetch exact reviewed llama.cpp
@@ -538,11 +540,24 @@ jobs:
           grep -F 'OK (1 test)' native-evidence/cp87-exam-instrumentation.txt
           adb shell pidof system_server > native-evidence/system-server-post-exam.txt
           cmp native-evidence/system-server-pre-qwen.txt native-evidence/system-server-post-exam.txt
+      - name: Actual blind challenge and paired Qwen prompt experiment
+        run: |
+          set -euo pipefail
+          timeout 900 adb shell am instrument -w -e class 'com.wolfie.english.Cp87NeuralQualificationTest#actualNewBlindGecAndPromptAB' com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/cp88-exam-instrumentation.txt
+          grep -F 'OK (1 test)' native-evidence/cp88-exam-instrumentation.txt
+      - name: Actual Android renderer termination and explicit restore (controlled fault)
+        run: |
+          set -euo pipefail
+          adb logcat -b crash -d > native-evidence/pre-controlled-renderer-crash.txt
+          timeout 120 adb shell am instrument -w -e class com.wolfie.english.Cp88RendererRecoveryTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/cp88-renderer-recovery.txt
+          grep -F 'OK (1 test)' native-evidence/cp88-renderer-recovery.txt
+          adb logcat -d -s WolfieRenderer:I > native-evidence/cp88-renderer-events.txt
+          grep -F 'Controlled renderer terminate' native-evidence/cp88-renderer-events.txt
       - name: Export actual exam predictions and speech outputs even after failure
         if: always()
         run: |
           mkdir -p native-evidence
-          for f in cp87-exam.jsonl cp87-en_US-ljspeech-medium.wav cp87-en_GB-alba-medium.wav; do
+          for f in cp88-exam.jsonl cp87-exam.jsonl cp87-en_US-ljspeech-medium.wav cp87-en_GB-alba-medium.wav; do
             timeout 20 adb exec-out run-as com.wolfie.english cat "files/$f" > "native-evidence/$f" 2>/dev/null || true
           done
       - name: Capture actual runtime diagnostics
@@ -559,7 +574,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP87-guarded-neural-runtime-evidence
+          name: Wolfie-CP88-recovery-neural-runtime-evidence
           path: native-evidence/
           if-no-files-found: warn
 
@@ -777,6 +792,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP87-guarded-soak-evidence
+          name: Wolfie-CP88-recovery-soak-evidence
           path: native-evidence/
           if-no-files-found: warn

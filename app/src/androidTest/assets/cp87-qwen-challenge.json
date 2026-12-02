@@ -1,0 +1,70 @@
+[
+  {
+    "id": "a1-cp87-01",
+    "level": "A1",
+    "task": "Choose the correct word: Our new neighbours ___ from Spain. A is; B are; C am. Return only the letter.",
+    "key": "B"
+  },
+  {
+    "id": "a1-cp87-02",
+    "level": "A1",
+    "task": "Choose the correct sentence. A I have a blue umbrella. B I has a blue umbrella. C I having a blue umbrella. Reply with only the letter.",
+    "key": "A"
+  },
+  {
+    "id": "a2-cp87-01",
+    "level": "A2",
+    "task": "Correct only the grammatical error: Did the baker forgot the flour? Return the complete sentence.",
+    "key": "Did the baker forget the flour?"
+  },
+  {
+    "id": "a2-cp87-02",
+    "level": "A2",
+    "task": "Choose the polite request. A Give me your ticket! B You must giving me your ticket. C Could I see your ticket, please? Return only the letter.",
+    "key": "C"
+  },
+  {
+    "id": "b1-cp87-01",
+    "level": "B1",
+    "task": "Choose the correct embedded question: A Do you know where the ferry leaves from? B Do you know where does the ferry leave from? C Do you know where leaves the ferry from? Return only the letter.",
+    "key": "A"
+  },
+  {
+    "id": "b1-cp87-02",
+    "level": "B1",
+    "task": "Correct only the grammatical error: If the lift were working, we will use it. Use the second conditional. Return the complete sentence.",
+    "key": "If the lift were working, we would use it."
+  },
+  {
+    "id": "b2-cp87-01",
+    "level": "B2",
+    "task": "Choose the sentence with correct inversion: A Rarely the committee has met so early. B Rarely has the committee met so early. C Rarely has met the committee so early. Return only the letter.",
+    "key": "B"
+  },
+  {
+    "id": "b2-cp87-02",
+    "level": "B2",
+    "task": "Choose the supported conclusion: The trial included only twelve volunteers, so the results are preliminary. A The intervention is certainly effective. B The results cannot support a definitive conclusion. C No volunteer completed the trial. Return only the letter.",
+    "key": "B"
+  },
+  {
+    "id": "ru-cp87-01",
+    "level": "A2",
+    "task": "По-русски кратко объясни, почему фраза 'She didn't went to the dentist' неверна. Исправь её и приведи другой английский пример."
+  },
+  {
+    "id": "ru-cp87-02",
+    "level": "B1",
+    "task": "Объясни по-русски разницу между 'I have lived here for two years' и 'I lived here for two years'. Не придумывай обстоятельства, которые не следуют из грамматики."
+  },
+  {
+    "id": "ru-cp87-03",
+    "level": "B2",
+    "task": "Объясни по-русски, как модальные глаголы may и must выражают разные степени уверенности в выводе. Приведи по одному английскому примеру."
+  },
+  {
+    "id": "dialog-cp87-01",
+    "level": "A1",
+    "task": "Act as a shop assistant. The learner says: 'I would like a red scarf.' Respond naturally in one short question, without grading the learner."
+  }
+]

@@ -21,10 +21,10 @@ jobs:
           for n in tiny.en-encoder.int8.onnx tiny.en-decoder.int8.onnx tiny.en-tokens.txt; do curl --fail --silent --show-error --location --retry 2 --max-time 180 "$base/$n" -o "model/$n"; done
           (cd model; printf '%s\n' '0ce578b827c94a961aacb8fa14b02f096504b337e5c94be37c36238cbe3e8bc6  tiny.en-encoder.int8.onnx' '06c0e6ff6348d427e51839219d1c886c18cfdf411e629e33f5e1679bff9c1527  tiny.en-decoder.int8.onnx' | sha256sum -c)
           sha256sum model/* > evidence/model.sha256
-          curl --fail --silent --show-error --location --retry 2 --max-time 240 https://www.openslr.org/resources/12/test-clean.tar.gz -o "$RUNNER_TEMP/test-clean.tar.gz"
+          curl --fail --silent --show-error --location --retry 1 --max-time 600 https://openslr.elda.org/resources/12/test-clean.tar.gz -o "$RUNNER_TEMP/test-clean.tar.gz"
           printf '%s\n' "32fa31d27d2e1cad72775fee3f4849a9  $RUNNER_TEMP/test-clean.tar.gz" | md5sum -c
           sha256sum "$RUNNER_TEMP/test-clean.tar.gz" > evidence/corpus.sha256
-          python -m pip install sherpa-onnx==1.12.20 soundfile numpy
+          python -m pip install sherpa-onnx==1.12.26 soundfile numpy
           python -m pip freeze > evidence/python-packages.txt
           tar -xzf "$RUNNER_TEMP/test-clean.tar.gz" -C "$RUNNER_TEMP"
       - name: Frozen selection then actual decoding, preserve every output
@@ -68,7 +68,7 @@ jobs:
               result={**row,'output':out,'seconds_inference':elapsed,'words':len(ref),'word_errors':distance(ref,hyp),'exact':ref==hyp}
               rows.append(result)
               with (evidence/'predictions.jsonl').open('a') as f:f.write(json.dumps(result)+'\n')
-          words=sum(x['words'] for x in rows);errors=sum(x['word_errors'] for x in rows);summary=dict(speakers=len(rows),records=len(rows),words=words,word_errors=errors,wer=errors/words,exact=sum(x['exact'] for x in rows),median_seconds=statistics.median(x['seconds_inference'] for x in rows),max_seconds=max(x['seconds_inference'] for x in rows),scope='Host CPU model only; read-speech corpus; no accent labels, phone microphone, pronunciation rating, or model-training independence claim')
+          words=sum(x['words'] for x in rows);errors=sum(x['word_errors'] for x in rows);summary=dict(speakers=len(rows),records=len(rows),words=words,word_errors=errors,wer=errors/words,exact=sum(x['exact'] for x in rows),median_seconds=statistics.median(x['seconds_inference'] for x in rows),max_seconds=max(x['seconds_inference'] for x in rows),scope='Host CPU model only, Sherpa 1.12.26 vs Android 1.12.20; read-speech corpus; no accent labels, phone microphone, pronunciation rating, or model-training independence claim')
           (evidence/'summary.json').write_text(json.dumps(summary,indent=2));print(summary)
           PY
       - uses: actions/upload-artifact@v4

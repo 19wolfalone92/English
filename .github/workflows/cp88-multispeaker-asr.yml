@@ -1,0 +1,79 @@
+name: CP88 frozen Whisper multispeaker external corpus (host only)
+on:
+  push:
+    branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
+    paths: ['.github/workflows/cp88-multispeaker-asr.yml']
+permissions:
+  contents: read
+jobs:
+  asr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify unchanged model and external corpus
+        run: |
+          set -euo pipefail
+          mkdir -p evidence model
+          base=https://huggingface.co/csukuangfj/sherpa-onnx-whisper-tiny.en/resolve/d026532c022fa99fd789d6b32446a1df7b6bfc43
+          for n in tiny.en-encoder.int8.onnx tiny.en-decoder.int8.onnx tiny.en-tokens.txt; do curl --fail --silent --show-error --location --retry 2 --max-time 180 "$base/$n" -o "model/$n"; done
+          (cd model; printf '%s\n' '0ce578b827c94a961aacb8fa14b02f096504b337e5c94be37c36238cbe3e8bc6  tiny.en-encoder.int8.onnx' '06c0e6ff6348d427e51839219d1c886c18cfdf411e629e33f5e1679bff9c1527  tiny.en-decoder.int8.onnx' | sha256sum -c)
+          sha256sum model/* > evidence/model.sha256
+          curl --fail --silent --show-error --location --retry 2 --max-time 240 https://www.openslr.org/resources/12/test-clean.tar.gz -o "$RUNNER_TEMP/test-clean.tar.gz"
+          printf '%s\n' "32fa31d27d2e1cad72775fee3f4849a9  $RUNNER_TEMP/test-clean.tar.gz" | md5sum -c
+          sha256sum "$RUNNER_TEMP/test-clean.tar.gz" > evidence/corpus.sha256
+          python -m pip install sherpa-onnx==1.12.20 soundfile numpy
+          python -m pip freeze > evidence/python-packages.txt
+          tar -xzf "$RUNNER_TEMP/test-clean.tar.gz" -C "$RUNNER_TEMP"
+      - name: Frozen selection then actual decoding, preserve every output
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, pathlib, os, re, time, hashlib, statistics
+          import soundfile as sf
+          import sherpa_onnx
+          root=pathlib.Path(os.environ['RUNNER_TEMP'])/'LibriSpeech'/'test-clean'
+          evidence=pathlib.Path('evidence')
+          # First 2..10 second recording per speaker in sorted ID order, excluding all recordings of CP87 speaker 1272.
+          candidates=[]
+          for speaker in sorted(root.iterdir()):
+              if not speaker.is_dir() or speaker.name=='1272':continue
+              references={}
+              for trans in sorted(speaker.rglob('*.trans.txt')):
+                  for line in trans.read_text().splitlines():
+                      k,v=line.split(' ',1);references[k]=v
+              for f in sorted(speaker.rglob('*.flac')):
+                  info=sf.info(f)
+                  if 2<=info.duration<=10 and info.samplerate==16000 and info.channels==1:
+                      candidates.append(dict(id=f.stem,speaker=speaker.name,reference=references[f.stem],file=str(f.relative_to(root)),seconds=info.duration,sha256=hashlib.sha256(f.read_bytes()).hexdigest()));break
+          assert len(candidates)>=30 and len({r['speaker'] for r in candidates})==len(candidates)
+          (evidence/'frozen-selection.json').write_text(json.dumps(candidates,indent=2))
+          print('Frozen before inference:',len(candidates),'unique speakers')
+          rec=sherpa_onnx.OfflineRecognizer.from_whisper(encoder='model/tiny.en-encoder.int8.onnx',decoder='model/tiny.en-decoder.int8.onnx',tokens='model/tiny.en-tokens.txt',language='en',task='transcribe',num_threads=2)
+          def norm(s):return re.findall(r"[a-z0-9]+(?:'[a-z]+)?",s.lower().replace('’',"'"))
+          def distance(a,b):
+              d=list(range(len(b)+1))
+              for i,x in enumerate(a,1):
+                  n=[i]+[0]*len(b)
+                  for j,y in enumerate(b,1):n[j]=min(d[j]+1,n[j-1]+1,d[j-1]+(x!=y))
+                  d=n
+              return d[-1]
+          rows=[]
+          for row in candidates:
+              x,sr=sf.read(root/row['file'],dtype='float32')
+              start=time.perf_counter();stream=rec.create_stream();stream.accept_waveform(sr,x);rec.decode_stream(stream);elapsed=time.perf_counter()-start
+              out=stream.result.text;ref=norm(row['reference']);hyp=norm(out)
+              result={**row,'output':out,'seconds_inference':elapsed,'words':len(ref),'word_errors':distance(ref,hyp),'exact':ref==hyp}
+              rows.append(result)
+              with (evidence/'predictions.jsonl').open('a') as f:f.write(json.dumps(result)+'\n')
+          words=sum(x['words'] for x in rows);errors=sum(x['word_errors'] for x in rows);summary=dict(speakers=len(rows),records=len(rows),words=words,word_errors=errors,wer=errors/words,exact=sum(x['exact'] for x in rows),median_seconds=statistics.median(x['seconds_inference'] for x in rows),max_seconds=max(x['seconds_inference'] for x in rows),scope='Host CPU model only; read-speech corpus; no accent labels, phone microphone, pronunciation rating, or model-training independence claim')
+          (evidence/'summary.json').write_text(json.dumps(summary,indent=2));print(summary)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP88-multispeaker-ASR
+          path: evidence/
+          if-no-files-found: warn

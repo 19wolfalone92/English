@@ -10,7 +10,7 @@ import static org.junit.Assert.*;
 @RunWith(AndroidJUnit4.class)
 public class NeuralTextIsolationTest {
  private static String id(){return UUID.randomUUID().toString().replace("-","");}
- private static Bundle call(Context c,String m,String id,Bundle args){return c.getContentResolver().call(NeuralTextProvider.uri(c),m,id,args);}
+ private static Bundle call(Context c,String m,String id,Bundle args){return NeuralTextClient.call(c,m,id,args);}
  @Test public void actualSeparatePidCancellationAndGec()throws Exception{
   Context c=InstrumentationRegistry.getInstrumentation().getTargetContext();
   Bundle identity=call(c,"identity",id(),null);

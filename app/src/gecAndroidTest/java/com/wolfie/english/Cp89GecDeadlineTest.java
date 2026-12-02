@@ -11,7 +11,7 @@ import static org.junit.Assert.*;
 @RunWith(AndroidJUnit4.class)
 public class Cp89GecDeadlineTest {
  private static String id(){return UUID.randomUUID().toString().replace("-","");}
- private static Bundle call(Context c,String m,Bundle a){return c.getContentResolver().call(NeuralTextProvider.uri(c),m,id(),a);}
+ private static Bundle call(Context c,String m,Bundle a){return NeuralTextClient.call(c,m,id(),a);}
  private static Bundle args(boolean test){Bundle b=new Bundle();b.putString("input","We has three small dogs.");b.putBinder("owner",new Binder());b.putBoolean("cp89_test_deadline",test);return b;}
  @Test public void actualDeadlineKillsOnlyWorkerAndExplicitRetryWorks()throws Exception{
   Context c=InstrumentationRegistry.getInstrumentation().getTargetContext();

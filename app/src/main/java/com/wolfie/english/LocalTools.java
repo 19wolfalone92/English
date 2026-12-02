@@ -58,7 +58,7 @@ public final class LocalTools {
         if(busy.get()){cancel();event("voice-abort","");event("status","Операция отменена: недостаточно свободной памяти. Повтори после освобождения памяти.");}
     }
     private android.os.Bundle textCall(String method,String id,android.os.Bundle data){
-        return activity.getContentResolver().call(NeuralTextProvider.uri(activity),method,id,data);
+        return NeuralTextClient.call(activity,method,id,data);
     }
     private android.os.Binder textSink(AtomicBoolean stop,java.util.function.Consumer<String> sink){
         return new android.os.Binder(){

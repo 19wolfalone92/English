@@ -22,7 +22,7 @@ public class Cp87NeuralQualificationTest {
  private static String read(InputStream in)throws Exception{try(InputStream x=in){ByteArrayOutputStream o=new ByteArrayOutputStream();byte[] b=new byte[8192];int n;while((n=x.read(b))!=-1){if(o.size()+n>1000000)throw new IOException("Fixture limit");o.write(b,0,n);}return o.toString("UTF-8");}}
  private static JSONArray asset(String name)throws Exception{return new JSONArray(read(InstrumentationRegistry.getInstrumentation().getContext().getAssets().open(name)));}
  private static void write(File f,JSONObject row)throws Exception{try(FileOutputStream o=new FileOutputStream(f,true)){o.write((row.toString()+"\n").getBytes(StandardCharsets.UTF_8));o.getFD().sync();}}
- private static Bundle text(Context c,String m,Bundle args){return c.getContentResolver().call(NeuralTextProvider.uri(c),m,id(),args);}
+ private static Bundle text(Context c,String m,Bundle args){return NeuralTextClient.call(c,m,id(),args);}
  private static final class Sink extends Binder{
   final StringBuilder data=new StringBuilder();
   @Override protected boolean onTransact(int code,Parcel input,Parcel reply,int flags)throws RemoteException{

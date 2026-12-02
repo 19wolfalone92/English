@@ -19,9 +19,9 @@ android {
         applicationId 'com.wolfie.english'
         minSdk 24
         targetSdk 35
-        versionCode 42
+        versionCode 43
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
-        versionName '0.10.16'
+        versionName '0.10.17'
         manifestPlaceholders = [appLabel: 'Wolfie English']
     }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }

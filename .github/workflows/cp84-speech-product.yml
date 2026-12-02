@@ -1,4 +1,4 @@
-name: CP88 recovery, bounded UI delivery, prompt AB and active-duration soak
+name: CP89 GEC deadline containment and complete runtime regression
 on:
   push:
     branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
@@ -553,6 +553,14 @@ jobs:
           grep -F 'OK (1 test)' native-evidence/cp88-renderer-recovery.txt
           adb logcat -d -s WolfieRenderer:I > native-evidence/cp88-renderer-events.txt
           grep -F 'Controlled renderer terminate' native-evidence/cp88-renderer-events.txt
+      - name: Actual isolated GEC deadline and explicit recovery (controlled fault)
+        run: |
+          set -euo pipefail
+          timeout 150 adb shell am instrument -w -e class com.wolfie.english.Cp89GecDeadlineTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/cp89-gec-deadline.txt
+          grep -F 'OK (1 test)' native-evidence/cp89-gec-deadline.txt
+          adb logcat -d -s WolfieGecDeadline:I > native-evidence/cp89-gec-deadline-events.txt
+          grep -F 'Native GEC deadline exceeded; terminating only text worker' native-evidence/cp89-gec-deadline-events.txt
+          grep -F 'worker PID changed; main PID and progress unchanged; explicit actual GEC retry PASS' native-evidence/cp89-gec-deadline-events.txt
       - name: Export actual exam predictions and speech outputs even after failure
         if: always()
         run: |
@@ -574,7 +582,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP88-recovery-neural-runtime-evidence
+          name: Wolfie-CP89-deadline-neural-runtime-evidence
           path: native-evidence/
           if-no-files-found: warn
 
@@ -792,6 +800,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-CP88-recovery-soak-evidence
+          name: Wolfie-CP89-deadline-soak-evidence
           path: native-evidence/
           if-no-files-found: warn

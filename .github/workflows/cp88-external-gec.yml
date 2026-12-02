@@ -1,0 +1,95 @@
+name: CP88 external JFLEG frozen T5 host inference
+on:
+  push:
+    branches: ['recovery/wolfie-speech-integrated-cp84-20261201']
+    paths: ['.github/workflows/cp88-external-gec.yml']
+permissions:
+  contents: read
+jobs:
+  gec:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 9d5e4056d0c93019b4fb9fe0f43c9ff01a788c20
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: keisks/jfleg
+          ref: ee06ff806a208aba815ac45313f4e750a48330a5
+          path: jfleg-external
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify unchanged model weights and frozen external data
+        run: |
+          set -euo pipefail
+          mkdir -p evidence model
+          base=https://huggingface.co/visheratin/t5-efficient-tiny-grammar-correction/resolve/a98f126664317cf2e68d33234c7072fdd6b289f3
+          for n in encoder_model_quant.onnx init_decoder_quant.onnx tokenizer.json; do curl --fail --silent --show-error --location --retry 2 --max-time 180 "$base/$n" -o "model/$n"; done
+          (cd model; printf '%s\n' 'ba0b3277cd0b956070d41d9fd57d36620171a4325e1a2a946afaee2354dd784d  encoder_model_quant.onnx' '472a1609d7cc004424826ed61dc99a59dc7ec07d9c43e9394fbeb3595734a596  init_decoder_quant.onnx' 'd7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335  tokenizer.json' | sha256sum -c)
+          sha256sum model/* jfleg-external/test/test.src jfleg-external/test/test.ref[0-3] > evidence/inputs.sha256
+          git -C jfleg-external rev-parse HEAD > evidence/jfleg-commit.txt
+          python -m pip install onnxruntime==1.22.1 tokenizers==0.22.1 numpy nltk
+          python -m pip freeze > evidence/python-packages.txt
+      - name: Select 50 equally spaced source rows before inference and execute actual ONNX
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json,pathlib,time,re,unicodedata,statistics
+          import numpy as np
+          import onnxruntime as ort
+          from tokenizers import Tokenizer
+          from nltk.translate.gleu_score import corpus_gleu
+          root=pathlib.Path('jfleg-external/test');ev=pathlib.Path('evidence')
+          src=(root/'test.src').read_text().splitlines();refs=[(root/f'test.ref{i}').read_text().splitlines() for i in range(4)]
+          assert len(src)==754 and all(len(r)==len(src) for r in refs)
+          def norm(s):return ' '.join(unicodedata.normalize('NFKC',s).casefold().split())
+          course='\n'.join(norm(p.read_text(errors='replace')) for folder in ['data','research','app/src/main/assets','app/src/androidTest/assets'] for p in pathlib.Path(folder).rglob('*') if p.is_file() and p.suffix in ('.js','.json','.txt','.md','.tsv','.csv'))
+          selection=[dict(index=i,input=src[i],references=[r[i] for r in refs],local_exact_substring=norm(src[i]) in course) for i in np.linspace(0,len(src)-1,50,dtype=int)]
+          for x in selection:x['index']=int(x['index'])
+          (ev/'frozen-selection.json').write_text(json.dumps(selection,ensure_ascii=False,indent=2))
+          assert len({x['index'] for x in selection})==50
+          tok=Tokenizer.from_file('model/tokenizer.json')
+          o=ort.SessionOptions();o.intra_op_num_threads=2;o.inter_op_num_threads=1
+          e=ort.InferenceSession('model/encoder_model_quant.onnx',o,providers=['CPUExecutionProvider']);d=ort.InferenceSession('model/init_decoder_quant.onnx',o,providers=['CPUExecutionProvider'])
+          rows=[]
+          for x in selection:
+              t=time.perf_counter();out=None;error=None;generated=0
+              try:
+                  s=x['input']
+                  if len(s)>1024 or '<' in s or '>' in s or not s.strip():raise ValueError('input bound')
+                  ids=tok.encode(s).ids
+                  if not 2<=len(ids)<=256 or ids[-1]!=1 or any(i<0 or i>=32128 for i in ids):raise ValueError('token bound')
+                  a=np.array([ids],dtype=np.int64);m=np.ones_like(a)
+                  hidden=e.run(['hidden_states'],{'input_ids':a,'attention_mask':m})[0]
+                  prefix=[0]
+                  for _ in range(128):
+                      logits=d.run(['logits'],{'input_ids':np.array([prefix],dtype=np.int64),'encoder_attention_mask':m,'encoder_hidden_states':hidden})[0]
+                      last=logits[0,-1];assert len(last)==32128 and np.isfinite(last).all()
+                      n=int(np.argmax(last));generated+=1
+                      if n==1:out=tok.decode(prefix[1:],skip_special_tokens=True).strip();break
+                      if not 3<=n<32128:raise ValueError('unsupported generated token')
+                      prefix.append(n)
+                  if not out:raise ValueError('empty or missing EOS')
+              except Exception as ex:error=type(ex).__name__+': '+str(ex)
+              result={**x,'output':out,'error':error,'generated':generated,'ms':(time.perf_counter()-t)*1000}
+              rows.append(result)
+              with (ev/'predictions.jsonl').open('a') as f:f.write(json.dumps(result,ensure_ascii=False)+'\n')
+          # Score all selected rows; failed inference counts as empty output, never remove difficult rows.
+          def words(s):return s.split()
+          ref=[[words(s) for s in r['references']] for r in rows]
+          base=[words(r['input']) for r in rows];hyp=[words(r['output'] or '') for r in rows]
+          exact=sum(norm(r['output'] or '') in {norm(s) for s in r['references']} for r in rows)
+          summary=dict(total=len(rows),executed=sum(r['error'] is None for r in rows),exact_any_reference=exact,baseline_exact_any_reference=sum(norm(r['input']) in {norm(s) for s in r['references']} for r in rows),nltk_corpus_gleu_model=corpus_gleu(ref,hyp),nltk_corpus_gleu_unchanged=corpus_gleu(ref,base),local_exact_overlap=sum(r['local_exact_substring'] for r in rows),latency_ms_median=statistics.median(r['ms'] for r in rows),latency_ms_max=max(r['ms'] for r in rows),scope='Actual same ONNX greedy weights on CPU; NLTK corpus GLEU not official JFLEG score; multiple fluency references; exact substring local overlap audit only, unknown pretraining overlap; no CEFR or phone claim')
+          (ev/'summary.json').write_text(json.dumps(summary,indent=2));print(summary)
+          assert len(rows)==50
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-CP88-external-JFLEG
+          path: evidence/
+          if-no-files-found: warn

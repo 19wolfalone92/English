@@ -36,7 +36,7 @@ jobs:
         run: |
           set -euo pipefail
           curl --fail --silent --show-error --location --max-time 180 https://languagetool.org/download/LanguageTool-6.6.zip -o lt.zip
-          sha256sum lt.zip
+          echo '53600506b399bb5ffe1e4c8dec794fd378212f14aaf38ccef9b6f89314d11631  lt.zip' | sha256sum -c
           stat -c '%s' lt.zip
           unzip -tq lt.zip
           unzip -q lt.zip

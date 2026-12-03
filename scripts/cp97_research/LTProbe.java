@@ -2,11 +2,11 @@ import java.io.*;
 import java.util.*;
 import java.nio.charset.StandardCharsets;
 import org.languagetool.JLanguageTool;
-import org.languagetool.language.AmericanEnglish;
+import org.languagetool.Languages;
 import org.languagetool.rules.RuleMatch;
 public class LTProbe {
  public static void main(String[] args) throws Exception {
-  JLanguageTool lt=new JLanguageTool(new AmericanEnglish());
+  JLanguageTool lt=new JLanguageTool(Languages.getLanguageForShortCode("en-US"));
   BufferedReader in=new BufferedReader(new InputStreamReader(System.in,StandardCharsets.UTF_8));
   for(String line;(line=in.readLine())!=null;){
    String sentence=new String(Base64.getDecoder().decode(line),StandardCharsets.UTF_8);

@@ -1,0 +1,9 @@
+2026-12-03T09:04:32.5743724Z 53600506b399bb5ffe1e4c8dec794fd378212f14aaf38ccef9b6f89314d11631  lt.zip
+2026-12-03T09:04:40.5128673Z Exception in thread "main" java.lang.ExceptionInInitializerError
+2026-12-03T09:04:40.5134374Z Caused by: java.lang.RuntimeException: Object for class 'org.languagetool.language.AmericanEnglish' specified in file:/home/runner/work/English/English/LanguageTool-6.6/META-INF/org/languagetool/language-module.properties could not be created
+2026-12-03T09:04:40.5136379Z Caused by: java.lang.reflect.InvocationTargetException
+2026-12-03T09:04:40.5141140Z Caused by: java.lang.RuntimeException: Language was already instantiated, see the cause stacktrace below.
+2026-12-03T09:04:40.5220452Z Traceback (most recent call last):
+2026-12-03T09:04:40.5297267Z     raise CalledProcessError(retcode, process.args,
+2026-12-03T09:04:40.5297796Z subprocess.CalledProcessError: Command '['java', '-Xmx1500m', '-XX:ActiveProcessorCount=2', '-cp', 'LanguageTool-6.6/languagetool.jar:LanguageTool-6.6/libs/*:.', 'LTProbe']' returned non-zero exit status 1.
+2026-12-03T09:04:40.5544654Z ##[error]Process completed with exit code 1.

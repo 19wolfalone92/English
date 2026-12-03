@@ -20,6 +20,8 @@ public final class GecEngine implements AutoCloseable {
     private final OrtSession encoder, decoder;
     private final ExactTokenizer tokenizer;
     private boolean closed;
+    static final class UnrepresentableInput extends IOException { UnrepresentableInput(){super("Unsupported input vocabulary; original preserved");} }
+    static final class UnrepresentableOutput extends IOException { UnrepresentableOutput(){super("Unsupported generated token; original preserved");} }
     static void verify(File f,String sha) throws Exception {
         MessageDigest d=MessageDigest.getInstance("SHA-256");
         try(InputStream in=new FileInputStream(f)){byte[] b=new byte[65536];int n;while((n=in.read(b))!=-1)d.update(b,0,n);}
@@ -49,7 +51,8 @@ public final class GecEngine implements AutoCloseable {
     private static void check(BooleanSupplier stop){if(stop.getAsBoolean()||Thread.currentThread().isInterrupted())throw new CancellationException();}
     public synchronized String propose(String raw,BooleanSupplier stop) throws Exception {
         if(closed)throw new IllegalStateException("Closed");check(stop);
-        long[] ids=tokenize(raw),mask=new long[ids.length];Arrays.fill(mask,1);
+        long[] ids=tokenize(raw);for(long id:ids)if(id==2)throw new UnrepresentableInput();
+        long[] mask=new long[ids.length];Arrays.fill(mask,1);
         try(OnnxTensor input=OnnxTensor.createTensor(env,new long[][]{ids});OnnxTensor attention=OnnxTensor.createTensor(env,new long[][]{mask});
             OrtSession.Result encoded=encoder.run(Map.of("input_ids",input,"attention_mask",attention))){
             OnnxTensor hidden=(OnnxTensor)encoded.get("hidden_states").orElseThrow(()->new IOException("Missing hidden states"));
@@ -65,7 +68,7 @@ public final class GecEngine implements AutoCloseable {
                     for(int i=0;i<32128;i++){float v=b.get(offset+i);if(!Float.isFinite(v))throw new IOException("Non-finite logit");if(v>best){best=v;next=i;}}
                 }
                 check(stop);if(next==1){String out=tokenizer.decode(Arrays.copyOfRange(prefix,1,prefix.length)).trim();if(out.isEmpty())throw new IOException("Empty proposal");return out;}
-                if(next<3||next>=32128)throw new IOException("Unsupported generated token");
+                if(next<3||next>=32128)throw new UnrepresentableOutput();
                 prefix=Arrays.copyOf(prefix,prefix.length+1);prefix[prefix.length-1]=next;
             }
         }

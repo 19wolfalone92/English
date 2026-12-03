@@ -132,6 +132,7 @@ public final class LocalTools {
             android.os.Bundle result;
             try{result=textCall("gec",op,args);}catch(RuntimeException ex){result=null;}
             if(!stop.get()&&result!=null&&result.getBoolean("ok")){terminal.set(true);event("gec-done:"+id,result.getString("value",""));}
+            else if(!stop.get()&&result!=null&&("UnrepresentableInput".equals(result.getString("value"))||"UnrepresentableOutput".equals(result.getString("value")))){terminal.set(true);event("gec-fail:"+id,result.getString("value"));}
             else if(!stop.get()&&result==null)event("status","Грамматический модуль остановлен. Исходная фраза не изменена; повтори проверку вручную.");
         },()->{if(op.equals(textId))textId=null;if(!terminal.getAndSet(true))event("gec-fail:"+id,"");});
     }

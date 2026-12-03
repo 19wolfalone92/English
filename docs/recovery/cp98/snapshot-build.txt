@@ -1,0 +1,14 @@
+9381bd21859d89798fc9941fee2b50aaa5a8b2a9c47c5b172c996e9229d34838  runtime-inputs/app-debug-androidTest.apk
+a19709b71c3e81c3fa481c7f6b5d623d41e6780985a30ad093ae5ee75e4dbc6f  runtime-inputs/app-debug.apk
+Signer #1 certificate SHA-256 digest: 664963a89b64b525ca7dc6696065b41f1ef3c16be96a7a88cb168a38a207dfc6
+437152448 runtime-inputs/app-debug.apk
+package: name='com.wolfie.english' versionCode='48' versionName='0.10.22' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+[36;1mresult=dict(arm64_bytes=a.stat().st_size,universal_bytes=u.stat().st_size,asset_parity=True,abi=sorted(abi),physical_runtime='NOT TESTED')[0m
+{'arm64_bytes': 363002415, 'universal_bytes': 437152448, 'asset_parity': True, 'abi': ['arm64-v8a'], 'physical_runtime': 'NOT TESTED'}
+9a6435fc3b91ded8149bda1081927cc4d2e85fdb740c293c1ada1a3d1c6dfb1e  arm64-evidence/arm64-debug.apk
+  "arm64_bytes": 363002415,
+}9a6435fc3b91ded8149bda1081927cc4d2e85fdb740c293c1ada1a3d1c6dfb1e  arm64-evidence/arm64-debug.apk
+[36;1mgrep -F 'OK (1 test)' native-evidence/speech-product.txt[0m
+OK (1 test)
+[36;1mgrep -F 'OK (1 test)' native-evidence/voice-cache.txt[0m
+12-03 16:34:48.777  4842  4855 I WolfieCp98Voice: CP98_VOICE_SUMMARY 10 exact fixture voice cycles with token and saved response parity; scope renewal; no physical microphone

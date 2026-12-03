@@ -17,7 +17,14 @@ public final class LocalModel {
     private final GenerationControl control=new GenerationControl();
     // Set only by private debug instrumentation. Release activation requires a later qualification decision.
     static final boolean KV_CACHE_QUALIFIED=false;
-    private static volatile boolean cacheTouched;
+    private static volatile boolean cacheTouched,managerTouched;
+    private int modelHit,contextHit;
+    @SuppressWarnings("unused") private void traceManagerStats(int model,int context){modelHit=model;contextHit=context;}
+    int modelHit(){return modelHit;} int contextHit(){return contextHit;}
+    static void evictModel(){if(managerTouched&&available())evictModelNative();}
+    static boolean modelResident(){return managerTouched&&available()&&modelResidentNative();}
+    private static native void evictModelNative();
+    private static native boolean modelResidentNative();
     private MessageDigest tokenTrace;private String traceHash;private int reusedTokens,snapshotBytes;
     @SuppressWarnings("unused") private void traceNativeToken(int v){tokenTrace.update((byte)(v>>>24));tokenTrace.update((byte)(v>>>16));tokenTrace.update((byte)(v>>>8));tokenTrace.update((byte)v);}
     @SuppressWarnings("unused") private void traceCacheStats(int reused,int bytes){reusedTokens=reused;snapshotBytes=bytes;}
@@ -63,8 +70,12 @@ public final class LocalModel {
         return generatePrepared(ticket,model,expected,prompt,maxTokens,sink,null,false,0);
     }
     int generatePrepared(GenerationControl.Ticket ticket,File model,String expected,String prompt,int maxTokens,Sink sink,String scope,boolean trace,int ordinalChoices)throws Exception{
+        return generatePrepared(ticket,model,expected,prompt,maxTokens,sink,scope,trace,ordinalChoices,null,0);
+    }
+    int generatePrepared(GenerationControl.Ticket ticket,File model,String expected,String prompt,int maxTokens,Sink sink,String scope,boolean trace,int ordinalChoices,String managerScope,int managerMode)throws Exception{
         control.start(ticket);boolean success=false;
         if(scope!=null)cacheTouched=true;
+        if(managerMode>0)managerTouched=true;
         try{
         if(control.isCancelled())return 0;
         if(!available())throw new IOException("Native inference unavailable");if(prompt==null||prompt.trim().isEmpty()||prompt.getBytes(StandardCharsets.UTF_8).length>4096||prompt.contains("<|"))throw new IllegalArgumentException("Invalid prompt");
@@ -72,10 +83,11 @@ public final class LocalModel {
         if(control.isCancelled())return 0;
         long verify=PerfTrace.now();verify(model,expected,control::isCancelled);PerfTrace.end("qwen_verify",verify);if(control.isCancelled())return 0;
         if(scope!=null&&!scope.matches("[0-9a-f]{32}"))throw new IOException("Cache scope");
-        tokenTrace=trace?MessageDigest.getInstance("SHA-256"):null;traceHash=null;reusedTokens=snapshotBytes=0;
-        int result=generateNative(model.getAbsolutePath().getBytes(StandardCharsets.UTF_8),prompt.getBytes(StandardCharsets.UTF_8),maxTokens,sink,scope==null?null:scope.getBytes(StandardCharsets.UTF_8),expected.getBytes(StandardCharsets.UTF_8),trace,ordinalChoices);
+        if(managerMode<0||managerMode>3||(managerMode>0&&(managerScope==null||!managerScope.matches("[0-9a-f]{32}"))))throw new IOException("Manager scope");
+        tokenTrace=trace?MessageDigest.getInstance("SHA-256"):null;traceHash=null;reusedTokens=snapshotBytes=modelHit=contextHit=0;
+        int result=generateNative(model.getAbsolutePath().getBytes(StandardCharsets.UTF_8),prompt.getBytes(StandardCharsets.UTF_8),maxTokens,sink,scope==null?null:scope.getBytes(StandardCharsets.UTF_8),expected.getBytes(StandardCharsets.UTF_8),trace,ordinalChoices,managerScope==null?null:managerScope.getBytes(StandardCharsets.UTF_8),managerMode);
         if(trace)traceHash=hex(tokenTrace.digest());success=result>0&&!control.isCancelled();return result;
-        }catch(InterruptedIOException e){if(control.isCancelled())return 0;throw e;}finally{tokenTrace=null;if(!success||control.isCancelled())clearCache();control.finish(ticket);}
+        }catch(InterruptedIOException e){if(control.isCancelled())return 0;throw e;}finally{tokenTrace=null;if(!success||control.isCancelled()){clearCache();evictModel();}control.finish(ticket);}
     }
-    private native int generateNative(byte[] modelPath,byte[] prompt,int maxTokens,Sink sink,byte[] scope,byte[] digest,boolean trace,int ordinalChoices);
+    private native int generateNative(byte[] modelPath,byte[] prompt,int maxTokens,Sink sink,byte[] scope,byte[] digest,boolean trace,int ordinalChoices,byte[] managerScope,int managerMode);
 }

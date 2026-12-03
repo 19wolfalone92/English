@@ -32,6 +32,20 @@ std::mutex nativeMutex;
 std::mutex cacheMutex;
 uint64_t cacheEpoch=1;
 std::unique_ptr<wolfie::KvSnapshot> savedCache;
+// Experimental single-slot manager. The slot is moved into the serialized operation.
+// Eviction invalidates its epoch, never frees the in-flight model or context.
+struct ModelSlot {
+ std::string file,digest,scope; int mode=0;
+ std::unique_ptr<llama_model,decltype(&llama_model_free)> model{nullptr,llama_model_free};
+ std::unique_ptr<llama_context,decltype(&llama_free)> context{nullptr,llama_free};
+};
+std::mutex modelMutex;
+uint64_t modelEpoch=1;
+std::unique_ptr<ModelSlot> idleModel;
+void evictModel(){
+ std::unique_ptr<ModelSlot> old;
+ {std::lock_guard<std::mutex> l(modelMutex);++modelEpoch;old=std::move(idleModel);}
+}
 // Invalidation never waits for the inference mutex or a native decode. Ownership of
 // an in-flight snapshot is local to the generation; no stale request can republish it.
 
@@ -45,7 +59,11 @@ void emit(JNIEnv* e,jobject sink,jmethodID onText,const std::string& s){if(s.emp
 extern "C" JNIEXPORT void JNICALL Java_com_wolfie_english_LocalModel_clearCacheNative(JNIEnv*,jclass){
  std::lock_guard<std::mutex> l(cacheMutex);++cacheEpoch;savedCache.reset();
 }
-extern "C" JNIEXPORT jint JNICALL Java_com_wolfie_english_LocalModel_generateNative(JNIEnv* e,jobject self,jbyteArray modelPath,jbyteArray prompt,jint maxTokens,jobject sink,jbyteArray scopeBytes,jbyteArray digestBytes,jboolean trace,jint ordinalChoices){
+extern "C" JNIEXPORT void JNICALL Java_com_wolfie_english_LocalModel_evictModelNative(JNIEnv*,jclass){evictModel();}
+extern "C" JNIEXPORT jboolean JNICALL Java_com_wolfie_english_LocalModel_modelResidentNative(JNIEnv*,jclass){
+ std::lock_guard<std::mutex> l(modelMutex);return idleModel?JNI_TRUE:JNI_FALSE;
+}
+extern "C" JNIEXPORT jint JNICALL Java_com_wolfie_english_LocalModel_generateNative(JNIEnv* e,jobject self,jbyteArray modelPath,jbyteArray prompt,jint maxTokens,jobject sink,jbyteArray scopeBytes,jbyteArray digestBytes,jboolean trace,jint ordinalChoices,jbyteArray managerScopeBytes,jint managerMode){
  try{
   std::unique_lock<std::mutex> lock(nativeMutex,std::try_to_lock);if(!lock.owns_lock())throw std::runtime_error("Native engine busy");
   uint64_t epoch;std::unique_ptr<wolfie::KvSnapshot> previous,pending;
@@ -60,10 +78,26 @@ extern "C" JNIEXPORT jint JNICALL Java_com_wolfie_english_LocalModel_generateNat
   jmethodID traceToken=trace?e->GetMethodID(cls,"traceNativeToken","(I)V"):nullptr;
   jmethodID traceCache=trace?e->GetMethodID(cls,"traceCacheStats","(II)V"):nullptr;
   e->DeleteLocalRef(cls);if(trace&&(!traceToken||!traceCache))throw std::runtime_error("trace callback");auto sc=e->GetObjectClass(sink);auto cb=e->GetMethodID(sc,"onText","(Ljava/lang/String;)V");e->DeleteLocalRef(sc);if(!state.cancelled||!cb||e->ExceptionCheck())throw std::runtime_error("callback lookup");
+  std::string managerScope=managerScopeBytes?bytes(e,managerScopeBytes):"";
+  if(managerMode<0||managerMode>3||(managerMode>0&&(managerScope.size()!=32||digest!="74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db")))throw std::runtime_error("manager bound");
+  if(managerMode==3&&(!useCache||scope!=managerScope))throw std::runtime_error("manager KV scope");
+  uint64_t slotEpoch;std::unique_ptr<ModelSlot> slot;
+  {std::lock_guard<std::mutex> l(modelMutex);slotEpoch=modelEpoch;slot=std::move(idleModel);}
+  if(!managerMode||!slot||slot->scope!=managerScope||slot->digest!=digest||slot->file!=file||slot->mode!=managerMode)slot.reset();
+  bool modelHit=slot&&slot->model;
+  if(!slot){slot=std::make_unique<ModelSlot>();slot->file=file;slot->digest=digest;slot->scope=managerScope;slot->mode=managerMode;}
   W_STAGE("load-model");auto modelStart=Clock::now();auto mp=llama_model_default_params();mp.n_gpu_layers=0;mp.use_mmap=true;
-  std::unique_ptr<llama_model,decltype(&llama_model_free)> model(llama_model_load_from_file(file.c_str(),mp),llama_model_free);if(!model)throw std::runtime_error("model load failed");W_STAGE("model-loaded");timing("qwen_native_model_load",modelStart);if(abort_decode(&state))return 0;
+  if(!slot->model)slot->model.reset(llama_model_load_from_file(file.c_str(),mp));
+  auto& model=slot->model;if(!model)throw std::runtime_error("model load failed");W_STAGE("model-loaded");timing("qwen_native_model_load",modelStart);if(abort_decode(&state))return 0;
   W_STAGE("context-init");auto contextStart=Clock::now();auto cp=llama_context_default_params();cp.n_ctx=1024;cp.n_batch=64;cp.n_ubatch=32;const auto threads=std::max(1u,std::min(4u,std::thread::hardware_concurrency()));cp.n_threads=threads;cp.n_threads_batch=threads; // CPU only; cancellation checked between calls (JNIEnv not thread-safe).
-  std::unique_ptr<llama_context,decltype(&llama_free)> ctx(llama_init_from_model(model.get(),cp),llama_free);if(!ctx)throw std::runtime_error("context allocation failed");W_STAGE("context-ready");timing("qwen_native_context",contextStart);
+  auto& ctx=slot->context;bool contextHit=bool(ctx);
+  if(ctx){llama_synchronize(ctx.get());llama_memory_clear(llama_get_memory(ctx.get()),true);}
+  else ctx.reset(llama_init_from_model(model.get(),cp));
+  if(!ctx)throw std::runtime_error("context allocation failed");W_STAGE("context-ready");timing("qwen_native_context",contextStart);
+#ifdef __ANDROID__
+  __android_log_print(ANDROID_LOG_INFO,"WolfieNativeStage","cp97-manager mode=%d model-hit=%d context-hit=%d",(int)managerMode,(int)modelHit,(int)contextHit);
+#endif
+  if(trace){auto mc=e->GetObjectClass(self);auto mt=e->GetMethodID(mc,"traceManagerStats","(II)V");e->DeleteLocalRef(mc);if(!mt||e->ExceptionCheck())throw std::runtime_error("manager trace");e->CallVoidMethod(self,mt,(jint)modelHit,(jint)contextHit);if(e->ExceptionCheck())throw std::runtime_error("manager trace callback");}
   W_STAGE("tokenize");auto tokenStart=Clock::now();auto vocab=llama_model_get_vocab(model.get());const char* tmpl=llama_model_chat_template(model.get(),nullptr);if(!tmpl)throw std::runtime_error("model chat template missing");
   llama_chat_message msgs[]={{"system","You are an English tutor. Give concise explanations in Russian or English as requested. Do not claim to grade exams."},{"user",user.c_str()}};
   std::vector<char> formatted(16384);int n=llama_chat_apply_template(tmpl,msgs,2,true,formatted.data(),formatted.size());if(n<=0||n>static_cast<int>(formatted.size()))throw std::runtime_error("chat template unsupported or too large");
@@ -130,6 +164,12 @@ choice ::= "0")gbnf";
 #ifdef __ANDROID__
   __android_log_print(ANDROID_LOG_INFO,"WolfiePerf","stage=qwen_jni_callback ns=%lld",emitNs);
 #endif
+  // Context lifetime precedes model lifetime. No retained context in mode B.
+  if(managerMode==1)ctx.reset();
+  if(managerMode&&count>0){
+    std::lock_guard<std::mutex> l(modelMutex);
+    if(slotEpoch==modelEpoch)idleModel=std::move(slot);
+  }
   W_STAGE("generation-return");return count;
  }catch(const std::exception& ex){if(!e->ExceptionCheck()){auto c=e->FindClass("java/io/IOException");if(c)e->ThrowNew(c,ex.what());}return -1;}
 }

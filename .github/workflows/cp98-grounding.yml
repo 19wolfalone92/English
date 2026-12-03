@@ -1,0 +1,49 @@
+name: CP98 grounded teacher contracts and real A-B-C explanation comparison
+on:
+  push:
+    branches: ['qualification/wolfie-cp96-neural-host-20261203']
+    paths: ['.github/workflows/cp98-grounding.yml']
+permissions:
+  contents: read
+jobs:
+  qwen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ggml-org/llama.cpp
+          ref: a7a98e0fffed794396b3fbad4dcdbbc184963645
+          path: native-source
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - name: Actual native Node source integrity and prior regression
+        run: |
+          set -euo pipefail
+          node scripts/test_cp98_grounding.mjs prepare
+          node scripts/test_hybrid_102.mjs
+          node scripts/test_knowledge_cp90.mjs
+          node scripts/test_voice_gec_guard_cp87.mjs
+          node scripts/test_cp91_semantic_safety.mjs
+          node scripts/test_guidance_101.mjs
+          sha256sum cp98-facts.json cp98-grounding.tsv
+      - name: Verify unchanged original Qwen and compile backend
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --retry 2 --max-time 240 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/872f8a96064a1242ac3a3359cad77c3042548405/qwen2.5-0.5b-instruct-q4_k_m.gguf' -o "$RUNNER_TEMP/model.gguf"
+          printf '%s  %s\n' 74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db "$RUNNER_TEMP/model.gguf" | sha256sum -c
+          cmake -S scripts/cp97_research -B cp98-build -DCMAKE_BUILD_TYPE=Release
+          cmake --build cp98-build --target wolfie_cp97 -j 4
+      - name: Actual three-arm model generation on identical known examples
+        run: |
+          set -euo pipefail
+          /usr/bin/time -v cp98-build/wolfie_cp97 "$RUNNER_TEMP/model.gguf" cp98-grounding.tsv baseline > cp98-grounding-out.tsv
+          node scripts/test_cp98_grounding.mjs evaluate

@@ -69,8 +69,24 @@ function prepare(original,profile={}){
  if(new TextEncoder().encode(prompt).length>4096)return {status:'unsupported',reason:'Контекст превышает лимит локальной модели.'};
  return {status:'ready',original,deterministic,retrieval,prompt};
 }
+function prepareGrounded(original,profile={}){
+ const base=prepare(original,profile);
+ if(base.status!=='ready'||!window.WOLFIE_GROUNDING)return base;
+ const d=base.deterministic,screen=d?.status==='supported-pattern'?semanticScreen(base.original,d.correction):null;
+ const fact=window.WOLFIE_GROUNDING.fact(base.original,d,screen);
+ if(!fact)return base;
+ return {...base,protocol:'grounded-format-v1',fact,prompt:window.WOLFIE_GROUNDING.prompt(fact)};
+}
 function review(session,raw){
  if(session?.status!=='ready')return {status:'unavailable'};
+ if(session.protocol==='grounded-format-v1'){
+  // Re-establish source identity; never trust a generated explanation or a caller's fabricated fact.
+  const d=reviewDeterministic(session.original);
+  const f=window.WOLFIE_GROUNDING.fact(session.original,d,d?.status==='supported-pattern'?semanticScreen(session.original,d.correction):null);
+  if(!f||JSON.stringify(f)!==JSON.stringify(session.fact))return {status:'unavailable',deterministic:d,gradeAllowed:false};
+  const grounded=window.WOLFIE_GROUNDING.render(f,raw);
+  return {status:grounded.modelAccepted?'grounded-format':'grounded-fallback',deterministic:d,grounded,gradeAllowed:false};
+ }
  const fallback={status:'unverified-model',deterministic:session.deterministic,proposal:null,gradeAllowed:false};
  if(typeof raw!=='string'||raw.length>3000)return {...fallback,reason:'invalid-length'};
  let p;try{p=JSON.parse(raw);}catch{return {...fallback,reason:'invalid-json'};}
@@ -79,9 +95,9 @@ function review(session,raw){
  if(!validText(p.correction,500)||normalize(p.correction)===normalize(session.original))return {...fallback,reason:'invalid-correction'};
  const screen=semanticScreen(session.original,p.correction);if(!screen.passes)return {...fallback,reason:'semantic-risk',screen};
  const corroborated=p.kind==='grammar'&&known(session.deterministic)&&normalize(p.correction)===normalize(session.deterministic.correction);
- return {status:corroborated?'corroborated-pattern':'unverified-suggestion',deterministic:session.deterministic,proposal:{kind:p.kind,correction:p.correction,explanation:corroborated?session.deterministic.explanation:p.explanation,practice:p.practice},screen,gradeAllowed:false};
+ return {status:corroborated?'corroborated-pattern':'unverified-suggestion',deterministic:session.deterministic,proposal:{kind:p.kind,correction:p.correction,explanation:corroborated?session.deterministic.explanation:null,practice:null},screen,gradeAllowed:false};
 }
 // Sessions are isolated from cancelled or late model output. A truncated JSON response is rejected.
 function createSessionManager(){let active=null;return {begin(id,session){if(active||!/^t[0-9a-f]{24}$/.test(id)||session?.status!=='ready')return false;active={id,session,raw:'',started:false};return true;},start(id){if(active?.id!==id)return false;active.started=true;return true;},token(id,chunk){if(active?.id!==id||!active.started||typeof chunk!=='string')return false;if(active.raw.length+chunk.length>3000){active.raw='';active.started=false;return false;}active.raw+=chunk;return true;},finish(id,ok){if(active?.id!==id)return null;const a=active;active=null;return ok&&a.started?review(a.session,a.raw):{status:'unavailable',deterministic:a.session.deterministic,gradeAllowed:false};},cancel(){active=null;},busy(){return active!==null;}};}
-window.WOLFIE_HYBRID={prepare,review,semanticScreen,reviewDeterministic,reviewVoiceGec,createSessionManager};
+window.WOLFIE_HYBRID={prepare,prepareGrounded,review,semanticScreen,reviewDeterministic,reviewVoiceGec,createSessionManager};
 })();

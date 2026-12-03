@@ -1,0 +1,61 @@
+name: CP97 isolated Qwen 0.5B versus 1.5B capability comparison
+on:
+  push:
+    branches: ['qualification/wolfie-cp96-neural-host-20261203']
+    paths: ['.github/workflows/cp97-model-capability.yml']
+permissions:
+  contents: read
+jobs:
+  qwen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: alexwarstadt/blimp
+          ref: 3e56b06fcabca9b30822fc66435fca6b1aa40bb1
+          path: blimp-external
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ggml-org/llama.cpp
+          ref: a7a98e0fffed794396b3fbad4dcdbbc184963645
+          path: native-source
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Freeze existing diagnostic prompts and verify resource capacity
+        run: |
+          set -euo pipefail
+          python scripts/cp97_research/selection.py
+          sha256sum qwen.tsv open.tsv
+          free -m
+          df -h "$RUNNER_TEMP"
+          test "$(awk '/^MemAvailable:/{print $2}' /proc/meminfo)" -ge 4194304
+          test "$(df --output=avail "$RUNNER_TEMP" | tail -1)" -ge 4194304
+      - name: Compile the same pinned CPU backend once
+        run: |
+          set -euo pipefail
+          cmake -S scripts/cp97_research -B cp97-build -DCMAKE_BUILD_TYPE=Release
+          cmake --build cp97-build --target wolfie_cp97 -j 4
+      - name: Real paired model comparison, temporary verified original weights only
+        run: |
+          set -euo pipefail
+          for spec in 'small 0.5B 872f8a96064a1242ac3a3359cad77c3042548405 74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db' 'larger 1.5B dd26da440ef0330c47919d1ecae0966d24022222 6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e'; do
+            read -r label size rev digest <<< "$spec"
+            name="Qwen2.5-$size-Instruct-GGUF"
+            file="qwen2.5-${size,,}-instruct-q4_k_m.gguf"
+            model="$RUNNER_TEMP/cp97-model.gguf"
+            curl --fail --silent --show-error --location --retry 2 --max-time 240 "https://huggingface.co/Qwen/$name/resolve/$rev/$file" -o "$model"
+            printf '%s  %s\n' "$digest" "$model" | sha256sum -c
+            echo "CP97_CAPABILITY_MODEL $label $size $rev $digest $(stat -c %s "$model")"
+            /usr/bin/time -v -o "$label-score.rss" cp97-build/wolfie_cp97 "$model" qwen.tsv score > "$label-score.tsv" 2> "$label-score.stderr"
+            /usr/bin/time -v -o "$label-open.rss" cp97-build/wolfie_cp97 "$model" open.tsv baseline > "$label-open.tsv" 2> "$label-open.stderr"
+            grep -E 'Maximum resident|Elapsed' "$label-score.rss" "$label-open.rss"
+            rm "$model"
+          done
+          python scripts/cp97_research/capability_compare.py

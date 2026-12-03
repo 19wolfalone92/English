@@ -1,0 +1,12 @@
+pair0-0	1	Which sentence is grammatical in standard English? Return only JSON {"choice":1} or {"choice":2}. 1. The mechanic checks the oil every morning. 2. The mechanic check the oil every morning.
+pair0-1	2	Which sentence is grammatical in standard English? Return only JSON {"choice":1} or {"choice":2}. 1. The mechanic check the oil every morning. 2. The mechanic checks the oil every morning.
+pair1-0	1	Which sentence is grammatical in standard English? Return only JSON {"choice":1} or {"choice":2}. 1. I have lived here since June. 2. I have lived here since last June yesterday.
+pair1-1	2	Which sentence is grammatical in standard English? Return only JSON {"choice":1} or {"choice":2}. 1. I have lived here since last June yesterday. 2. I have lived here since June.
+pair2-0	1	Which sentence is grammatical in standard English? Return only JSON {"choice":1} or {"choice":2}. 1. When he is ready, we can leave. 2. When is he ready, we can leave.
+pair2-1	2	Which sentence is grammatical in standard English? Return only JSON {"choice":1} or {"choice":2}. 1. When is he ready, we can leave. 2. When he is ready, we can leave.
+pair3-0	1	Which sentence is grammatical in standard English? Return only JSON {"choice":1} or {"choice":2}. 1. Could you tell me where the station is? 2. Could you tell me where is the station?
+pair3-1	2	Which sentence is grammatical in standard English? Return only JSON {"choice":1} or {"choice":2}. 1. Could you tell me where is the station? 2. Could you tell me where the station is?
+open0	0	Correct only real grammar errors and explain briefly in Russian: The electrician have finished the work.
+open1	0	Explain in Russian whether the sentence is correct: When she is free, we can talk.
+open2	0	Ask a relevant follow-up question in English: I went to the station yesterday.
+open3	0	Correct if needed without changing the meaning: The dog chased the cat.

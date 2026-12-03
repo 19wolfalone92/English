@@ -5,9 +5,19 @@ const normalize=s=>String(s).normalize('NFKC').replace(/[’‘]/g,"'").trim().r
 const validText=(x,max)=>typeof x==='string'&&x.trim()&&x.length<=max&&!/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/u.test(x)&&!x.includes('<|');
 const words=s=>normalize(s).match(/[a-z]+(?:'[a-z]+)?|\d+(?:[.,]\d+)*/gu)||[];
 const anchors=s=>({numbers:s.match(/\d+(?:[.,]\d+)?/gu)||[],negative:words(s).filter(x=>['not','never','no','neither','nor','without','cannot'].includes(x)||x.endsWith("n't")).length,modal:words(s).filter(x=>['must','may','might','could','should','will','would','can'].includes(x)),names:[...s.matchAll(/\b[A-Z][a-z]+\b/g)].filter(m=>m.index>0&&!/[.!?]\s*$/.test(s.slice(0,m.index))).map(m=>m[0])});
+// Compare negation position after expanding unambiguous English contractions.
+// This is an additional conservative risk screen, not proof of semantic equivalence.
+const auxiliary=new Set(['do','does','did','am','is','are','was','were','be','been','being','have','has','had','must','may','might','could','should','will','would','can']);
+const negative=new Set(['not','never','no','neither','nor','without']);
+function expandedWords(s){return words(s).flatMap(w=>w==='cannot'?['can','not']:w.endsWith("n't")?[({"can't":'can',"won't":'will',"shan't":'shall'}[w]||w.slice(0,-3)),'not']:[w]);}
+function negationPositions(s){let position=0;const marks=[];for(const w of expandedWords(s)){if(negative.has(w))marks.push([w,position]);else if(!auxiliary.has(w)&&!['a','an','the'].includes(w))position++;}return marks;}
+function reorderedSameWords(a,b){const x=expandedWords(a),y=expandedWords(b);return x.length===y.length&&JSON.stringify(x)!==JSON.stringify(y)&&JSON.stringify(x.slice().sort())===JSON.stringify(y.slice().sort());}
+function verifiedOrderChange(a,b){const r=window.WOLFIE_TEACHER?.analyze(a);return r?.status==='supported-pattern'&&normalize(r.correction)===normalize(b);}
 function semanticScreen(original,proposal){
  const a=anchors(original),b=anchors(proposal);const reasons=[];
  for(const k of Object.keys(a))if(JSON.stringify(a[k])!==JSON.stringify(b[k]))reasons.push(k);
+ if(JSON.stringify(negationPositions(original))!==JSON.stringify(negationPositions(proposal)))reasons.push('negation-scope-risk');
+ if(reorderedSameWords(original,proposal)&&!verifiedOrderChange(original,proposal))reasons.push('unverified-word-order');
  const source=words(original),target=words(proposal);const counts=new Map();for(const t of target)counts.set(t,(counts.get(t)||0)+1);let common=0;for(const t of source)if(counts.get(t)>0){common++;counts.set(t,counts.get(t)-1);}
  const overlap=2*common/Math.max(1,source.length+target.length);if(overlap<0.6)reasons.push('low-lexical-overlap');
  return {passes:reasons.length===0,reasons,overlap,scope:'heuristic-screen-not-semantic-proof'};

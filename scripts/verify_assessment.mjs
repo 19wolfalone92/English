@@ -26,8 +26,8 @@ assert.equal(fail.log.assessment.listening.correct,0);assert.match(fail.markup,/
 let unavailable=harness();unavailable.voiceAvailable=()=>false;w.WOLFIE_STUDY_TASKS.handlers.listening(unavailable);assert.match(unavailable.markup,/недоступен/);
 let changed=harness(h.log);changed.voiceLocale='en-GB';w.WOLFIE_STUDY_TASKS.handlers.listening(changed);assert.match(changed.markup,/Диктант 1\/6/);
 // Test the exact SRS function in app.js with isolated persistence and simulated time.
-const scoreStart=app.indexOf('function score(item,ok)'),scoreEnd=app.indexOf('function finish()',scoreStart);
-assert.ok(scoreStart>=0&&scoreEnd>scoreStart);
+const scoreStart=app.indexOf('function scoreFields(item,ok)'),scoreWrapper=app.indexOf('function score(item,ok)',scoreStart),scoreEnd=app.indexOf('function finish()',scoreWrapper);
+assert.ok(scoreStart>=0&&scoreWrapper>scoreStart&&scoreEnd>scoreWrapper,'SRS helper and wrapper must be extracted together');
 const store={items:{},days:{}};
 let now=1000000000;
 const score=new Function('store','Date','dateKey','today','save','header',app.slice(scoreStart,scoreEnd)+';return score;')(store,{now:()=>now},()=> 'date',()=>store.days.date||0,()=>{},()=>{});

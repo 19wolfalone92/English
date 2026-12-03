@@ -21,6 +21,15 @@ public final class LocalTools {
     private static final String HOST="wolfie.local.invalid";
     private static final ExecutorService WORK=new ThreadPoolExecutor(1,1,0L,TimeUnit.MILLISECONDS,new ArrayBlockingQueue<Runnable>(1));
     private final Activity activity;private final WebView web;
+    // Private instrumentation only, not a WebView bridge or a persisted preference.
+    private static volatile int cp97VoiceMode=-1;
+    private static volatile android.os.Bundle cp97VoiceResult;
+    static void cp97SetVoiceMode(android.content.Context c,int mode){
+        if((c.getApplicationInfo().flags&android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE)==0||!(mode==-1||mode==0||mode==3))throw new SecurityException("Diagnostic only");
+        if(busy.get())throw new IllegalStateException("Active operation");
+        cp97VoiceResult=null;cp97VoiceMode=mode;
+    }
+    static android.os.Bundle cp97LastVoiceResult(){android.os.Bundle b=cp97VoiceResult;return b==null?null:new android.os.Bundle(b);}
     private final String cacheScope=UUID.randomUUID().toString().replace("-","");private final android.os.Binder cacheOwner=new android.os.Binder();private volatile boolean cacheUsedByUi;
     private final File audioRoot,modelRoot;
     private final OfflineSpeech speech;
@@ -77,8 +86,14 @@ public final class LocalTools {
     private android.os.Bundle generateText(String op,String digest,String prompt,int limit,AtomicBoolean stop,java.util.function.Consumer<String> sink)throws IOException{
         if(stop.get())throw new InterruptedIOException("Cancelled");
         android.os.Bundle args=new android.os.Bundle();args.putString("digest",digest);args.putString("prompt",prompt);args.putInt("limit",limit);args.putBinder("sink",textSink(stop,sink));if(LocalModel.KV_CACHE_QUALIFIED){cacheUsedByUi=true;args.putString("cache_scope",cacheScope);args.putBinder("cache_owner",cacheOwner);}
+        int diagnostic=(activity.getApplicationInfo().flags&android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE)!=0?cp97VoiceMode:-1;
+        if(diagnostic>=0){
+            args.putBoolean("cp97_model_qualify",true);args.putInt("cp97_model_mode",diagnostic);args.putBoolean("cp90_trace",true);
+            if(diagnostic==3){cacheUsedByUi=true;args.putString("cache_scope",cacheScope);args.putBinder("cache_owner",cacheOwner);args.putBoolean("cp90_cache_qualify",true);}
+        }
         android.os.Bundle result=textCall("generate",op,args);
         if(stop.get()||result==null||!result.getBoolean("ok"))throw new IOException("Text generation failed");
+        if(diagnostic>=0)cp97VoiceResult=new android.os.Bundle(result);
         return result;
     }
     @JavascriptInterface public synchronized void generate(String digest,String prompt){

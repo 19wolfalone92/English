@@ -1,0 +1,328 @@
+name: CP97 full WebView voice KV crossover
+on:
+  push:
+    branches: ['qualification/wolfie-cp96-neural-host-20261203']
+    paths: ['.github/workflows/cp97-voice-cache.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: wolfie-cp97-voice-cache
+  cancel-in-progress: false
+jobs:
+  android-short:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 32
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+          cache-disabled: true
+      - uses: android-actions/setup-android@07976c6290703d34c16d382cb36445f98bb43b1f
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0 emulator'
+          log-accepted-android-sdk-licenses: 'false'
+      - name: Fetch exact reviewed llama.cpp
+        uses: actions/checkout@v4
+        with:
+          repository: ggml-org/llama.cpp
+          ref: a7a98e0fffed794396b3fbad4dcdbbc184963645
+          path: research-models/llama-source
+          persist-credentials: false
+      - name: Provision NDK and CMake
+        run: sdkmanager --install 'ndk;27.2.12479018' 'cmake;3.22.1'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build exact tokenizer for both Android ABIs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p native-evidence
+          rustup toolchain install 1.94.0 --profile minimal
+          rustup target add --toolchain 1.94.0 aarch64-linux-android x86_64-linux-android
+          ndk="$ANDROID_HOME/ndk/27.2.12479018/toolchains/llvm/prebuilt/linux-x86_64/bin"
+          export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$ndk/aarch64-linux-android24-clang"
+          export CARGO_TARGET_X86_64_LINUX_ANDROID_LINKER="$ndk/x86_64-linux-android24-clang"
+          export RUSTFLAGS="-C link-arg=-Wl,-z,max-page-size=16384"
+          cd native-tokenizer
+          cargo +1.94.0 generate-lockfile
+          cp Cargo.lock ../native-evidence/tokenizer-Cargo.lock
+          for pair in aarch64-linux-android:arm64-v8a x86_64-linux-android:x86_64; do
+            target="${pair%:*}"; abi="${pair#*:}"
+            cargo +1.94.0 build --release --locked --target "$target"
+            mkdir -p "../app/src/gec/jniLibs/$abi"
+            cp "target/$target/release/libwolfie_tokenizer.so" "../app/src/gec/jniLibs/$abi/"
+          done
+      - name: Restore exact existing APK inputs and speech pack, no regeneration or upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          free -m
+          df -h "$RUNNER_TEMP"
+          mkdir -p old-inputs speech-pack native-evidence
+          curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15613383049/zip" -o "$RUNNER_TEMP/old.zip"
+          printf '%s  %s\n' 28b3022da7fd293bb83d6402f3d537f79850e63d0f2d402f5799229e9684e4a0 "$RUNNER_TEMP/old.zip" | sha256sum -c
+          unzip -tq "$RUNNER_TEMP/old.zip"
+          unzip -q "$RUNNER_TEMP/old.zip" -d old-inputs
+          (cd old-inputs; sha256sum -c SHA256SUMS)
+          test "$(cat old-inputs/commit.txt)" = 17c94e4d218efbcdfba904b2243e51ab84113e22
+          git worktree add --detach "$RUNNER_TEMP/baseline" 17c94e4d218efbcdfba904b2243e51ab84113e22
+          (cd "$RUNNER_TEMP/baseline"; python3 -c 'from scripts.restore_frozen_audio_from_apk import restore; from pathlib import Path; import sys; print("Restored audio count",len(restore(Path(sys.argv[1]))))' "$GITHUB_WORKSPACE/old-inputs/app-debug.apk")
+          for dir in context_audio reading_audio neural_audio neural_dialogue foundation_audio foundation_practice_audio main_neural; do
+            cp -a "$RUNNER_TEMP/baseline/app/src/main/assets/$dir" app/src/main/assets/
+          done
+          python3 - <<'PY'
+          import zipfile,pathlib,hashlib
+          pins={'encoder_model_quant.onnx':'ba0b3277cd0b956070d41d9fd57d36620171a4325e1a2a946afaee2354dd784d','init_decoder_quant.onnx':'472a1609d7cc004424826ed61dc99a59dc7ec07d9c43e9394fbeb3595734a596','tokenizer.json':'d7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335'}
+          with zipfile.ZipFile('old-inputs/app-debug.apk') as z:
+              b=z.read('assets/speech-model-manifest.json');p=pathlib.Path('app/src/main/assets/speech-model-manifest.json')
+              if p.exists():assert p.read_bytes()==b
+              else:p.write_bytes(b)
+              print('CP96_SPEECH_MANIFEST',len(b),hashlib.sha256(b).hexdigest())
+              for n,d in pins.items():
+                  b=z.read('assets/gec/'+n);assert hashlib.sha256(b).hexdigest()==d
+                  p=pathlib.Path('app/src/main/assets/gec')/n;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(b);print('GEC original',n,d)
+          with zipfile.ZipFile('old-inputs/app-debug-androidTest.apk') as z:
+              for n in ['gec-parity.json']:
+                  b=z.read('assets/'+n);p=pathlib.Path('app/src/androidTest/assets')/n;p.parent.mkdir(parents=True,exist_ok=True)
+                  if p.exists():assert p.read_bytes()==b
+                  else:p.write_bytes(b)
+          PY
+          curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15614717086/zip" -o "$RUNNER_TEMP/speech.zip"
+          printf '%s  %s\n' e4a3407751d74e2b12a0b97665b59864529f23df5fbba70325806ac8f8bbcfd1 "$RUNNER_TEMP/speech.zip" | sha256sum -c
+          unzip -tq "$RUNNER_TEMP/speech.zip"
+          unzip -q "$RUNNER_TEMP/speech.zip" -d speech-pack
+          sha256sum -c speech-pack/archive.sha256
+          python3 - <<'PY'
+          import json,zipfile,hashlib
+          from pathlib import Path
+          m=json.loads(Path('app/src/main/assets/speech-model-manifest.json').read_text())
+          assert m['version']==1
+          entries=m['files'];assert 8<=len(entries)<=4096
+          expected={e['path']:e for e in entries};assert len(expected)==len(entries)
+          with zipfile.ZipFile('speech-pack/speech-models-v1.zip') as z:
+              members=[i for i in z.infolist() if not i.is_dir()]
+              assert len(members)==len(expected) and {i.filename for i in members}==set(expected)
+              for i in members:
+                  e=expected[i.filename];assert i.file_size==e['bytes']
+                  with z.open(i) as f:assert hashlib.file_digest(f,'sha256').hexdigest()==e['sha256']
+          print('CP96_SPEECH_PACK_MANIFEST_MATCH',len(expected))
+          PY
+          rm "$RUNNER_TEMP/old.zip" "$RUNNER_TEMP/speech.zip"
+      - name: Prepare exact original speech runtime AAR
+        run: |
+          set -euo pipefail
+          mkdir -p app/libs
+          curl --fail --silent --show-error --location --retry 2 https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.12.20/sherpa-onnx-static-link-onnxruntime-1.12.20.aar -o "$RUNNER_TEMP/sherpa-original.aar"
+          printf '%s  %s\n' c8a88a8390ea699b24c49a31c56e8b2e3515c5cd5a2a49f8555a3b3fd68d253a "$RUNNER_TEMP/sherpa-original.aar" | sha256sum -c
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends patchelf
+          python3 scripts/cp85_isolate_sherpa.py "$RUNNER_TEMP/sherpa-original.aar" app/libs/sherpa-onnx.aar native-evidence/sherpa-linkage.json
+      - name: Build full integrated product candidate and instrumented tests
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD | tee native-evidence/commit.txt
+          mkdir -p app/src/androidTest/assets
+          cp research/hybrid_holdout.json app/src/androidTest/assets/cp87-hybrid-holdout.json
+          cp research/teacher_exam.json app/src/androidTest/assets/cp87-teacher-exam.json
+          sha256sum research/hybrid_holdout.json research/teacher_exam.json app/src/androidTest/assets/cp87-*-challenge.json > native-evidence/cp87-exam-inputs.sha256
+          gradle --no-daemon -PwolfieLlamaSource="$GITHUB_WORKSPACE/research-models/llama-source" :app:testDebugUnitTest :app:lintDebug :app:assembleDebug :app:assembleDebugAndroidTest 2>&1 | tee native-evidence/gradle.log
+          python3 scripts/verify_context_apk.py app/build/outputs/apk/debug/app-debug.apk
+          python3 - <<'PY'
+          import zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('app/build/outputs/apk/debug/app-debug.apk') as z:
+              assert z.read('assets/speech-model-manifest.json')==Path('app/src/main/assets/speech-model-manifest.json').read_bytes()
+          print('CP96_SPEECH_MANIFEST_PACKAGED')
+          PY
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump xmltree app/build/outputs/apk/debug/app-debug.apk AndroidManifest.xml > native-evidence/product-manifest.txt
+          if grep -F 'LeaseProbeProvider' native-evidence/product-manifest.txt; then exit 1; fi
+      - name: Verify all packaged native libraries and official APK checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          apk=app/build/outputs/apk/debug/app-debug.apk
+          python3 scripts/verify_native_apk.py "$apk" | tee native-evidence/native-elf.jsonl
+          "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -P 16 -v 4 "$apk" > native-evidence/zipalign.txt
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$apk" > native-evidence/cert.txt
+          sha256sum "$apk" > native-evidence/apk.sha256
+      - name: Preserve same-run runtime inputs temporarily only
+        run: |
+          set -euo pipefail
+          mkdir -p runtime-inputs
+          cp app/build/outputs/apk/debug/app-debug.apk runtime-inputs/
+          cp app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk runtime-inputs/
+          cp old-inputs/human-*.pcm old-inputs/manifest.json runtime-inputs/
+          sha256sum runtime-inputs/app-debug*.apk
+          cat native-evidence/cert.txt
+      - name: Install missing emulator host runtime dependency and verify dynamic linkage
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libpulse0
+          qemu="$ANDROID_HOME/emulator/qemu/linux-x86_64/qemu-system-x86_64"
+          test -x "$qemu"
+          mkdir -p native-evidence
+          libroot="$ANDROID_HOME/emulator/lib64"
+          test -d "$libroot"
+          bundled="$(find "$libroot" -type d -print | sort | paste -sd: -)"
+          LD_LIBRARY_PATH="$bundled${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" ldd "$qemu" | tee native-evidence/qemu-ldd.txt
+          if grep -F 'not found' native-evidence/qemu-ldd.txt; then
+            echo "::error::Unresolved emulator dynamic dependency"
+            exit 1
+          fi
+          test -c /dev/kvm
+          sudo chmod a+rw /dev/kvm
+          test -r /dev/kvm && test -w /dev/kvm
+          "$ANDROID_HOME/emulator/emulator" -accel-check | tee native-evidence/prebuild-accel-check.txt
+      - name: Create and independently verify genuine 16 KiB AVD
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p native-evidence
+          export ANDROID_USER_HOME="$RUNNER_TEMP/wolfie-android-user"
+          export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+          # Legacy tools resolve ANDROID_SDK_HOME as the parent of .android.
+          unset ANDROID_SDK_HOME
+          mkdir -p "$ANDROID_AVD_HOME"
+          printf '%s\n' "ANDROID_USER_HOME=$ANDROID_USER_HOME" "ANDROID_AVD_HOME=$ANDROID_AVD_HOME" >> "$GITHUB_ENV"
+          printf 'HOME=%s\nANDROID_USER_HOME=%s\nANDROID_AVD_HOME=%s\nANDROID_SDK_HOME=%s\n' "$HOME" "$ANDROID_USER_HOME" "$ANDROID_AVD_HOME" "${ANDROID_SDK_HOME:-unset}" | tee native-evidence/avd-env.txt
+          image='system-images;android-36;google_apis_ps16k;x86_64'
+          sdkmanager --sdk_root="$ANDROID_HOME" --install "$image" 2>&1 | tee native-evidence/image-install.txt
+          image_dir="$ANDROID_HOME/system-images/android-36/google_apis_ps16k/x86_64"
+          test -f "$image_dir/package.xml"
+          test -s "$image_dir/system.img"
+          manager="$(realpath "$(command -v avdmanager)")"
+          printf '%s\n' "$manager" | tee native-evidence/avdmanager-path.txt
+          cat "$(dirname "$manager")/../source.properties" | tee native-evidence/cmdline-tools-version.txt
+          printf 'no\n' | "$manager" create avd -n wolfie16k -k "$image" -p "$ANDROID_AVD_HOME/wolfie16k.avd" --force 2>&1 | tee native-evidence/avd-create.txt
+          find "$ANDROID_USER_HOME" "$HOME/.android" -maxdepth 3 -name 'wolfie16k*' -print 2>/dev/null | tee native-evidence/avd-locations.txt || true
+          test -s "$ANDROID_AVD_HOME/wolfie16k.ini"
+          test -s "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
+          cp "$ANDROID_AVD_HOME/wolfie16k.ini" native-evidence/avd.ini
+          cp "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini" native-evidence/avd-config.ini
+          grep -Fx "path=$ANDROID_AVD_HOME/wolfie16k.avd" native-evidence/avd.ini
+          grep -F 'system-images/android-36/google_apis_ps16k/x86_64' native-evidence/avd-config.ini
+          "$manager" list avd | tee native-evidence/avdmanager-list.txt
+          "$ANDROID_HOME/emulator/emulator" -list-avds | tee native-evidence/avds-created.txt
+          grep -Fx wolfie16k native-evidence/avds-created.txt
+      - name: Confirm bounded diagnostic host capacity
+        run: |
+          set -euo pipefail
+          free -m | tee native-evidence/host-capacity.txt
+          test "$(awk '/^MemAvailable:/{print $2}' /proc/meminfo)" -ge 8388608
+          printf 'Guest 6144 MiB; existing 4096MiB failure retained\n' > native-evidence/profile.txt
+      - name: Require actual 16384-byte Android runtime and launch
+        shell: bash
+        run: |
+          set -euo pipefail
+          emulator="$ANDROID_HOME/emulator/emulator"
+          "$emulator" -version | tee native-evidence/emulator-version.txt
+          "$emulator" -accel-check | tee native-evidence/accel-check.txt
+          ls -l /dev/kvm | tee native-evidence/kvm.txt
+          unset ANDROID_SDK_HOME
+          test -s "$ANDROID_AVD_HOME/wolfie16k.ini"
+          test -s "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini"
+          "$emulator" -list-avds | tee native-evidence/avds.txt
+          grep -Fx wolfie16k native-evidence/avds.txt
+          adb start-server
+          "$emulator" -avd wolfie16k -port 5554 -no-window -no-audio -no-snapshot -gpu swiftshader_indirect -no-boot-anim -memory 6144 -cores 2 -partition-size 8192 -accel on > native-evidence/emulator.log 2>&1 &
+          pid=$!
+          echo "$pid" > native-evidence/emulator.pid
+          for i in $(seq 1 150); do
+            if ! kill -0 "$pid" 2>/dev/null; then
+              echo "::error::Emulator process terminated before boot"
+              tail -100 native-evidence/emulator.log
+              exit 1
+            fi
+            adb devices -l >> native-evidence/adb-poll.txt
+            if [ "$(timeout 5 adb -s emulator-5554 shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)" = 1 ]; then break; fi
+            sleep 2
+          done
+          if [ "$(timeout 5 adb -s emulator-5554 shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)" != 1 ]; then
+            echo "::error::Emulator did not complete boot"
+            tail -100 native-evidence/emulator.log
+            exit 1
+          fi
+          echo "ANDROID_SERIAL=emulator-5554" >> "$GITHUB_ENV"
+          export ANDROID_SERIAL=emulator-5554
+          adb devices -l | tee native-evidence/adb-devices.txt
+          adb shell getconf PAGE_SIZE | tr -d '\r' | tee native-evidence/page-size.txt
+          grep -Fx 16384 native-evidence/page-size.txt
+          adb shell getprop ro.build.version.sdk | tr -d '\r' | tee native-evidence/api.txt
+          grep -Fx 36 native-evidence/api.txt
+          adb shell input keyevent 82
+          adb shell svc wifi disable
+          adb shell svc data disable
+          adb shell dumpsys webviewupdate > native-evidence/webview-provider.txt
+          adb shell cat /proc/meminfo > native-evidence/guest-memory-boot.txt
+          adb shell am kill-all
+          adb install runtime-inputs/app-debug.apk | tee native-evidence/install.txt
+          adb install -t runtime-inputs/app-debug-androidTest.apk | tee native-evidence/install-test.txt
+          adb shell am start -W -n com.wolfie.english/com.wolfie.english.MainActivity | tee native-evidence/launch.txt
+          grep -F 'Status: ok' native-evidence/launch.txt
+      - name: Provision exact original GGUF for real grounded teacher UI
+        run: |
+          set -euo pipefail
+          digest=74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db
+          curl --fail --silent --show-error --location --retry 2 --max-time 240 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/872f8a96064a1242ac3a3359cad77c3042548405/qwen2.5-0.5b-instruct-q4_k_m.gguf' -o "$RUNNER_TEMP/model.gguf"
+          printf '%s  %s\n' "$digest" "$RUNNER_TEMP/model.gguf" | sha256sum -c
+          adb push "$RUNNER_TEMP/model.gguf" /data/local/tmp/wolfie-cp84.gguf
+          adb shell chmod 644 /data/local/tmp/wolfie-cp84.gguf
+          adb shell "run-as com.wolfie.english sh -c 'mkdir -p files/local-models; cp /data/local/tmp/wolfie-cp84.gguf files/local-models/$digest.gguf'"
+          adb shell rm -f /data/local/tmp/wolfie-cp84.gguf
+      - name: Establish bounded guest memory baseline (no RAM increase)
+        run: |
+          set -euo pipefail
+          adb shell am force-stop com.wolfie.english
+          adb shell am kill-all
+          adb shell cat /proc/meminfo | tee native-evidence/guest-memory-pre-qwen.txt
+          adb shell ps -A -o PID,RSS,NAME > native-evidence/guest-processes-pre-qwen.txt
+          adb shell pidof system_server | tee native-evidence/system-server-pre-qwen.txt
+          free -m | tee native-evidence/host-memory-pre-qwen.txt
+      - name: Verify actual installed separate-process speech against product APK
+        run: |
+          set -euo pipefail
+          adb push speech-pack/speech-models-v1.zip /data/local/tmp/cp84-speech.zip
+          adb push runtime-inputs/human-0.pcm /data/local/tmp/cp84-human.pcm
+          adb shell chmod 644 /data/local/tmp/cp84-speech.zip /data/local/tmp/cp84-human.pcm
+          adb shell "run-as com.wolfie.english sh -c 'cp /data/local/tmp/cp84-speech.zip files/cp84-speech-pack.zip; cp /data/local/tmp/cp84-human.pcm files/cp84-human.pcm'"
+          adb shell rm -f /data/local/tmp/cp84-speech.zip /data/local/tmp/cp84-human.pcm
+          adb shell am force-stop com.wolfie.english
+          adb shell am kill-all
+          timeout 300 adb shell am instrument -w -e class com.wolfie.english.SpeechProductIntegrationTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/speech-product.txt
+          grep -F 'OK (1 test)' native-evidence/speech-product.txt
+          adb logcat -d -s WolfieSpeechProduct:I | tee native-evidence/speech-product-output.txt
+      - name: Actual full WebView voice cycles OFF cold warm OFF new scope
+        run: |
+          set -euo pipefail
+          adb shell am force-stop com.wolfie.english
+          adb logcat -c
+          timeout 900 adb shell am instrument -w -e class com.wolfie.english.Cp97VoiceCacheTest com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee native-evidence/voice-cache.txt
+          grep -F 'OK (1 test)' native-evidence/voice-cache.txt
+          adb logcat -d -s WolfieCp97Voice:I WolfiePerf:I WolfieNativeStage:I | tee native-evidence/voice-cache-stages.txt
+          adb shell pidof system_server > native-evidence/system-server-post-voice.txt
+          cmp native-evidence/system-server-pre-qwen.txt native-evidence/system-server-post-voice.txt
+          adb logcat -b crash -d | tee native-evidence/voice-cache-crash.txt
+          test ! -s native-evidence/voice-cache-crash.txt
+      - name: Report real stage timings and crash status
+        if: always()
+        run: |
+          if adb devices | grep -q 'emulator-5554.*device'; then
+            adb logcat -d -s WolfiePerf:I WolfieNativeStage:I WolfieVoiceCycle:I WolfieCp97Voice:I || true
+            adb logcat -b crash -d || true
+            adb shell pidof system_server || true
+            adb shell dumpsys meminfo com.wolfie.english || true
+          fi
+          echo 'Scope: fresh test emulator; no physical device, no QA signer, no APK upload, no long soak; KV default OFF'

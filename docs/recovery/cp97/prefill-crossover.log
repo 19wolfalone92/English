@@ -1,0 +1,107 @@
+2026-12-03T09:10:14.9508617Z CP97_AB_IDENTICAL assets/gec/encoder_model_quant.onnx ba0b3277cd0b956070d41d9fd57d36620171a4325e1a2a946afaee2354dd784d
+2026-12-03T09:10:14.9510704Z CP97_AB_IDENTICAL assets/gec/init_decoder_quant.onnx 472a1609d7cc004424826ed61dc99a59dc7ec07d9c43e9394fbeb3595734a596
+2026-12-03T09:10:14.9512336Z CP97_AB_IDENTICAL assets/gec/tokenizer.json d7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335
+2026-12-03T09:10:14.9513296Z CP97_AB_IDENTICAL speech manifest fe2eb4e8f788882c73567f34c1f3f10c5d39367f6f7072b60ae78e2ba04e3cba
+2026-12-03T09:10:14.9513881Z CP97_AB_SPEECH_MATCH 721
+2026-12-03T09:12:19.7515436Z CP97_AB_BEGIN 1 A
+2026-12-03T09:14:18.2874321Z CP97_AB_TEST_WALL 1 A 43921769020
+2026-12-03T09:14:18.3781179Z 12-03 09:13:35.436  4974  4985 I WolfiePerf: stage=asr_verify ns=1062928327
+2026-12-03T09:14:18.3782947Z 12-03 09:13:36.046  4974  4985 I WolfiePerf: stage=asr_load ns=578107197
+2026-12-03T09:14:18.3803004Z 12-03 09:13:36.677  4974  4985 I WolfiePerf: stage=asr_inference ns=630317312
+2026-12-03T09:14:18.3810383Z 12-03 09:13:36.706  4974  4985 I WolfiePerf: stage=asr_complete ns=2333298900
+2026-12-03T09:14:18.3812206Z 12-03 09:13:43.508  5116  5127 I WolfiePerf: stage=gec_store ns=507470850
+2026-12-03T09:14:18.3813321Z 12-03 09:13:43.769  5116  5127 I WolfiePerf: stage=gec_load ns=260188683
+2026-12-03T09:14:18.3814393Z 12-03 09:13:44.127  5116  5127 I WolfiePerf: stage=gec_inference ns=357560479
+2026-12-03T09:14:18.3815471Z 12-03 09:13:44.127  5116  5127 I WolfiePerf: stage=gec_complete ns=1126053437
+2026-12-03T09:14:18.3816536Z 12-03 09:13:45.716  5116  5127 I WolfiePerf: stage=qwen_verify ns=1563906746
+2026-12-03T09:14:18.3825874Z 12-03 09:13:45.995  5116  5127 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T09:14:18.3831232Z 12-03 09:14:07.669  5116  5127 I WolfiePerf: stage=qwen_first_text ns=23520512734
+2026-12-03T09:14:18.3835066Z 12-03 09:14:08.459  5116  5127 I WolfiePerf: stage=qwen_complete ns=24310017493
+2026-12-03T09:14:18.3836118Z 12-03 09:14:08.459  5116  5127 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T09:14:18.3837151Z 12-03 09:14:09.321  4974  4985 I WolfiePerf: stage=tts_verify ns=857187039
+2026-12-03T09:14:18.3838183Z 12-03 09:14:10.873  4974  4985 I WolfiePerf: stage=tts_load ns=1551972722
+2026-12-03T09:14:18.3839236Z 12-03 09:14:10.990  4974  4985 I WolfiePerf: stage=tts_inference ns=116101162
+2026-12-03T09:14:18.3840300Z 12-03 09:14:11.030  4974  4985 I WolfiePerf: stage=tts_complete ns=2566734017
+2026-12-03T09:14:18.3844682Z 12-03 09:14:12.906  4958  4972 I WolfieVoiceCycle: Actual human PCM via provider (NOT MIC); WebView GEC/Qwen/Piper playback/save: {"at":1.796289252724e+12,"example":"She needs an instrument.","proposal":"Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.","source":"rule:phonetic-article","status":"ungraded","transcript":"Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.","turnId":"v081b21ea67047cdec535cf5d"}
+2026-12-03T09:14:18.4393213Z CP97_AB_END 1 A
+2026-12-03T09:14:18.4397908Z CP97_AB_BEGIN 2 B
+2026-12-03T09:15:36.9943323Z CP97_AB_TEST_WALL 2 B 42775975011
+2026-12-03T09:15:37.0814734Z 12-03 09:14:55.269  5808  5817 I WolfiePerf: stage=asr_verify ns=1052911990
+2026-12-03T09:15:37.0847679Z 12-03 09:14:55.894  5808  5817 I WolfiePerf: stage=asr_load ns=591614773
+2026-12-03T09:15:37.0862765Z 12-03 09:14:56.542  5808  5817 I WolfiePerf: stage=asr_inference ns=647381116
+2026-12-03T09:15:37.0863968Z 12-03 09:14:56.574  5808  5817 I WolfiePerf: stage=asr_complete ns=2358259682
+2026-12-03T09:15:37.0865329Z 12-03 09:15:04.128  5985  5994 I WolfiePerf: stage=gec_store ns=538390357
+2026-12-03T09:15:37.0867039Z 12-03 09:15:04.377  5985  5994 I WolfiePerf: stage=gec_load ns=248797090
+2026-12-03T09:15:37.0868221Z 12-03 09:15:04.711  5985  5994 I WolfiePerf: stage=gec_inference ns=334022456
+2026-12-03T09:15:37.0869815Z 12-03 09:15:04.712  5985  5994 I WolfiePerf: stage=gec_complete ns=1122006301
+2026-12-03T09:15:37.0871084Z 12-03 09:15:06.386  5985  5994 I WolfiePerf: stage=qwen_verify ns=1641560735
+2026-12-03T09:15:37.0876709Z 12-03 09:15:06.671  5985  5994 I WolfiePerf: stage=qwen_native_model_load ns=284086629
+2026-12-03T09:15:37.0880031Z 12-03 09:15:06.677  5985  5994 I WolfiePerf: stage=qwen_native_context ns=6342243
+2026-12-03T09:15:37.0882484Z 12-03 09:15:06.680  5985  5994 I WolfiePerf: stage=qwen_native_tokenize ns=2836336
+2026-12-03T09:15:37.0929205Z 12-03 09:15:06.680  5985  5994 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T09:15:37.0959252Z 12-03 09:15:27.039  5985  5994 I WolfiePerf: stage=qwen_native_prefill ns=20359150692
+2026-12-03T09:15:37.0964166Z 12-03 09:15:27.041  5985  5994 I WolfiePerf: stage=qwen_first_text ns=22299109269
+2026-12-03T09:15:37.0965968Z 12-03 09:15:27.781  5985  5994 I WolfiePerf: stage=qwen_native_generation ns=741148061
+2026-12-03T09:15:37.1009004Z 12-03 09:15:27.781  5985  5994 I WolfiePerf: stage=qwen_jni_callback ns=2416605
+2026-12-03T09:15:37.1010881Z 12-03 09:15:27.832  5985  5994 I WolfiePerf: stage=qwen_complete ns=23090817793
+2026-12-03T09:15:37.1011977Z 12-03 09:15:27.832  5985  5994 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T09:15:37.1012876Z 12-03 09:15:28.687  5808  5817 I WolfiePerf: stage=tts_verify ns=849466498
+2026-12-03T09:15:37.1013733Z 12-03 09:15:30.307  5808  5817 I WolfiePerf: stage=tts_load ns=1619857866
+2026-12-03T09:15:37.1014587Z 12-03 09:15:30.415  5808  5817 I WolfiePerf: stage=tts_inference ns=108031224
+2026-12-03T09:15:37.1015476Z 12-03 09:15:30.457  5808  5817 I WolfiePerf: stage=tts_complete ns=2619826297
+2026-12-03T09:15:37.1019389Z 12-03 09:15:32.490  5792  5806 I WolfieVoiceCycle: Actual human PCM via provider (NOT MIC); WebView GEC/Qwen/Piper playback/save: {"at":1.79628933199e+12,"example":"She needs an instrument.","proposal":"Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.","source":"rule:phonetic-article","status":"ungraded","transcript":"Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.","turnId":"v5a5c13ae39cd35a451cdf50d"}
+2026-12-03T09:15:37.2181757Z CP97_AB_END 2 B
+2026-12-03T09:15:37.2195465Z CP97_AB_BEGIN 3 B
+2026-12-03T09:16:56.1302878Z CP97_AB_TEST_WALL 3 B 42922884216
+2026-12-03T09:16:56.2173400Z 12-03 09:16:14.274  6642  6652 I WolfiePerf: stage=asr_verify ns=1069251528
+2026-12-03T09:16:56.2184996Z 12-03 09:16:14.895  6642  6652 I WolfiePerf: stage=asr_load ns=588874869
+2026-12-03T09:16:56.2186025Z 12-03 09:16:15.529  6642  6652 I WolfiePerf: stage=asr_inference ns=634233554
+2026-12-03T09:16:56.2187030Z 12-03 09:16:15.561  6642  6652 I WolfiePerf: stage=asr_complete ns=2356464035
+2026-12-03T09:16:56.2188005Z 12-03 09:16:23.161  6872  6882 I WolfiePerf: stage=gec_store ns=636998416
+2026-12-03T09:16:56.2188936Z 12-03 09:16:23.422  6872  6882 I WolfiePerf: stage=gec_load ns=260826475
+2026-12-03T09:16:56.2189830Z 12-03 09:16:23.759  6872  6882 I WolfiePerf: stage=gec_inference ns=336499420
+2026-12-03T09:16:56.2190386Z 12-03 09:16:23.759  6872  6882 I WolfiePerf: stage=gec_complete ns=1235020461
+2026-12-03T09:16:56.2190933Z 12-03 09:16:25.223  6872  6882 I WolfiePerf: stage=qwen_verify ns=1439402186
+2026-12-03T09:16:56.2195408Z 12-03 09:16:25.486  6872  6882 I WolfiePerf: stage=qwen_native_model_load ns=262943637
+2026-12-03T09:16:56.2197901Z 12-03 09:16:25.492  6872  6882 I WolfiePerf: stage=qwen_native_context ns=6440797
+2026-12-03T09:16:56.2199570Z 12-03 09:16:25.496  6872  6882 I WolfiePerf: stage=qwen_native_tokenize ns=3124104
+2026-12-03T09:16:56.2200737Z 12-03 09:16:25.496  6872  6882 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T09:16:56.2224640Z 12-03 09:16:45.663  6872  6882 I WolfiePerf: stage=qwen_native_prefill ns=20167148958
+2026-12-03T09:16:56.2228409Z 12-03 09:16:45.665  6872  6882 I WolfiePerf: stage=qwen_first_text ns=21884444016
+2026-12-03T09:16:56.2230138Z 12-03 09:16:46.436  6872  6882 I WolfiePerf: stage=qwen_native_generation ns=773047578
+2026-12-03T09:16:56.2231112Z 12-03 09:16:46.436  6872  6882 I WolfiePerf: stage=qwen_jni_callback ns=2784449
+2026-12-03T09:16:56.2253512Z 12-03 09:16:46.486  6872  6882 I WolfiePerf: stage=qwen_complete ns=22705378014
+2026-12-03T09:16:56.2254780Z 12-03 09:16:46.486  6872  6882 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T09:16:56.2255659Z 12-03 09:16:47.539  6642  6652 I WolfiePerf: stage=tts_verify ns=1048136805
+2026-12-03T09:16:56.2256545Z 12-03 09:16:49.175  6642  6652 I WolfiePerf: stage=tts_load ns=1635292818
+2026-12-03T09:16:56.2257432Z 12-03 09:16:49.299  6642  6652 I WolfiePerf: stage=tts_inference ns=123162918
+2026-12-03T09:16:56.2258355Z 12-03 09:16:49.337  6642  6652 I WolfiePerf: stage=tts_complete ns=2845620019
+2026-12-03T09:16:56.2262659Z 12-03 09:16:51.475  6625  6640 I WolfieVoiceCycle: Actual human PCM via provider (NOT MIC); WebView GEC/Qwen/Piper playback/save: {"at":1.796289411107e+12,"example":"She needs an instrument.","proposal":"Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.","source":"rule:phonetic-article","status":"ungraded","transcript":"Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.","turnId":"v2aeb253406fda4ffe9c1f649"}
+2026-12-03T09:16:56.2705362Z CP97_AB_END 3 B
+2026-12-03T09:16:56.2706533Z CP97_AB_BEGIN 4 A
+2026-12-03T09:18:15.9475537Z CP97_AB_TEST_WALL 4 A 43899223581
+2026-12-03T09:18:16.0423850Z 12-03 09:17:33.108  7422  7432 I WolfiePerf: stage=asr_verify ns=1052066795
+2026-12-03T09:18:16.0425829Z 12-03 09:17:33.716  7422  7432 I WolfiePerf: stage=asr_load ns=576325447
+2026-12-03T09:18:16.0427017Z 12-03 09:17:34.351  7422  7432 I WolfiePerf: stage=asr_inference ns=634314555
+2026-12-03T09:18:16.0428358Z 12-03 09:17:34.380  7422  7432 I WolfiePerf: stage=asr_complete ns=2323960070
+2026-12-03T09:18:16.0429558Z 12-03 09:17:41.904  7742  7751 I WolfiePerf: stage=gec_store ns=582932998
+2026-12-03T09:18:16.0430695Z 12-03 09:17:42.175  7742  7751 I WolfiePerf: stage=gec_load ns=270022348
+2026-12-03T09:18:16.0432115Z 12-03 09:17:42.546  7742  7751 I WolfiePerf: stage=gec_inference ns=370991767
+2026-12-03T09:18:16.0433357Z 12-03 09:17:42.546  7742  7751 I WolfiePerf: stage=gec_complete ns=1224964824
+2026-12-03T09:18:16.0434504Z 12-03 09:17:44.286  7742  7751 I WolfiePerf: stage=qwen_verify ns=1715267252
+2026-12-03T09:18:16.0443102Z 12-03 09:17:44.540  7742  7751 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T09:18:16.0477911Z 12-03 09:18:04.850  7742  7751 I WolfiePerf: stage=qwen_first_text ns=22281698081
+2026-12-03T09:18:16.0483235Z 12-03 09:18:05.641  7742  7751 I WolfiePerf: stage=qwen_complete ns=23072874270
+2026-12-03T09:18:16.0505927Z 12-03 09:18:05.641  7742  7751 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T09:18:16.0507242Z 12-03 09:18:06.805  7422  7433 I WolfiePerf: stage=tts_verify ns=1159023528
+2026-12-03T09:18:16.0516805Z 12-03 09:18:08.431  7422  7433 I WolfiePerf: stage=tts_load ns=1624017395
+2026-12-03T09:18:16.0518040Z 12-03 09:18:08.550  7422  7433 I WolfiePerf: stage=tts_inference ns=119308799
+2026-12-03T09:18:16.0519368Z 12-03 09:18:08.585  7422  7433 I WolfiePerf: stage=tts_complete ns=2939161745
+2026-12-03T09:18:16.0523025Z 12-03 09:18:11.161  7405  7420 I WolfieVoiceCycle: Actual human PCM via provider (NOT MIC); WebView GEC/Qwen/Piper playback/save: {"at":1.796289490203e+12,"example":"She needs an instrument.","proposal":"Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.","source":"rule:phonetic-article","status":"ungraded","transcript":"Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.","turnId":"v1c8978c8a320984b0c4509a0"}
+2026-12-03T09:18:16.1259076Z CP97_AB_END 4 A
+2026-12-03T09:18:16.2306073Z CP97_AB_ROW {"trial": 1, "version": "0.10.17", "ns": {"asr_verify": 1062928327, "asr_load": 578107197, "asr_inference": 630317312, "asr_complete": 2333298900, "gec_store": 507470850, "gec_load": 260188683, "gec_inference": 357560479, "gec_complete": 1126053437, "qwen_verify": 1563906746, "qwen_first_text": 23520512734, "qwen_complete": 24310017493, "tts_verify": 857187039, "tts_load": 1551972722, "tts_inference": 116101162, "tts_complete": 2566734017}, "params": [[310, 1024, 64, 32, 2]], "generated_tokens": [9], "crash_lines": []}
+2026-12-03T09:18:16.2311680Z CP97_AB_ROW {"trial": 2, "version": "0.10.18", "ns": {"asr_verify": 1052911990, "asr_load": 591614773, "asr_inference": 647381116, "asr_complete": 2358259682, "gec_store": 538390357, "gec_load": 248797090, "gec_inference": 334022456, "gec_complete": 1122006301, "qwen_verify": 1641560735, "qwen_native_model_load": 284086629, "qwen_native_context": 6342243, "qwen_native_tokenize": 2836336, "qwen_native_prefill": 20359150692, "qwen_first_text": 22299109269, "qwen_native_generation": 741148061, "qwen_jni_callback": 2416605, "qwen_complete": 23090817793, "tts_verify": 849466498, "tts_load": 1619857866, "tts_inference": 108031224, "tts_complete": 2619826297}, "params": [[310, 1024, 64, 32, 2]], "generated_tokens": [9], "crash_lines": [], "prefill_tokens_per_s": 15.226568371627238}
+2026-12-03T09:18:16.2317974Z CP97_AB_ROW {"trial": 3, "version": "0.10.18", "ns": {"asr_verify": 1069251528, "asr_load": 588874869, "asr_inference": 634233554, "asr_complete": 2356464035, "gec_store": 636998416, "gec_load": 260826475, "gec_inference": 336499420, "gec_complete": 1235020461, "qwen_verify": 1439402186, "qwen_native_model_load": 262943637, "qwen_native_context": 6440797, "qwen_native_tokenize": 3124104, "qwen_native_prefill": 20167148958, "qwen_first_text": 21884444016, "qwen_native_generation": 773047578, "qwen_jni_callback": 2784449, "qwen_complete": 22705378014, "tts_verify": 1048136805, "tts_load": 1635292818, "tts_inference": 123162918, "tts_complete": 2845620019}, "params": [[310, 1024, 64, 32, 2]], "generated_tokens": [9], "crash_lines": [], "prefill_tokens_per_s": 15.37153321203728}
+2026-12-03T09:18:16.2323014Z CP97_AB_ROW {"trial": 4, "version": "0.10.17", "ns": {"asr_verify": 1052066795, "asr_load": 576325447, "asr_inference": 634314555, "asr_complete": 2323960070, "gec_store": 582932998, "gec_load": 270022348, "gec_inference": 370991767, "gec_complete": 1224964824, "qwen_verify": 1715267252, "qwen_first_text": 22281698081, "qwen_complete": 23072874270, "tts_verify": 1159023528, "tts_load": 1624017395, "tts_inference": 119308799, "tts_complete": 2939161745}, "params": [[310, 1024, 64, 32, 2]], "generated_tokens": [9], "crash_lines": []}
+2026-12-03T09:18:16.2326128Z CP97_AB_SUMMARY {"version": "0.10.17", "n": 2, "median_seconds": {"asr_complete": 2.328629485, "gec_complete": 1.1755091305, "qwen_complete": 23.6914458815, "qwen_verify": 1.639586999, "tts_complete": 2.752947881}, "scope": "same-run fresh test AVD, exact existing APKs, identical PCM and test source, ABBA, no physical ARM64, no soak, not statistical final acceptance"}
+2026-12-03T09:18:16.2329368Z CP97_AB_SUMMARY {"version": "0.10.18", "n": 2, "median_seconds": {"asr_complete": 2.3573618585, "gec_complete": 1.178513381, "qwen_complete": 22.8980979035, "qwen_native_prefill": 20.263149825, "qwen_native_model_load": 0.273515133, "qwen_verify": 1.5404814605, "tts_complete": 2.732723158}, "scope": "same-run fresh test AVD, exact existing APKs, identical PCM and test source, ABBA, no physical ARM64, no soak, not statistical final acceptance"}

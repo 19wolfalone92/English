@@ -1,0 +1,48 @@
+name: CP97 independent offline LanguageTool rule comparison
+on:
+  push:
+    branches: ['qualification/wolfie-cp96-neural-host-20261203']
+    paths: ['.github/workflows/cp97-languagetool.yml']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: alexwarstadt/blimp
+          ref: 3e56b06fcabca9b30822fc66435fca6b1aa40bb1
+          path: blimp-external
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: keisks/jfleg
+          ref: ee06ff806a208aba815ac45313f4e750a48330a5
+          path: jfleg-external
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch fixed official LanguageTool release for host experiment only
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --max-time 180 https://languagetool.org/download/LanguageTool-6.6.zip -o lt.zip
+          sha256sum lt.zip
+          stat -c '%s' lt.zip
+          unzip -tq lt.zip
+          unzip -q lt.zip
+          python -m pip install nltk==3.9.1
+      - name: Compare original frozen grammar pairs and saved T5 outputs offline
+        run: |
+          set -euo pipefail
+          python scripts/cp97_research/selection.py
+          python scripts/cp97_research/lt.py LanguageTool-6.6

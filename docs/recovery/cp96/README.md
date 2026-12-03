@@ -1,0 +1,5 @@
+# CP96 diagnostic evidence
+
+Original CI runs: https://github.com/19wolfalone92/English/actions/runs/47059673488 and https://github.com/19wolfalone92/English/actions/runs/47061170687. Inference source 3d623d3de8f6401a9737d1be3adbecc57aeff364; follow-up source 25cc6db636506b05476a29ebf31b1ae6396651fe.
+
+T5: 747 results indexed by the original JFLEG test file, 736 successful and 11 explicit failures. Input sentences and reference files are not recopied; obtain from the exact JFLEG commit in the workflow. JFLEG: Napoles, Sakaguchi and Tetreault (2017), https://github.com/keisks/jfleg, CC BY-NC-SA 4.0; corpus-derived evaluation outputs retained for noncommercial qualification under the same license. Rules: 747 comparative rows from the rescore job, without re-running inference. Qwen: 48 actual outputs and token IDs from four sequential runs. These are selected structured CI records, not complete raw CI logs or a qualified independent final exam. Host ABBA is not Android performance evidence. KV default remains OFF. Release NO GO.

@@ -1,0 +1,69 @@
+{
+  "run": 47152418108,
+  "job": 144417185193,
+  "source": "9394a0fc00866dc3a12fc5225c88b5bce1a77dff",
+  "status": "CI SUCCESS, pedagogical acceptance FAIL",
+  "facts": [
+    {
+      "archive_sha256": "d45784ef928b47521d2fb30f4fa24e59d316357f1567eae922ce02560ba6cf04",
+      "m2_sha256": "07771f4653844f2732e1d93a5711181995ff2ae0828016a276ad1e7335c96085",
+      "n": 1312,
+      "member": "conll14st-test-data/noalt/official-2014.combined.m2",
+      "source_roundtrip_equal": 1278,
+      "source": "official NUS test archive",
+      "scope": "frozen pre-run protocol; no tuning on this test"
+    },
+    {
+      "n": 1312,
+      "success": 1309,
+      "failed": 3,
+      "input_unknown": 0,
+      "p50_ms": 31.579269999994608,
+      "decisions": {
+        "unchanged": 376,
+        "unverified": 826,
+        "semantic-risk": 102,
+        "invalid": 1,
+        "inference-failure": 3,
+        "corroborated": 2,
+        "rule-supported": 2
+      },
+      "changed": {
+        "unchanged": 0,
+        "t5": 933,
+        "rules": 4,
+        "hybrid": 4
+      },
+      "hyp_sha256": {
+        "unchanged": "4c12b583dbd297f160a8fd0671ade1adadfccf3129aac630fc8e821c8a676f77",
+        "t5": "481f9b257905a374472c760f8dd2b4872ecc08f71e8180465f059849a669249d",
+        "rules": "8f05c97e11192a42dae27406a5b5bd9043df97aec458e7f180b39db6a3058831",
+        "hybrid": "8f05c97e11192a42dae27406a5b5bd9043df97aec458e7f180b39db6a3058831"
+      },
+      "scope": "errors retain original text and are counted as failures; not claimed as generated output"
+    }
+  ],
+  "official_score": [
+    "CP98_M2_RUNTIME python@sha256:6c1ffdff499e29ea663e6e67c9b6b9a3b401d554d2c9f061f9a45344e3992363",
+    "CP98_M2_BEGIN unchanged",
+    "Precision   : 1.0000",
+    "Recall      : 0.0000",
+    "F_0.5       : 0.0000",
+    "CP98_M2_END unchanged",
+    "CP98_M2_BEGIN t5",
+    "Precision   : 0.5418",
+    "Recall      : 0.3487",
+    "F_0.5       : 0.4878",
+    "CP98_M2_END t5",
+    "CP98_M2_BEGIN rules",
+    "Precision   : 1.0000",
+    "Recall      : 0.0020",
+    "F_0.5       : 0.0099",
+    "CP98_M2_END rules",
+    "CP98_M2_BEGIN hybrid",
+    "Precision   : 1.0000",
+    "Recall      : 0.0020",
+    "F_0.5       : 0.0099",
+    "CP98_M2_END hybrid"
+  ]
+}

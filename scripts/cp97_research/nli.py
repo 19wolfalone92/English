@@ -44,15 +44,24 @@ def report(name,y,s):
         keep=s>=t
         thresholds.append(dict(threshold=t,accepted=int(keep.sum()),false_accept=int(((y==0)&keep).sum()),acceptance_error=float((y[keep]==0).mean()) if keep.any() else None))
     print('CP97_NLI_METRICS '+json.dumps(dict(split=name,n=len(y),positive=int(y.sum()),accuracy=float((pred==y).mean()),precision=tp/(tp+fp) if tp+fp else None,recall=tp/(tp+fn) if tp+fn else None,f05=1.25*tp/(1.25*tp+.25*fn+fp) if tp+fp+fn else 0,thresholds=thresholds,scope='min bidirectional entailment score; not calibrated paraphrase or correction probability')))
-with tarfile.open('paws.tar.gz','r:gz') as z:
-    datasets={}
-    for sp in ['dev','test']:
-        m=[x for x in z.getmembers() if x.isfile() and x.name.endswith('/'+sp+'.tsv')]
-        assert len(m)==1
-        data=z.extractfile(m[0]).read().decode('utf-8')
-        r=list(csv.DictReader(data.splitlines(),delimiter='\t'))
-        assert len(r)==8000
-        datasets[sp]=[r[i] for i in range(7,8000,20)]
+from huggingface_hub import dataset_info
+import pyarrow.parquet as pq
+DS='google-research-datasets/paws'
+DSREV='161ece9501cf0a11f3e48bd356eaa82de46d6a09'
+paths={'dev':'labeled_final/validation-00000-of-00001.parquet','test':'labeled_final/test-00000-of-00001.parquet'}
+di=dataset_info(DS,revision=DSREV,files_metadata=True);assert di.sha==DSREV
+dr=Path(snapshot_download(DS,repo_type='dataset',revision=DSREV,allow_patterns=list(paths.values())))
+datasets={}; manifest={}
+for sp,n in paths.items():
+    p=dr/n
+    a=next(x for x in di.siblings if x.rfilename==n)
+    with p.open('rb') as f:h=hashlib.file_digest(f,'sha256').hexdigest()
+    assert a.size==p.stat().st_size
+    if a.lfs:assert h==a.lfs.sha256
+    manifest[n]=dict(bytes=a.size,sha256=h)
+    r=pq.read_table(p).to_pylist();assert len(r)==8000
+    datasets[sp]=[r[i] for i in range(7,8000,20)]
+print('CP97_PAWS_IDENTITY '+json.dumps(dict(repo=DS,revision=DSREV,manifest=manifest)))
 seen={}
 for sp,r in datasets.items():
     pairs=[(x['sentence1'],x['sentence2']) for x in r]

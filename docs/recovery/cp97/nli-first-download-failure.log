@@ -1,0 +1,2 @@
+2026-12-03T08:56:05.0027924Z curl: (22) The requested URL returned error: 403
+2026-12-03T08:56:05.0059381Z ##[error]Process completed with exit code 22.

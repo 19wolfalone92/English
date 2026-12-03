@@ -1,4 +1,4 @@
-name: CP97 independent semantic NLI and tokenizer input recovery
+name: CP97 independent semantic NLI pinned PAWS parquet
 on:
   push:
     branches: ['qualification/wolfie-cp96-neural-host-20261203']
@@ -9,35 +9,6 @@ concurrency:
   group: wolfie-cp97-verification
   cancel-in-progress: false
 jobs:
-  normalize:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
-          repository: keisks/jfleg
-          ref: ee06ff806a208aba815ac45313f4e750a48330a5
-          path: jfleg-external
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Verify unchanged model weights and frozen external data
-        run: |
-          set -euo pipefail
-          mkdir -p evidence model
-          base=https://huggingface.co/visheratin/t5-efficient-tiny-grammar-correction/resolve/a98f126664317cf2e68d33234c7072fdd6b289f3
-          for n in encoder_model_quant.onnx init_decoder_quant.onnx tokenizer.json; do curl --fail --silent --show-error --location --retry 2 --max-time 180 "$base/$n" -o "model/$n"; done
-          (cd model; printf '%s\n' 'ba0b3277cd0b956070d41d9fd57d36620171a4325e1a2a946afaee2354dd784d  encoder_model_quant.onnx' '472a1609d7cc004424826ed61dc99a59dc7ec07d9c43e9394fbeb3595734a596  init_decoder_quant.onnx' 'd7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335  tokenizer.json' | sha256sum -c)
-          sha256sum model/* jfleg-external/test/test.src jfleg-external/test/test.ref[0-3] > evidence/inputs.sha256
-          git -C jfleg-external rev-parse HEAD > evidence/jfleg-commit.txt
-          python -m pip install onnxruntime==1.22.1 tokenizers==0.22.1 numpy scipy nltk
-          python -m pip freeze > evidence/python-packages.txt
-      - name: Recover only recognized input notation; no forced unknown replacement
-        run: python scripts/cp97_research/normalize.py
   nli:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -60,9 +31,7 @@ jobs:
           df -h "$RUNNER_TEMP"
           free -m
           grep -m1 avx2 /proc/cpuinfo
-          curl --fail --silent --show-error --location --retry 2 --max-time 180 https://storage.googleapis.com/paws/english/paws_wiki_labeled_final.tar.gz -o paws.tar.gz
-          sha256sum paws.tar.gz
-          python -m pip install --no-cache-dir onnxruntime==1.22.1 tokenizers==0.22.1 huggingface_hub==0.33.4 scipy nltk
+          python -m pip install --no-cache-dir onnxruntime==1.22.1 tokenizers==0.22.1 huggingface_hub==0.33.4 scipy nltk pyarrow==20.0.0
           python -m pip freeze
       - name: Real quantized bidirectional entailment and frozen semantic diagnostics
         run: python scripts/cp97_research/nli.py

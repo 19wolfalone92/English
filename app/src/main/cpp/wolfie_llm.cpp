@@ -79,11 +79,11 @@ extern "C" JNIEXPORT jint JNICALL Java_com_wolfie_english_LocalModel_generateNat
   jmethodID traceCache=trace?e->GetMethodID(cls,"traceCacheStats","(II)V"):nullptr;
   e->DeleteLocalRef(cls);if(trace&&(!traceToken||!traceCache))throw std::runtime_error("trace callback");auto sc=e->GetObjectClass(sink);auto cb=e->GetMethodID(sc,"onText","(Ljava/lang/String;)V");e->DeleteLocalRef(sc);if(!state.cancelled||!cb||e->ExceptionCheck())throw std::runtime_error("callback lookup");
   std::string managerScope=managerScopeBytes?bytes(e,managerScopeBytes):"";
-  if(managerMode<0||managerMode>3||(managerMode>0&&(managerScope.size()!=32||digest!="74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db")))throw std::runtime_error("manager bound");
-  if(managerMode==3&&(!useCache||scope!=managerScope))throw std::runtime_error("manager KV scope");
+  if(managerMode<0||managerMode>4||(managerMode>0&&(managerScope.size()!=32||digest!="74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db")))throw std::runtime_error("manager bound");
+  if((managerMode==3||managerMode==4)&&(!useCache||scope!=managerScope))throw std::runtime_error("manager KV scope");
   uint64_t slotEpoch;std::unique_ptr<ModelSlot> slot;
   {std::lock_guard<std::mutex> l(modelMutex);slotEpoch=modelEpoch;slot=std::move(idleModel);}
-  if(!managerMode||!slot||slot->scope!=managerScope||slot->digest!=digest||slot->file!=file||slot->mode!=managerMode)slot.reset();
+  if(!managerMode||managerMode==4||!slot||slot->scope!=managerScope||slot->digest!=digest||slot->file!=file||slot->mode!=managerMode)slot.reset();
   bool modelHit=slot&&slot->model;
   if(!slot){slot=std::make_unique<ModelSlot>();slot->file=file;slot->digest=digest;slot->scope=managerScope;slot->mode=managerMode;}
   W_STAGE("load-model");auto modelStart=Clock::now();auto mp=llama_model_default_params();mp.n_gpu_layers=0;mp.use_mmap=true;
@@ -107,7 +107,7 @@ extern "C" JNIEXPORT jint JNICALL Java_com_wolfie_english_LocalModel_generateNat
 #endif
   W_STAGE("prefill-batch64-ubatch32");W_STAGE("prefill");auto prefillStart=Clock::now();
   size_t reused=0;
-  if(useCache&&previous&&previous->matches(scope,digest,threads,maxTokens,epoch)){
+  if(useCache&&previous&&previous->matches(scope,digest,threads,maxTokens,epoch,managerMode)){
     reused=previous->common(tokens);
     if(reused){
       const bool restored=llama_state_seq_set_data(ctx.get(),previous->data.data(),previous->data.size(),0)==previous->data.size();
@@ -126,7 +126,7 @@ extern "C" JNIEXPORT jint JNICALL Java_com_wolfie_english_LocalModel_generateNat
       llama_synchronize(ctx.get());const size_t size=llama_state_seq_get_size(ctx.get(),0);
       if(size&&size<=wolfie::KV_CAP){
         try{pending=std::make_unique<wolfie::KvSnapshot>();pending->data.resize(size);if(llama_state_seq_get_data(ctx.get(),pending->data.data(),size,0)==size){
-          pending->prefix.assign(tokens.begin(),tokens.begin()+keep);pending->scope=scope;pending->digest=digest;pending->threads=threads;pending->limit=maxTokens;pending->epoch=epoch;
+          pending->prefix.assign(tokens.begin(),tokens.begin()+keep);pending->scope=scope;pending->digest=digest;pending->threads=threads;pending->limit=maxTokens;pending->epoch=epoch;pending->mode=managerMode;if(managerMode==4)pending->exact_prompt=tokens;pending->seal();
         }else pending.reset();}catch(const std::bad_alloc&){pending.reset();}
       }
     }
@@ -166,7 +166,8 @@ choice ::= "0")gbnf";
 #endif
   // Context lifetime precedes model lifetime. No retained context in mode B.
   if(managerMode==1)ctx.reset();
-  if(managerMode&&count>0){
+  if(managerMode==4){ctx.reset();slot.reset();} // snapshot-only: release context before weights
+  else if(managerMode&&count>0){
     std::lock_guard<std::mutex> l(modelMutex);
     if(slotEpoch==modelEpoch)idleModel=std::move(slot);
   }

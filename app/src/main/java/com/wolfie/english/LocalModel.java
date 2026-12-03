@@ -83,7 +83,7 @@ public final class LocalModel {
         if(control.isCancelled())return 0;
         long verify=PerfTrace.now();verify(model,expected,control::isCancelled);PerfTrace.end("qwen_verify",verify);if(control.isCancelled())return 0;
         if(scope!=null&&!scope.matches("[0-9a-f]{32}"))throw new IOException("Cache scope");
-        if(managerMode<0||managerMode>3||(managerMode>0&&(managerScope==null||!managerScope.matches("[0-9a-f]{32}"))))throw new IOException("Manager scope");
+        if(managerMode<0||managerMode>4||(managerMode>0&&(managerScope==null||!managerScope.matches("[0-9a-f]{32}"))))throw new IOException("Manager scope");
         tokenTrace=trace?MessageDigest.getInstance("SHA-256"):null;traceHash=null;reusedTokens=snapshotBytes=modelHit=contextHit=0;
         int result=generateNative(model.getAbsolutePath().getBytes(StandardCharsets.UTF_8),prompt.getBytes(StandardCharsets.UTF_8),maxTokens,sink,scope==null?null:scope.getBytes(StandardCharsets.UTF_8),expected.getBytes(StandardCharsets.UTF_8),trace,ordinalChoices,managerScope==null?null:managerScope.getBytes(StandardCharsets.UTF_8),managerMode);
         if(trace)traceHash=hex(tokenTrace.digest());success=result>0&&!control.isCancelled();return result;

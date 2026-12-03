@@ -190,10 +190,10 @@ public final class NeuralTextProvider extends ContentProvider {
    synchronized(LOCK){if(op.stopped.get())return reply(false,op.ownerDead.get()?"Client disconnected":"Cancelled");op.model=model;ticket=model.prepare();}
    boolean debug=(c.getApplicationInfo().flags&android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE)!=0;
    int managerMode=debug&&args.getBoolean("cp97_model_qualify",false)?args.getInt("cp97_model_mode",0):0;
-   if(managerMode<0||managerMode>3||(managerMode>0&&(!digest.equals("74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db")||f.length()!=491400032L)))return reply(false,"Invalid experimental model identity");
+   if(managerMode<0||managerMode>4||(managerMode>0&&(!digest.equals("74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db")||f.length()!=491400032L)))return reply(false,"Invalid experimental model identity");
    String managerScope=managerScope(args,managerMode);
    String scope=cacheScope(args,debug);boolean trace=debug&&args.getBoolean("cp90_trace",false);int choices=debug?args.getInt("cp90_ordinal_choices",0):0;
-   if(managerMode==3&&!java.util.Objects.equals(scope,managerScope))return reply(false,"Manager KV lease mismatch");
+   if((managerMode==3||managerMode==4)&&!java.util.Objects.equals(scope,managerScope))return reply(false,"Manager KV lease mismatch");
    if(choices<0||choices>3)return reply(false,"Invalid choices");
    long operation=PerfTrace.now();AtomicBoolean first=new AtomicBoolean(true);int count=model.generatePrepared(ticket,f,digest,prompt,limit,t->{if(op.stopped.get())return;if(first.getAndSet(false))PerfTrace.end("qwen_first_text",operation);token(sink,t);},scope,trace,choices,managerScope,managerMode);
    synchronized(LOCK){if(scope!=null&&(cacheLease==null||!scope.equals(cacheLease.scope)||op.stopped.get()))LocalModel.clearCache();}
@@ -204,7 +204,7 @@ public final class NeuralTextProvider extends ContentProvider {
   }catch(Exception|LinkageError ex){synchronized(LOCK){clearLeaseLocked();clearModelLeaseLocked();}return reply(false,op.ownerDead.get()?"Client disconnected":ex.getClass().getSimpleName());}
   finally{
    // Invalidate the operation under LOCK before cancelling the timer: a stale expiry cannot kill its successor.
-   synchronized(LOCK){if("generate".equals(method)&&!successfulGeneration)clearModelLeaseLocked();if(active==op)active=null;}
+   synchronized(LOCK){if("generate".equals(method)&&!successfulGeneration){clearLeaseLocked();clearModelLeaseLocked();}if(active==op)active=null;}
    if(deadline!=null)deadline.close();
    if(linked&&owner!=null){try{owner.unlinkToDeath(death,0);}catch(java.util.NoSuchElementException ignored){}}
   }

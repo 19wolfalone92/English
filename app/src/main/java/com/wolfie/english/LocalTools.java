@@ -25,7 +25,7 @@ public final class LocalTools {
     private static volatile int cp97VoiceMode=-1;
     private static volatile android.os.Bundle cp97VoiceResult;
     static void cp97SetVoiceMode(android.content.Context c,int mode){
-        if((c.getApplicationInfo().flags&android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE)==0||!(mode==-1||mode==0||mode==3))throw new SecurityException("Diagnostic only");
+        if((c.getApplicationInfo().flags&android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE)==0||!(mode>=-1&&mode<=4))throw new SecurityException("Diagnostic only");
         if(busy.get())throw new IllegalStateException("Active operation");
         cp97VoiceResult=null;cp97VoiceMode=mode;
     }
@@ -89,7 +89,7 @@ public final class LocalTools {
         int diagnostic=(activity.getApplicationInfo().flags&android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE)!=0?cp97VoiceMode:-1;
         if(diagnostic>=0){
             args.putBoolean("cp97_model_qualify",true);args.putInt("cp97_model_mode",diagnostic);args.putBoolean("cp90_trace",true);
-            if(diagnostic==3){cacheUsedByUi=true;args.putString("cache_scope",cacheScope);args.putBinder("cache_owner",cacheOwner);args.putBoolean("cp90_cache_qualify",true);}
+            if(diagnostic>0){cacheUsedByUi=true;args.putString("cache_scope",cacheScope);args.putBinder("cache_owner",cacheOwner);if(diagnostic>=3)args.putBoolean("cp90_cache_qualify",true);}
         }
         android.os.Bundle result=textCall("generate",op,args);
         if(stop.get()||result==null||!result.getBoolean("ok"))throw new IOException("Text generation failed");

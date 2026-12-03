@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "release_readiness": "PARTIAL",
+  "note": "Structural depth audit only; not an independent linguistic or CEFR review.",
+  "route": {
+    "days": 300,
+    "level_distribution": {
+      "A2": 120,
+      "B1": 90,
+      "B2": 90
+    },
+    "contextual_packages": 300,
+    "contextual_days_without_package": 0,
+    "extended_contextual_packages": 300,
+    "monthly_coverage": [
+      {
+        "month": 1,
+        "contextual": 30,
+        "extended": 30
+      },
+      {
+        "month": 2,
+        "contextual": 30,
+        "extended": 30
+      },
+      {
+        "month": 3,
+        "contextual": 30,
+        "extended": 30
+      },
+      {
+        "month": 4,
+        "contextual": 30,
+        "extended": 30
+      },
+      {
+        "month": 5,
+        "contextual": 30,
+        "extended": 30
+      },
+      {
+        "month": 6,
+        "contextual": 30,
+        "extended": 30
+      },
+      {
+        "month": 7,
+        "contextual": 30,
+        "extended": 30
+      },
+      {
+        "month": 8,
+        "contextual": 30,
+        "extended": 30
+      },
+      {
+        "month": 9,
+        "contextual": 30,
+        "extended": 30
+      },
+      {
+        "month": 10,
+        "contextual": 30,
+        "extended": 30
+      }
+    ],
+    "daily_stage_count": 8,
+    "daily_minutes": 60
+  },
+  "content": {
+    "unique_vocabulary_ids": 3894,
+    "unique_phrase_ids": 4045,
+    "reading_texts": 350,
+    "reading_questions": 1390,
+    "grammar_units": 340,
+    "grammar_practice_checks": 1880,
+    "separate_transfer_checks": 900,
+    "contextual_dialogues": 300,
+    "contextual_dialogue_turns": 2400,
+    "contextual_speaking_prompts": 1500,
+    "contextual_writing_prompts": 900,
+    "interactive_stage_handlers": 7,
+    "contextual_exercise_mechanics": [
+      "choice",
+      "order",
+      "type"
+    ]
+  },
+  "reuse_audit": {
+    "daily_test_pair_slots": 3000,
+    "unique_daily_test_pair_ids": 779,
+    "daily_practice_pair_slots": 5400,
+    "unique_daily_practice_pair_ids": 866,
+    "combined_pair_slots": 8400,
+    "unique_combined_pair_ids": 912,
+    "unique_scenario_descriptions": 40,
+    "unique_focus_angles": 30,
+    "unique_mission_openings": 300,
+    "unique_mission_question_prompts": 15,
+    "unique_mission_writing_prompts": 9,
+    "unique_daily_challenge_texts": 8
+  },
+  "blockers": [
+    "The unique interactive exercise target is not met; scheduled slots are not unique exercises.",
+    "Underlying mission situations are reused across multiple days.",
+    "Mission question prompts are reused across multiple days.",
+    "Mission writing prompts are reused across multiple days.",
+    "Daily challenge text is selected from a small repeated set.",
+    "The 30-format interactive exercise target is not met by the current stage-handler inventory."
+  ]
+}

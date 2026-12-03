@@ -1,0 +1,76 @@
+2026-12-03T07:52:27.1358566Z CP96_NODE_PASS test_active_time
+2026-12-03T07:52:27.1682648Z CP96_NODE_PASS test_active_time_lifecycle_111
+2026-12-03T07:52:27.3945903Z CP96_NODE_PASS test_b2_route_107
+2026-12-03T07:52:27.4554901Z CP96_NODE_PASS test_diagnostic_import_security_111
+2026-12-03T07:52:27.5323253Z CP96_NODE_PASS test_exams_110
+2026-12-03T07:52:27.7252450Z CP96_NODE_PASS test_extended_route_108
+2026-12-03T07:52:27.9827840Z CP96_NODE_PASS test_extended_route_109
+2026-12-03T07:52:28.4722207Z CP96_NODE_PASS test_foundation_practice_105
+2026-12-03T07:52:28.7223322Z CP96_NODE_PASS test_foundations_104
+2026-12-03T07:52:28.9189948Z CP96_NODE_PASS test_main_neural_112
+2026-12-03T07:52:28.9570354Z CP96_NODE_PASS test_professional_101
+2026-12-03T07:52:28.9950803Z CP96_NODE_PASS test_rza_depth_104
+2026-12-03T07:52:29.2073751Z CP96_NODE_PASS verify_context
+2026-12-03T07:52:29.3133498Z CP96_NODE_PASS verify_course
+2026-12-03T07:52:29.3843900Z CP96_NODE_PASS verify_diagnostic
+2026-12-03T07:52:29.4480102Z CP96_NODE_PASS verify_progress
+2026-12-03T07:52:29.5567630Z CP96_NODE_PASS verify_studio
+2026-12-03T07:52:29.5568041Z CP96_HOST_REMAINING_FAILURES 0
+2026-12-03T07:55:06.4377612Z BUILD SUCCESSFUL in 2m 27s
+2026-12-03T07:55:07.5637549Z {"apk": "app/build/outputs/apk/debug/app-debug.apk", "pass": true, "libraries": [{"name": "lib/arm64-v8a/libc++_shared.so", "zip_data_offset": 1032192, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 634032, "vaddr": 650416, "valid": true}, {"align": 16384, "offset": 1250032, "vaddr": 1282800, "valid": true}, {"align": 16384, "offset": 1289792, "vaddr": 1338944, "valid": true}]}, {"name": "lib/arm64-v8a/libonnxruntime.so", "zip_data_offset": 2326528, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 35477712, "vaddr": 35494096, "valid": true}, {"align": 16384, "offset": 36278888, "vaddr": 36311656, "valid": true}]}, {"name": "lib/arm64-v8a/libonnxruntime4j_jni.so", "zip_data_offset": 38649856, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 89008, "vaddr": 105392, "valid": true}]}, {"name": "lib/arm64-v8a/libsherpa-onnx-jni.so", "zip_data_offset": 38748160, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 17829408, "vaddr": 17845792, "valid": true}, {"align": 16384, "offset": 18158616, "vaddr": 18191384, "valid": true}]}, {"name": "lib/arm64-v8a/libwolfie_llm.so", "zip_data_offset": 56918016, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 3026448, "vaddr": 3042832, "valid": true}, {"align": 16384, "offset": 3088184, "vaddr": 3120952, "valid": true}]}, {"name": "lib/arm64-v8a/libwolfie_tokenizer.so", "zip_data_offset": 60014592, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 1417252, "vaddr": 1433636, "valid": true}, {"align": 16384, "offset": 3459424, "vaddr": 3492192, "valid": true}, {"align": 16384, "offset": 3875280, "vaddr": 3924432, "valid": true}]}, {"name": "lib/x86_64/libc++_shared.so", "zip_data_offset": 63897600, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 624944, "vaddr": 641328, "valid": true}, {"align": 16384, "offset": 1209424, "vaddr": 1242192, "valid": true}, {"align": 16384, "offset": 1249056, "vaddr": 1298208, "valid": true}]}, {"name": "lib/x86_64/libonnxruntime.so", "zip_data_offset": 65159168, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 44159168, "vaddr": 44175552, "valid": true}, {"align": 16384, "offset": 44941584, "vaddr": 44974352, "valid": true}]}, {"name": "lib/x86_64/libonnxruntime4j_jni.so", "zip_data_offset": 110133248, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 85552, "vaddr": 101936, "valid": true}]}, {"name": "lib/x86_64/libsherpa-onnx-jni.so", "zip_data_offset": 110231552, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 19804016, "vaddr": 19820400, "valid": true}, {"align": 16384, "offset": 20110832, "vaddr": 20143600, "valid": true}]}, {"name": "lib/x86_64/libwolfie_llm.so", "zip_data_offset": 130351104, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 3325856, "vaddr": 3342240, "valid": true}, {"align": 16384, "offset": 3387568, "vaddr": 3420336, "valid": true}]}, {"name": "lib/x86_64/libwolfie_tokenizer.so", "zip_data_offset": 133742592, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 1480160, "vaddr": 1496544, "valid": true}, {"align": 16384, "offset": 3855760, "vaddr": 3888528, "valid": true}, {"align": 16384, "offset": 4280416, "vaddr": 4329568, "valid": true}]}], "errors": [], "scope": "ELF and ZIP structural gate only; not Android installation or inference"}
+2026-12-03T07:55:08.7453400Z 9b931ba11055c8ce15b67d4594ef0a82bd200003daf454909fe4e43f94bfec1e  runtime-inputs/app-debug-androidTest.apk
+2026-12-03T07:55:09.0235715Z b2e1a6b597a2854bdd7c3deab28d715871be6726c990d25fb723ee40f732c98d  runtime-inputs/app-debug.apk
+2026-12-03T07:55:09.0250521Z Verified using v2 scheme (APK Signature Scheme v2): true
+2026-12-03T07:55:09.0253421Z Signer #1 certificate SHA-256 digest: 8b9faf4fb5e5e77225c62436b94aca811b0bf72d4994964180a9ea3763433963
+2026-12-03T07:55:21.2172939Z BUILD SUCCESSFUL in 12s
+2026-12-03T07:55:21.5631762Z {"apk": "arm64-evidence/arm64-debug.apk", "pass": true, "libraries": [{"name": "lib/arm64-v8a/libc++_shared.so", "zip_data_offset": 1032192, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 634032, "vaddr": 650416, "valid": true}, {"align": 16384, "offset": 1250032, "vaddr": 1282800, "valid": true}, {"align": 16384, "offset": 1289792, "vaddr": 1338944, "valid": true}]}, {"name": "lib/arm64-v8a/libonnxruntime.so", "zip_data_offset": 2326528, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 35477712, "vaddr": 35494096, "valid": true}, {"align": 16384, "offset": 36278888, "vaddr": 36311656, "valid": true}]}, {"name": "lib/arm64-v8a/libonnxruntime4j_jni.so", "zip_data_offset": 38649856, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 89008, "vaddr": 105392, "valid": true}]}, {"name": "lib/arm64-v8a/libsherpa-onnx-jni.so", "zip_data_offset": 38748160, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 17829408, "vaddr": 17845792, "valid": true}, {"align": 16384, "offset": 18158616, "vaddr": 18191384, "valid": true}]}, {"name": "lib/arm64-v8a/libwolfie_llm.so", "zip_data_offset": 56918016, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 3026448, "vaddr": 3042832, "valid": true}, {"align": 16384, "offset": 3088184, "vaddr": 3120952, "valid": true}]}, {"name": "lib/arm64-v8a/libwolfie_tokenizer.so", "zip_data_offset": 60014592, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 1417252, "vaddr": 1433636, "valid": true}, {"align": 16384, "offset": 3459424, "vaddr": 3492192, "valid": true}, {"align": 16384, "offset": 3875280, "vaddr": 3924432, "valid": true}]}], "errors": [], "scope": "ELF and ZIP structural gate only; not Android installation or inference"}
+2026-12-03T07:55:23.9685600Z 86091c30875a178ddb02b9a9842a560eccbc2305b0b6ac230fd6cc040ba171de  arm64-evidence/arm64-debug.apk
+2026-12-03T07:55:24.2128838Z Verified using v2 scheme (APK Signature Scheme v2): true
+2026-12-03T07:55:24.2131404Z Signer #1 certificate SHA-256 digest: 8b9faf4fb5e5e77225c62436b94aca811b0bf72d4994964180a9ea3763433963
+2026-12-03T07:55:24.2141244Z {"apk": "arm64-evidence/arm64-debug.apk", "pass": true, "libraries": [{"name": "lib/arm64-v8a/libc++_shared.so", "zip_data_offset": 1032192, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 634032, "vaddr": 650416, "valid": true}, {"align": 16384, "offset": 1250032, "vaddr": 1282800, "valid": true}, {"align": 16384, "offset": 1289792, "vaddr": 1338944, "valid": true}]}, {"name": "lib/arm64-v8a/libonnxruntime.so", "zip_data_offset": 2326528, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 35477712, "vaddr": 35494096, "valid": true}, {"align": 16384, "offset": 36278888, "vaddr": 36311656, "valid": true}]}, {"name": "lib/arm64-v8a/libonnxruntime4j_jni.so", "zip_data_offset": 38649856, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 89008, "vaddr": 105392, "valid": true}]}, {"name": "lib/arm64-v8a/libsherpa-onnx-jni.so", "zip_data_offset": 38748160, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 17829408, "vaddr": 17845792, "valid": true}, {"align": 16384, "offset": 18158616, "vaddr": 18191384, "valid": true}]}, {"name": "lib/arm64-v8a/libwolfie_llm.so", "zip_data_offset": 56918016, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 3026448, "vaddr": 3042832, "valid": true}, {"align": 16384, "offset": 3088184, "vaddr": 3120952, "valid": true}]}, {"name": "lib/arm64-v8a/libwolfie_tokenizer.so", "zip_data_offset": 60014592, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 1417252, "vaddr": 1433636, "valid": true}, {"align": 16384, "offset": 3459424, "vaddr": 3492192, "valid": true}, {"align": 16384, "offset": 3875280, "vaddr": 3924432, "valid": true}]}], "errors": [], "scope": "ELF and ZIP structural gate only; not Android installation or inference"}
+2026-12-03T07:57:21.4270411Z 16384
+2026-12-03T07:57:21.4333793Z 16384
+2026-12-03T07:58:03.3563218Z OK (1 test)
+2026-12-03T07:58:03.3863287Z OK (1 test)
+2026-12-03T07:58:03.5967834Z 12-03 07:58:03.199  3550  3639 I WolfieGecIntegration: exact tokenizer parity cases=23; model output=We have three small dogs.
+2026-12-03T07:58:24.9887882Z OK (1 test)
+2026-12-03T07:58:25.0469883Z OK (1 test)
+2026-12-03T07:58:25.1022449Z 12-03 07:58:10.212  4370  4381 I WolfieTextProcess: operation=generate pid=4370
+2026-12-03T07:58:25.1028913Z 12-03 07:58:13.389  4370  4381 I WolfieNativeStage: backend-init
+2026-12-03T07:58:25.1029543Z 12-03 07:58:13.389  4370  4381 I WolfieNativeStage: backend-ready
+2026-12-03T07:58:25.1035927Z 12-03 07:58:13.389  4370  4381 I WolfieNativeStage: load-model
+2026-12-03T07:58:25.1036632Z 12-03 07:58:14.144  4370  4381 I WolfieNativeStage: model-loaded
+2026-12-03T07:58:25.1037652Z 12-03 07:58:14.144  4370  4381 I WolfieNativeStage: context-init
+2026-12-03T07:58:25.1038547Z 12-03 07:58:14.178  4370  4381 I WolfieNativeStage: context-ready
+2026-12-03T07:58:25.1039335Z 12-03 07:58:14.178  4370  4381 I WolfieNativeStage: tokenize
+2026-12-03T07:58:25.1040669Z 12-03 07:58:14.180  4370  4381 I WolfieNativeStage: prompt-tokens=405 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T07:58:25.1041697Z 12-03 07:58:14.180  4370  4381 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T07:58:25.1042465Z 12-03 07:58:14.180  4370  4381 I WolfieNativeStage: prefill
+2026-12-03T07:58:25.1043391Z 12-03 07:58:15.145  4370  4380 W WolfieTextProcess: owner-death; cancellation requested pid=4370
+2026-12-03T07:58:25.1044336Z 12-03 07:58:23.999  4370  4381 I WolfieTextProcess: operation=gec pid=4370
+2026-12-03T07:58:25.1045675Z 12-03 07:58:24.841  4289  4334 I WolfieTextLease: Actual separate owner process died; Qwen cancelled; subsequent real GEC passed
+2026-12-03T07:58:25.1049291Z 12-03 07:58:15.145  4370  4380 W WolfieTextProcess: owner-death; cancellation requested pid=4370
+2026-12-03T07:58:25.1065602Z 12-03 07:58:24.841  4289  4334 I WolfieTextLease: Actual separate owner process died; Qwen cancelled; subsequent real GEC passed
+2026-12-03T07:58:27.1890716Z com.wolfie.english.SpeechProductIntegrationTest:
+2026-12-03T07:58:27.1893698Z java.io.FileNotFoundException: speech-model-manifest.json
+2026-12-03T07:58:27.1903629Z java.io.FileNotFoundException: speech-model-manifest.json
+2026-12-03T07:58:27.1910854Z FAILURES!!!
+2026-12-03T07:58:27.1911266Z Tests run: 1,  Failures: 1
+2026-12-03T07:58:27.4206943Z 12-03 07:58:13.388  4370  4381 I WolfiePerf: stage=qwen_verify ns=3070447398
+2026-12-03T07:58:27.4207946Z 12-03 07:58:13.389  4370  4381 I WolfieNativeStage: backend-init
+2026-12-03T07:58:27.4208685Z 12-03 07:58:13.389  4370  4381 I WolfieNativeStage: backend-ready
+2026-12-03T07:58:27.4209471Z 12-03 07:58:13.389  4370  4381 I WolfieNativeStage: load-model
+2026-12-03T07:58:27.4210247Z 12-03 07:58:14.144  4370  4381 I WolfieNativeStage: model-loaded
+2026-12-03T07:58:27.4211067Z 12-03 07:58:14.144  4370  4381 I WolfiePerf: stage=qwen_native_model_load ns=755512743
+2026-12-03T07:58:27.4211854Z 12-03 07:58:14.144  4370  4381 I WolfieNativeStage: context-init
+2026-12-03T07:58:27.4212550Z 12-03 07:58:14.178  4370  4381 I WolfieNativeStage: context-ready
+2026-12-03T07:58:27.4213339Z 12-03 07:58:14.178  4370  4381 I WolfiePerf: stage=qwen_native_context ns=34179027
+2026-12-03T07:58:27.4214036Z 12-03 07:58:14.178  4370  4381 I WolfieNativeStage: tokenize
+2026-12-03T07:58:27.4214797Z 12-03 07:58:14.180  4370  4381 I WolfiePerf: stage=qwen_native_tokenize ns=1440666
+2026-12-03T07:58:27.4215865Z 12-03 07:58:14.180  4370  4381 I WolfieNativeStage: prompt-tokens=405 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T07:58:27.4218000Z 12-03 07:58:14.180  4370  4381 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T07:58:27.4218783Z 12-03 07:58:14.180  4370  4381 I WolfieNativeStage: prefill
+2026-12-03T07:58:27.4220220Z 12-03 07:58:24.107  4370  4381 I WolfiePerf: stage=gec_store ns=108574953
+2026-12-03T07:58:27.4221354Z 12-03 07:58:24.341  4370  4381 I WolfiePerf: stage=gec_load ns=232686492
+2026-12-03T07:58:27.4222170Z 12-03 07:58:24.831  4370  4381 I WolfiePerf: stage=gec_inference ns=490595402
+2026-12-03T07:58:27.4222969Z 12-03 07:58:24.831  4370  4381 I WolfiePerf: stage=gec_complete ns=832627591

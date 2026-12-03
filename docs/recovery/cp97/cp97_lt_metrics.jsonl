@@ -1,0 +1,4 @@
+{"split": "calibration", "n": 154, "strict_pair_correct": 0, "ties": 154, "good_clear": 154, "bad_flagged": 0, "scope": "grammar category only; rule count rank; ties are not wins"}
+{"split": "development", "n": 154, "strict_pair_correct": 78, "ties": 75, "good_clear": 153, "bad_flagged": 78, "scope": "grammar category only; rule count rank; ties are not wins"}
+{"split": "heldout", "n": 154, "strict_pair_correct": 6, "ties": 147, "good_clear": 152, "bad_flagged": 7, "scope": "grammar category only; rule count rank; ties are not wins"}
+{"split": "validation", "n": 154, "strict_pair_correct": 0, "ties": 152, "good_clear": 150, "bad_flagged": 2, "scope": "grammar category only; rule count rank; ties are not wins"}

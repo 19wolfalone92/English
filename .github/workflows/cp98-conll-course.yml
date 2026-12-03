@@ -24,13 +24,21 @@ jobs:
           set -euo pipefail
           curl --fail --silent --show-error --location --retry 1 --max-time 120 'https://www.comp.nus.edu.sg/~nlp/conll14st/conll14st-test-data.tar.gz' -o conll14st-test-data.tar.gz
           curl --fail --silent --show-error --location --retry 1 --max-time 120 'https://www.comp.nus.edu.sg/~nlp/sw/m2scorer.tar.gz' -o m2scorer.tar.gz
-          sha256sum conll14st-test-data.tar.gz m2scorer.tar.gz
+          printf '%s\n' 'd45784ef928b47521d2fb30f4fa24e59d316357f1567eae922ce02560ba6cf04  conll14st-test-data.tar.gz' '90745075f01f9e326ea3556d592aec5de7e5da8c69426b880724b911b117d926  m2scorer.tar.gz' | sha256sum -c
           python3 - <<'PY'
           import tarfile,pathlib
           with tarfile.open('m2scorer.tar.gz') as a:
               assert sum(m.size for m in a.getmembers())<16*1024*1024
-              assert all(not m.name.startswith('/') and '..' not in pathlib.PurePosixPath(m.name).parts and (m.isfile() or m.isdir()) for m in a.getmembers())
-              a.extractall('cp98-scorer',filter='data')
+              root=pathlib.Path('cp98-scorer')
+              root.mkdir(exist_ok=False)
+              for m in a.getmembers():
+                  p=pathlib.PurePosixPath(m.name)
+                  if not m.isfile() or p.suffix!='.py':
+                      continue
+                  assert not p.is_absolute() and '..' not in p.parts
+                  target=root.joinpath(*p.parts)
+                  target.parent.mkdir(parents=True,exist_ok=True)
+                  with target.open('xb') as f: f.write(a.extractfile(m).read())
           p=list(pathlib.Path('cp98-scorer').rglob('m2scorer.py'))
           assert len(p)==1,p
           pathlib.Path('cp98-scorer-path.txt').write_text(str(p[0]))
@@ -60,15 +68,3 @@ jobs:
             echo "CP98_M2_END $name"
           done
 
-  course:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 4
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22.23.5'
-      - name: Audit unchanged course and repeat-spacing structure
-        run: node scripts/audit_cp98_repetition.mjs

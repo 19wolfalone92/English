@@ -1,0 +1,8 @@
+{
+  "run": 47151451750,
+  "job": 144413714830,
+  "result": "FAIL before inference: archive member type assertion",
+  "test_sha256": "d45784ef928b47521d2fb30f4fa24e59d316357f1567eae922ce02560ba6cf04",
+  "scorer_sha256": "90745075f01f9e326ea3556d592aec5de7e5da8c69426b880724b911b117d926",
+  "remediation": "exclusive creation of regular Python files only, safe relative paths, pinned archive SHA256; no links extracted; course audit not rerun"
+}

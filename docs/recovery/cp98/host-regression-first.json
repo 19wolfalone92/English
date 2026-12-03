@@ -1,0 +1,124 @@
+{
+  "run": 47154042116,
+  "job": 144423056454,
+  "outcomes": [
+    {
+      "suite": "test_hybrid_102",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_voice_gec_guard_cp87",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_knowledge_cp90",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_guidance_101",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_recovery_cp88",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_cp91_semantic_safety",
+      "status": "PASS"
+    },
+    {
+      "suite": "verify_teacher",
+      "status": "PASS"
+    },
+    {
+      "suite": "verify_assessment",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_cp96_when_inversion",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_progress_99",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_diagnostic_extension_109",
+      "status": "FAIL"
+    },
+    {
+      "suite": "test_active_time",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_active_time_lifecycle_111",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_b2_route_107",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_diagnostic_import_security_111",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_exams_110",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_extended_route_108",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_extended_route_109",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_foundation_practice_105",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_foundations_104",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_main_neural_112",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_professional_101",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_rza_depth_104",
+      "status": "PASS"
+    },
+    {
+      "suite": "verify_context",
+      "status": "PASS"
+    },
+    {
+      "suite": "verify_course",
+      "status": "PASS"
+    },
+    {
+      "suite": "verify_diagnostic",
+      "status": "PASS"
+    },
+    {
+      "suite": "verify_progress",
+      "status": "PASS"
+    },
+    {
+      "suite": "verify_studio",
+      "status": "PASS"
+    },
+    {
+      "suite": "test_cp98_grounding",
+      "status": "PASS"
+    }
+  ],
+  "failed_reason": "ENOENT ../prior/app/src/main/assets/diagnostic_bank.js (exact prior commit was checked out at RUNNER_TEMP/prior, whereas test expects ../prior)",
+  "remediation": "checkout exact original commit at expected relative path; retry only failed group, no test changes"
+}

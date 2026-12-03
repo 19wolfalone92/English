@@ -1,0 +1,99 @@
+2026-12-03T08:02:39.5358670Z CP96_SPEECH_MANIFEST 105838 fe2eb4e8f788882c73567f34c1f3f10c5d39367f6f7072b60ae78e2ba04e3cba
+2026-12-03T08:02:46.8148716Z CP96_SPEECH_PACK_MANIFEST_MATCH 721
+2026-12-03T08:05:39.6014486Z BUILD SUCCESSFUL in 2m 42s
+2026-12-03T08:05:40.2547094Z CP96_SPEECH_MANIFEST_PACKAGED
+2026-12-03T08:05:40.5275814Z {"apk": "app/build/outputs/apk/debug/app-debug.apk", "pass": true, "libraries": [{"name": "lib/arm64-v8a/libc++_shared.so", "zip_data_offset": 1032192, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 634032, "vaddr": 650416, "valid": true}, {"align": 16384, "offset": 1250032, "vaddr": 1282800, "valid": true}, {"align": 16384, "offset": 1289792, "vaddr": 1338944, "valid": true}]}, {"name": "lib/arm64-v8a/libonnxruntime.so", "zip_data_offset": 2326528, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 35477712, "vaddr": 35494096, "valid": true}, {"align": 16384, "offset": 36278888, "vaddr": 36311656, "valid": true}]}, {"name": "lib/arm64-v8a/libonnxruntime4j_jni.so", "zip_data_offset": 38649856, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 89008, "vaddr": 105392, "valid": true}]}, {"name": "lib/arm64-v8a/libsherpa-onnx-jni.so", "zip_data_offset": 38748160, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 17829408, "vaddr": 17845792, "valid": true}, {"align": 16384, "offset": 18158616, "vaddr": 18191384, "valid": true}]}, {"name": "lib/arm64-v8a/libwolfie_llm.so", "zip_data_offset": 56918016, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 3026448, "vaddr": 3042832, "valid": true}, {"align": 16384, "offset": 3088184, "vaddr": 3120952, "valid": true}]}, {"name": "lib/arm64-v8a/libwolfie_tokenizer.so", "zip_data_offset": 60014592, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 1417252, "vaddr": 1433636, "valid": true}, {"align": 16384, "offset": 3459424, "vaddr": 3492192, "valid": true}, {"align": 16384, "offset": 3875280, "vaddr": 3924432, "valid": true}]}, {"name": "lib/x86_64/libc++_shared.so", "zip_data_offset": 63897600, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 624944, "vaddr": 641328, "valid": true}, {"align": 16384, "offset": 1209424, "vaddr": 1242192, "valid": true}, {"align": 16384, "offset": 1249056, "vaddr": 1298208, "valid": true}]}, {"name": "lib/x86_64/libonnxruntime.so", "zip_data_offset": 65159168, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 44159168, "vaddr": 44175552, "valid": true}, {"align": 16384, "offset": 44941584, "vaddr": 44974352, "valid": true}]}, {"name": "lib/x86_64/libonnxruntime4j_jni.so", "zip_data_offset": 110133248, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 85552, "vaddr": 101936, "valid": true}]}, {"name": "lib/x86_64/libsherpa-onnx-jni.so", "zip_data_offset": 110231552, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 19804016, "vaddr": 19820400, "valid": true}, {"align": 16384, "offset": 20110832, "vaddr": 20143600, "valid": true}]}, {"name": "lib/x86_64/libwolfie_llm.so", "zip_data_offset": 130351104, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 3325856, "vaddr": 3342240, "valid": true}, {"align": 16384, "offset": 3387568, "vaddr": 3420336, "valid": true}]}, {"name": "lib/x86_64/libwolfie_tokenizer.so", "zip_data_offset": 133742592, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 1480160, "vaddr": 1496544, "valid": true}, {"align": 16384, "offset": 3855760, "vaddr": 3888528, "valid": true}, {"align": 16384, "offset": 4280416, "vaddr": 4329568, "valid": true}]}], "errors": [], "scope": "ELF and ZIP structural gate only; not Android installation or inference"}
+2026-12-03T08:05:41.9248676Z 6721a757b6e935c5b29eda3aad4c695a08f6a782cedfcd4fffa5f5bb5a7ea525  runtime-inputs/app-debug-androidTest.apk
+2026-12-03T08:05:42.2678169Z f6b835bb5dc85acace24780d706c6e121cca742f42c4bc4e4ae8800c78bb0846  runtime-inputs/app-debug.apk
+2026-12-03T08:05:42.2692487Z Verified using v2 scheme (APK Signature Scheme v2): true
+2026-12-03T08:05:42.2696764Z Signer #1 certificate SHA-256 digest: c29a5e2a627f0d097a6a6fbde9fddcc0612ef16cb31147049a14e556728af6e0
+2026-12-03T08:05:55.5405301Z BUILD SUCCESSFUL in 13s
+2026-12-03T08:05:55.8543106Z {"apk": "arm64-evidence/arm64-debug.apk", "pass": true, "libraries": [{"name": "lib/arm64-v8a/libc++_shared.so", "zip_data_offset": 1032192, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 634032, "vaddr": 650416, "valid": true}, {"align": 16384, "offset": 1250032, "vaddr": 1282800, "valid": true}, {"align": 16384, "offset": 1289792, "vaddr": 1338944, "valid": true}]}, {"name": "lib/arm64-v8a/libonnxruntime.so", "zip_data_offset": 2326528, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 35477712, "vaddr": 35494096, "valid": true}, {"align": 16384, "offset": 36278888, "vaddr": 36311656, "valid": true}]}, {"name": "lib/arm64-v8a/libonnxruntime4j_jni.so", "zip_data_offset": 38649856, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 89008, "vaddr": 105392, "valid": true}]}, {"name": "lib/arm64-v8a/libsherpa-onnx-jni.so", "zip_data_offset": 38748160, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 17829408, "vaddr": 17845792, "valid": true}, {"align": 16384, "offset": 18158616, "vaddr": 18191384, "valid": true}]}, {"name": "lib/arm64-v8a/libwolfie_llm.so", "zip_data_offset": 56918016, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 3026448, "vaddr": 3042832, "valid": true}, {"align": 16384, "offset": 3088184, "vaddr": 3120952, "valid": true}]}, {"name": "lib/arm64-v8a/libwolfie_tokenizer.so", "zip_data_offset": 60014592, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 1417252, "vaddr": 1433636, "valid": true}, {"align": 16384, "offset": 3459424, "vaddr": 3492192, "valid": true}, {"align": 16384, "offset": 3875280, "vaddr": 3924432, "valid": true}]}], "errors": [], "scope": "ELF and ZIP structural gate only; not Android installation or inference"}
+2026-12-03T08:05:58.7179224Z {'arm64_bytes': 363002415, 'universal_bytes': 437136064, 'asset_parity': True, 'abi': ['arm64-v8a'], 'physical_runtime': 'NOT TESTED'}
+2026-12-03T08:05:59.0199621Z 4d7bea2ada3149e6909da600ff46a29943088b18c26d09e0714368699cdcebf7  arm64-evidence/arm64-debug.apk
+2026-12-03T08:05:59.0343994Z   "arm64_bytes": 363002415,
+2026-12-03T08:05:59.0348385Z Verified using v2 scheme (APK Signature Scheme v2): true
+2026-12-03T08:05:59.0352548Z Signer #1 certificate SHA-256 digest: c29a5e2a627f0d097a6a6fbde9fddcc0612ef16cb31147049a14e556728af6e0
+2026-12-03T08:05:59.0363505Z {"apk": "arm64-evidence/arm64-debug.apk", "pass": true, "libraries": [{"name": "lib/arm64-v8a/libc++_shared.so", "zip_data_offset": 1032192, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 634032, "vaddr": 650416, "valid": true}, {"align": 16384, "offset": 1250032, "vaddr": 1282800, "valid": true}, {"align": 16384, "offset": 1289792, "vaddr": 1338944, "valid": true}]}, {"name": "lib/arm64-v8a/libonnxruntime.so", "zip_data_offset": 2326528, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 35477712, "vaddr": 35494096, "valid": true}, {"align": 16384, "offset": 36278888, "vaddr": 36311656, "valid": true}]}, {"name": "lib/arm64-v8a/libonnxruntime4j_jni.so", "zip_data_offset": 38649856, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 89008, "vaddr": 105392, "valid": true}]}, {"name": "lib/arm64-v8a/libsherpa-onnx-jni.so", "zip_data_offset": 38748160, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 17829408, "vaddr": 17845792, "valid": true}, {"align": 16384, "offset": 18158616, "vaddr": 18191384, "valid": true}]}, {"name": "lib/arm64-v8a/libwolfie_llm.so", "zip_data_offset": 56918016, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 3026448, "vaddr": 3042832, "valid": true}, {"align": 16384, "offset": 3088184, "vaddr": 3120952, "valid": true}]}, {"name": "lib/arm64-v8a/libwolfie_tokenizer.so", "zip_data_offset": 60014592, "zip_16k": true, "load_segments": [{"align": 16384, "offset": 0, "vaddr": 0, "valid": true}, {"align": 16384, "offset": 1417252, "vaddr": 1433636, "valid": true}, {"align": 16384, "offset": 3459424, "vaddr": 3492192, "valid": true}, {"align": 16384, "offset": 3875280, "vaddr": 3924432, "valid": true}]}], "errors": [], "scope": "ELF and ZIP structural gate only; not Android installation or inference"}
+2026-12-03T08:07:54.9772475Z 16384
+2026-12-03T08:07:54.9804794Z 16384
+2026-12-03T08:08:47.8615139Z OK (1 test)
+2026-12-03T08:08:47.8975498Z OK (1 test)
+2026-12-03T08:08:48.1682602Z 12-03 08:08:47.214  3840  4010 I WolfieGecIntegration: exact tokenizer parity cases=23; model output=We have three small dogs.
+2026-12-03T08:09:15.9204496Z OK (1 test)
+2026-12-03T08:09:15.9850166Z OK (1 test)
+2026-12-03T08:09:16.0556576Z 12-03 08:08:58.412  4484  4496 I WolfieNativeStage: backend-init
+2026-12-03T08:09:16.0557967Z 12-03 08:08:58.412  4484  4496 I WolfieNativeStage: backend-ready
+2026-12-03T08:09:16.0558838Z 12-03 08:08:58.413  4484  4496 I WolfieNativeStage: load-model
+2026-12-03T08:09:16.0559662Z 12-03 08:08:59.121  4484  4496 I WolfieNativeStage: model-loaded
+2026-12-03T08:09:16.0560824Z 12-03 08:08:59.122  4484  4496 I WolfieNativeStage: context-init
+2026-12-03T08:09:16.0567746Z 12-03 08:08:59.140  4484  4496 I WolfieNativeStage: context-ready
+2026-12-03T08:09:16.0572204Z 12-03 08:08:59.140  4484  4496 I WolfieNativeStage: tokenize
+2026-12-03T08:09:16.0573535Z 12-03 08:08:59.144  4484  4496 I WolfieNativeStage: prompt-tokens=405 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T08:09:16.0574477Z 12-03 08:08:59.144  4484  4496 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T08:09:16.0575158Z 12-03 08:08:59.144  4484  4496 I WolfieNativeStage: prefill
+2026-12-03T08:09:16.0577770Z 12-03 08:09:15.293  4422  4466 I WolfieTextLease: Actual separate owner process died; Qwen cancelled; subsequent real GEC passed
+2026-12-03T08:09:16.0601547Z 12-03 08:09:15.293  4422  4466 I WolfieTextLease: Actual separate owner process died; Qwen cancelled; subsequent real GEC passed
+2026-12-03T08:10:03.4015574Z OK (1 test)
+2026-12-03T08:10:03.4177616Z OK (1 test)
+2026-12-03T08:10:03.4676804Z 12-03 08:09:36.490  4747  4761 I WolfieSpeechProduct: Pack path=/data/user/0/com.wolfie.english/files/speech-models-v1 canonical=/data/data/com.wolfie.english/files/speech-models-v1
+2026-12-03T08:10:03.4678965Z 12-03 08:09:40.603  4747  4761 I WolfieSpeechProduct: Initial human ASR and cross-process lease exclusion PASS: Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.
+2026-12-03T08:10:03.4680879Z 12-03 08:09:56.957  4747  4761 I WolfieSpeechProduct: Corrupt pinned pack rejected; invalid replacement rejected; actual pinned pack repaired and verified.
+2026-12-03T08:10:03.4682189Z 12-03 08:09:57.920  4747  4761 I WolfieSpeechProduct: Digital silence rejected; actual human recording recovery follows.
+2026-12-03T08:10:03.4683714Z 12-03 08:10:02.780  4747  4761 I WolfieSpeechProduct: ASR=Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.; TTS WAV bytes=79916 sampleRate=22050
+2026-12-03T08:11:00.3932755Z OK (1 test)
+2026-12-03T08:11:00.5927688Z OK (1 test)
+2026-12-03T08:11:00.8543629Z 12-03 08:10:18.731  5940  5950 I WolfieNativeStage: backend-init
+2026-12-03T08:11:00.8545707Z 12-03 08:10:18.731  5940  5950 I WolfieNativeStage: backend-ready
+2026-12-03T08:11:00.8546665Z 12-03 08:10:18.731  5940  5950 I WolfieNativeStage: load-model
+2026-12-03T08:11:00.8547726Z 12-03 08:10:19.062  5940  5950 I WolfieNativeStage: model-loaded
+2026-12-03T08:11:00.8548458Z 12-03 08:10:19.063  5940  5950 I WolfieNativeStage: context-init
+2026-12-03T08:11:00.8549173Z 12-03 08:10:19.077  5940  5950 I WolfieNativeStage: context-ready
+2026-12-03T08:11:00.8549949Z 12-03 08:10:19.078  5940  5950 I WolfieNativeStage: tokenize
+2026-12-03T08:11:00.8551093Z 12-03 08:10:19.085  5940  5950 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T08:11:00.8552172Z 12-03 08:10:19.085  5940  5950 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T08:11:00.8552922Z 12-03 08:10:19.085  5940  5950 I WolfieNativeStage: prefill
+2026-12-03T08:11:00.8554378Z 12-03 08:10:48.569  5940  5950 I WolfieNativeStage: cache-reused-tokens=0 snapshot-bytes=0
+2026-12-03T08:11:00.8555308Z 12-03 08:10:48.569  5940  5950 I WolfieNativeStage: prefill-ready
+2026-12-03T08:11:00.8555924Z 12-03 08:10:48.569  5940  5950 I WolfieNativeStage: sample-first
+2026-12-03T08:11:00.8556529Z 12-03 08:10:48.572  5940  5950 I WolfieNativeStage: first-token
+2026-12-03T08:11:00.8557724Z 12-03 08:10:49.537  5940  5950 I WolfieNativeStage: generation-return
+2026-12-03T08:11:00.8561016Z 12-03 08:10:54.993  5209  5223 I WolfieVoiceCycle: Actual human PCM via provider (NOT MIC); WebView GEC/Qwen/Piper playback/save: {"at":1.79628545473e+12,"example":"She needs an instrument.","proposal":"Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.","source":"rule:phonetic-article","status":"ungraded","transcript":"Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.","turnId":"v356ef936fea6e7a317916d25"}
+2026-12-03T08:11:01.2134729Z 12-03 08:10:04.921  5225  5236 I WolfiePerf: stage=asr_verify ns=1143157351
+2026-12-03T08:11:01.2135514Z 12-03 08:10:05.760  5225  5236 I WolfiePerf: stage=asr_load ns=796337328
+2026-12-03T08:11:01.2136038Z 12-03 08:10:08.069  5225  5236 I WolfiePerf: stage=asr_inference ns=2307306974
+2026-12-03T08:11:01.2136609Z 12-03 08:10:08.111  5225  5236 I WolfiePerf: stage=asr_complete ns=4333985224
+2026-12-03T08:11:01.2137131Z 12-03 08:10:16.116  5940  5950 I WolfiePerf: stage=gec_store ns=326438389
+2026-12-03T08:11:01.2137830Z 12-03 08:10:16.507  5940  5950 I WolfiePerf: stage=gec_load ns=390893311
+2026-12-03T08:11:01.2138499Z 12-03 08:10:16.981  5940  5950 I WolfiePerf: stage=gec_inference ns=472634418
+2026-12-03T08:11:01.2138975Z 12-03 08:10:16.981  5940  5950 I WolfiePerf: stage=gec_complete ns=1191741170
+2026-12-03T08:11:01.2139448Z 12-03 08:10:18.730  5940  5950 I WolfiePerf: stage=qwen_verify ns=1711141755
+2026-12-03T08:11:01.2139904Z 12-03 08:10:18.731  5940  5950 I WolfieNativeStage: backend-init
+2026-12-03T08:11:01.2140337Z 12-03 08:10:18.731  5940  5950 I WolfieNativeStage: backend-ready
+2026-12-03T08:11:01.2141005Z 12-03 08:10:18.731  5940  5950 I WolfieNativeStage: load-model
+2026-12-03T08:11:01.2141432Z 12-03 08:10:19.062  5940  5950 I WolfieNativeStage: model-loaded
+2026-12-03T08:11:01.2142306Z 12-03 08:10:19.062  5940  5950 I WolfiePerf: stage=qwen_native_model_load ns=331004934
+2026-12-03T08:11:01.2142801Z 12-03 08:10:19.063  5940  5950 I WolfieNativeStage: context-init
+2026-12-03T08:11:01.2143223Z 12-03 08:10:19.077  5940  5950 I WolfieNativeStage: context-ready
+2026-12-03T08:11:01.2143696Z 12-03 08:10:19.078  5940  5950 I WolfiePerf: stage=qwen_native_context ns=14905715
+2026-12-03T08:11:01.2144152Z 12-03 08:10:19.078  5940  5950 I WolfieNativeStage: tokenize
+2026-12-03T08:11:01.2144628Z 12-03 08:10:19.085  5940  5950 I WolfiePerf: stage=qwen_native_tokenize ns=6897456
+2026-12-03T08:11:01.2145255Z 12-03 08:10:19.085  5940  5950 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T08:11:01.2145839Z 12-03 08:10:19.085  5940  5950 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T08:11:01.2146285Z 12-03 08:10:19.085  5940  5950 I WolfieNativeStage: prefill
+2026-12-03T08:11:01.2146870Z 12-03 08:10:48.568  5940  5950 I WolfiePerf: stage=qwen_native_prefill ns=29483587088
+2026-12-03T08:11:01.2147698Z 12-03 08:10:48.569  5940  5950 I WolfieNativeStage: cache-reused-tokens=0 snapshot-bytes=0
+2026-12-03T08:11:01.2148573Z 12-03 08:10:48.569  5940  5950 I WolfieNativeStage: prefill-ready
+2026-12-03T08:11:01.2149010Z 12-03 08:10:48.569  5940  5950 I WolfieNativeStage: sample-first
+2026-12-03T08:11:01.2149475Z 12-03 08:10:48.572  5940  5950 I WolfiePerf: stage=qwen_first_text ns=31559317609
+2026-12-03T08:11:01.2149937Z 12-03 08:10:48.572  5940  5950 I WolfieNativeStage: first-token
+2026-12-03T08:11:01.2150409Z 12-03 08:10:49.537  5940  5950 I WolfiePerf: stage=qwen_native_generation ns=968042621
+2026-12-03T08:11:01.2151219Z 12-03 08:10:49.537  5940  5950 I WolfiePerf: stage=qwen_jni_callback ns=4544527
+2026-12-03T08:11:01.2151690Z 12-03 08:10:49.537  5940  5950 I WolfieNativeStage: generation-return
+2026-12-03T08:11:01.2152166Z 12-03 08:10:49.589  5940  5950 I WolfiePerf: stage=qwen_complete ns=32576274868
+2026-12-03T08:11:01.2152624Z 12-03 08:10:49.589  5940  5950 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T08:11:01.2153090Z 12-03 08:10:51.067  5225  5234 I WolfiePerf: stage=tts_verify ns=1437561140
+2026-12-03T08:11:01.2153732Z 12-03 08:10:52.738  5225  5234 I WolfiePerf: stage=tts_load ns=1668305595
+2026-12-03T08:11:01.2154379Z 12-03 08:10:52.903  5225  5234 I WolfiePerf: stage=tts_inference ns=164813687
+2026-12-03T08:11:01.2155013Z 12-03 08:10:52.946  5225  5234 I WolfiePerf: stage=tts_complete ns=3316696889
+2026-12-03T08:11:01.2157798Z 12-03 08:10:54.993  5209  5223 I WolfieVoiceCycle: Actual human PCM via provider (NOT MIC); WebView GEC/Qwen/Piper playback/save: {"at":1.79628545473e+12,"example":"She needs an instrument.","proposal":"Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.","source":"rule:phonetic-article","status":"ungraded","transcript":"Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.","turnId":"v356ef936fea6e7a317916d25"}

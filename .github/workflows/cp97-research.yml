@@ -1,0 +1,114 @@
+name: CP97 isolated T5 decoder diagnosis and independent grammar research
+on:
+  push:
+    branches: ['qualification/wolfie-cp96-neural-host-20261203']
+    paths: ['.github/workflows/cp97-research.yml']
+permissions:
+  contents: read
+concurrency:
+  group: wolfie-cp97-research
+  cancel-in-progress: false
+jobs:
+  t5:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: keisks/jfleg
+          ref: ee06ff806a208aba815ac45313f4e750a48330a5
+          path: jfleg-external
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify unchanged model weights and frozen external data
+        run: |
+          set -euo pipefail
+          mkdir -p evidence model
+          base=https://huggingface.co/visheratin/t5-efficient-tiny-grammar-correction/resolve/a98f126664317cf2e68d33234c7072fdd6b289f3
+          for n in encoder_model_quant.onnx init_decoder_quant.onnx tokenizer.json; do curl --fail --silent --show-error --location --retry 2 --max-time 180 "$base/$n" -o "model/$n"; done
+          (cd model; printf '%s\n' 'ba0b3277cd0b956070d41d9fd57d36620171a4325e1a2a946afaee2354dd784d  encoder_model_quant.onnx' '472a1609d7cc004424826ed61dc99a59dc7ec07d9c43e9394fbeb3595734a596  init_decoder_quant.onnx' 'd7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335  tokenizer.json' | sha256sum -c)
+          sha256sum model/* jfleg-external/test/test.src jfleg-external/test/test.ref[0-3] > evidence/inputs.sha256
+          git -C jfleg-external rev-parse HEAD > evidence/jfleg-commit.txt
+          python -m pip install onnxruntime==1.22.1 tokenizers==0.22.1 numpy scipy nltk
+          python -m pip freeze > evidence/python-packages.txt
+      - name: Trace all original failures and test experimental alternative decoder
+        run: |
+          set -euo pipefail
+          python scripts/cp97_research/t5.py
+          python jfleg-external/eval/gleu.py -r jfleg-external/test/test.ref{0,1,2,3} -s jfleg-external/test/test.src --hyp cp97-t5.hyp
+  verifier:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: keisks/jfleg
+          ref: ee06ff806a208aba815ac45313f4e750a48330a5
+          path: jfleg-external
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: alexwarstadt/blimp
+          ref: 3e56b06fcabca9b30822fc66435fca6b1aa40bb1
+          path: blimp-external
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Freeze family-disjoint research splits
+        run: python scripts/cp97_research/selection.py
+      - name: Install CPU-only reviewed inference libraries
+        run: |
+          set -euo pipefail
+          df -h "$RUNNER_TEMP"
+          free -m
+          python -m pip install --no-cache-dir torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --no-cache-dir transformers==4.52.4 scipy nltk
+          python -m pip freeze
+      - name: Actual independent classifier and calibration experiment
+        run: python scripts/cp97_research/verifier.py
+  qwen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: alexwarstadt/blimp
+          ref: 3e56b06fcabca9b30822fc66435fca6b1aa40bb1
+          path: blimp-external
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ggml-org/llama.cpp
+          ref: a7a98e0fffed794396b3fbad4dcdbbc184963645
+          path: native-source
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Freeze prompts and verify original Qwen
+        run: |
+          set -euo pipefail
+          python scripts/cp97_research/selection.py
+          sha256sum qwen.tsv open.tsv
+          curl --fail --silent --show-error --location --retry 2 --max-time 240 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/872f8a96064a1242ac3a3359cad77c3042548405/qwen2.5-0.5b-instruct-q4_k_m.gguf' -o "$RUNNER_TEMP/model.gguf"
+          printf '%s  %s\n' 74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db "$RUNNER_TEMP/model.gguf" | sha256sum -c
+      - name: Real single-candidate likelihood and open responses
+        run: |
+          set -euo pipefail
+          cmake -S scripts/cp97_research -B cp97-build -DCMAKE_BUILD_TYPE=Release
+          cmake --build cp97-build --target wolfie_cp97 -j 4
+          cp97-build/wolfie_cp97 "$RUNNER_TEMP/model.gguf" qwen.tsv score > qwen-scores.tsv
+          cp97-build/wolfie_cp97 "$RUNNER_TEMP/model.gguf" open.tsv baseline > qwen-open.tsv
+          python scripts/cp97_research/qwen_score.py

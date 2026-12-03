@@ -1,0 +1,415 @@
+2026-12-03T13:19:45.5287398Z CP96_SPEECH_MANIFEST 105838 fe2eb4e8f788882c73567f34c1f3f10c5d39367f6f7072b60ae78e2ba04e3cba
+2026-12-03T13:19:51.9248160Z CP96_SPEECH_PACK_MANIFEST_MATCH 721
+2026-12-03T13:22:22.7397879Z CP96_SPEECH_MANIFEST_PACKAGED
+2026-12-03T13:22:24.1531007Z b32eccb68eaa86e5b4c1b093a8973867389cbd65bbabc08926ffbc22b1885a1b  runtime-inputs/app-debug-androidTest.apk
+2026-12-03T13:22:24.4332110Z 38400462be47244c7341d2324c5cfb09bf99ce4fb1868ddf4b09ddb53cacd54c  runtime-inputs/app-debug.apk
+2026-12-03T13:22:24.4346089Z Signer #1 certificate SHA-256 digest: e8c8a465922b1d2d2873d23f2b94f8d91f90e87356a0f46feb0f322e19c221fb
+2026-12-03T13:24:55.7954623Z /home/runner/work/_temp/model.gguf: 1 file pushed, 0 skipped. 147.4 MB/s (491400032 bytes in 3.179s)
+2026-12-03T13:24:59.5335670Z speech-pack/speech-models-v1.zip: 1 file pushed, 0 skipped. 252.7 MB/s (197284063 bytes in 0.744s)
+2026-12-03T13:24:59.5759512Z runtime-inputs/human-0.pcm: 1 file pushed, 0 skipped. 134.4 MB/s (187360 bytes in 0.001s)
+2026-12-03T13:25:47.2793859Z OK (1 test)
+2026-12-03T13:25:47.2972543Z OK (1 test)
+2026-12-03T13:28:11.1801025Z OK (1 test)
+2026-12-03T13:28:11.3029856Z OK (1 test)
+2026-12-03T13:28:11.4357918Z 12-03 13:25:53.253  4995  5004 I WolfiePerf: stage=asr_verify ns=1239790292
+2026-12-03T13:28:11.4358346Z 12-03 13:25:53.952  4995  5004 I WolfiePerf: stage=asr_load ns=668055304
+2026-12-03T13:28:11.4359120Z 12-03 13:25:54.610  4995  5004 I WolfiePerf: stage=asr_inference ns=657860432
+2026-12-03T13:28:11.4359585Z 12-03 13:25:54.643  4995  5004 I WolfiePerf: stage=asr_complete ns=2629119856
+2026-12-03T13:28:11.4360098Z 12-03 13:25:54.644  4903  4917 I WolfieCp97Voice: CP97_VOICE_BEGIN A1_OFF
+2026-12-03T13:28:11.4360590Z 12-03 13:25:55.130  5011  5021 I WolfiePerf: stage=gec_store ns=342336723
+2026-12-03T13:28:11.4361204Z 12-03 13:25:55.403  5011  5021 I WolfiePerf: stage=gec_load ns=272941219
+2026-12-03T13:28:11.4361702Z 12-03 13:25:55.718  5011  5021 I WolfiePerf: stage=gec_inference ns=314951263
+2026-12-03T13:28:11.4362149Z 12-03 13:25:55.719  5011  5021 I WolfiePerf: stage=gec_complete ns=931455734
+2026-12-03T13:28:11.4362633Z 12-03 13:25:57.387  5011  5021 I WolfiePerf: stage=qwen_verify ns=1641950613
+2026-12-03T13:28:11.4363014Z 12-03 13:25:57.388  5011  5021 I WolfieNativeStage: backend-init
+2026-12-03T13:28:11.4363335Z 12-03 13:25:57.388  5011  5021 I WolfieNativeStage: backend-ready
+2026-12-03T13:28:11.4363756Z 12-03 13:25:57.388  5011  5021 I WolfieNativeStage: load-model
+2026-12-03T13:28:11.4364291Z 12-03 13:25:57.638  5011  5021 I WolfieNativeStage: model-loaded
+2026-12-03T13:28:11.4364724Z 12-03 13:25:57.638  5011  5021 I WolfiePerf: stage=qwen_native_model_load ns=250024428
+2026-12-03T13:28:11.4365406Z 12-03 13:25:57.638  5011  5021 I WolfieNativeStage: context-init
+2026-12-03T13:28:11.4365840Z 12-03 13:25:57.649  5011  5021 I WolfieNativeStage: context-ready
+2026-12-03T13:28:11.4366314Z 12-03 13:25:57.649  5011  5021 I WolfiePerf: stage=qwen_native_context ns=10625014
+2026-12-03T13:28:11.4366744Z 12-03 13:25:57.649  5011  5021 I WolfieNativeStage: cp97-manager mode=0 model-hit=0 context-hit=0
+2026-12-03T13:28:11.4367126Z 12-03 13:25:57.649  5011  5021 I WolfieNativeStage: tokenize
+2026-12-03T13:28:11.4367461Z 12-03 13:25:57.654  5011  5021 I WolfiePerf: stage=qwen_native_tokenize ns=4835954
+2026-12-03T13:28:11.4367930Z 12-03 13:25:57.654  5011  5021 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T13:28:11.4368359Z 12-03 13:25:57.654  5011  5021 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T13:28:11.4368687Z 12-03 13:25:57.654  5011  5021 I WolfieNativeStage: prefill
+2026-12-03T13:28:11.4369038Z 12-03 13:26:18.041  5011  5021 I WolfiePerf: stage=qwen_native_prefill ns=20387248344
+2026-12-03T13:28:11.4369595Z 12-03 13:26:18.041  5011  5021 I WolfieNativeStage: cache-reused-tokens=0 snapshot-bytes=0
+2026-12-03T13:28:11.4370088Z 12-03 13:26:18.041  5011  5021 I WolfieNativeStage: prefill-ready
+2026-12-03T13:28:11.4370496Z 12-03 13:26:18.041  5011  5021 I WolfieNativeStage: sample-first
+2026-12-03T13:28:11.4370966Z 12-03 13:26:18.043  5011  5021 I WolfiePerf: stage=qwen_first_text ns=22301854547
+2026-12-03T13:28:11.4371396Z 12-03 13:26:18.043  5011  5021 I WolfieNativeStage: first-token
+2026-12-03T13:28:11.4371836Z 12-03 13:26:18.939  5011  5021 I WolfiePerf: stage=qwen_native_generation ns=897921993
+2026-12-03T13:28:11.4372313Z 12-03 13:26:18.939  5011  5021 I WolfiePerf: stage=qwen_jni_callback ns=3268047
+2026-12-03T13:28:11.4372763Z 12-03 13:26:18.939  5011  5021 I WolfieNativeStage: generation-return
+2026-12-03T13:28:11.4373225Z 12-03 13:26:19.002  5011  5021 I WolfiePerf: stage=qwen_complete ns=23260917494
+2026-12-03T13:28:11.4373688Z 12-03 13:26:19.002  5011  5021 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T13:28:11.4374140Z 12-03 13:26:20.603  4995  5004 I WolfiePerf: stage=tts_verify ns=1575419499
+2026-12-03T13:28:11.4374577Z 12-03 13:26:22.795  4995  5004 I WolfiePerf: stage=tts_load ns=2191147741
+2026-12-03T13:28:11.4375206Z 12-03 13:26:22.951  4995  5004 I WolfiePerf: stage=tts_inference ns=155069632
+2026-12-03T13:28:11.4375677Z 12-03 13:26:22.994  4995  5004 I WolfiePerf: stage=tts_complete ns=3966357049
+2026-12-03T13:28:11.4377207Z 12-03 13:26:24.692  4903  4917 I WolfieCp97Voice: CP97_VOICE_ROW {"case":"A1_OFF","mode":0,"asr_wall_ms":2820,"webview_wall_ms":30043,"full_fixture_wall_ms":32863,"token_sha256":"63c51853ac796fd2d01abff4ff2cfac107b33764661d4597362d54c5db9e2c3f","tokens":9,"cache_reused":0,"cache_bytes":0,"model_hit":0,"context_hit":0,"pss_kib":129009,"rss_kib":247168,"native_heap_bytes":17238752,"pid":5011}
+2026-12-03T13:28:11.4378696Z 12-03 13:26:25.471  4995  5004 I WolfiePerf: stage=asr_verify ns=777031507
+2026-12-03T13:28:11.4379128Z 12-03 13:26:26.067  4995  5004 I WolfiePerf: stage=asr_load ns=584346494
+2026-12-03T13:28:11.4382110Z 12-03 13:26:26.726  4995  5004 I WolfiePerf: stage=asr_inference ns=658562008
+2026-12-03T13:28:11.4382700Z 12-03 13:26:26.761  4995  5004 I WolfiePerf: stage=asr_complete ns=2066915801
+2026-12-03T13:28:11.4383189Z 12-03 13:26:26.762  4903  4917 I WolfieCp97Voice: CP97_VOICE_BEGIN D_COLD
+2026-12-03T13:28:11.4383669Z 12-03 13:26:26.861  5011  5021 I WolfiePerf: stage=gec_store ns=90984553
+2026-12-03T13:28:11.4384120Z 12-03 13:26:27.057  5011  5021 I WolfiePerf: stage=gec_load ns=194902684
+2026-12-03T13:28:11.4384590Z 12-03 13:26:27.372  5011  5021 I WolfiePerf: stage=gec_inference ns=315103479
+2026-12-03T13:28:11.4401934Z 12-03 13:26:27.372  5011  5021 I WolfiePerf: stage=gec_complete ns=601890428
+2026-12-03T13:28:11.4415545Z 12-03 13:26:28.582  5011  5021 I WolfiePerf: stage=qwen_verify ns=1194489841
+2026-12-03T13:28:11.4420174Z 12-03 13:26:28.582  5011  5021 I WolfieNativeStage: backend-init
+2026-12-03T13:28:11.4420742Z 12-03 13:26:28.582  5011  5021 I WolfieNativeStage: backend-ready
+2026-12-03T13:28:11.4421314Z 12-03 13:26:28.582  5011  5021 I WolfieNativeStage: load-model
+2026-12-03T13:28:11.4421802Z 12-03 13:26:28.816  5011  5021 I WolfieNativeStage: model-loaded
+2026-12-03T13:28:11.4422356Z 12-03 13:26:28.816  5011  5021 I WolfiePerf: stage=qwen_native_model_load ns=233311941
+2026-12-03T13:28:11.4422851Z 12-03 13:26:28.816  5011  5021 I WolfieNativeStage: context-init
+2026-12-03T13:28:11.4423305Z 12-03 13:26:28.825  5011  5021 I WolfieNativeStage: context-ready
+2026-12-03T13:28:11.4423828Z 12-03 13:26:28.825  5011  5021 I WolfiePerf: stage=qwen_native_context ns=9847725
+2026-12-03T13:28:11.4424460Z 12-03 13:26:28.825  5011  5021 I WolfieNativeStage: cp97-manager mode=3 model-hit=0 context-hit=0
+2026-12-03T13:28:11.4425193Z 12-03 13:26:28.826  5011  5021 I WolfieNativeStage: tokenize
+2026-12-03T13:28:11.4425733Z 12-03 13:26:28.827  5011  5021 I WolfiePerf: stage=qwen_native_tokenize ns=1707535
+2026-12-03T13:28:11.4426408Z 12-03 13:26:28.827  5011  5021 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T13:28:11.4427021Z 12-03 13:26:28.827  5011  5021 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T13:28:11.4427529Z 12-03 13:26:28.827  5011  5021 I WolfieNativeStage: prefill
+2026-12-03T13:28:11.4428096Z 12-03 13:26:49.196  5011  5021 I WolfiePerf: stage=qwen_native_prefill ns=20369165526
+2026-12-03T13:28:11.4428736Z 12-03 13:26:49.197  5011  5021 I WolfieNativeStage: cache-reused-tokens=0 snapshot-bytes=3149392
+2026-12-03T13:28:11.4429306Z 12-03 13:26:49.197  5011  5021 I WolfieNativeStage: prefill-ready
+2026-12-03T13:28:11.4430218Z 12-03 13:26:49.197  5011  5021 I WolfieNativeStage: sample-first
+2026-12-03T13:28:11.4430878Z 12-03 13:26:49.198  5011  5021 I WolfiePerf: stage=qwen_first_text ns=21810268116
+2026-12-03T13:28:11.4432042Z 12-03 13:26:49.198  5011  5021 I WolfieNativeStage: first-token
+2026-12-03T13:28:11.4432600Z 12-03 13:26:50.102  5011  5021 I WolfiePerf: stage=qwen_native_generation ns=905794751
+2026-12-03T13:28:11.4433185Z 12-03 13:26:50.102  5011  5021 I WolfiePerf: stage=qwen_jni_callback ns=3980414
+2026-12-03T13:28:11.4433730Z 12-03 13:26:50.102  5011  5021 I WolfieNativeStage: generation-return
+2026-12-03T13:28:11.4434279Z 12-03 13:26:50.103  5011  5021 I WolfiePerf: stage=qwen_complete ns=22715194933
+2026-12-03T13:28:11.4434906Z 12-03 13:26:50.103  5011  5021 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T13:28:11.4435462Z 12-03 13:26:50.878  4995  5004 I WolfiePerf: stage=tts_verify ns=763288662
+2026-12-03T13:28:11.4435990Z 12-03 13:26:52.130  4995  5004 I WolfiePerf: stage=tts_load ns=1251714347
+2026-12-03T13:28:11.4436478Z 12-03 13:26:52.237  4995  5004 I WolfiePerf: stage=tts_inference ns=106210818
+2026-12-03T13:28:11.4437296Z 12-03 13:26:52.269  4995  5004 I WolfiePerf: stage=tts_complete ns=2154253752
+2026-12-03T13:28:11.4439038Z 12-03 13:26:53.976  4903  4917 I WolfieCp97Voice: CP97_VOICE_ROW {"case":"D_COLD","mode":3,"asr_wall_ms":2068,"webview_wall_ms":27209,"full_fixture_wall_ms":29277,"token_sha256":"63c51853ac796fd2d01abff4ff2cfac107b33764661d4597362d54c5db9e2c3f","tokens":9,"cache_reused":0,"cache_bytes":3149392,"model_hit":0,"context_hit":0,"pss_kib":635363,"rss_kib":753420,"native_heap_bytes":142888704,"pid":5011}
+2026-12-03T13:28:11.4440888Z 12-03 13:26:54.902  4995  5004 I WolfiePerf: stage=asr_verify ns=922639079
+2026-12-03T13:28:11.4441371Z 12-03 13:26:55.470  4995  5004 I WolfiePerf: stage=asr_load ns=557475645
+2026-12-03T13:28:11.4441844Z 12-03 13:26:56.112  4995  5004 I WolfiePerf: stage=asr_inference ns=641412651
+2026-12-03T13:28:11.4442310Z 12-03 13:26:56.144  4995  5004 I WolfiePerf: stage=asr_complete ns=2164520857
+2026-12-03T13:28:11.4442799Z 12-03 13:26:56.145  4903  4917 I WolfieCp97Voice: CP97_VOICE_BEGIN D_WARM
+2026-12-03T13:28:11.4443276Z 12-03 13:26:56.299  5011  5022 I WolfiePerf: stage=gec_store ns=87237557
+2026-12-03T13:28:11.4444028Z 12-03 13:26:56.498  5011  5022 I WolfiePerf: stage=gec_load ns=198716390
+2026-12-03T13:28:11.4444584Z 12-03 13:26:56.854  5011  5022 I WolfiePerf: stage=gec_inference ns=355726990
+2026-12-03T13:28:11.4446176Z 12-03 13:26:56.854  5011  5022 I WolfiePerf: stage=gec_complete ns=641966472
+2026-12-03T13:28:11.4449137Z 12-03 13:26:58.071  5011  5022 I WolfiePerf: stage=qwen_verify ns=1201977846
+2026-12-03T13:28:11.4449946Z 12-03 13:26:58.071  5011  5022 I WolfieNativeStage: backend-init
+2026-12-03T13:28:11.4450525Z 12-03 13:26:58.071  5011  5022 I WolfieNativeStage: backend-ready
+2026-12-03T13:28:11.4451084Z 12-03 13:26:58.071  5011  5022 I WolfieNativeStage: load-model
+2026-12-03T13:28:11.4451573Z 12-03 13:26:58.308  5011  5022 I WolfieNativeStage: model-loaded
+2026-12-03T13:28:11.4452141Z 12-03 13:26:58.308  5011  5022 I WolfiePerf: stage=qwen_native_model_load ns=236668958
+2026-12-03T13:28:11.4452802Z 12-03 13:26:58.308  5011  5022 I WolfieNativeStage: context-init
+2026-12-03T13:28:11.4453196Z 12-03 13:26:58.318  5011  5022 I WolfieNativeStage: context-ready
+2026-12-03T13:28:11.4453645Z 12-03 13:26:58.318  5011  5022 I WolfiePerf: stage=qwen_native_context ns=9561153
+2026-12-03T13:28:11.4454195Z 12-03 13:26:58.318  5011  5022 I WolfieNativeStage: cp97-manager mode=3 model-hit=0 context-hit=0
+2026-12-03T13:28:11.4454702Z 12-03 13:26:58.318  5011  5022 I WolfieNativeStage: tokenize
+2026-12-03T13:28:11.4455887Z 12-03 13:26:58.320  5011  5022 I WolfiePerf: stage=qwen_native_tokenize ns=1892062
+2026-12-03T13:28:11.4456537Z 12-03 13:26:58.320  5011  5022 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T13:28:11.4457128Z 12-03 13:26:58.320  5011  5022 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T13:28:11.4457539Z 12-03 13:26:58.320  5011  5022 I WolfieNativeStage: prefill
+2026-12-03T13:28:11.4457926Z 12-03 13:27:01.972  5011  5022 I WolfiePerf: stage=qwen_native_prefill ns=3652657814
+2026-12-03T13:28:11.4458358Z 12-03 13:27:01.972  5011  5022 I WolfieNativeStage: cache-reused-tokens=256 snapshot-bytes=3149392
+2026-12-03T13:28:11.4458741Z 12-03 13:27:01.972  5011  5022 I WolfieNativeStage: prefill-ready
+2026-12-03T13:28:11.4459055Z 12-03 13:27:01.972  5011  5022 I WolfieNativeStage: sample-first
+2026-12-03T13:28:11.4459401Z 12-03 13:27:01.974  5011  5022 I WolfiePerf: stage=qwen_first_text ns=5105020330
+2026-12-03T13:28:11.4459747Z 12-03 13:27:01.974  5011  5022 I WolfieNativeStage: first-token
+2026-12-03T13:28:11.4460128Z 12-03 13:27:02.895  5011  5022 I WolfiePerf: stage=qwen_native_generation ns=922495518
+2026-12-03T13:28:11.4460602Z 12-03 13:27:02.895  5011  5022 I WolfiePerf: stage=qwen_jni_callback ns=3747563
+2026-12-03T13:28:11.4461032Z 12-03 13:27:02.895  5011  5022 I WolfieNativeStage: generation-return
+2026-12-03T13:28:11.4461463Z 12-03 13:27:02.895  5011  5022 I WolfiePerf: stage=qwen_complete ns=6026285672
+2026-12-03T13:28:11.4462795Z 12-03 13:27:02.895  5011  5022 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T13:28:11.4463268Z 12-03 13:27:03.672  4995  5004 I WolfiePerf: stage=tts_verify ns=765577589
+2026-12-03T13:28:11.4463734Z 12-03 13:27:05.033  4995  5004 I WolfiePerf: stage=tts_load ns=1361152881
+2026-12-03T13:28:11.4464267Z 12-03 13:27:05.152  4995  5004 I WolfiePerf: stage=tts_inference ns=118588636
+2026-12-03T13:28:11.4464741Z 12-03 13:27:05.186  4995  5004 I WolfiePerf: stage=tts_complete ns=2280018648
+2026-12-03T13:28:11.4466531Z 12-03 13:27:06.792  4903  4917 I WolfieCp97Voice: CP97_VOICE_ROW {"case":"D_WARM","mode":3,"asr_wall_ms":2166,"webview_wall_ms":10636,"full_fixture_wall_ms":12802,"token_sha256":"63c51853ac796fd2d01abff4ff2cfac107b33764661d4597362d54c5db9e2c3f","tokens":9,"cache_reused":256,"cache_bytes":3149392,"model_hit":0,"context_hit":0,"pss_kib":632721,"rss_kib":750880,"native_heap_bytes":142956208,"pid":5011}
+2026-12-03T13:28:11.4468116Z 12-03 13:27:07.574  4995  5004 I WolfiePerf: stage=asr_verify ns=777093812
+2026-12-03T13:28:11.4468584Z 12-03 13:27:08.143  4995  5004 I WolfiePerf: stage=asr_load ns=560342643
+2026-12-03T13:28:11.4469035Z 12-03 13:27:08.803  4995  5004 I WolfiePerf: stage=asr_inference ns=659557113
+2026-12-03T13:28:11.4469577Z 12-03 13:27:08.835  4995  5004 I WolfiePerf: stage=asr_complete ns=2038011293
+2026-12-03T13:28:11.4470120Z 12-03 13:27:08.835  4903  4917 I WolfieCp97Voice: CP97_VOICE_BEGIN A2_OFF
+2026-12-03T13:28:11.4470642Z 12-03 13:27:08.991  5011  5022 I WolfiePerf: stage=gec_store ns=86292017
+2026-12-03T13:28:11.4471143Z 12-03 13:27:09.184  5011  5022 I WolfiePerf: stage=gec_load ns=193103545
+2026-12-03T13:28:11.4471646Z 12-03 13:27:09.517  5011  5022 I WolfiePerf: stage=gec_inference ns=332781240
+2026-12-03T13:28:11.4472096Z 12-03 13:27:09.517  5011  5022 I WolfiePerf: stage=gec_complete ns=612568573
+2026-12-03T13:28:11.4472529Z 12-03 13:27:10.726  5011  5022 I WolfiePerf: stage=qwen_verify ns=1193968506
+2026-12-03T13:28:11.4472941Z 12-03 13:27:10.726  5011  5022 I WolfieNativeStage: backend-init
+2026-12-03T13:28:11.4473336Z 12-03 13:27:10.726  5011  5022 I WolfieNativeStage: backend-ready
+2026-12-03T13:28:11.4473709Z 12-03 13:27:10.726  5011  5022 I WolfieNativeStage: load-model
+2026-12-03T13:28:11.4474136Z 12-03 13:27:10.968  5011  5022 I WolfieNativeStage: model-loaded
+2026-12-03T13:28:11.4474653Z 12-03 13:27:10.968  5011  5022 I WolfiePerf: stage=qwen_native_model_load ns=241976375
+2026-12-03T13:28:11.4475394Z 12-03 13:27:10.968  5011  5022 I WolfieNativeStage: context-init
+2026-12-03T13:28:11.4475899Z 12-03 13:27:10.978  5011  5022 I WolfieNativeStage: context-ready
+2026-12-03T13:28:11.4476341Z 12-03 13:27:10.978  5011  5022 I WolfiePerf: stage=qwen_native_context ns=9760830
+2026-12-03T13:28:11.4476906Z 12-03 13:27:10.978  5011  5022 I WolfieNativeStage: cp97-manager mode=0 model-hit=0 context-hit=0
+2026-12-03T13:28:11.4477325Z 12-03 13:27:10.978  5011  5022 I WolfieNativeStage: tokenize
+2026-12-03T13:28:11.4477770Z 12-03 13:27:10.980  5011  5022 I WolfiePerf: stage=qwen_native_tokenize ns=1789112
+2026-12-03T13:28:11.4478361Z 12-03 13:27:10.980  5011  5022 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T13:28:11.4478948Z 12-03 13:27:10.980  5011  5022 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T13:28:11.4479351Z 12-03 13:27:10.980  5011  5022 I WolfieNativeStage: prefill
+2026-12-03T13:28:11.4479720Z 12-03 13:27:31.207  5011  5022 I WolfiePerf: stage=qwen_native_prefill ns=20226277085
+2026-12-03T13:28:11.4480140Z 12-03 13:27:31.207  5011  5022 I WolfieNativeStage: cache-reused-tokens=0 snapshot-bytes=0
+2026-12-03T13:28:11.4480520Z 12-03 13:27:31.207  5011  5022 I WolfieNativeStage: prefill-ready
+2026-12-03T13:28:11.4480843Z 12-03 13:27:31.207  5011  5022 I WolfieNativeStage: sample-first
+2026-12-03T13:28:11.4481284Z 12-03 13:27:31.208  5011  5022 I WolfiePerf: stage=qwen_first_text ns=21675648109
+2026-12-03T13:28:11.4481631Z 12-03 13:27:31.208  5011  5022 I WolfieNativeStage: first-token
+2026-12-03T13:28:11.4482232Z 12-03 13:27:32.120  5011  5022 I WolfiePerf: stage=qwen_native_generation ns=913392171
+2026-12-03T13:28:11.4482615Z 12-03 13:27:32.120  5011  5022 I WolfiePerf: stage=qwen_jni_callback ns=3841755
+2026-12-03T13:28:11.4482962Z 12-03 13:27:32.120  5011  5022 I WolfieNativeStage: generation-return
+2026-12-03T13:28:11.4483484Z 12-03 13:27:32.176  5011  5022 I WolfiePerf: stage=qwen_complete ns=22643293810
+2026-12-03T13:28:11.4484011Z 12-03 13:27:32.176  5011  5022 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T13:28:11.4484537Z 12-03 13:27:32.945  4995  5004 I WolfiePerf: stage=tts_verify ns=760989493
+2026-12-03T13:28:11.4485282Z 12-03 13:27:34.338  4995  5004 I WolfiePerf: stage=tts_load ns=1392708640
+2026-12-03T13:28:11.4485846Z 12-03 13:27:34.446  4995  5004 I WolfiePerf: stage=tts_inference ns=107518631
+2026-12-03T13:28:11.4486408Z 12-03 13:27:34.478  4995  5004 I WolfiePerf: stage=tts_complete ns=2293905751
+2026-12-03T13:28:11.4488398Z 12-03 13:27:36.180  4903  4917 I WolfieCp97Voice: CP97_VOICE_ROW {"case":"A2_OFF","mode":0,"asr_wall_ms":2040,"webview_wall_ms":27340,"full_fixture_wall_ms":29380,"token_sha256":"63c51853ac796fd2d01abff4ff2cfac107b33764661d4597362d54c5db9e2c3f","tokens":9,"cache_reused":0,"cache_bytes":0,"model_hit":0,"context_hit":0,"pss_kib":131949,"rss_kib":250096,"native_heap_bytes":17332928,"pid":5011}
+2026-12-03T13:28:11.4490039Z 12-03 13:27:40.423  4995  5004 I WolfiePerf: stage=asr_verify ns=1209891691
+2026-12-03T13:28:11.4490563Z 12-03 13:27:41.371  4995  5004 I WolfiePerf: stage=asr_load ns=934959211
+2026-12-03T13:28:11.4491104Z 12-03 13:27:42.288  4995  5004 I WolfiePerf: stage=asr_inference ns=915849302
+2026-12-03T13:28:11.4491663Z 12-03 13:27:42.329  4995  5004 I WolfiePerf: stage=asr_complete ns=3115444316
+2026-12-03T13:28:11.4492228Z 12-03 13:27:42.329  4903  4917 I WolfieCp97Voice: CP97_VOICE_BEGIN D_NEW_SCOPE
+2026-12-03T13:28:11.4492782Z 12-03 13:27:42.494  5011  5022 I WolfiePerf: stage=gec_store ns=154008069
+2026-12-03T13:28:11.4493307Z 12-03 13:27:42.776  5011  5022 I WolfiePerf: stage=gec_load ns=281232314
+2026-12-03T13:28:11.4493846Z 12-03 13:27:43.212  5011  5022 I WolfiePerf: stage=gec_inference ns=435632541
+2026-12-03T13:28:11.4494390Z 12-03 13:27:43.212  5011  5022 I WolfiePerf: stage=gec_complete ns=871502172
+2026-12-03T13:28:11.4495131Z 12-03 13:27:44.919  5011  5022 I WolfiePerf: stage=qwen_verify ns=1687215229
+2026-12-03T13:28:11.4495650Z 12-03 13:27:44.919  5011  5022 I WolfieNativeStage: backend-init
+2026-12-03T13:28:11.4496138Z 12-03 13:27:44.919  5011  5022 I WolfieNativeStage: backend-ready
+2026-12-03T13:28:11.4496614Z 12-03 13:27:44.920  5011  5022 I WolfieNativeStage: load-model
+2026-12-03T13:28:11.4497089Z 12-03 13:27:45.189  5011  5022 I WolfieNativeStage: model-loaded
+2026-12-03T13:28:11.4497645Z 12-03 13:27:45.189  5011  5022 I WolfiePerf: stage=qwen_native_model_load ns=269452739
+2026-12-03T13:28:11.4498180Z 12-03 13:27:45.189  5011  5022 I WolfieNativeStage: context-init
+2026-12-03T13:28:11.4498676Z 12-03 13:27:45.200  5011  5022 I WolfieNativeStage: context-ready
+2026-12-03T13:28:11.4499220Z 12-03 13:27:45.200  5011  5022 I WolfiePerf: stage=qwen_native_context ns=10914755
+2026-12-03T13:28:11.4499920Z 12-03 13:27:45.200  5011  5022 I WolfieNativeStage: cp97-manager mode=3 model-hit=0 context-hit=0
+2026-12-03T13:28:11.4500510Z 12-03 13:27:45.200  5011  5022 I WolfieNativeStage: tokenize
+2026-12-03T13:28:11.4501051Z 12-03 13:27:45.203  5011  5022 I WolfiePerf: stage=qwen_native_tokenize ns=2607737
+2026-12-03T13:28:11.4501781Z 12-03 13:27:45.203  5011  5022 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T13:28:11.4502304Z 12-03 13:27:45.203  5011  5022 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T13:28:11.4502638Z 12-03 13:27:45.203  5011  5022 I WolfieNativeStage: prefill
+2026-12-03T13:28:11.4502991Z 12-03 13:28:05.537  5011  5022 I WolfiePerf: stage=qwen_native_prefill ns=20333907612
+2026-12-03T13:28:11.4503433Z 12-03 13:28:05.537  5011  5022 I WolfieNativeStage: cache-reused-tokens=0 snapshot-bytes=3149392
+2026-12-03T13:28:11.4504265Z 12-03 13:28:05.537  5011  5022 I WolfieNativeStage: prefill-ready
+2026-12-03T13:28:11.4504747Z 12-03 13:28:05.537  5011  5022 I WolfieNativeStage: sample-first
+2026-12-03T13:28:11.4512860Z 12-03 13:28:05.539  5011  5022 I WolfiePerf: stage=qwen_first_text ns=22306975251
+2026-12-03T13:28:11.4513490Z 12-03 13:28:05.539  5011  5022 I WolfieNativeStage: first-token
+2026-12-03T13:28:11.4514040Z 12-03 13:28:06.431  5011  5022 I WolfiePerf: stage=qwen_native_generation ns=894265319
+2026-12-03T13:28:11.4514636Z 12-03 13:28:06.431  5011  5022 I WolfiePerf: stage=qwen_jni_callback ns=4031714
+2026-12-03T13:28:11.4515267Z 12-03 13:28:06.432  5011  5022 I WolfieNativeStage: generation-return
+2026-12-03T13:28:11.4515915Z 12-03 13:28:06.432  5011  5022 I WolfiePerf: stage=qwen_complete ns=23200033631
+2026-12-03T13:28:11.4516465Z 12-03 13:28:06.432  5011  5022 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T13:28:11.4516970Z 12-03 13:28:07.222  4995  5004 I WolfiePerf: stage=tts_verify ns=778239375
+2026-12-03T13:28:11.4517311Z 12-03 13:28:08.563  4995  5004 I WolfiePerf: stage=tts_load ns=1340608072
+2026-12-03T13:28:11.4517655Z 12-03 13:28:08.676  4995  5004 I WolfiePerf: stage=tts_inference ns=112910059
+2026-12-03T13:28:11.4518008Z 12-03 13:28:08.706  4995  5004 I WolfiePerf: stage=tts_complete ns=2262946837
+2026-12-03T13:28:11.4519288Z 12-03 13:28:10.340  4903  4917 I WolfieCp97Voice: CP97_VOICE_ROW {"case":"D_NEW_SCOPE","mode":3,"asr_wall_ms":3118,"webview_wall_ms":28007,"full_fixture_wall_ms":31125,"token_sha256":"63c51853ac796fd2d01abff4ff2cfac107b33764661d4597362d54c5db9e2c3f","tokens":9,"cache_reused":0,"cache_bytes":3149392,"model_hit":0,"context_hit":0,"pss_kib":632752,"rss_kib":751156,"native_heap_bytes":142958000,"pid":5011}
+2026-12-03T13:28:11.4520605Z 12-03 13:28:10.587  4903  4917 I WolfieCp97Voice: CP97_VOICE_SUMMARY 5 exact fixture voice cycles with token and saved response parity; scope renewal; no physical microphone
+2026-12-03T13:28:11.5897536Z 12-03 13:25:53.253  4995  5004 I WolfiePerf: stage=asr_verify ns=1239790292
+2026-12-03T13:28:11.5898056Z 12-03 13:25:53.952  4995  5004 I WolfiePerf: stage=asr_load ns=668055304
+2026-12-03T13:28:11.5898561Z 12-03 13:25:54.610  4995  5004 I WolfiePerf: stage=asr_inference ns=657860432
+2026-12-03T13:28:11.5899115Z 12-03 13:25:54.643  4995  5004 I WolfiePerf: stage=asr_complete ns=2629119856
+2026-12-03T13:28:11.5899629Z 12-03 13:25:54.644  4903  4917 I WolfieCp97Voice: CP97_VOICE_BEGIN A1_OFF
+2026-12-03T13:28:11.5900112Z 12-03 13:25:55.130  5011  5021 I WolfiePerf: stage=gec_store ns=342336723
+2026-12-03T13:28:11.5900590Z 12-03 13:25:55.403  5011  5021 I WolfiePerf: stage=gec_load ns=272941219
+2026-12-03T13:28:11.5901104Z 12-03 13:25:55.718  5011  5021 I WolfiePerf: stage=gec_inference ns=314951263
+2026-12-03T13:28:11.5901597Z 12-03 13:25:55.719  5011  5021 I WolfiePerf: stage=gec_complete ns=931455734
+2026-12-03T13:28:11.5902084Z 12-03 13:25:57.387  5011  5021 I WolfiePerf: stage=qwen_verify ns=1641950613
+2026-12-03T13:28:11.5902545Z 12-03 13:25:57.388  5011  5021 I WolfieNativeStage: backend-init
+2026-12-03T13:28:11.5902991Z 12-03 13:25:57.388  5011  5021 I WolfieNativeStage: backend-ready
+2026-12-03T13:28:11.5903428Z 12-03 13:25:57.388  5011  5021 I WolfieNativeStage: load-model
+2026-12-03T13:28:11.5904464Z 12-03 13:25:57.638  5011  5021 I WolfieNativeStage: model-loaded
+2026-12-03T13:28:11.5905187Z 12-03 13:25:57.638  5011  5021 I WolfiePerf: stage=qwen_native_model_load ns=250024428
+2026-12-03T13:28:11.5905669Z 12-03 13:25:57.638  5011  5021 I WolfieNativeStage: context-init
+2026-12-03T13:28:11.5906083Z 12-03 13:25:57.649  5011  5021 I WolfieNativeStage: context-ready
+2026-12-03T13:28:11.5906557Z 12-03 13:25:57.649  5011  5021 I WolfiePerf: stage=qwen_native_context ns=10625014
+2026-12-03T13:28:11.5907147Z 12-03 13:25:57.649  5011  5021 I WolfieNativeStage: cp97-manager mode=0 model-hit=0 context-hit=0
+2026-12-03T13:28:11.5907707Z 12-03 13:25:57.649  5011  5021 I WolfieNativeStage: tokenize
+2026-12-03T13:28:11.5908294Z 12-03 13:25:57.654  5011  5021 I WolfiePerf: stage=qwen_native_tokenize ns=4835954
+2026-12-03T13:28:11.5908917Z 12-03 13:25:57.654  5011  5021 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T13:28:11.5909512Z 12-03 13:25:57.654  5011  5021 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T13:28:11.5909981Z 12-03 13:25:57.654  5011  5021 I WolfieNativeStage: prefill
+2026-12-03T13:28:11.5910465Z 12-03 13:26:18.041  5011  5021 I WolfiePerf: stage=qwen_native_prefill ns=20387248344
+2026-12-03T13:28:11.5911041Z 12-03 13:26:18.041  5011  5021 I WolfieNativeStage: cache-reused-tokens=0 snapshot-bytes=0
+2026-12-03T13:28:11.5911565Z 12-03 13:26:18.041  5011  5021 I WolfieNativeStage: prefill-ready
+2026-12-03T13:28:11.5911994Z 12-03 13:26:18.041  5011  5021 I WolfieNativeStage: sample-first
+2026-12-03T13:28:11.5912475Z 12-03 13:26:18.043  5011  5021 I WolfiePerf: stage=qwen_first_text ns=22301854547
+2026-12-03T13:28:11.5912944Z 12-03 13:26:18.043  5011  5021 I WolfieNativeStage: first-token
+2026-12-03T13:28:11.5913431Z 12-03 13:26:18.939  5011  5021 I WolfiePerf: stage=qwen_native_generation ns=897921993
+2026-12-03T13:28:11.5913969Z 12-03 13:26:18.939  5011  5021 I WolfiePerf: stage=qwen_jni_callback ns=3268047
+2026-12-03T13:28:11.5914447Z 12-03 13:26:18.939  5011  5021 I WolfieNativeStage: generation-return
+2026-12-03T13:28:11.5915262Z 12-03 13:26:19.002  5011  5021 I WolfiePerf: stage=qwen_complete ns=23260917494
+2026-12-03T13:28:11.5915737Z 12-03 13:26:19.002  5011  5021 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T13:28:11.5916204Z 12-03 13:26:20.603  4995  5004 I WolfiePerf: stage=tts_verify ns=1575419499
+2026-12-03T13:28:11.5916629Z 12-03 13:26:22.795  4995  5004 I WolfiePerf: stage=tts_load ns=2191147741
+2026-12-03T13:28:11.5917056Z 12-03 13:26:22.951  4995  5004 I WolfiePerf: stage=tts_inference ns=155069632
+2026-12-03T13:28:11.5917479Z 12-03 13:26:22.994  4995  5004 I WolfiePerf: stage=tts_complete ns=3966357049
+2026-12-03T13:28:11.5919069Z 12-03 13:26:24.692  4903  4917 I WolfieCp97Voice: CP97_VOICE_ROW {"case":"A1_OFF","mode":0,"asr_wall_ms":2820,"webview_wall_ms":30043,"full_fixture_wall_ms":32863,"token_sha256":"63c51853ac796fd2d01abff4ff2cfac107b33764661d4597362d54c5db9e2c3f","tokens":9,"cache_reused":0,"cache_bytes":0,"model_hit":0,"context_hit":0,"pss_kib":129009,"rss_kib":247168,"native_heap_bytes":17238752,"pid":5011}
+2026-12-03T13:28:11.5920267Z 12-03 13:26:25.471  4995  5004 I WolfiePerf: stage=asr_verify ns=777031507
+2026-12-03T13:28:11.5920706Z 12-03 13:26:26.067  4995  5004 I WolfiePerf: stage=asr_load ns=584346494
+2026-12-03T13:28:11.5921113Z 12-03 13:26:26.726  4995  5004 I WolfiePerf: stage=asr_inference ns=658562008
+2026-12-03T13:28:11.5921540Z 12-03 13:26:26.761  4995  5004 I WolfiePerf: stage=asr_complete ns=2066915801
+2026-12-03T13:28:11.5921941Z 12-03 13:26:26.762  4903  4917 I WolfieCp97Voice: CP97_VOICE_BEGIN D_COLD
+2026-12-03T13:28:11.5922342Z 12-03 13:26:26.861  5011  5021 I WolfiePerf: stage=gec_store ns=90984553
+2026-12-03T13:28:11.5922734Z 12-03 13:26:27.057  5011  5021 I WolfiePerf: stage=gec_load ns=194902684
+2026-12-03T13:28:11.5923153Z 12-03 13:26:27.372  5011  5021 I WolfiePerf: stage=gec_inference ns=315103479
+2026-12-03T13:28:11.5923620Z 12-03 13:26:27.372  5011  5021 I WolfiePerf: stage=gec_complete ns=601890428
+2026-12-03T13:28:11.5924373Z 12-03 13:26:28.582  5011  5021 I WolfiePerf: stage=qwen_verify ns=1194489841
+2026-12-03T13:28:11.5925219Z 12-03 13:26:28.582  5011  5021 I WolfieNativeStage: backend-init
+2026-12-03T13:28:11.5925687Z 12-03 13:26:28.582  5011  5021 I WolfieNativeStage: backend-ready
+2026-12-03T13:28:11.5926128Z 12-03 13:26:28.582  5011  5021 I WolfieNativeStage: load-model
+2026-12-03T13:28:11.5926521Z 12-03 13:26:28.816  5011  5021 I WolfieNativeStage: model-loaded
+2026-12-03T13:28:11.5927023Z 12-03 13:26:28.816  5011  5021 I WolfiePerf: stage=qwen_native_model_load ns=233311941
+2026-12-03T13:28:11.5927510Z 12-03 13:26:28.816  5011  5021 I WolfieNativeStage: context-init
+2026-12-03T13:28:11.5927950Z 12-03 13:26:28.825  5011  5021 I WolfieNativeStage: context-ready
+2026-12-03T13:28:11.5928439Z 12-03 13:26:28.825  5011  5021 I WolfiePerf: stage=qwen_native_context ns=9847725
+2026-12-03T13:28:11.5929034Z 12-03 13:26:28.825  5011  5021 I WolfieNativeStage: cp97-manager mode=3 model-hit=0 context-hit=0
+2026-12-03T13:28:11.5929566Z 12-03 13:26:28.826  5011  5021 I WolfieNativeStage: tokenize
+2026-12-03T13:28:11.5930046Z 12-03 13:26:28.827  5011  5021 I WolfiePerf: stage=qwen_native_tokenize ns=1707535
+2026-12-03T13:28:11.5930685Z 12-03 13:26:28.827  5011  5021 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T13:28:11.5931282Z 12-03 13:26:28.827  5011  5021 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T13:28:11.5931731Z 12-03 13:26:28.827  5011  5021 I WolfieNativeStage: prefill
+2026-12-03T13:28:11.5932224Z 12-03 13:26:49.196  5011  5021 I WolfiePerf: stage=qwen_native_prefill ns=20369165526
+2026-12-03T13:28:11.5932787Z 12-03 13:26:49.197  5011  5021 I WolfieNativeStage: cache-reused-tokens=0 snapshot-bytes=3149392
+2026-12-03T13:28:11.5933249Z 12-03 13:26:49.197  5011  5021 I WolfieNativeStage: prefill-ready
+2026-12-03T13:28:11.5933668Z 12-03 13:26:49.197  5011  5021 I WolfieNativeStage: sample-first
+2026-12-03T13:28:11.5934058Z 12-03 13:26:49.198  5011  5021 I WolfiePerf: stage=qwen_first_text ns=21810268116
+2026-12-03T13:28:11.5934643Z 12-03 13:26:49.198  5011  5021 I WolfieNativeStage: first-token
+2026-12-03T13:28:11.5935285Z 12-03 13:26:50.102  5011  5021 I WolfiePerf: stage=qwen_native_generation ns=905794751
+2026-12-03T13:28:11.5935796Z 12-03 13:26:50.102  5011  5021 I WolfiePerf: stage=qwen_jni_callback ns=3980414
+2026-12-03T13:28:11.5936266Z 12-03 13:26:50.102  5011  5021 I WolfieNativeStage: generation-return
+2026-12-03T13:28:11.5936713Z 12-03 13:26:50.103  5011  5021 I WolfiePerf: stage=qwen_complete ns=22715194933
+2026-12-03T13:28:11.5937099Z 12-03 13:26:50.103  5011  5021 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T13:28:11.5937474Z 12-03 13:26:50.878  4995  5004 I WolfiePerf: stage=tts_verify ns=763288662
+2026-12-03T13:28:11.5937856Z 12-03 13:26:52.130  4995  5004 I WolfiePerf: stage=tts_load ns=1251714347
+2026-12-03T13:28:11.5938265Z 12-03 13:26:52.237  4995  5004 I WolfiePerf: stage=tts_inference ns=106210818
+2026-12-03T13:28:11.5938726Z 12-03 13:26:52.269  4995  5004 I WolfiePerf: stage=tts_complete ns=2154253752
+2026-12-03T13:28:11.5940375Z 12-03 13:26:53.976  4903  4917 I WolfieCp97Voice: CP97_VOICE_ROW {"case":"D_COLD","mode":3,"asr_wall_ms":2068,"webview_wall_ms":27209,"full_fixture_wall_ms":29277,"token_sha256":"63c51853ac796fd2d01abff4ff2cfac107b33764661d4597362d54c5db9e2c3f","tokens":9,"cache_reused":0,"cache_bytes":3149392,"model_hit":0,"context_hit":0,"pss_kib":635363,"rss_kib":753420,"native_heap_bytes":142888704,"pid":5011}
+2026-12-03T13:28:11.5941727Z 12-03 13:26:54.902  4995  5004 I WolfiePerf: stage=asr_verify ns=922639079
+2026-12-03T13:28:11.5942209Z 12-03 13:26:55.470  4995  5004 I WolfiePerf: stage=asr_load ns=557475645
+2026-12-03T13:28:11.5942697Z 12-03 13:26:56.112  4995  5004 I WolfiePerf: stage=asr_inference ns=641412651
+2026-12-03T13:28:11.5943200Z 12-03 13:26:56.144  4995  5004 I WolfiePerf: stage=asr_complete ns=2164520857
+2026-12-03T13:28:11.5943691Z 12-03 13:26:56.145  4903  4917 I WolfieCp97Voice: CP97_VOICE_BEGIN D_WARM
+2026-12-03T13:28:11.5944321Z 12-03 13:26:56.299  5011  5022 I WolfiePerf: stage=gec_store ns=87237557
+2026-12-03T13:28:11.5944953Z 12-03 13:26:56.498  5011  5022 I WolfiePerf: stage=gec_load ns=198716390
+2026-12-03T13:28:11.5945456Z 12-03 13:26:56.854  5011  5022 I WolfiePerf: stage=gec_inference ns=355726990
+2026-12-03T13:28:11.5945958Z 12-03 13:26:56.854  5011  5022 I WolfiePerf: stage=gec_complete ns=641966472
+2026-12-03T13:28:11.5946456Z 12-03 13:26:58.071  5011  5022 I WolfiePerf: stage=qwen_verify ns=1201977846
+2026-12-03T13:28:11.5946893Z 12-03 13:26:58.071  5011  5022 I WolfieNativeStage: backend-init
+2026-12-03T13:28:11.5947338Z 12-03 13:26:58.071  5011  5022 I WolfieNativeStage: backend-ready
+2026-12-03T13:28:11.5947750Z 12-03 13:26:58.071  5011  5022 I WolfieNativeStage: load-model
+2026-12-03T13:28:11.5948109Z 12-03 13:26:58.308  5011  5022 I WolfieNativeStage: model-loaded
+2026-12-03T13:28:11.5948557Z 12-03 13:26:58.308  5011  5022 I WolfiePerf: stage=qwen_native_model_load ns=236668958
+2026-12-03T13:28:11.5949022Z 12-03 13:26:58.308  5011  5022 I WolfieNativeStage: context-init
+2026-12-03T13:28:11.5949407Z 12-03 13:26:58.318  5011  5022 I WolfieNativeStage: context-ready
+2026-12-03T13:28:11.5949794Z 12-03 13:26:58.318  5011  5022 I WolfiePerf: stage=qwen_native_context ns=9561153
+2026-12-03T13:28:11.5950327Z 12-03 13:26:58.318  5011  5022 I WolfieNativeStage: cp97-manager mode=3 model-hit=0 context-hit=0
+2026-12-03T13:28:11.5950901Z 12-03 13:26:58.318  5011  5022 I WolfieNativeStage: tokenize
+2026-12-03T13:28:11.5951381Z 12-03 13:26:58.320  5011  5022 I WolfiePerf: stage=qwen_native_tokenize ns=1892062
+2026-12-03T13:28:11.5952016Z 12-03 13:26:58.320  5011  5022 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T13:28:11.5952611Z 12-03 13:26:58.320  5011  5022 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T13:28:11.5953065Z 12-03 13:26:58.320  5011  5022 I WolfieNativeStage: prefill
+2026-12-03T13:28:11.5953565Z 12-03 13:27:01.972  5011  5022 I WolfiePerf: stage=qwen_native_prefill ns=3652657814
+2026-12-03T13:28:11.5954301Z 12-03 13:27:01.972  5011  5022 I WolfieNativeStage: cache-reused-tokens=256 snapshot-bytes=3149392
+2026-12-03T13:28:11.5954935Z 12-03 13:27:01.972  5011  5022 I WolfieNativeStage: prefill-ready
+2026-12-03T13:28:11.5955388Z 12-03 13:27:01.972  5011  5022 I WolfieNativeStage: sample-first
+2026-12-03T13:28:11.5955864Z 12-03 13:27:01.974  5011  5022 I WolfiePerf: stage=qwen_first_text ns=5105020330
+2026-12-03T13:28:11.5956331Z 12-03 13:27:01.974  5011  5022 I WolfieNativeStage: first-token
+2026-12-03T13:28:11.5956820Z 12-03 13:27:02.895  5011  5022 I WolfiePerf: stage=qwen_native_generation ns=922495518
+2026-12-03T13:28:11.5957352Z 12-03 13:27:02.895  5011  5022 I WolfiePerf: stage=qwen_jni_callback ns=3747563
+2026-12-03T13:28:11.5957824Z 12-03 13:27:02.895  5011  5022 I WolfieNativeStage: generation-return
+2026-12-03T13:28:11.5958307Z 12-03 13:27:02.895  5011  5022 I WolfiePerf: stage=qwen_complete ns=6026285672
+2026-12-03T13:28:11.5958781Z 12-03 13:27:02.895  5011  5022 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T13:28:11.5959245Z 12-03 13:27:03.672  4995  5004 I WolfiePerf: stage=tts_verify ns=765577589
+2026-12-03T13:28:11.5959713Z 12-03 13:27:05.033  4995  5004 I WolfiePerf: stage=tts_load ns=1361152881
+2026-12-03T13:28:11.5960194Z 12-03 13:27:05.152  4995  5004 I WolfiePerf: stage=tts_inference ns=118588636
+2026-12-03T13:28:11.5960685Z 12-03 13:27:05.186  4995  5004 I WolfiePerf: stage=tts_complete ns=2280018648
+2026-12-03T13:28:11.5962412Z 12-03 13:27:06.792  4903  4917 I WolfieCp97Voice: CP97_VOICE_ROW {"case":"D_WARM","mode":3,"asr_wall_ms":2166,"webview_wall_ms":10636,"full_fixture_wall_ms":12802,"token_sha256":"63c51853ac796fd2d01abff4ff2cfac107b33764661d4597362d54c5db9e2c3f","tokens":9,"cache_reused":256,"cache_bytes":3149392,"model_hit":0,"context_hit":0,"pss_kib":632721,"rss_kib":750880,"native_heap_bytes":142956208,"pid":5011}
+2026-12-03T13:28:11.5963815Z 12-03 13:27:07.574  4995  5004 I WolfiePerf: stage=asr_verify ns=777093812
+2026-12-03T13:28:11.5964367Z 12-03 13:27:08.143  4995  5004 I WolfiePerf: stage=asr_load ns=560342643
+2026-12-03T13:28:11.5965019Z 12-03 13:27:08.803  4995  5004 I WolfiePerf: stage=asr_inference ns=659557113
+2026-12-03T13:28:11.5965540Z 12-03 13:27:08.835  4995  5004 I WolfiePerf: stage=asr_complete ns=2038011293
+2026-12-03T13:28:11.5966039Z 12-03 13:27:08.835  4903  4917 I WolfieCp97Voice: CP97_VOICE_BEGIN A2_OFF
+2026-12-03T13:28:11.5966522Z 12-03 13:27:08.991  5011  5022 I WolfiePerf: stage=gec_store ns=86292017
+2026-12-03T13:28:11.5966992Z 12-03 13:27:09.184  5011  5022 I WolfiePerf: stage=gec_load ns=193103545
+2026-12-03T13:28:11.5967481Z 12-03 13:27:09.517  5011  5022 I WolfiePerf: stage=gec_inference ns=332781240
+2026-12-03T13:28:11.5967983Z 12-03 13:27:09.517  5011  5022 I WolfiePerf: stage=gec_complete ns=612568573
+2026-12-03T13:28:11.5968493Z 12-03 13:27:10.726  5011  5022 I WolfiePerf: stage=qwen_verify ns=1193968506
+2026-12-03T13:28:11.5968959Z 12-03 13:27:10.726  5011  5022 I WolfieNativeStage: backend-init
+2026-12-03T13:28:11.5969519Z 12-03 13:27:10.726  5011  5022 I WolfieNativeStage: backend-ready
+2026-12-03T13:28:11.5969924Z 12-03 13:27:10.726  5011  5022 I WolfieNativeStage: load-model
+2026-12-03T13:28:11.5970360Z 12-03 13:27:10.968  5011  5022 I WolfieNativeStage: model-loaded
+2026-12-03T13:28:11.5970863Z 12-03 13:27:10.968  5011  5022 I WolfiePerf: stage=qwen_native_model_load ns=241976375
+2026-12-03T13:28:11.5971356Z 12-03 13:27:10.968  5011  5022 I WolfieNativeStage: context-init
+2026-12-03T13:28:11.5971803Z 12-03 13:27:10.978  5011  5022 I WolfieNativeStage: context-ready
+2026-12-03T13:28:11.5972300Z 12-03 13:27:10.978  5011  5022 I WolfiePerf: stage=qwen_native_context ns=9760830
+2026-12-03T13:28:11.5972910Z 12-03 13:27:10.978  5011  5022 I WolfieNativeStage: cp97-manager mode=0 model-hit=0 context-hit=0
+2026-12-03T13:28:11.5973449Z 12-03 13:27:10.978  5011  5022 I WolfieNativeStage: tokenize
+2026-12-03T13:28:11.5973884Z 12-03 13:27:10.980  5011  5022 I WolfiePerf: stage=qwen_native_tokenize ns=1789112
+2026-12-03T13:28:11.5974537Z 12-03 13:27:10.980  5011  5022 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T13:28:11.5975542Z 12-03 13:27:10.980  5011  5022 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T13:28:11.5976015Z 12-03 13:27:10.980  5011  5022 I WolfieNativeStage: prefill
+2026-12-03T13:28:11.5976526Z 12-03 13:27:31.207  5011  5022 I WolfiePerf: stage=qwen_native_prefill ns=20226277085
+2026-12-03T13:28:11.5977127Z 12-03 13:27:31.207  5011  5022 I WolfieNativeStage: cache-reused-tokens=0 snapshot-bytes=0
+2026-12-03T13:28:11.5977660Z 12-03 13:27:31.207  5011  5022 I WolfieNativeStage: prefill-ready
+2026-12-03T13:28:11.5978097Z 12-03 13:27:31.207  5011  5022 I WolfieNativeStage: sample-first
+2026-12-03T13:28:11.5978592Z 12-03 13:27:31.208  5011  5022 I WolfiePerf: stage=qwen_first_text ns=21675648109
+2026-12-03T13:28:11.5979106Z 12-03 13:27:31.208  5011  5022 I WolfieNativeStage: first-token
+2026-12-03T13:28:11.5979589Z 12-03 13:27:32.120  5011  5022 I WolfiePerf: stage=qwen_native_generation ns=913392171
+2026-12-03T13:28:11.5980122Z 12-03 13:27:32.120  5011  5022 I WolfiePerf: stage=qwen_jni_callback ns=3841755
+2026-12-03T13:28:11.5980611Z 12-03 13:27:32.120  5011  5022 I WolfieNativeStage: generation-return
+2026-12-03T13:28:11.5981113Z 12-03 13:27:32.176  5011  5022 I WolfiePerf: stage=qwen_complete ns=22643293810
+2026-12-03T13:28:11.5981599Z 12-03 13:27:32.176  5011  5022 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T13:28:11.5982085Z 12-03 13:27:32.945  4995  5004 I WolfiePerf: stage=tts_verify ns=760989493
+2026-12-03T13:28:11.5982575Z 12-03 13:27:34.338  4995  5004 I WolfiePerf: stage=tts_load ns=1392708640
+2026-12-03T13:28:11.5983070Z 12-03 13:27:34.446  4995  5004 I WolfiePerf: stage=tts_inference ns=107518631
+2026-12-03T13:28:11.5983573Z 12-03 13:27:34.478  4995  5004 I WolfiePerf: stage=tts_complete ns=2293905751
+2026-12-03T13:28:11.5990934Z 12-03 13:27:36.180  4903  4917 I WolfieCp97Voice: CP97_VOICE_ROW {"case":"A2_OFF","mode":0,"asr_wall_ms":2040,"webview_wall_ms":27340,"full_fixture_wall_ms":29380,"token_sha256":"63c51853ac796fd2d01abff4ff2cfac107b33764661d4597362d54c5db9e2c3f","tokens":9,"cache_reused":0,"cache_bytes":0,"model_hit":0,"context_hit":0,"pss_kib":131949,"rss_kib":250096,"native_heap_bytes":17332928,"pid":5011}
+2026-12-03T13:28:11.5992460Z 12-03 13:27:40.423  4995  5004 I WolfiePerf: stage=asr_verify ns=1209891691
+2026-12-03T13:28:11.5993076Z 12-03 13:27:41.371  4995  5004 I WolfiePerf: stage=asr_load ns=934959211
+2026-12-03T13:28:11.5993612Z 12-03 13:27:42.288  4995  5004 I WolfiePerf: stage=asr_inference ns=915849302
+2026-12-03T13:28:11.5994071Z 12-03 13:27:42.329  4995  5004 I WolfiePerf: stage=asr_complete ns=3115444316
+2026-12-03T13:28:11.5994560Z 12-03 13:27:42.329  4903  4917 I WolfieCp97Voice: CP97_VOICE_BEGIN D_NEW_SCOPE
+2026-12-03T13:28:11.5995218Z 12-03 13:27:42.494  5011  5022 I WolfiePerf: stage=gec_store ns=154008069
+2026-12-03T13:28:11.5995696Z 12-03 13:27:42.776  5011  5022 I WolfiePerf: stage=gec_load ns=281232314
+2026-12-03T13:28:11.5996183Z 12-03 13:27:43.212  5011  5022 I WolfiePerf: stage=gec_inference ns=435632541
+2026-12-03T13:28:11.5996675Z 12-03 13:27:43.212  5011  5022 I WolfiePerf: stage=gec_complete ns=871502172
+2026-12-03T13:28:11.5997147Z 12-03 13:27:44.919  5011  5022 I WolfiePerf: stage=qwen_verify ns=1687215229
+2026-12-03T13:28:11.5997560Z 12-03 13:27:44.919  5011  5022 I WolfieNativeStage: backend-init
+2026-12-03T13:28:11.5997993Z 12-03 13:27:44.919  5011  5022 I WolfieNativeStage: backend-ready
+2026-12-03T13:28:11.5998363Z 12-03 13:27:44.920  5011  5022 I WolfieNativeStage: load-model
+2026-12-03T13:28:11.5998765Z 12-03 13:27:45.189  5011  5022 I WolfieNativeStage: model-loaded
+2026-12-03T13:28:11.5999262Z 12-03 13:27:45.189  5011  5022 I WolfiePerf: stage=qwen_native_model_load ns=269452739
+2026-12-03T13:28:11.5999737Z 12-03 13:27:45.189  5011  5022 I WolfieNativeStage: context-init
+2026-12-03T13:28:11.6000165Z 12-03 13:27:45.200  5011  5022 I WolfieNativeStage: context-ready
+2026-12-03T13:28:11.6000646Z 12-03 13:27:45.200  5011  5022 I WolfiePerf: stage=qwen_native_context ns=10914755
+2026-12-03T13:28:11.6001366Z 12-03 13:27:45.200  5011  5022 I WolfieNativeStage: cp97-manager mode=3 model-hit=0 context-hit=0
+2026-12-03T13:28:11.6001833Z 12-03 13:27:45.200  5011  5022 I WolfieNativeStage: tokenize
+2026-12-03T13:28:11.6002239Z 12-03 13:27:45.203  5011  5022 I WolfiePerf: stage=qwen_native_tokenize ns=2607737
+2026-12-03T13:28:11.6002801Z 12-03 13:27:45.203  5011  5022 I WolfieNativeStage: prompt-tokens=310 ctx=1024 batch=64 ubatch=32 threads=2
+2026-12-03T13:28:11.6003315Z 12-03 13:27:45.203  5011  5022 I WolfieNativeStage: prefill-batch64-ubatch32
+2026-12-03T13:28:11.6003718Z 12-03 13:27:45.203  5011  5022 I WolfieNativeStage: prefill
+2026-12-03T13:28:11.6004130Z 12-03 13:28:05.537  5011  5022 I WolfiePerf: stage=qwen_native_prefill ns=20333907612
+2026-12-03T13:28:11.6004706Z 12-03 13:28:05.537  5011  5022 I WolfieNativeStage: cache-reused-tokens=0 snapshot-bytes=3149392
+2026-12-03T13:28:11.6005566Z 12-03 13:28:05.537  5011  5022 I WolfieNativeStage: prefill-ready
+2026-12-03T13:28:11.6006162Z 12-03 13:28:05.537  5011  5022 I WolfieNativeStage: sample-first
+2026-12-03T13:28:11.6006715Z 12-03 13:28:05.539  5011  5022 I WolfiePerf: stage=qwen_first_text ns=22306975251
+2026-12-03T13:28:11.6007230Z 12-03 13:28:05.539  5011  5022 I WolfieNativeStage: first-token
+2026-12-03T13:28:11.6007773Z 12-03 13:28:06.431  5011  5022 I WolfiePerf: stage=qwen_native_generation ns=894265319
+2026-12-03T13:28:11.6008365Z 12-03 13:28:06.431  5011  5022 I WolfiePerf: stage=qwen_jni_callback ns=4031714
+2026-12-03T13:28:11.6008891Z 12-03 13:28:06.432  5011  5022 I WolfieNativeStage: generation-return
+2026-12-03T13:28:11.6009398Z 12-03 13:28:06.432  5011  5022 I WolfiePerf: stage=qwen_complete ns=23200033631
+2026-12-03T13:28:11.6009900Z 12-03 13:28:06.432  5011  5022 I WolfiePerf: stage=qwen_tokens count=9
+2026-12-03T13:28:11.6010739Z 12-03 13:28:07.222  4995  5004 I WolfiePerf: stage=tts_verify ns=778239375
+2026-12-03T13:28:11.6011431Z 12-03 13:28:08.563  4995  5004 I WolfiePerf: stage=tts_load ns=1340608072
+2026-12-03T13:28:11.6011979Z 12-03 13:28:08.676  4995  5004 I WolfiePerf: stage=tts_inference ns=112910059
+2026-12-03T13:28:11.6012539Z 12-03 13:28:08.706  4995  5004 I WolfiePerf: stage=tts_complete ns=2262946837
+2026-12-03T13:28:11.6014270Z 12-03 13:28:10.340  4903  4917 I WolfieCp97Voice: CP97_VOICE_ROW {"case":"D_NEW_SCOPE","mode":3,"asr_wall_ms":3118,"webview_wall_ms":28007,"full_fixture_wall_ms":31125,"token_sha256":"63c51853ac796fd2d01abff4ff2cfac107b33764661d4597362d54c5db9e2c3f","tokens":9,"cache_reused":0,"cache_bytes":3149392,"model_hit":0,"context_hit":0,"pss_kib":632752,"rss_kib":751156,"native_heap_bytes":142958000,"pid":5011}
+2026-12-03T13:28:11.6016021Z 12-03 13:28:10.587  4903  4917 I WolfieCp97Voice: CP97_VOICE_SUMMARY 5 exact fixture voice cycles with token and saved response parity; scope renewal; no physical microphone

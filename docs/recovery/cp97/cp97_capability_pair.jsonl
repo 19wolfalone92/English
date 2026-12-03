@@ -1,0 +1,8 @@
+{"model":"small","split":"development","n":12,"correct":8,"ties":0,"good_positive":4,"bad_negative":9}
+{"model":"small","split":"calibration","n":12,"correct":8,"ties":0,"good_positive":2,"bad_negative":12}
+{"model":"small","split":"validation","n":12,"correct":11,"ties":0,"good_positive":4,"bad_negative":11}
+{"model":"small","split":"heldout","n":12,"correct":9,"ties":0,"good_positive":8,"bad_negative":10}
+{"model":"larger","split":"development","n":12,"correct":10,"ties":0,"good_positive":6,"bad_negative":10}
+{"model":"larger","split":"calibration","n":12,"correct":11,"ties":0,"good_positive":11,"bad_negative":9}
+{"model":"larger","split":"validation","n":12,"correct":9,"ties":0,"good_positive":6,"bad_negative":11}
+{"model":"larger","split":"heldout","n":12,"correct":9,"ties":0,"good_positive":3,"bad_negative":11}

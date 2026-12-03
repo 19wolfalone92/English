@@ -1,0 +1,10 @@
+2026-12-03T13:20:57.5988534Z CP97_CAPABILITY_MODEL small 0.5B 872f8a96064a1242ac3a3359cad77c3042548405 74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db 491400032
+2026-12-03T13:21:42.8425617Z small-score.rss:	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:34.14
+2026-12-03T13:21:42.8426183Z small-score.rss:	Maximum resident set size (kbytes): 769364
+2026-12-03T13:21:42.8426703Z small-open.rss:	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.09
+2026-12-03T13:21:42.8427142Z small-open.rss:	Maximum resident set size (kbytes): 769492
+2026-12-03T13:21:47.4503706Z CP97_CAPABILITY_MODEL larger 1.5B dd26da440ef0330c47919d1ecae0966d24022222 6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e 1117320736
+2026-12-03T13:23:20.1121601Z larger-score.rss:	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:56.70
+2026-12-03T13:23:20.1124007Z larger-score.rss:	Maximum resident set size (kbytes): 2125004
+2026-12-03T13:23:20.1124575Z larger-open.rss:	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:35.94
+2026-12-03T13:23:20.1124993Z larger-open.rss:	Maximum resident set size (kbytes): 2125076

@@ -1,0 +1,1 @@
+{"batch_per_sentence_ms_median":14.521383749999117,"peak_rss_kib":983760,"scope":"host FP32 classification, not Android or semantic verifier; BLiMP split by template family, 2 heldout families not independent learner exam; no CP95 activation"}

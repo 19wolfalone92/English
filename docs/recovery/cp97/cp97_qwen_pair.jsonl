@@ -1,0 +1,4 @@
+{"split":"development","n":12,"correct":8,"ties":0,"good_positive":4,"bad_negative":9}
+{"split":"calibration","n":12,"correct":8,"ties":0,"good_positive":2,"bad_negative":12}
+{"split":"validation","n":12,"correct":11,"ties":0,"good_positive":4,"bad_negative":11}
+{"split":"heldout","n":12,"correct":9,"ties":0,"good_positive":8,"bad_negative":10}

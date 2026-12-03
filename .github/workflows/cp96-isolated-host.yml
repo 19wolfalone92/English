@@ -2,6 +2,7 @@ name: CP96 isolated native host regression and neural diagnostic
 on:
   push:
     branches: ['qualification/wolfie-cp96-neural-host-20261203']
+    paths: ['scripts/cp96_qwen_host/**']
 permissions:
   contents: read
 concurrency:

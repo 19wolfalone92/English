@@ -51,7 +51,7 @@ public final class GecEngine implements AutoCloseable {
     private static void check(BooleanSupplier stop){if(stop.getAsBoolean()||Thread.currentThread().isInterrupted())throw new CancellationException();}
     public synchronized String propose(String raw,BooleanSupplier stop) throws Exception {
         if(closed)throw new IllegalStateException("Closed");check(stop);
-        long[] ids=tokenize(raw);for(long id:ids)if(id==2)throw new UnrepresentableInput();
+        long[] ids=tokenize(raw);for(int i=0;i<ids.length-1;i++)if(!GecTokenDomain.isTextToken(ids[i]))throw new UnrepresentableInput();
         long[] mask=new long[ids.length];Arrays.fill(mask,1);
         try(OnnxTensor input=OnnxTensor.createTensor(env,new long[][]{ids});OnnxTensor attention=OnnxTensor.createTensor(env,new long[][]{mask});
             OrtSession.Result encoded=encoder.run(Map.of("input_ids",input,"attention_mask",attention))){
@@ -68,7 +68,7 @@ public final class GecEngine implements AutoCloseable {
                     for(int i=0;i<32128;i++){float v=b.get(offset+i);if(!Float.isFinite(v))throw new IOException("Non-finite logit");if(v>best){best=v;next=i;}}
                 }
                 check(stop);if(next==1){String out=tokenizer.decode(Arrays.copyOfRange(prefix,1,prefix.length)).trim();if(out.isEmpty())throw new IOException("Empty proposal");return out;}
-                if(next<3||next>=32128)throw new UnrepresentableOutput();
+                if(!GecTokenDomain.isTextToken(next))throw new UnrepresentableOutput();
                 prefix=Arrays.copyOf(prefix,prefix.length+1);prefix[prefix.length-1]=next;
             }
         }

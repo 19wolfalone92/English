@@ -1,0 +1,42 @@
+name: CP99 exact T5 token domain and vocabulary root
+on:
+  push:
+    branches: ['qualification/wolfie-cp96-neural-host-20261203']
+    paths: ['.github/workflows/cp99-token-domain.yml']
+permissions:
+  contents: read
+jobs:
+  token-domain:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v4
+        with:
+          repository: keisks/jfleg
+          ref: ee06ff806a208aba815ac45313f4e750a48330a5
+          path: jfleg-cp98
+          persist-credentials: false
+      - name: Fetch frozen original tokenizer and source corpus
+        run: |
+          set -euo pipefail
+          mkdir -p model
+          curl --fail --silent --show-error --location --retry 2 --max-time 120 'https://huggingface.co/visheratin/t5-efficient-tiny-grammar-correction/resolve/a98f126664317cf2e68d33234c7072fdd6b289f3/tokenizer.json' -o model/tokenizer.json
+          curl --fail --silent --show-error --location --retry 2 --max-time 120 'https://www.cl.cam.ac.uk/research/nl/bea2019st/data/wi+locness_v2.1.bea19.tar.gz' -o wi-locness.tar.gz
+          python -m pip install tokenizers==0.22.1 nltk
+      - name: Compile real production predicate and compare to exact tokenizer
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/cp99-token-domain
+          javac -d /tmp/cp99-token-domain app/src/main/java/com/wolfie/english/GecTokenDomain.java scripts/Cp99TokenDomainProbe.java
+          python scripts/cp99_token_domain.py

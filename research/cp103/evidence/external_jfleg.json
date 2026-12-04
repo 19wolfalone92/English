@@ -1,0 +1,884 @@
+{
+  "run": 47429181326,
+  "job": 145377672425,
+  "source_commit": "0c240d376a3da1fe048ae59cfd8fb26a424a82e7",
+  "manifest": {
+    "eligible": 754,
+    "excluded": {},
+    "files": {
+      "dev/dev.ref0": "adea6287c6e2240b7777e63cd56f8e228e742bbfb42c5152bc0bd2bc91f4e53e",
+      "dev/dev.ref1": "d40d56ec7468ddab03fdcca97065ab3f9d391d749dbc7097b7c777a19ce4242e",
+      "dev/dev.ref2": "b070691d633e0c4143d96ba21299ae71cb126086517d2970df47420842067793",
+      "dev/dev.ref3": "9187fd834693fa77d07957991282d32d61ff84a207c25cbfab318c871bacdbc4",
+      "dev/dev.src": "4a0e8b86d18a1058460ff0a592dac1ba68986d135256efbd27e997ac43f295f8"
+    },
+    "known_normalized_strings": 1633,
+    "license": "CC-BY-NC-SA-4.0",
+    "n": 754,
+    "readme_sha256": "f1413ad6167f35a3c0f8d5d78be2f36e248358ddff11bdeb9c78e4bb274be853",
+    "revision": "ee06ff806a208aba815ac45313f4e750a48330a5",
+    "sample_indices": [
+      "jfleg-dev-0000",
+      "jfleg-dev-0031",
+      "jfleg-dev-0062",
+      "jfleg-dev-0094",
+      "jfleg-dev-0125",
+      "jfleg-dev-0157",
+      "jfleg-dev-0188",
+      "jfleg-dev-0219",
+      "jfleg-dev-0251",
+      "jfleg-dev-0282",
+      "jfleg-dev-0314",
+      "jfleg-dev-0345",
+      "jfleg-dev-0377",
+      "jfleg-dev-0408",
+      "jfleg-dev-0439",
+      "jfleg-dev-0471",
+      "jfleg-dev-0502",
+      "jfleg-dev-0534",
+      "jfleg-dev-0565",
+      "jfleg-dev-0596",
+      "jfleg-dev-0628",
+      "jfleg-dev-0659",
+      "jfleg-dev-0691",
+      "jfleg-dev-0722"
+    ],
+    "scope": "external human references; exact and trigram screen only; document/family and pretraining unknown; no training or tuning; no raw redistribution",
+    "source": "https://github.com/keisks/jfleg"
+  },
+  "summary": {
+    "inference_errors": 0,
+    "metrics": {
+      "beam_checked": {
+        "changed": 1,
+        "exact_any_reference": 9,
+        "n": 24,
+        "unchanged": 23
+      },
+      "cp102": {
+        "changed": 1,
+        "exact_any_reference": 9,
+        "n": 24,
+        "unchanged": 23
+      },
+      "greedy_checked": {
+        "changed": 1,
+        "exact_any_reference": 9,
+        "n": 24,
+        "unchanged": 23
+      },
+      "pool_checked": {
+        "changed": 2,
+        "exact_any_reference": 9,
+        "n": 24,
+        "unchanged": 22
+      },
+      "t5": {
+        "changed": 24,
+        "exact_any_reference": 0,
+        "n": 24,
+        "unchanged": 0
+      }
+    },
+    "n": 24,
+    "scope": "exact match to any human reference, not official GLEU/M2, no semantic or clean-rate claims"
+  },
+  "rows": [
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0000",
+      "output_sha256": {
+        "beam_checked": "0a9d2d3a80a034de8646db0f0407dc5ae61f42e382d2cc5560b12105a7ccff65",
+        "cp102": "0a9d2d3a80a034de8646db0f0407dc5ae61f42e382d2cc5560b12105a7ccff65",
+        "greedy_checked": "0a9d2d3a80a034de8646db0f0407dc5ae61f42e382d2cc5560b12105a7ccff65",
+        "pool_checked": "0a9d2d3a80a034de8646db0f0407dc5ae61f42e382d2cc5560b12105a7ccff65",
+        "t5": "3cf586558c508fb47958612770dca6f9e9847af890d9bfd3747715eaf133d764"
+      },
+      "reference_sha256": [
+        "bfd3ddc282180bfa159111b8c41e707486ae67a58675eb8d10c81048d3952d44",
+        "317d37e7924582305056d429423196763c386b5396283e8f7ac6db41820917eb",
+        "e07d311fe6c49c4e064dd8250ac7bcc7e843edd1b8bbe55d0fd8d606f7030492",
+        "9ea983e8f8ec0c3ea75bc69c37385ea2798fa0b45503592e7e5c701f90890f64"
+      ],
+      "source_sha256": "0a9d2d3a80a034de8646db0f0407dc5ae61f42e382d2cc5560b12105a7ccff65"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": true,
+        "cp102": true,
+        "greedy_checked": true,
+        "pool_checked": true,
+        "t5": false
+      },
+      "id": "jfleg-dev-0031",
+      "output_sha256": {
+        "beam_checked": "1100e5086de312c259f60f85a9f9737a3beba572bdf0e580741e84e45dbe7420",
+        "cp102": "1100e5086de312c259f60f85a9f9737a3beba572bdf0e580741e84e45dbe7420",
+        "greedy_checked": "1100e5086de312c259f60f85a9f9737a3beba572bdf0e580741e84e45dbe7420",
+        "pool_checked": "1100e5086de312c259f60f85a9f9737a3beba572bdf0e580741e84e45dbe7420",
+        "t5": "5183e8c407636056515234e1540131afc8445486c07522e2787fa0c3e87f7a6c"
+      },
+      "reference_sha256": [
+        "1cd40f45d5ae4e41db8582f3e9c8ab925365dd46d9cde2429d519743c4c1d9a2",
+        "1100e5086de312c259f60f85a9f9737a3beba572bdf0e580741e84e45dbe7420",
+        "b8cb1ab62567b33f380c2d8c5408236e7b93d0c41d2f1de361327fd28e84427c",
+        "626fb240785b7abae2c27de329e24ed69526d86e64963612e663bed003156c37"
+      ],
+      "source_sha256": "1100e5086de312c259f60f85a9f9737a3beba572bdf0e580741e84e45dbe7420"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0062",
+      "output_sha256": {
+        "beam_checked": "20b3ae8895c674f2715de311868fd8c7f796cf9a8ac24b16bf7aa994825f2597",
+        "cp102": "20b3ae8895c674f2715de311868fd8c7f796cf9a8ac24b16bf7aa994825f2597",
+        "greedy_checked": "20b3ae8895c674f2715de311868fd8c7f796cf9a8ac24b16bf7aa994825f2597",
+        "pool_checked": "20b3ae8895c674f2715de311868fd8c7f796cf9a8ac24b16bf7aa994825f2597",
+        "t5": "9d8cef7a8fd3e80f5a0bea4d525ae607893828aae3179f55ecc942fb83a4394e"
+      },
+      "reference_sha256": [
+        "e4673a0d17d00c360f243eda465774248e139c9e68473d2a4ad6e87086a6101d",
+        "d61521c8edcb771a4e2f432a4683ea16ebfeb49f3a6b20dfc21cb043b396ee32",
+        "2427bb50eff908fb85f08d4c43933dc1f44809c27f14ae9bd84413ca4d53d2ac",
+        "687ceb8abc7b23c11e783a13afc581a11a3ba4efd9c3b4fc8e315be38410cce1"
+      ],
+      "source_sha256": "20b3ae8895c674f2715de311868fd8c7f796cf9a8ac24b16bf7aa994825f2597"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": true,
+        "cp102": true,
+        "greedy_checked": true,
+        "pool_checked": true,
+        "t5": false
+      },
+      "id": "jfleg-dev-0094",
+      "output_sha256": {
+        "beam_checked": "dfee4fd39d83a395a1ebe799f7a4cf8a83b8cfd974964220f15afa0b83e2b752",
+        "cp102": "dfee4fd39d83a395a1ebe799f7a4cf8a83b8cfd974964220f15afa0b83e2b752",
+        "greedy_checked": "dfee4fd39d83a395a1ebe799f7a4cf8a83b8cfd974964220f15afa0b83e2b752",
+        "pool_checked": "dfee4fd39d83a395a1ebe799f7a4cf8a83b8cfd974964220f15afa0b83e2b752",
+        "t5": "1453440ca855f9f919266dc817c93424fcb8e881778361cb9c848cc1712d9937"
+      },
+      "reference_sha256": [
+        "acf26d8b8d56c20f9a0c7925caf2e2b3ca51693cf9233f0626d3596630be0273",
+        "85a186ee9d1d5575928bc7283cc346cb1c14d27495d002f4677229c2a8d3e434",
+        "dfee4fd39d83a395a1ebe799f7a4cf8a83b8cfd974964220f15afa0b83e2b752",
+        "85a186ee9d1d5575928bc7283cc346cb1c14d27495d002f4677229c2a8d3e434"
+      ],
+      "source_sha256": "dfee4fd39d83a395a1ebe799f7a4cf8a83b8cfd974964220f15afa0b83e2b752"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": true,
+        "cp102": true,
+        "greedy_checked": true,
+        "pool_checked": true,
+        "t5": false
+      },
+      "id": "jfleg-dev-0125",
+      "output_sha256": {
+        "beam_checked": "ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3",
+        "cp102": "ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3",
+        "greedy_checked": "ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3",
+        "pool_checked": "ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3",
+        "t5": "fba23aff3f49951096ace8bf58ac17d526f7cc57fc95892bfebcc5594865dc4b"
+      },
+      "reference_sha256": [
+        "1ddba4a19b56d3b7c1d9ba0ea8e2564ba3df017d09140ce030487b7d9b15e889",
+        "ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3",
+        "ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3",
+        "ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3"
+      ],
+      "source_sha256": "ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0157",
+      "output_sha256": {
+        "beam_checked": "cf794f3287286f9fa66a05e0b294a9521af3a5d7141147a65a7c58b0a6fd0606",
+        "cp102": "cf794f3287286f9fa66a05e0b294a9521af3a5d7141147a65a7c58b0a6fd0606",
+        "greedy_checked": "cf794f3287286f9fa66a05e0b294a9521af3a5d7141147a65a7c58b0a6fd0606",
+        "pool_checked": "cf794f3287286f9fa66a05e0b294a9521af3a5d7141147a65a7c58b0a6fd0606",
+        "t5": "b731af3860c3533bb82095f487618a3892b06453f52737fcb7859632ebf1cee9"
+      },
+      "reference_sha256": [
+        "87db234bacaf3340491be8c5182f21c95d3e480dfc40851897eb3de73b952b5a",
+        "3d9c908dc1c4a599a7f2edb992ed87e074e62253df2fae85712b296079643961",
+        "6920d6fda49a651173c3d35fe0f2ce1e6b0c1a1e2695a79a669ab6a84abca501",
+        "42595d01809709bc647603a471e2f9d374f565219c6bae02f4e39d3861b6b3bc"
+      ],
+      "source_sha256": "cf794f3287286f9fa66a05e0b294a9521af3a5d7141147a65a7c58b0a6fd0606"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0188",
+      "output_sha256": {
+        "beam_checked": "6ff54325de3947426289952f6ce49bffbfcbf81d23422dadd0942fa20ca0146e",
+        "cp102": "6ff54325de3947426289952f6ce49bffbfcbf81d23422dadd0942fa20ca0146e",
+        "greedy_checked": "6ff54325de3947426289952f6ce49bffbfcbf81d23422dadd0942fa20ca0146e",
+        "pool_checked": "6ff54325de3947426289952f6ce49bffbfcbf81d23422dadd0942fa20ca0146e",
+        "t5": "35f2e8294e53858da9f94586a7df3984a293f852fd606403ecc15a31bec0fec5"
+      },
+      "reference_sha256": [
+        "79b7410111994ac9a31acf91b6b68fdb70fc1cd3a20b6de393065b69b220681c",
+        "2b8d22c79fb51c68c85aa1b832af2a891a7eeb60991241f134125d15efdf34ce",
+        "675c2dfd2e51293843e4c79be0837f191b5463326b20be5c3e47b05a25a1d329",
+        "734f161cfb51d5c93a2fb295b67c5f438bb445d7e69876f8c8d6a0dc8fba122c"
+      ],
+      "source_sha256": "6ff54325de3947426289952f6ce49bffbfcbf81d23422dadd0942fa20ca0146e"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": true,
+        "cp102": true,
+        "greedy_checked": true,
+        "pool_checked": true,
+        "t5": false
+      },
+      "id": "jfleg-dev-0219",
+      "output_sha256": {
+        "beam_checked": "6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674",
+        "cp102": "6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674",
+        "greedy_checked": "6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674",
+        "pool_checked": "6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674",
+        "t5": "0f47b922c7c9be455759c382590341087376bc16a0679f990bef37f6f2ea2177"
+      },
+      "reference_sha256": [
+        "6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674",
+        "6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674",
+        "6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674",
+        "6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674"
+      ],
+      "source_sha256": "6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0251",
+      "output_sha256": {
+        "beam_checked": "ad161f02dc01b5af4262992fc431984eabb23731f3716493c017a829c529d6b6",
+        "cp102": "ad161f02dc01b5af4262992fc431984eabb23731f3716493c017a829c529d6b6",
+        "greedy_checked": "ad161f02dc01b5af4262992fc431984eabb23731f3716493c017a829c529d6b6",
+        "pool_checked": "ad161f02dc01b5af4262992fc431984eabb23731f3716493c017a829c529d6b6",
+        "t5": "ac3ccad69f396c8b1b8b89988a5d5643c2da1a238a31ee0b7b582209b7d383c5"
+      },
+      "reference_sha256": [
+        "d5848a28f01c506e41dacc3da3ba48c95deb0f30434c707ffb21b6c185ea69ec",
+        "e101d7e3784bcebb9b61511f70ce2b6e72261647465e7ce210c6b17b55fac1aa",
+        "612f492f9cf467d1d7a18d423e8f51977072796c2ad1e92edc7e846a84d85ed0",
+        "99a6760170b8f4afcf382b9a69b995a0686cbfd4fbc90d70eeb94ad91a1c5181"
+      ],
+      "source_sha256": "ad161f02dc01b5af4262992fc431984eabb23731f3716493c017a829c529d6b6"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0282",
+      "output_sha256": {
+        "beam_checked": "21bf800ef7310f85147a8fd13dd9ba7c68da9496a06ec0a66c2c828f6e8427d6",
+        "cp102": "21bf800ef7310f85147a8fd13dd9ba7c68da9496a06ec0a66c2c828f6e8427d6",
+        "greedy_checked": "21bf800ef7310f85147a8fd13dd9ba7c68da9496a06ec0a66c2c828f6e8427d6",
+        "pool_checked": "21bf800ef7310f85147a8fd13dd9ba7c68da9496a06ec0a66c2c828f6e8427d6",
+        "t5": "ac01de41525a4d02eab8e6da0673a4a23d6f17a4db4da10e8368edfdea7ac20d"
+      },
+      "reference_sha256": [
+        "568b8fa31df5c98a791e7aaf4dd06ec6995b4d431d5f9f3c03eb88c174ebeb81",
+        "a1a8b14417ee7d3dc76907e18ca73658b7bc6611dcf6d96559f02893595b7e9b",
+        "3f4a886b31125c46123c791949b06c19ee295d2fda0d4c39f6d78488f5d8186e",
+        "a030c81dc42e3c33ccfa284e501c09dcb15f1d7676eb5df0faf3da7719c70610"
+      ],
+      "source_sha256": "21bf800ef7310f85147a8fd13dd9ba7c68da9496a06ec0a66c2c828f6e8427d6"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": true,
+        "cp102": true,
+        "greedy_checked": true,
+        "pool_checked": true,
+        "t5": false
+      },
+      "id": "jfleg-dev-0314",
+      "output_sha256": {
+        "beam_checked": "b60e71db812de349305b135d44a4492e662772c408ff554fee8d34070f0b311a",
+        "cp102": "b60e71db812de349305b135d44a4492e662772c408ff554fee8d34070f0b311a",
+        "greedy_checked": "b60e71db812de349305b135d44a4492e662772c408ff554fee8d34070f0b311a",
+        "pool_checked": "b60e71db812de349305b135d44a4492e662772c408ff554fee8d34070f0b311a",
+        "t5": "283a222ba22f2c2c51d36ef26fcc246d6ef3ce6cd822f6d972c13e0bbb613d74"
+      },
+      "reference_sha256": [
+        "e3722605dc08185699af58730d5aee9ec780f9242ef9332816836f57ac29aebe",
+        "2e0256c496173c959af6da07d3036ddeec4b0d94851f63f671f6d093b15c3f0f",
+        "2e67f8bc8c49ef675909b90383934b08b74d9a0e8967de0e0be160c1a800da92",
+        "b60e71db812de349305b135d44a4492e662772c408ff554fee8d34070f0b311a"
+      ],
+      "source_sha256": "b60e71db812de349305b135d44a4492e662772c408ff554fee8d34070f0b311a"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": true,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0345",
+      "output_sha256": {
+        "beam_checked": "23c12e94f902326ef63170be3809c33337ad9e360d3bfc82f677d6e09f0cee3f",
+        "cp102": "23c12e94f902326ef63170be3809c33337ad9e360d3bfc82f677d6e09f0cee3f",
+        "greedy_checked": "23c12e94f902326ef63170be3809c33337ad9e360d3bfc82f677d6e09f0cee3f",
+        "pool_checked": "00e7f4e175dc235cffb929a35bb075bc8315744650c612ac6b465134201662e1",
+        "t5": "08ebea14e51f8c8a399446e6f51a7b889547fbeb96c8c554a06f61a0b579ef3b"
+      },
+      "reference_sha256": [
+        "470e55b2b4b57c00aca91be2645f36a5c8644b25acdfe6fa1939638163c4fdab",
+        "470e55b2b4b57c00aca91be2645f36a5c8644b25acdfe6fa1939638163c4fdab",
+        "470e55b2b4b57c00aca91be2645f36a5c8644b25acdfe6fa1939638163c4fdab",
+        "153e010fb5529ae5ee791304d859a34ade7339aa1d61ffa8f7f893dbe437d7a0"
+      ],
+      "source_sha256": "23c12e94f902326ef63170be3809c33337ad9e360d3bfc82f677d6e09f0cee3f"
+    },
+    {
+      "changed": {
+        "beam_checked": true,
+        "cp102": true,
+        "greedy_checked": true,
+        "pool_checked": true,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0377",
+      "output_sha256": {
+        "beam_checked": "ed4d6d0add376920dc5a2a9d4f829c6fe1b21c3e24f15edccfcba1fb61d8a854",
+        "cp102": "ed4d6d0add376920dc5a2a9d4f829c6fe1b21c3e24f15edccfcba1fb61d8a854",
+        "greedy_checked": "ed4d6d0add376920dc5a2a9d4f829c6fe1b21c3e24f15edccfcba1fb61d8a854",
+        "pool_checked": "ed4d6d0add376920dc5a2a9d4f829c6fe1b21c3e24f15edccfcba1fb61d8a854",
+        "t5": "c75e6f249b32198a94d911935f1d1f2d60be2d5dac5e7fe638f7ff3007186d9b"
+      },
+      "reference_sha256": [
+        "d3d85f92de94d80c2710d527da15d3c5524eb8886ff4119f57038cddd18dca45",
+        "4620c9216c85d97b4c4f2ff42bb0c19165f9eb37e59b3e774d2900460ecf888d",
+        "75c00878dac6cbf0134819c1845d96c3c7b143240b2846978ccaa46e6615e31b",
+        "6e36f718f1952db8f53ed1d7059adde5885ac778762db8e19a61e338348e9aff"
+      ],
+      "source_sha256": "b44f607ae45176b03e428e20c7dc47082826cf0ce61697aca2ce147952a76dff"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0408",
+      "output_sha256": {
+        "beam_checked": "fc47a0498c5cabffb499eb0f01e424a5a486c704c4884100495de7f99826ff5a",
+        "cp102": "fc47a0498c5cabffb499eb0f01e424a5a486c704c4884100495de7f99826ff5a",
+        "greedy_checked": "fc47a0498c5cabffb499eb0f01e424a5a486c704c4884100495de7f99826ff5a",
+        "pool_checked": "fc47a0498c5cabffb499eb0f01e424a5a486c704c4884100495de7f99826ff5a",
+        "t5": "684ff3a1790dfd24cea4b31dc96fc99d4fb7a38ee317c13d71a90e41ad4313bb"
+      },
+      "reference_sha256": [
+        "f0752178aa2e1245b3d85aa615722c5b2cc26143884a320c9b67e19315dc09cc",
+        "60d6a75f5b79e4fa12491e1327a4da9895ee342e5a0b0345b38c91ee41d8d875",
+        "6a167d4cb3da2d806fab50932a44973c9ae5daacb7840f562a627bc051a92141",
+        "22e96c585d74b0d0acfa5953b22f1525967091667559783964e0e78258284cac"
+      ],
+      "source_sha256": "fc47a0498c5cabffb499eb0f01e424a5a486c704c4884100495de7f99826ff5a"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0439",
+      "output_sha256": {
+        "beam_checked": "c06320dd26e0ef1adfae1aac7a33239cd4e007b08b55ac582145291fc09ba7ca",
+        "cp102": "c06320dd26e0ef1adfae1aac7a33239cd4e007b08b55ac582145291fc09ba7ca",
+        "greedy_checked": "c06320dd26e0ef1adfae1aac7a33239cd4e007b08b55ac582145291fc09ba7ca",
+        "pool_checked": "c06320dd26e0ef1adfae1aac7a33239cd4e007b08b55ac582145291fc09ba7ca",
+        "t5": "406a54b854d7c15c6b1bb77bf74b12773b35287c28a248729fbf45ae9b624684"
+      },
+      "reference_sha256": [
+        "0e6790de572fd46c51cc6346d049b04d7d6d19b1186625100fe9ae231226893f",
+        "7e1b05524cafae485916fc3e36659dc0f7f70ea1dd268f3daa4e4cc43882daef",
+        "3edcb0f05690c4022ff2f7add473d45c7bafcb159183a2584558a33417627edd",
+        "027fc0ad4eba3c66b2b9c8153550c6b6f97a5e6da20c52d7021d0c8245211ace"
+      ],
+      "source_sha256": "c06320dd26e0ef1adfae1aac7a33239cd4e007b08b55ac582145291fc09ba7ca"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0471",
+      "output_sha256": {
+        "beam_checked": "560fe9a2bafc0fbea05df1dbafc2ec96a47f6b41a8a3882b4801fb7dee4d78f1",
+        "cp102": "560fe9a2bafc0fbea05df1dbafc2ec96a47f6b41a8a3882b4801fb7dee4d78f1",
+        "greedy_checked": "560fe9a2bafc0fbea05df1dbafc2ec96a47f6b41a8a3882b4801fb7dee4d78f1",
+        "pool_checked": "560fe9a2bafc0fbea05df1dbafc2ec96a47f6b41a8a3882b4801fb7dee4d78f1",
+        "t5": "941cbf38bcb6fd73d328ba8970f230b291608cf6b5bbdf931ad7433b169a2cb9"
+      },
+      "reference_sha256": [
+        "cd3bb3117e07bc21f95310f8fd966d8781078e3973f00cf95f67d71304c05ce6",
+        "ccd6667e76c1aaacec393ccbe608c20cdf0e43a46e64819b577ad0e08a8aeacb",
+        "62a616f6f1a5a27a7ef4eb546ca1f22ff8ac59626292dcfc36876a150d68e970",
+        "e10c073acb01bf956ee764526fe73be63713b8a688c4269a74c02561d20a882c"
+      ],
+      "source_sha256": "560fe9a2bafc0fbea05df1dbafc2ec96a47f6b41a8a3882b4801fb7dee4d78f1"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": true,
+        "cp102": true,
+        "greedy_checked": true,
+        "pool_checked": true,
+        "t5": false
+      },
+      "id": "jfleg-dev-0502",
+      "output_sha256": {
+        "beam_checked": "622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57",
+        "cp102": "622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57",
+        "greedy_checked": "622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57",
+        "pool_checked": "622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57",
+        "t5": "8c61fa4fcb3708034ad7dc3cac57f794895bb5d9c93ddca96c3823e58fd0d062"
+      },
+      "reference_sha256": [
+        "622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57",
+        "48709c6dc9325060cace2327bd53b7860edebe8432b0ddfb69747a2b8f4ad442",
+        "89ae5397b0006d7341a4f2eb8fdff17db90b3180a523f98a0ab58a25435dd426",
+        "622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57"
+      ],
+      "source_sha256": "622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": true,
+        "cp102": true,
+        "greedy_checked": true,
+        "pool_checked": true,
+        "t5": false
+      },
+      "id": "jfleg-dev-0534",
+      "output_sha256": {
+        "beam_checked": "0b8729c7d35e5d3053980f5f36276902337e8d13abc4c0a4c4498e40be4c5d58",
+        "cp102": "0b8729c7d35e5d3053980f5f36276902337e8d13abc4c0a4c4498e40be4c5d58",
+        "greedy_checked": "0b8729c7d35e5d3053980f5f36276902337e8d13abc4c0a4c4498e40be4c5d58",
+        "pool_checked": "0b8729c7d35e5d3053980f5f36276902337e8d13abc4c0a4c4498e40be4c5d58",
+        "t5": "2633daf1e690642760e053a70fa642fa89e0729049878d8958b0557eb604821c"
+      },
+      "reference_sha256": [
+        "ea06c5a3f7af5be5c1b7e1295c0cd79c7fe9f6d165f0629d26457a56327c368c",
+        "9000a9b047525f7f72abb83fac6877edb513c81f12878622d40781651dee9d21",
+        "0b8729c7d35e5d3053980f5f36276902337e8d13abc4c0a4c4498e40be4c5d58",
+        "7d2a76367176bb3629af34cd2b57bcef213acad612f20cc5af79564aa26aeaaf"
+      ],
+      "source_sha256": "0b8729c7d35e5d3053980f5f36276902337e8d13abc4c0a4c4498e40be4c5d58"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0565",
+      "output_sha256": {
+        "beam_checked": "e0c7e9a10b5bab76ed87a9b8906bf2406e9a611f14b77284e58fda548791f217",
+        "cp102": "e0c7e9a10b5bab76ed87a9b8906bf2406e9a611f14b77284e58fda548791f217",
+        "greedy_checked": "e0c7e9a10b5bab76ed87a9b8906bf2406e9a611f14b77284e58fda548791f217",
+        "pool_checked": "e0c7e9a10b5bab76ed87a9b8906bf2406e9a611f14b77284e58fda548791f217",
+        "t5": "ad2d8dfea4d3d9492acf195487dc6a27fa5020045f8ded86f46fe64b91838cd9"
+      },
+      "reference_sha256": [
+        "84f7b43871ef5f14f706aa677748a609db3dac456334b8cd600722e53a1d1559",
+        "8b8877d6c7598a369e61c33d0e2712effedab9dea917b2ffb67af6e325037630",
+        "70440831065bdca877f81608c52da88c12ebe8ceaddb228039c83083502c6adc",
+        "beb8c24ffd7ef1fa735c676103d7797750f25b2b443bfc81a826ecda12bd23ff"
+      ],
+      "source_sha256": "e0c7e9a10b5bab76ed87a9b8906bf2406e9a611f14b77284e58fda548791f217"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": true,
+        "cp102": true,
+        "greedy_checked": true,
+        "pool_checked": true,
+        "t5": false
+      },
+      "id": "jfleg-dev-0596",
+      "output_sha256": {
+        "beam_checked": "1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9",
+        "cp102": "1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9",
+        "greedy_checked": "1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9",
+        "pool_checked": "1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9",
+        "t5": "bcb7681622dcf0000f0872df78787309caa5b6d77d29bbca2f169dd052560315"
+      },
+      "reference_sha256": [
+        "1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9",
+        "1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9",
+        "3db46507d6e0e789bde0669a16d242b0e3607c6b4f3f0990ae17a5707189e6a5",
+        "92060ead4d631f3802711198054afc36d89318f95c1f1a6c31b5e2e91ad7bae9"
+      ],
+      "source_sha256": "1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0628",
+      "output_sha256": {
+        "beam_checked": "9c7fac7bf0c344ec16c8a094ee59a63dff7b70bde47f6e3a34d14780fb3c2301",
+        "cp102": "9c7fac7bf0c344ec16c8a094ee59a63dff7b70bde47f6e3a34d14780fb3c2301",
+        "greedy_checked": "9c7fac7bf0c344ec16c8a094ee59a63dff7b70bde47f6e3a34d14780fb3c2301",
+        "pool_checked": "9c7fac7bf0c344ec16c8a094ee59a63dff7b70bde47f6e3a34d14780fb3c2301",
+        "t5": "d2fff649854bfe1efed829b0fe5c92f11171556893a0342e7dde28899e560b88"
+      },
+      "reference_sha256": [
+        "efe26057a9410c9ea35c92c2c9c0ca5d09636eaf41e87dcc1fc88a6177374597",
+        "efe26057a9410c9ea35c92c2c9c0ca5d09636eaf41e87dcc1fc88a6177374597",
+        "efe26057a9410c9ea35c92c2c9c0ca5d09636eaf41e87dcc1fc88a6177374597",
+        "0207c6fbaa10155c01d4eccfb3ff312d115367ff2efb4e88a5c9ff72966080d9"
+      ],
+      "source_sha256": "9c7fac7bf0c344ec16c8a094ee59a63dff7b70bde47f6e3a34d14780fb3c2301"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0659",
+      "output_sha256": {
+        "beam_checked": "fc1a88d16ed8e3b65d5fb3a5272a4056d5259517509500a4c54a4fe23fe1dc99",
+        "cp102": "fc1a88d16ed8e3b65d5fb3a5272a4056d5259517509500a4c54a4fe23fe1dc99",
+        "greedy_checked": "fc1a88d16ed8e3b65d5fb3a5272a4056d5259517509500a4c54a4fe23fe1dc99",
+        "pool_checked": "fc1a88d16ed8e3b65d5fb3a5272a4056d5259517509500a4c54a4fe23fe1dc99",
+        "t5": "e62bbc073007f307442034b20f066ef18732dc006952ee46f207ae10a3113f37"
+      },
+      "reference_sha256": [
+        "48864ed3d87a6bdfc536ca08bf9e7c7a42d0f372df1f31fbbf662131f349b854",
+        "ffdba4d81634fd9a0fa0b553c8c2939ac184b95918d53285d1c70a682bcb0c0f",
+        "ffdba4d81634fd9a0fa0b553c8c2939ac184b95918d53285d1c70a682bcb0c0f",
+        "c9ff04cd38e71444728ee0f7c4129aaab6063fcbc288703e8fb84c3cfda032ff"
+      ],
+      "source_sha256": "fc1a88d16ed8e3b65d5fb3a5272a4056d5259517509500a4c54a4fe23fe1dc99"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": true,
+        "cp102": true,
+        "greedy_checked": true,
+        "pool_checked": true,
+        "t5": false
+      },
+      "id": "jfleg-dev-0691",
+      "output_sha256": {
+        "beam_checked": "5e9913cec82edc2418bc466f01ef62c3a0aabf82e2e92dc05d9b381cda9e8044",
+        "cp102": "5e9913cec82edc2418bc466f01ef62c3a0aabf82e2e92dc05d9b381cda9e8044",
+        "greedy_checked": "5e9913cec82edc2418bc466f01ef62c3a0aabf82e2e92dc05d9b381cda9e8044",
+        "pool_checked": "5e9913cec82edc2418bc466f01ef62c3a0aabf82e2e92dc05d9b381cda9e8044",
+        "t5": "f50aa6dc4c9b7178293c0370f61dff373c5b6c2d21f8b3b7ce44085125f7f5c6"
+      },
+      "reference_sha256": [
+        "fbd9c3dedef72b34e985885002d2db37d97cb7eafe6c1a2de2f88dad4ea2a977",
+        "5e9913cec82edc2418bc466f01ef62c3a0aabf82e2e92dc05d9b381cda9e8044",
+        "6b3c94b7a4b1e0e6f7f7f62cee4dec467c4e35a1f9ff45fb18d32df72054353c",
+        "6b3c94b7a4b1e0e6f7f7f62cee4dec467c4e35a1f9ff45fb18d32df72054353c"
+      ],
+      "source_sha256": "5e9913cec82edc2418bc466f01ef62c3a0aabf82e2e92dc05d9b381cda9e8044"
+    },
+    {
+      "changed": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": true
+      },
+      "error": false,
+      "exact_any_reference": {
+        "beam_checked": false,
+        "cp102": false,
+        "greedy_checked": false,
+        "pool_checked": false,
+        "t5": false
+      },
+      "id": "jfleg-dev-0722",
+      "output_sha256": {
+        "beam_checked": "b0661c853de25e1a7d7bf5736d6f3da1479da2615611d08084e02e6f80cef596",
+        "cp102": "b0661c853de25e1a7d7bf5736d6f3da1479da2615611d08084e02e6f80cef596",
+        "greedy_checked": "b0661c853de25e1a7d7bf5736d6f3da1479da2615611d08084e02e6f80cef596",
+        "pool_checked": "b0661c853de25e1a7d7bf5736d6f3da1479da2615611d08084e02e6f80cef596",
+        "t5": "2def45c3c08d5a88c31d76a0df0a432082b3c24ed311e230c0af7e81679bee61"
+      },
+      "reference_sha256": [
+        "8d679ce920636d6d7d2c470db36d6dba00ed05859b45591ee078137b2ed8caeb",
+        "8d679ce920636d6d7d2c470db36d6dba00ed05859b45591ee078137b2ed8caeb",
+        "444a4099a66c22e3c278c314cd8e095157b142ebdefbb8a354f126ddb7baef5b",
+        "8d679ce920636d6d7d2c470db36d6dba00ed05859b45591ee078137b2ed8caeb"
+      ],
+      "source_sha256": "b0661c853de25e1a7d7bf5736d6f3da1479da2615611d08084e02e6f80cef596"
+    }
+  ],
+  "original_log_lines": [
+    "2026-12-04T21:30:34.4682562Z CP103_EXTERNAL_MANIFEST {\"eligible\": 754, \"excluded\": {}, \"files\": {\"dev/dev.ref0\": \"adea6287c6e2240b7777e63cd56f8e228e742bbfb42c5152bc0bd2bc91f4e53e\", \"dev/dev.ref1\": \"d40d56ec7468ddab03fdcca97065ab3f9d391d749dbc7097b7c777a19ce4242e\", \"dev/dev.ref2\": \"b070691d633e0c4143d96ba21299ae71cb126086517d2970df47420842067793\", \"dev/dev.ref3\": \"9187fd834693fa77d07957991282d32d61ff84a207c25cbfab318c871bacdbc4\", \"dev/dev.src\": \"4a0e8b86d18a1058460ff0a592dac1ba68986d135256efbd27e997ac43f295f8\"}, \"known_normalized_strings\": 1633, \"license\": \"CC-BY-NC-SA-4.0\", \"n\": 754, \"readme_sha256\": \"f1413ad6167f35a3c0f8d5d78be2f36e248358ddff11bdeb9c78e4bb274be853\", \"revision\": \"ee06ff806a208aba815ac45313f4e750a48330a5\", \"sample_indices\": [\"jfleg-dev-0000\", \"jfleg-dev-0031\", \"jfleg-dev-0062\", \"jfleg-dev-0094\", \"jfleg-dev-0125\", \"jfleg-dev-0157\", \"jfleg-dev-0188\", \"jfleg-dev-0219\", \"jfleg-dev-0251\", \"jfleg-dev-0282\", \"jfleg-dev-0314\", \"jfleg-dev-0345\", \"jfleg-dev-0377\", \"jfleg-dev-0408\", \"jfleg-dev-0439\", \"jfleg-dev-0471\", \"jfleg-dev-0502\", \"jfleg-dev-0534\", \"jfleg-dev-0565\", \"jfleg-dev-0596\", \"jfleg-dev-0628\", \"jfleg-dev-0659\", \"jfleg-dev-0691\", \"jfleg-dev-0722\"], \"scope\": \"external human references; exact and trigram screen only; document/family and pretraining unknown; no training or tuning; no raw redistribution\", \"source\": \"https://github.com/keisks/jfleg\"}",
+    "2026-12-04T21:30:56.4245942Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0000\", \"output_sha256\": {\"beam_checked\": \"0a9d2d3a80a034de8646db0f0407dc5ae61f42e382d2cc5560b12105a7ccff65\", \"cp102\": \"0a9d2d3a80a034de8646db0f0407dc5ae61f42e382d2cc5560b12105a7ccff65\", \"greedy_checked\": \"0a9d2d3a80a034de8646db0f0407dc5ae61f42e382d2cc5560b12105a7ccff65\", \"pool_checked\": \"0a9d2d3a80a034de8646db0f0407dc5ae61f42e382d2cc5560b12105a7ccff65\", \"t5\": \"3cf586558c508fb47958612770dca6f9e9847af890d9bfd3747715eaf133d764\"}, \"reference_sha256\": [\"bfd3ddc282180bfa159111b8c41e707486ae67a58675eb8d10c81048d3952d44\", \"317d37e7924582305056d429423196763c386b5396283e8f7ac6db41820917eb\", \"e07d311fe6c49c4e064dd8250ac7bcc7e843edd1b8bbe55d0fd8d606f7030492\", \"9ea983e8f8ec0c3ea75bc69c37385ea2798fa0b45503592e7e5c701f90890f64\"], \"source_sha256\": \"0a9d2d3a80a034de8646db0f0407dc5ae61f42e382d2cc5560b12105a7ccff65\"}",
+    "2026-12-04T21:30:56.4260983Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": true, \"cp102\": true, \"greedy_checked\": true, \"pool_checked\": true, \"t5\": false}, \"id\": \"jfleg-dev-0031\", \"output_sha256\": {\"beam_checked\": \"1100e5086de312c259f60f85a9f9737a3beba572bdf0e580741e84e45dbe7420\", \"cp102\": \"1100e5086de312c259f60f85a9f9737a3beba572bdf0e580741e84e45dbe7420\", \"greedy_checked\": \"1100e5086de312c259f60f85a9f9737a3beba572bdf0e580741e84e45dbe7420\", \"pool_checked\": \"1100e5086de312c259f60f85a9f9737a3beba572bdf0e580741e84e45dbe7420\", \"t5\": \"5183e8c407636056515234e1540131afc8445486c07522e2787fa0c3e87f7a6c\"}, \"reference_sha256\": [\"1cd40f45d5ae4e41db8582f3e9c8ab925365dd46d9cde2429d519743c4c1d9a2\", \"1100e5086de312c259f60f85a9f9737a3beba572bdf0e580741e84e45dbe7420\", \"b8cb1ab62567b33f380c2d8c5408236e7b93d0c41d2f1de361327fd28e84427c\", \"626fb240785b7abae2c27de329e24ed69526d86e64963612e663bed003156c37\"], \"source_sha256\": \"1100e5086de312c259f60f85a9f9737a3beba572bdf0e580741e84e45dbe7420\"}",
+    "2026-12-04T21:30:56.4275708Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0062\", \"output_sha256\": {\"beam_checked\": \"20b3ae8895c674f2715de311868fd8c7f796cf9a8ac24b16bf7aa994825f2597\", \"cp102\": \"20b3ae8895c674f2715de311868fd8c7f796cf9a8ac24b16bf7aa994825f2597\", \"greedy_checked\": \"20b3ae8895c674f2715de311868fd8c7f796cf9a8ac24b16bf7aa994825f2597\", \"pool_checked\": \"20b3ae8895c674f2715de311868fd8c7f796cf9a8ac24b16bf7aa994825f2597\", \"t5\": \"9d8cef7a8fd3e80f5a0bea4d525ae607893828aae3179f55ecc942fb83a4394e\"}, \"reference_sha256\": [\"e4673a0d17d00c360f243eda465774248e139c9e68473d2a4ad6e87086a6101d\", \"d61521c8edcb771a4e2f432a4683ea16ebfeb49f3a6b20dfc21cb043b396ee32\", \"2427bb50eff908fb85f08d4c43933dc1f44809c27f14ae9bd84413ca4d53d2ac\", \"687ceb8abc7b23c11e783a13afc581a11a3ba4efd9c3b4fc8e315be38410cce1\"], \"source_sha256\": \"20b3ae8895c674f2715de311868fd8c7f796cf9a8ac24b16bf7aa994825f2597\"}",
+    "2026-12-04T21:30:56.4287926Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": true, \"cp102\": true, \"greedy_checked\": true, \"pool_checked\": true, \"t5\": false}, \"id\": \"jfleg-dev-0094\", \"output_sha256\": {\"beam_checked\": \"dfee4fd39d83a395a1ebe799f7a4cf8a83b8cfd974964220f15afa0b83e2b752\", \"cp102\": \"dfee4fd39d83a395a1ebe799f7a4cf8a83b8cfd974964220f15afa0b83e2b752\", \"greedy_checked\": \"dfee4fd39d83a395a1ebe799f7a4cf8a83b8cfd974964220f15afa0b83e2b752\", \"pool_checked\": \"dfee4fd39d83a395a1ebe799f7a4cf8a83b8cfd974964220f15afa0b83e2b752\", \"t5\": \"1453440ca855f9f919266dc817c93424fcb8e881778361cb9c848cc1712d9937\"}, \"reference_sha256\": [\"acf26d8b8d56c20f9a0c7925caf2e2b3ca51693cf9233f0626d3596630be0273\", \"85a186ee9d1d5575928bc7283cc346cb1c14d27495d002f4677229c2a8d3e434\", \"dfee4fd39d83a395a1ebe799f7a4cf8a83b8cfd974964220f15afa0b83e2b752\", \"85a186ee9d1d5575928bc7283cc346cb1c14d27495d002f4677229c2a8d3e434\"], \"source_sha256\": \"dfee4fd39d83a395a1ebe799f7a4cf8a83b8cfd974964220f15afa0b83e2b752\"}",
+    "2026-12-04T21:30:56.4297508Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": true, \"cp102\": true, \"greedy_checked\": true, \"pool_checked\": true, \"t5\": false}, \"id\": \"jfleg-dev-0125\", \"output_sha256\": {\"beam_checked\": \"ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3\", \"cp102\": \"ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3\", \"greedy_checked\": \"ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3\", \"pool_checked\": \"ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3\", \"t5\": \"fba23aff3f49951096ace8bf58ac17d526f7cc57fc95892bfebcc5594865dc4b\"}, \"reference_sha256\": [\"1ddba4a19b56d3b7c1d9ba0ea8e2564ba3df017d09140ce030487b7d9b15e889\", \"ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3\", \"ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3\", \"ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3\"], \"source_sha256\": \"ae28ee72d009c27852a9994f5db2b13668bca7ffc8c9a6d6abbca71e197448f3\"}",
+    "2026-12-04T21:30:56.4305584Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0157\", \"output_sha256\": {\"beam_checked\": \"cf794f3287286f9fa66a05e0b294a9521af3a5d7141147a65a7c58b0a6fd0606\", \"cp102\": \"cf794f3287286f9fa66a05e0b294a9521af3a5d7141147a65a7c58b0a6fd0606\", \"greedy_checked\": \"cf794f3287286f9fa66a05e0b294a9521af3a5d7141147a65a7c58b0a6fd0606\", \"pool_checked\": \"cf794f3287286f9fa66a05e0b294a9521af3a5d7141147a65a7c58b0a6fd0606\", \"t5\": \"b731af3860c3533bb82095f487618a3892b06453f52737fcb7859632ebf1cee9\"}, \"reference_sha256\": [\"87db234bacaf3340491be8c5182f21c95d3e480dfc40851897eb3de73b952b5a\", \"3d9c908dc1c4a599a7f2edb992ed87e074e62253df2fae85712b296079643961\", \"6920d6fda49a651173c3d35fe0f2ce1e6b0c1a1e2695a79a669ab6a84abca501\", \"42595d01809709bc647603a471e2f9d374f565219c6bae02f4e39d3861b6b3bc\"], \"source_sha256\": \"cf794f3287286f9fa66a05e0b294a9521af3a5d7141147a65a7c58b0a6fd0606\"}",
+    "2026-12-04T21:30:56.4312970Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0188\", \"output_sha256\": {\"beam_checked\": \"6ff54325de3947426289952f6ce49bffbfcbf81d23422dadd0942fa20ca0146e\", \"cp102\": \"6ff54325de3947426289952f6ce49bffbfcbf81d23422dadd0942fa20ca0146e\", \"greedy_checked\": \"6ff54325de3947426289952f6ce49bffbfcbf81d23422dadd0942fa20ca0146e\", \"pool_checked\": \"6ff54325de3947426289952f6ce49bffbfcbf81d23422dadd0942fa20ca0146e\", \"t5\": \"35f2e8294e53858da9f94586a7df3984a293f852fd606403ecc15a31bec0fec5\"}, \"reference_sha256\": [\"79b7410111994ac9a31acf91b6b68fdb70fc1cd3a20b6de393065b69b220681c\", \"2b8d22c79fb51c68c85aa1b832af2a891a7eeb60991241f134125d15efdf34ce\", \"675c2dfd2e51293843e4c79be0837f191b5463326b20be5c3e47b05a25a1d329\", \"734f161cfb51d5c93a2fb295b67c5f438bb445d7e69876f8c8d6a0dc8fba122c\"], \"source_sha256\": \"6ff54325de3947426289952f6ce49bffbfcbf81d23422dadd0942fa20ca0146e\"}",
+    "2026-12-04T21:30:56.4320754Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": true, \"cp102\": true, \"greedy_checked\": true, \"pool_checked\": true, \"t5\": false}, \"id\": \"jfleg-dev-0219\", \"output_sha256\": {\"beam_checked\": \"6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674\", \"cp102\": \"6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674\", \"greedy_checked\": \"6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674\", \"pool_checked\": \"6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674\", \"t5\": \"0f47b922c7c9be455759c382590341087376bc16a0679f990bef37f6f2ea2177\"}, \"reference_sha256\": [\"6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674\", \"6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674\", \"6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674\", \"6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674\"], \"source_sha256\": \"6d0895cd1f89becfb0517c3840179bb15111940bd45f2a778b834c5f6ade9674\"}",
+    "2026-12-04T21:30:56.4328477Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0251\", \"output_sha256\": {\"beam_checked\": \"ad161f02dc01b5af4262992fc431984eabb23731f3716493c017a829c529d6b6\", \"cp102\": \"ad161f02dc01b5af4262992fc431984eabb23731f3716493c017a829c529d6b6\", \"greedy_checked\": \"ad161f02dc01b5af4262992fc431984eabb23731f3716493c017a829c529d6b6\", \"pool_checked\": \"ad161f02dc01b5af4262992fc431984eabb23731f3716493c017a829c529d6b6\", \"t5\": \"ac3ccad69f396c8b1b8b89988a5d5643c2da1a238a31ee0b7b582209b7d383c5\"}, \"reference_sha256\": [\"d5848a28f01c506e41dacc3da3ba48c95deb0f30434c707ffb21b6c185ea69ec\", \"e101d7e3784bcebb9b61511f70ce2b6e72261647465e7ce210c6b17b55fac1aa\", \"612f492f9cf467d1d7a18d423e8f51977072796c2ad1e92edc7e846a84d85ed0\", \"99a6760170b8f4afcf382b9a69b995a0686cbfd4fbc90d70eeb94ad91a1c5181\"], \"source_sha256\": \"ad161f02dc01b5af4262992fc431984eabb23731f3716493c017a829c529d6b6\"}",
+    "2026-12-04T21:30:56.4336294Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0282\", \"output_sha256\": {\"beam_checked\": \"21bf800ef7310f85147a8fd13dd9ba7c68da9496a06ec0a66c2c828f6e8427d6\", \"cp102\": \"21bf800ef7310f85147a8fd13dd9ba7c68da9496a06ec0a66c2c828f6e8427d6\", \"greedy_checked\": \"21bf800ef7310f85147a8fd13dd9ba7c68da9496a06ec0a66c2c828f6e8427d6\", \"pool_checked\": \"21bf800ef7310f85147a8fd13dd9ba7c68da9496a06ec0a66c2c828f6e8427d6\", \"t5\": \"ac01de41525a4d02eab8e6da0673a4a23d6f17a4db4da10e8368edfdea7ac20d\"}, \"reference_sha256\": [\"568b8fa31df5c98a791e7aaf4dd06ec6995b4d431d5f9f3c03eb88c174ebeb81\", \"a1a8b14417ee7d3dc76907e18ca73658b7bc6611dcf6d96559f02893595b7e9b\", \"3f4a886b31125c46123c791949b06c19ee295d2fda0d4c39f6d78488f5d8186e\", \"a030c81dc42e3c33ccfa284e501c09dcb15f1d7676eb5df0faf3da7719c70610\"], \"source_sha256\": \"21bf800ef7310f85147a8fd13dd9ba7c68da9496a06ec0a66c2c828f6e8427d6\"}",
+    "2026-12-04T21:30:56.4343708Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": true, \"cp102\": true, \"greedy_checked\": true, \"pool_checked\": true, \"t5\": false}, \"id\": \"jfleg-dev-0314\", \"output_sha256\": {\"beam_checked\": \"b60e71db812de349305b135d44a4492e662772c408ff554fee8d34070f0b311a\", \"cp102\": \"b60e71db812de349305b135d44a4492e662772c408ff554fee8d34070f0b311a\", \"greedy_checked\": \"b60e71db812de349305b135d44a4492e662772c408ff554fee8d34070f0b311a\", \"pool_checked\": \"b60e71db812de349305b135d44a4492e662772c408ff554fee8d34070f0b311a\", \"t5\": \"283a222ba22f2c2c51d36ef26fcc246d6ef3ce6cd822f6d972c13e0bbb613d74\"}, \"reference_sha256\": [\"e3722605dc08185699af58730d5aee9ec780f9242ef9332816836f57ac29aebe\", \"2e0256c496173c959af6da07d3036ddeec4b0d94851f63f671f6d093b15c3f0f\", \"2e67f8bc8c49ef675909b90383934b08b74d9a0e8967de0e0be160c1a800da92\", \"b60e71db812de349305b135d44a4492e662772c408ff554fee8d34070f0b311a\"], \"source_sha256\": \"b60e71db812de349305b135d44a4492e662772c408ff554fee8d34070f0b311a\"}",
+    "2026-12-04T21:30:56.4351422Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": true, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0345\", \"output_sha256\": {\"beam_checked\": \"23c12e94f902326ef63170be3809c33337ad9e360d3bfc82f677d6e09f0cee3f\", \"cp102\": \"23c12e94f902326ef63170be3809c33337ad9e360d3bfc82f677d6e09f0cee3f\", \"greedy_checked\": \"23c12e94f902326ef63170be3809c33337ad9e360d3bfc82f677d6e09f0cee3f\", \"pool_checked\": \"00e7f4e175dc235cffb929a35bb075bc8315744650c612ac6b465134201662e1\", \"t5\": \"08ebea14e51f8c8a399446e6f51a7b889547fbeb96c8c554a06f61a0b579ef3b\"}, \"reference_sha256\": [\"470e55b2b4b57c00aca91be2645f36a5c8644b25acdfe6fa1939638163c4fdab\", \"470e55b2b4b57c00aca91be2645f36a5c8644b25acdfe6fa1939638163c4fdab\", \"470e55b2b4b57c00aca91be2645f36a5c8644b25acdfe6fa1939638163c4fdab\", \"153e010fb5529ae5ee791304d859a34ade7339aa1d61ffa8f7f893dbe437d7a0\"], \"source_sha256\": \"23c12e94f902326ef63170be3809c33337ad9e360d3bfc82f677d6e09f0cee3f\"}",
+    "2026-12-04T21:30:56.4359332Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": true, \"cp102\": true, \"greedy_checked\": true, \"pool_checked\": true, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0377\", \"output_sha256\": {\"beam_checked\": \"ed4d6d0add376920dc5a2a9d4f829c6fe1b21c3e24f15edccfcba1fb61d8a854\", \"cp102\": \"ed4d6d0add376920dc5a2a9d4f829c6fe1b21c3e24f15edccfcba1fb61d8a854\", \"greedy_checked\": \"ed4d6d0add376920dc5a2a9d4f829c6fe1b21c3e24f15edccfcba1fb61d8a854\", \"pool_checked\": \"ed4d6d0add376920dc5a2a9d4f829c6fe1b21c3e24f15edccfcba1fb61d8a854\", \"t5\": \"c75e6f249b32198a94d911935f1d1f2d60be2d5dac5e7fe638f7ff3007186d9b\"}, \"reference_sha256\": [\"d3d85f92de94d80c2710d527da15d3c5524eb8886ff4119f57038cddd18dca45\", \"4620c9216c85d97b4c4f2ff42bb0c19165f9eb37e59b3e774d2900460ecf888d\", \"75c00878dac6cbf0134819c1845d96c3c7b143240b2846978ccaa46e6615e31b\", \"6e36f718f1952db8f53ed1d7059adde5885ac778762db8e19a61e338348e9aff\"], \"source_sha256\": \"b44f607ae45176b03e428e20c7dc47082826cf0ce61697aca2ce147952a76dff\"}",
+    "2026-12-04T21:30:56.4366949Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0408\", \"output_sha256\": {\"beam_checked\": \"fc47a0498c5cabffb499eb0f01e424a5a486c704c4884100495de7f99826ff5a\", \"cp102\": \"fc47a0498c5cabffb499eb0f01e424a5a486c704c4884100495de7f99826ff5a\", \"greedy_checked\": \"fc47a0498c5cabffb499eb0f01e424a5a486c704c4884100495de7f99826ff5a\", \"pool_checked\": \"fc47a0498c5cabffb499eb0f01e424a5a486c704c4884100495de7f99826ff5a\", \"t5\": \"684ff3a1790dfd24cea4b31dc96fc99d4fb7a38ee317c13d71a90e41ad4313bb\"}, \"reference_sha256\": [\"f0752178aa2e1245b3d85aa615722c5b2cc26143884a320c9b67e19315dc09cc\", \"60d6a75f5b79e4fa12491e1327a4da9895ee342e5a0b0345b38c91ee41d8d875\", \"6a167d4cb3da2d806fab50932a44973c9ae5daacb7840f562a627bc051a92141\", \"22e96c585d74b0d0acfa5953b22f1525967091667559783964e0e78258284cac\"], \"source_sha256\": \"fc47a0498c5cabffb499eb0f01e424a5a486c704c4884100495de7f99826ff5a\"}",
+    "2026-12-04T21:30:56.4374548Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0439\", \"output_sha256\": {\"beam_checked\": \"c06320dd26e0ef1adfae1aac7a33239cd4e007b08b55ac582145291fc09ba7ca\", \"cp102\": \"c06320dd26e0ef1adfae1aac7a33239cd4e007b08b55ac582145291fc09ba7ca\", \"greedy_checked\": \"c06320dd26e0ef1adfae1aac7a33239cd4e007b08b55ac582145291fc09ba7ca\", \"pool_checked\": \"c06320dd26e0ef1adfae1aac7a33239cd4e007b08b55ac582145291fc09ba7ca\", \"t5\": \"406a54b854d7c15c6b1bb77bf74b12773b35287c28a248729fbf45ae9b624684\"}, \"reference_sha256\": [\"0e6790de572fd46c51cc6346d049b04d7d6d19b1186625100fe9ae231226893f\", \"7e1b05524cafae485916fc3e36659dc0f7f70ea1dd268f3daa4e4cc43882daef\", \"3edcb0f05690c4022ff2f7add473d45c7bafcb159183a2584558a33417627edd\", \"027fc0ad4eba3c66b2b9c8153550c6b6f97a5e6da20c52d7021d0c8245211ace\"], \"source_sha256\": \"c06320dd26e0ef1adfae1aac7a33239cd4e007b08b55ac582145291fc09ba7ca\"}",
+    "2026-12-04T21:30:56.4382491Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0471\", \"output_sha256\": {\"beam_checked\": \"560fe9a2bafc0fbea05df1dbafc2ec96a47f6b41a8a3882b4801fb7dee4d78f1\", \"cp102\": \"560fe9a2bafc0fbea05df1dbafc2ec96a47f6b41a8a3882b4801fb7dee4d78f1\", \"greedy_checked\": \"560fe9a2bafc0fbea05df1dbafc2ec96a47f6b41a8a3882b4801fb7dee4d78f1\", \"pool_checked\": \"560fe9a2bafc0fbea05df1dbafc2ec96a47f6b41a8a3882b4801fb7dee4d78f1\", \"t5\": \"941cbf38bcb6fd73d328ba8970f230b291608cf6b5bbdf931ad7433b169a2cb9\"}, \"reference_sha256\": [\"cd3bb3117e07bc21f95310f8fd966d8781078e3973f00cf95f67d71304c05ce6\", \"ccd6667e76c1aaacec393ccbe608c20cdf0e43a46e64819b577ad0e08a8aeacb\", \"62a616f6f1a5a27a7ef4eb546ca1f22ff8ac59626292dcfc36876a150d68e970\", \"e10c073acb01bf956ee764526fe73be63713b8a688c4269a74c02561d20a882c\"], \"source_sha256\": \"560fe9a2bafc0fbea05df1dbafc2ec96a47f6b41a8a3882b4801fb7dee4d78f1\"}",
+    "2026-12-04T21:30:56.4390426Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": true, \"cp102\": true, \"greedy_checked\": true, \"pool_checked\": true, \"t5\": false}, \"id\": \"jfleg-dev-0502\", \"output_sha256\": {\"beam_checked\": \"622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57\", \"cp102\": \"622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57\", \"greedy_checked\": \"622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57\", \"pool_checked\": \"622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57\", \"t5\": \"8c61fa4fcb3708034ad7dc3cac57f794895bb5d9c93ddca96c3823e58fd0d062\"}, \"reference_sha256\": [\"622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57\", \"48709c6dc9325060cace2327bd53b7860edebe8432b0ddfb69747a2b8f4ad442\", \"89ae5397b0006d7341a4f2eb8fdff17db90b3180a523f98a0ab58a25435dd426\", \"622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57\"], \"source_sha256\": \"622d3cb4c86a1baecb2537fc91187cd9a1985f6e1967a7a44bc1742ec5aefc57\"}",
+    "2026-12-04T21:30:56.4397976Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": true, \"cp102\": true, \"greedy_checked\": true, \"pool_checked\": true, \"t5\": false}, \"id\": \"jfleg-dev-0534\", \"output_sha256\": {\"beam_checked\": \"0b8729c7d35e5d3053980f5f36276902337e8d13abc4c0a4c4498e40be4c5d58\", \"cp102\": \"0b8729c7d35e5d3053980f5f36276902337e8d13abc4c0a4c4498e40be4c5d58\", \"greedy_checked\": \"0b8729c7d35e5d3053980f5f36276902337e8d13abc4c0a4c4498e40be4c5d58\", \"pool_checked\": \"0b8729c7d35e5d3053980f5f36276902337e8d13abc4c0a4c4498e40be4c5d58\", \"t5\": \"2633daf1e690642760e053a70fa642fa89e0729049878d8958b0557eb604821c\"}, \"reference_sha256\": [\"ea06c5a3f7af5be5c1b7e1295c0cd79c7fe9f6d165f0629d26457a56327c368c\", \"9000a9b047525f7f72abb83fac6877edb513c81f12878622d40781651dee9d21\", \"0b8729c7d35e5d3053980f5f36276902337e8d13abc4c0a4c4498e40be4c5d58\", \"7d2a76367176bb3629af34cd2b57bcef213acad612f20cc5af79564aa26aeaaf\"], \"source_sha256\": \"0b8729c7d35e5d3053980f5f36276902337e8d13abc4c0a4c4498e40be4c5d58\"}",
+    "2026-12-04T21:30:56.4406007Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0565\", \"output_sha256\": {\"beam_checked\": \"e0c7e9a10b5bab76ed87a9b8906bf2406e9a611f14b77284e58fda548791f217\", \"cp102\": \"e0c7e9a10b5bab76ed87a9b8906bf2406e9a611f14b77284e58fda548791f217\", \"greedy_checked\": \"e0c7e9a10b5bab76ed87a9b8906bf2406e9a611f14b77284e58fda548791f217\", \"pool_checked\": \"e0c7e9a10b5bab76ed87a9b8906bf2406e9a611f14b77284e58fda548791f217\", \"t5\": \"ad2d8dfea4d3d9492acf195487dc6a27fa5020045f8ded86f46fe64b91838cd9\"}, \"reference_sha256\": [\"84f7b43871ef5f14f706aa677748a609db3dac456334b8cd600722e53a1d1559\", \"8b8877d6c7598a369e61c33d0e2712effedab9dea917b2ffb67af6e325037630\", \"70440831065bdca877f81608c52da88c12ebe8ceaddb228039c83083502c6adc\", \"beb8c24ffd7ef1fa735c676103d7797750f25b2b443bfc81a826ecda12bd23ff\"], \"source_sha256\": \"e0c7e9a10b5bab76ed87a9b8906bf2406e9a611f14b77284e58fda548791f217\"}",
+    "2026-12-04T21:30:56.4413440Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": true, \"cp102\": true, \"greedy_checked\": true, \"pool_checked\": true, \"t5\": false}, \"id\": \"jfleg-dev-0596\", \"output_sha256\": {\"beam_checked\": \"1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9\", \"cp102\": \"1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9\", \"greedy_checked\": \"1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9\", \"pool_checked\": \"1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9\", \"t5\": \"bcb7681622dcf0000f0872df78787309caa5b6d77d29bbca2f169dd052560315\"}, \"reference_sha256\": [\"1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9\", \"1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9\", \"3db46507d6e0e789bde0669a16d242b0e3607c6b4f3f0990ae17a5707189e6a5\", \"92060ead4d631f3802711198054afc36d89318f95c1f1a6c31b5e2e91ad7bae9\"], \"source_sha256\": \"1e6654d6ac09ee3e2745ce5ef6088f0423c3545bcff752464c25ee67cacdcfa9\"}",
+    "2026-12-04T21:30:56.4421230Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0628\", \"output_sha256\": {\"beam_checked\": \"9c7fac7bf0c344ec16c8a094ee59a63dff7b70bde47f6e3a34d14780fb3c2301\", \"cp102\": \"9c7fac7bf0c344ec16c8a094ee59a63dff7b70bde47f6e3a34d14780fb3c2301\", \"greedy_checked\": \"9c7fac7bf0c344ec16c8a094ee59a63dff7b70bde47f6e3a34d14780fb3c2301\", \"pool_checked\": \"9c7fac7bf0c344ec16c8a094ee59a63dff7b70bde47f6e3a34d14780fb3c2301\", \"t5\": \"d2fff649854bfe1efed829b0fe5c92f11171556893a0342e7dde28899e560b88\"}, \"reference_sha256\": [\"efe26057a9410c9ea35c92c2c9c0ca5d09636eaf41e87dcc1fc88a6177374597\", \"efe26057a9410c9ea35c92c2c9c0ca5d09636eaf41e87dcc1fc88a6177374597\", \"efe26057a9410c9ea35c92c2c9c0ca5d09636eaf41e87dcc1fc88a6177374597\", \"0207c6fbaa10155c01d4eccfb3ff312d115367ff2efb4e88a5c9ff72966080d9\"], \"source_sha256\": \"9c7fac7bf0c344ec16c8a094ee59a63dff7b70bde47f6e3a34d14780fb3c2301\"}",
+    "2026-12-04T21:30:56.4428775Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0659\", \"output_sha256\": {\"beam_checked\": \"fc1a88d16ed8e3b65d5fb3a5272a4056d5259517509500a4c54a4fe23fe1dc99\", \"cp102\": \"fc1a88d16ed8e3b65d5fb3a5272a4056d5259517509500a4c54a4fe23fe1dc99\", \"greedy_checked\": \"fc1a88d16ed8e3b65d5fb3a5272a4056d5259517509500a4c54a4fe23fe1dc99\", \"pool_checked\": \"fc1a88d16ed8e3b65d5fb3a5272a4056d5259517509500a4c54a4fe23fe1dc99\", \"t5\": \"e62bbc073007f307442034b20f066ef18732dc006952ee46f207ae10a3113f37\"}, \"reference_sha256\": [\"48864ed3d87a6bdfc536ca08bf9e7c7a42d0f372df1f31fbbf662131f349b854\", \"ffdba4d81634fd9a0fa0b553c8c2939ac184b95918d53285d1c70a682bcb0c0f\", \"ffdba4d81634fd9a0fa0b553c8c2939ac184b95918d53285d1c70a682bcb0c0f\", \"c9ff04cd38e71444728ee0f7c4129aaab6063fcbc288703e8fb84c3cfda032ff\"], \"source_sha256\": \"fc1a88d16ed8e3b65d5fb3a5272a4056d5259517509500a4c54a4fe23fe1dc99\"}",
+    "2026-12-04T21:30:56.4436710Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": true, \"cp102\": true, \"greedy_checked\": true, \"pool_checked\": true, \"t5\": false}, \"id\": \"jfleg-dev-0691\", \"output_sha256\": {\"beam_checked\": \"5e9913cec82edc2418bc466f01ef62c3a0aabf82e2e92dc05d9b381cda9e8044\", \"cp102\": \"5e9913cec82edc2418bc466f01ef62c3a0aabf82e2e92dc05d9b381cda9e8044\", \"greedy_checked\": \"5e9913cec82edc2418bc466f01ef62c3a0aabf82e2e92dc05d9b381cda9e8044\", \"pool_checked\": \"5e9913cec82edc2418bc466f01ef62c3a0aabf82e2e92dc05d9b381cda9e8044\", \"t5\": \"f50aa6dc4c9b7178293c0370f61dff373c5b6c2d21f8b3b7ce44085125f7f5c6\"}, \"reference_sha256\": [\"fbd9c3dedef72b34e985885002d2db37d97cb7eafe6c1a2de2f88dad4ea2a977\", \"5e9913cec82edc2418bc466f01ef62c3a0aabf82e2e92dc05d9b381cda9e8044\", \"6b3c94b7a4b1e0e6f7f7f62cee4dec467c4e35a1f9ff45fb18d32df72054353c\", \"6b3c94b7a4b1e0e6f7f7f62cee4dec467c4e35a1f9ff45fb18d32df72054353c\"], \"source_sha256\": \"5e9913cec82edc2418bc466f01ef62c3a0aabf82e2e92dc05d9b381cda9e8044\"}",
+    "2026-12-04T21:30:56.4444501Z CP103_EXTERNAL_ROW {\"changed\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": true}, \"error\": false, \"exact_any_reference\": {\"beam_checked\": false, \"cp102\": false, \"greedy_checked\": false, \"pool_checked\": false, \"t5\": false}, \"id\": \"jfleg-dev-0722\", \"output_sha256\": {\"beam_checked\": \"b0661c853de25e1a7d7bf5736d6f3da1479da2615611d08084e02e6f80cef596\", \"cp102\": \"b0661c853de25e1a7d7bf5736d6f3da1479da2615611d08084e02e6f80cef596\", \"greedy_checked\": \"b0661c853de25e1a7d7bf5736d6f3da1479da2615611d08084e02e6f80cef596\", \"pool_checked\": \"b0661c853de25e1a7d7bf5736d6f3da1479da2615611d08084e02e6f80cef596\", \"t5\": \"2def45c3c08d5a88c31d76a0df0a432082b3c24ed311e230c0af7e81679bee61\"}, \"reference_sha256\": [\"8d679ce920636d6d7d2c470db36d6dba00ed05859b45591ee078137b2ed8caeb\", \"8d679ce920636d6d7d2c470db36d6dba00ed05859b45591ee078137b2ed8caeb\", \"444a4099a66c22e3c278c314cd8e095157b142ebdefbb8a354f126ddb7baef5b\", \"8d679ce920636d6d7d2c470db36d6dba00ed05859b45591ee078137b2ed8caeb\"], \"source_sha256\": \"b0661c853de25e1a7d7bf5736d6f3da1479da2615611d08084e02e6f80cef596\"}",
+    "2026-12-04T21:30:56.4449867Z CP103_EXTERNAL_SUMMARY {\"inference_errors\": 0, \"metrics\": {\"beam_checked\": {\"changed\": 1, \"exact_any_reference\": 9, \"n\": 24, \"unchanged\": 23}, \"cp102\": {\"changed\": 1, \"exact_any_reference\": 9, \"n\": 24, \"unchanged\": 23}, \"greedy_checked\": {\"changed\": 1, \"exact_any_reference\": 9, \"n\": 24, \"unchanged\": 23}, \"pool_checked\": {\"changed\": 2, \"exact_any_reference\": 9, \"n\": 24, \"unchanged\": 22}, \"t5\": {\"changed\": 24, \"exact_any_reference\": 0, \"n\": 24, \"unchanged\": 0}}, \"n\": 24, \"scope\": \"exact match to any human reference, not official GLEU/M2, no semantic or clean-rate claims\"}"
+  ]
+}

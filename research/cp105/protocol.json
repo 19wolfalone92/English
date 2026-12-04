@@ -1,0 +1,37 @@
+{
+  "parent": "5e7971a4e30b9422d8026e65b691c5a6274f21d3",
+  "archive_sha256": "52a1e309c08ec60d72c2c5522945a83b524a6ade1b404cc1f35e91ce67a32126",
+  "scope": "research diagnostic; no training, promotion, new independent corpus or final gold",
+  "model": {
+    "id": "google/bert_uncased_L-4_H-256_A-4",
+    "revision": "e202cd790ed869c2af754c3ce19de62ccb3d5f26",
+    "license": "Apache-2.0",
+    "method": "mean token masked pseudo-log likelihood of sentence in fixed preceding context; verify MLM head loaded, no new weights"
+  },
+  "sources": {
+    "cp104": "922 saved rows; no T5 inference on those; JFLEG/CWEB CC-BY-NC-SA-4.0, provenance unknown pretraining/document; exact original CWEB M2; JFLEG reference-derived ERRANT diagnostic not official edit gold",
+    "new": "machine-authored synthetic documents, no teacher labels; calibration and holdout family IDs disjoint, check normalized/exact overlap of source and references against known project/CP104 and across split before inference"
+  },
+  "splits": {
+    "calibration": 24,
+    "diagnostic_holdout": 34,
+    "final": 0,
+    "order": "listed ID order; exclude any prior source/reference collisions before inference; no replacement",
+    "context": "fixed preceding context only on synthetic; no context from corpora"
+  },
+  "candidate_pool": "CP104 stored T5, beam, LT, Syntax and Dual outputs plus source; unchanged original candidate pool; CP105 new cases only run frozen CP103 generation; minimal filter at most 2 ERRANT edits and at most 6 affected tokens; ranker scores same pool. Optional second source only if atomic oracle deficiency: use saved LT spelling/punctuation suggestions (not a new model), same ranking and margin; no gold used in decisions",
+  "oracle": "per reference separately, exact edit span and replacement; full feasible candidate max TP then min FP; atomic coverage union of candidate matches within each reference separately (upper bound, not a feasible stitched sentence); report pooled per-reference denominators separately from official ERRANT; no semantic harm claims",
+  "selection": "threshold grid [0,0.1,0.25,0.5,1.0], select on calibration only with precision >=.60, no clean changes, >=1 correct; max recall then higher threshold; otherwise fail-closed no accept. Report all calibration grid. Ties within 1e-8 abstain. No threshold fit on CP104 or holdout",
+  "safety": "cv.safe CP103 hard anchors mandatory; additional fail-closed veto on any changed technical RZA text with relay/identifier/unit pattern (research limitation, not generalized grammar); original30 plus fresh cases, reject before scoring; do not promote if violation",
+  "review": "first 32 source rows stratified by corpus and clean/changed-unmatched/missed/mixed; fixed sorted ID then evenly-spaced; blind unique variants, separate key, no teacher labels, no send",
+  "metrics": "official ERRANT CWEB on same 192; JFLEG GLEU default 4/500 if available; reference-pair TP FP FN and categories separately; exact sentence matches separate; clean proxy not semantic harm",
+  "constraints": [
+    "free standard GitHub CPU only",
+    "no new weights",
+    "no integration",
+    "no paid storage",
+    "feature/content freeze",
+    "KV OFF",
+    "NO GO"
+  ]
+}

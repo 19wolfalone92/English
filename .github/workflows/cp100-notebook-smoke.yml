@@ -1,0 +1,53 @@
+name: CP100 notebook implementation CPU qualification
+on:
+  push:
+    branches: ['qualification/wolfie-cp96-neural-host-20261203']
+    paths: ['.github/workflows/cp100-notebook-smoke.yml','research/cp100/cp100_common.py']
+permissions:
+  contents: read
+jobs:
+  notebook-smoke:
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [t5, verifier]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify identical source and install pinned dependencies
+        run: |
+          echo '5ec60f73143c4ec5a3f9cdbeb4a2c76e9fd62db92a2a5d802499cd253076d2ee  research/cp100/cp100_common.py' | sha256sum -c
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
+          python -m pip install transformers==4.51.3 datasets==3.5.0 accelerate==1.6.0 peft==0.15.2 sentencepiece==0.2.0 onnx==1.17.0 onnxruntime==1.22.1 nltk==3.9.1 huggingface_hub==0.30.2
+      - name: Train real original model and export actual mobile candidate
+        env:
+          CP100_MODEL: ${{ matrix.model }}
+          OMP_NUM_THREADS: '2'
+          MKL_NUM_THREADS: '2'
+        run: |
+          PYTHONPATH=research/cp100 python - <<'PY'
+          import cp100_common as c,torch,json,os
+          from pathlib import Path
+          torch.set_num_threads(2)
+          out=Path('cp100-output')
+          if os.environ['CP100_MODEL']=='t5':
+              data=out/'data'
+              train,valid,test=c.prepare(data)
+              model=c.train_t5(data,out/'t5',steps=100,require_gpu=False)
+              mobile=c.export_t5(model,out/'t5/mobile',[r['source'] for r in valid[:16]])
+              print('CP100_EXPORT',json.dumps(json.loads((mobile/'export-parity.json').read_text())),flush=True)
+              print('CP100_MOBILE_HASHES',json.dumps(c.manifest(mobile)),flush=True)
+          else:
+              model=c.train_verifier(out/'verifier',steps=100,require_gpu=False)
+              mobile=c.export_verifier(model,out/'verifier/mobile',c.semantic_training_rows('valid')[:32])
+              print('CP100_CALIBRATION',json.dumps(c.calibrate_int8(mobile)),flush=True)
+              print('CP100_EXPORT',json.dumps(json.loads((mobile/'export-parity.json').read_text())),flush=True)
+              print('CP100_MOBILE_HASHES',json.dumps(c.manifest(mobile)),flush=True)
+          print('CP100_NOTEBOOK_SMOKE_SUCCESS',os.environ['CP100_MODEL'],flush=True)
+          PY

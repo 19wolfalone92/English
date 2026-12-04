@@ -1,0 +1,37 @@
+name: CP104 published ZIP byte verification
+on:
+  push:
+    branches: ['qualification/wolfie-cp104-external-20261204']
+    paths: ['.github/workflows/cp104-zip-readback.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify published binary Git objects and every ZIP member
+        run: |
+          git rev-parse HEAD HEAD^{tree}
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          root=pathlib.Path('research/cp104/archives')
+          data=json.loads((root/'receipts.json').read_text())
+          results=[]
+          for item in data['archives']:
+              p=pathlib.Path(item['path']);r=item['receipt'];b=p.read_bytes()
+              assert len(b)==r['bytes'] and hashlib.sha256(b).hexdigest()==r['sha256']
+              assert hashlib.sha1(f'blob {len(b)}\0'.encode()+b).hexdigest()==item['sha']
+              with zipfile.ZipFile(p) as z:
+                  assert z.testzip() is None and len(z.namelist())==r['members']
+                  rows=z.read('SHA256SUMS.txt').decode().splitlines()
+                  assert len(rows)==r['manifest_entries']
+                  for line in rows:
+                      h,n=line.split('  ',1);assert hashlib.sha256(z.read(n)).hexdigest()==h,n
+                  if 'Blind' in p.name:assert set(z.namelist())=={'blind_external.csv','README_RU.md','DATA_LICENSE.md','SHA256SUMS.txt'}
+              results.append(dict(name=p.name,sha256=r['sha256'],bytes=len(b),members=r['members'],manifest=len(rows),blob=item['sha'],readback='PASS'))
+          print('CP104_ZIP_READBACK '+json.dumps(results,sort_keys=True))
+          PY

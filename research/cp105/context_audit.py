@@ -100,7 +100,8 @@ def cweb_gold():
  d={}
  for domain in ('G','S'):
   path=Path(f'cweb/data/m2/CWEB-{domain}.test.m2')
-  expected=load('research/cp104/evidence/cweb/overview.json') if False else None
+  expected={'G':'0469935194e2220d0f9cc4f7d629aa2e5568585e8ba7d45ca2fb90018ff0314e','S':'9e63a88b946c400199ef14c80eeb127b39650570c864ea9ac481c69259f763a0'}
+  assert sha(path.read_bytes())==expected[domain]
   for i,block in enumerate(path.read_text().strip().split('\n\n')):
    ls=block.splitlines();assert ls[0].startswith('S ')
    gold=collections.defaultdict(list)
@@ -319,6 +320,8 @@ def review(rs):
  return dict(sources=len(chosen),variants=len(entries),strata={k:sum(r['clean_proxy']==k for r in chosen) for k in ('all-unchanged','mixed','all-different')},human_labels=0)
 def run():
  receipt=verify_parent();saf=safety();saved=load_saved();cal,hold,split=prepare_synthetic(saved)
+ assert e.getref(Path('cweb'))=='08d1da0ff2b78885b1f060b4fa11460a98eb9218' and e.getref(Path('jfleg'))=='ee06ff806a208aba815ac45313f4e750a48330a5'
+ assert sha(Path('jfleg/eval/gleu.py').read_bytes())=='b8bf3605b3c23a899734b406855dcfd8404ec7d8aa84cdfb25114439e5af9c29'
  log('CP105_RUNTIME',dict(parent=receipt,head=e.getref(Path('.')),tree=subprocess.check_output(['git','rev-parse','HEAD^{tree}'],text=True).strip(),protocol_sha256=sha((ROOT/'protocol.json').read_bytes()),code_sha256=sha(Path(__file__).read_bytes()),cweb_revision=e.getref(Path('cweb')),jfleg_revision=e.getref(Path('jfleg')),pip_freeze=subprocess.check_output([sys.executable,'-m','pip','freeze'],text=True).splitlines()))
  an=errant.load('en');gold=cweb_gold();attach_edits(saved,an,gold)
  ores={}
@@ -328,8 +331,9 @@ def run():
  log('CP105_ORACLE',ores)
  add=any(v['totals']['atomic']<v['totals']['gold'] for v in ores.values())
  log('CP105_EXTRA_ADMISSION',dict(admitted=add,reason='missing atomic gold edits in original pool; saved non-grammar LT proposals only; no gold used in generating suggestions'))
- generate_new(cal+hold,Path(sys.argv[1]).resolve());attach_edits(cal+hold,an,gold)
- ranker=Ranker();score_rows(cal,ranker,add);margin,grid=choose_margin(cal);log('CP105_CALIBRATION',dict(margin=margin,grid=grid,scope='machine calibration only'))
+ generate_new(cal,Path(sys.argv[1]).resolve());attach_edits(cal,an,gold)
+ ranker=Ranker();score_rows(cal,ranker,add);margin,grid=choose_margin(cal);log('CP105_CALIBRATION',dict(margin=margin,grid=grid,scope='machine calibration only; frozen before holdout inference'))
+ generate_new(hold,Path(sys.argv[1]).resolve());attach_edits(hold,an,gold)
  for rs in (hold,saved):score_rows(rs,ranker,add)
  allrows=cal+hold+saved
  for r in allrows:
@@ -342,6 +346,10 @@ def run():
  for label,rs in [('calibration',cal),('holdout',hold),('cweb',[r for r in saved if r['corpus']=='cweb']),('jfleg',[r for r in saved if r['corpus']=='jfleg'])]:
   sm[label]=dict(n=len(rs),exact={f:exact_metrics(rs,f) for f in FIELDS+('context_fixed_zero',)},pair_edit={f:pair_stats(rs,f) for f in FIELDS})
   if label in ('cweb','jfleg'):sm[label]['official']=official(rs,gold,an,label)
+ # Explicitly verify that official baseline results reproduce the immutable CP104 metric.
+ expected={'t5':(18,148,30),'cp102':(0,1,38),'syntax_independent':(0,1,38)}
+ for f,v in expected.items():
+  line=next(l for l in sm['cweb']['official'][f]['raw'].splitlines() if re.match(r'^\d+\t\d+\t\d+\t',l));assert tuple(map(int,line.split('\t')[:3]))==v,(f,line)
  rev=review(saved);result=dict(oracle=ores,ranker=sm,calibration_margin=margin,grid=grid,extra_admitted=add,split=split,safety=saf,review=rev,old_t5_inference=0,new_t5_inference=len(cal)+len(hold),scope='diagnostics only; PLL plausibility not grammar or semantics proof; zero new teacher labels; no independent release admission')
  write(OUT/'summary.json',result);log('CP105_SUMMARY',result)
 if __name__=='__main__':run()

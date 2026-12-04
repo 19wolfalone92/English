@@ -345,7 +345,7 @@ def export_t5(model_path,out,check_texts):
  for name,module,args,inputs,outputs,axes in [('encoder_model',enc,(x.input_ids,x.attention_mask),['input_ids','attention_mask'],['hidden_states'],{'input_ids':{0:'batch',1:'source'},'attention_mask':{0:'batch',1:'source'},'hidden_states':{0:'batch',1:'source'}}),('init_decoder',dec,(torch.tensor([[0,3]]),x.attention_mask,h),['input_ids','encoder_attention_mask','encoder_hidden_states'],['logits'],{'input_ids':{0:'batch',1:'target'},'encoder_attention_mask':{0:'batch',1:'source'},'encoder_hidden_states':{0:'batch',1:'source'},'logits':{0:'batch',1:'target'}})]:
   fp=out/(name+'.onnx');quant=out/(name+'_quant.onnx')
   torch.onnx.export(module,args,fp,input_names=inputs,output_names=outputs,dynamic_axes=axes,opset_version=17,dynamo=False)
-  onnx.checker.check_model(str(fp));quantize_dynamic(str(fp),str(quant),weight_type=QuantType.QInt8,op_types_to_quantize=['MatMul','Gemm']);onnx.checker.check_model(str(quant))
+  onnx.checker.check_model(str(fp));quantize_dynamic(str(fp),str(quant),weight_type=QuantType.QInt8,op_types_to_quantize=['MatMul','Gemm','Gather']);onnx.checker.check_model(str(quant))
  tok.save_pretrained(out)
  if sha(out/'tokenizer.json')!=T5_SHA['tokenizer.json']:
   # Preserve original Android tokenizer exactly when equivalence has been verified; never silently alter token IDs.
@@ -361,6 +361,12 @@ def export_t5(model_path,out,check_texts):
   with torch.inference_mode():pt=tok.decode(model.generate(**ids,do_sample=False,num_beams=1,max_new_tokens=128)[0],skip_special_tokens=True).strip()
   rows.append({'source_sha256':digest(s),'pt_fp32_equal':e1 is None and z1==pt,'fp32_int8_equal':e1 is None and e2 is None and z1==z2,'errors':[e1,e2]})
  assert rows
+ from huggingface_hub import hf_hub_download
+ originals={}
+ for name,expected in T5_SHA.items():
+  f=Path(hf_hub_download(T5_ID,name,revision=T5_REV));assert sha(f)==expected;originals[name]=f.stat().st_size
+ candidate={name:(out/name).stat().st_size for name in T5_SHA}
+ save(out/'mobile-limits.json',{'original_bytes':originals,'candidate_bytes':candidate,'all_files_within_android_store_limit':all(x<=32*1024*1024 for x in candidate.values()),'no_growth':sum(candidate.values())<=sum(originals.values()),'scope':'existing GecModelStore 32 MiB cap; no automatic integration'})
  save(out/'export-parity.json',{'n':len(rows),'pt_fp32_equal':sum(r['pt_fp32_equal'] for r in rows),'fp32_int8_equal':sum(r['fp32_int8_equal'] for r in rows),'rows':rows,'qualification':'not promoted; Android and external accuracy required'});finish(out)
  return out
 
@@ -399,7 +405,7 @@ def export_verifier(model_path,out,examples):
   def forward(self,input_ids,attention_mask,token_type_ids):return self.m(input_ids=input_ids,attention_mask=attention_mask,token_type_ids=token_type_ids).logits
  x=tok('The relay is open.','The relay is closed.',return_tensors='pt');names=['input_ids','attention_mask','token_type_ids'];fp=out/'verifier.onnx';q=out/'verifier_int8.onnx'
  torch.onnx.export(Wrapper(model),tuple(x[k] for k in names),fp,input_names=names,output_names=['logits'],dynamic_axes={**{k:{0:'batch',1:'sequence'} for k in names},'logits':{0:'batch'}},opset_version=17,dynamo=False)
- onnx.checker.check_model(str(fp));quantize_dynamic(str(fp),str(q),weight_type=QuantType.QInt8,op_types_to_quantize=['MatMul','Gemm']);onnx.checker.check_model(str(q));tok.save_pretrained(out)
+ onnx.checker.check_model(str(fp));quantize_dynamic(str(fp),str(q),weight_type=QuantType.QInt8,op_types_to_quantize=['MatMul','Gemm','Gather']);onnx.checker.check_model(str(q));tok.save_pretrained(out)
  a=ort.InferenceSession(str(fp),providers=['CPUExecutionProvider']);b=ort.InferenceSession(str(q),providers=['CPUExecutionProvider']);delta=[];agreement=[]
  for r in examples:
   x=tok(r['source'],r['proposal'],return_tensors='np',truncation=True,max_length=256);pa=a.run(None,{k:x[k] for k in names})[0];pb=b.run(None,{k:x[k] for k in names})[0];delta.append(float(np.max(np.abs(pa-pb))));agreement.append(int(pa.argmax()==pb.argmax()))
@@ -493,7 +499,7 @@ def evaluate(data,t5_mobile,verifier_mobile,verifier_calibration,out,reviewed_pr
     hyp=out/(name+'-'+label+'.hyp');log=run_capture([py,m2,hyp,gold],out/(name+'-'+label+'-m2.log'));vals=[float(re.search(k+r'\s*:\s*([0-9.]+)',log).group(1)) for k in ('Precision','Recall','F_0.5')];metrics[label]=dict(zip(('precision','recall','f05'),vals))
     if name=='fce-test':
      source=out/(name+'.src');write_lines(source,orig);hm=out/(name+'-'+label+'.m2');run('errant_parallel','-orig',source,'-cor',hyp,'-out',hm);run_capture(['errant_compare','-hyp',hm,'-ref',gold],out/(name+'-'+label+'-errant.log'))
-   results[name]={'n':len(src),'errors':errors,'metrics':metrics,'source_roundtrip_equal':sum(' '.join(tb.tokenize(s))==o for s,o in zip(src,orig))}
+   results[name]={'n':len(src),'errors':errors,'metrics':metrics,'source_roundtrip_equal':sum(' '.join(tb.tokenize(s))==o for s,o in zip(src,orig)),'tokenization':'Treebank detokenize/retokenize; unchanged source preserved; changed text may differ from original spaCy tokenization'}
   if 'jfleg' in bench:
    j=bench['jfleg'];src=j['source'];sets,errors=infer('jfleg',src,None);source=out/'jfleg.src';write_lines(source,src);refs=[]
    for i,r in enumerate(j['references']):p=out/f'jfleg.ref{i}';write_lines(p,r);refs.append(p)

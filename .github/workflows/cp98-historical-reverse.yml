@@ -17,4 +17,6 @@ jobs:
         with:
           node-version: '22.23.5'
       - name: Recover original 0.10.7 fixture from original incremental patch and execute untouched test
-        run: python3 scripts/cp98_historical_reverse.py
+        run: |
+          set -euo pipefail
+          python3 scripts/cp98_historical_reverse.py

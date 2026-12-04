@@ -41,6 +41,7 @@ with tempfile.TemporaryDirectory(prefix='cp98-late-') as name:
   assert len(data)==spec2['bytes'] and hashlib.sha256(data).hexdigest()==spec2['sha256']
   reverse=work/'reverse.patch';reverse.write_bytes(data)
   old=work/'0.10.7';shutil.copytree(p,old)
+  run('git','add','-f','.',cwd=old);assert tree(old)==tree(p), 'copy index identity'
   checks=[]
   for part in filter(None,re.split(r'(?m)(?=^diff --git )',data.decode('utf-8'))):
    path=part.splitlines()[0].split(' b/',1)[1]

@@ -1,0 +1,15 @@
+2026-12-04T04:14:42.1572596Z CP98_LATE_FIXTURE {"version": "0.10.8", "tree": "85e1d5d82a31e32f3a4db36f3c9e324490dd7dd3", "checked": 57, "patch_sha256": "d639201737b5ee3f79103dd42d83f45d345cf5d67223e8c8b0cb580d311923cf", "scope": "exact test-loaded JS subset; not complete original product tree"}
+2026-12-04T04:14:42.2121556Z error: app/src/main/assets/progress.js: does not match index
+2026-12-04T04:14:42.2122211Z error: app/src/main/assets/foundations_data.js: does not match index
+2026-12-04T04:14:42.2122819Z error: app/src/main/assets/foundations.js: does not match index
+2026-12-04T04:14:42.2123546Z error: app/src/main/assets/context_packs_g.js: does not match index
+2026-12-04T04:14:42.2124415Z error: app/src/main/assets/context_packs_f.js: does not match index
+2026-12-04T04:14:42.2124893Z error: app/src/main/assets/context_packs_e.js: does not match index
+2026-12-04T04:14:42.2125364Z error: app/src/main/assets/context_packs_d.js: does not match index
+2026-12-04T04:14:42.2125879Z error: app/src/main/assets/context_packs_c.js: does not match index
+2026-12-04T04:14:42.2126371Z error: app/src/main/assets/context_packs_b.js: does not match index
+2026-12-04T04:14:42.2126853Z error: app/src/main/assets/context_packs_ac.js: does not match index
+2026-12-04T04:14:42.2127337Z error: app/src/main/assets/context_packs_a.js: does not match index
+2026-12-04T04:14:42.3310850Z     raise CalledProcessError(retcode, process.args,
+2026-12-04T04:14:42.3312092Z subprocess.CalledProcessError: Command '['git', 'apply', '--reverse', '--index', '--check', '/tmp/cp98-late-hfbssgrz/reverse.patch']' returned non-zero exit status 1.
+2026-12-04T04:14:42.3499710Z ##[error]Process completed with exit code 1.

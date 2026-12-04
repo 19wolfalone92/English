@@ -2,7 +2,7 @@ name: CP99 exact historical 105 106 107
 on:
   push:
     branches: ['qualification/wolfie-cp96-neural-host-20261203']
-    paths: ['.github/workflows/cp99-history-105-107.yml']
+    paths: ['.github/workflows/cp99-history-105-107.yml', 'scripts/cp99_history_105_107.py']
 permissions:
   contents: read
 jobs:

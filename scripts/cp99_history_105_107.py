@@ -81,6 +81,7 @@ with tempfile.TemporaryDirectory(prefix='cp98-late-') as name:
    print('CP99_REVERSE_GROUP '+json.dumps(dict(group=key,bytes=len(data),sha256=hashlib.sha256(data).hexdigest(),tree=tree(dest),checked=len(checks))),flush=True)
   def copy(src,version):
    dest=work/version;shutil.copytree(src,dest)
+   run('git','add','-f','.',cwd=dest)
    assert tree(dest)==tree(src)
    return dest
   v107=old

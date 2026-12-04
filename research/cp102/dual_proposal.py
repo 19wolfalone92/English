@@ -73,7 +73,7 @@ def check_matches(port,r):
 def gate(rows,label):
  out=Path('cp102-dual');out.mkdir(exist_ok=True)
  inp=out/(label+'-in.json');dest=out/(label+'-out.json')
- inp.write_text(json.dumps([dict(index=i,source=r['source'],output=r['proposal'],error=None) for i,r in enumerate(rows)]))
+ inp.write_text(json.dumps([dict(index=i,source=r['source'],output=r['proposal'],error=r.get('error')) for i,r in enumerate(rows)]))
  subprocess.run(['node','research/cp102/gate.mjs',str(inp),str(dest),'cp102-product/app/src/main/assets'],check=True)
  ds=json.loads(dest.read_text());assert len(ds)==len(rows)
  for i,(r,z) in enumerate(zip(rows,ds)):
@@ -155,7 +155,7 @@ def run():
   assert all(r['blocked'] for r in neg)
   assert safe('The relay F11 are ready at 230 V.','The relay F11 is ready at 230 V.')
   summary=dict(selected=selected,calibration=grid,splits={sp:{f:metric(sub,f) for f in ('t5','historical','prior','dual')} for sp,sub in [('calibration',cal),('disclosed_development',dev),('fresh_development',fresh)]},safety=dict(n=len(neg),blocked=sum(r['blocked'] for r in neg),positive=1),scope='machine diagnostics; old development disclosed; fresh families frozen before inference; no external human review or promotion')
-  for r in cal+dev+fresh:print('CP102_DUAL_ROW '+json.dumps({k:r[k] for k in ('id','split','family','source','target','t5','error','historical','prior','prior_reason','lt_candidates','dual','dual_reason')},ensure_ascii=False,sort_keys=True),flush=True)
+  for r in cal+dev+fresh:print('CP102_DUAL_ROW '+json.dumps({k:r[k] for k in ('id','split','family','source','target','t5','error','historical','prior','prior_reason','lt_candidates','dual','dual_reason')}|{'references':r.get('references',[r['target']])},ensure_ascii=False,sort_keys=True),flush=True)
   for r in neg:print('CP102_DUAL_SAFETY '+json.dumps(r,ensure_ascii=False,sort_keys=True),flush=True)
   print('CP102_DUAL_SUMMARY '+json.dumps(summary,ensure_ascii=False,sort_keys=True),flush=True)
  finally:proc.terminate();proc.wait(timeout=20)

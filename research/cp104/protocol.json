@@ -1,0 +1,83 @@
+{
+  "parent": "9bcc8fe20d1eceed3b2dfbea67ab9b163ee39b29",
+  "protocol": "CP104 frozen external diagnostic only",
+  "model": {
+    "id": "visheratin/t5-efficient-tiny-grammar-correction",
+    "revision": "a98f126664317cf2e68d33234c7072fdd6b289f3",
+    "files": {
+      "encoder_model_quant.onnx": "ba0b3277cd0b956070d41d9fd57d36620171a4325e1a2a946afaee2354dd784d",
+      "init_decoder_quant.onnx": "472a1609d7cc004424826ed61dc99a59dc7ec07d9c43e9394fbeb3595734a596",
+      "tokenizer.json": "d7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335"
+    }
+  },
+  "policy": {
+    "t5": "original OrtT5 greedy",
+    "dual": "coverage.evaluate cp102=dual-unique",
+    "syntax": "coverage.evaluate then construction_proof.compare syntax_independent; same beam width 3, grammar-low-overlap, unique proof and existing hard anchors; no threshold fitting",
+    "application": "c810edd09f643fd9915cba0c8d249079a5bf049d"
+  },
+  "code_sha256": {
+    "research/cp103/coverage.py": "dd1e1ddebfb02fabf3ebe53e398c688945ec4d640fb2f7249d9c85d9da89b1ba",
+    "research/cp103/construction_proof.py": "c835233f5c8999dfa1dd352a3e81e62b2af471b6d422415bfebdd8ece6305928",
+    "research/cp103/external_diagnostic.py": "ff43c7603f10dce1f523cf7973851d584f3f744674df4c29d082f73aa64c55ea",
+    "research/cp102/evidence/dual_diagnostic.json": "702c96339384c3423a6c181929922f890a532536f191704b04fee8053bed02a8",
+    "research/cp102/diagnostic.py": "64ec0d7d94ffc2f2d5557c5cd0b4dafc658b4bcb4c4d51de2428834a378aed97",
+    "research/cp102/gate.mjs": "bbbc873964195572f96c9206ea25c9cd07eba2f8b5af0af17c604ece5078770f",
+    "research/cp102/lt_corroboration.py": "4d958d521ce7af67b48a03217b40646c313eae5226935d770e313d8aab9c838c",
+    "research/cp102/dual_proposal.py": "9def893a99cdccc75b81b35158aee69ad295a5860011ecd9b756a85a233c05bd",
+    "research/cp101/cp101_common.py": "52d82e2a6cd54d733d53081f1eb3895c878475c0347caa5bc113e407f92474b2"
+  },
+  "jfleg": {
+    "revision": "ee06ff806a208aba815ac45313f4e750a48330a5",
+    "license": "CC-BY-NC-SA-4.0",
+    "dev_n": 754,
+    "previously_measured": [
+      0,
+      31,
+      62,
+      94,
+      125,
+      157,
+      188,
+      219,
+      251,
+      282,
+      314,
+      345,
+      377,
+      408,
+      439,
+      471,
+      502,
+      534,
+      565,
+      597,
+      628,
+      659,
+      691,
+      722
+    ],
+    "test_n": 747,
+    "provenance": "dev was included in CP100 research validation; test evaluated historically; no claim of independent unseen corpus; prior 24 dev rows excluded and all test source/reference text screened",
+    "limit": 730,
+    "order": "ascending corpus index after exclusions",
+    "metric": "upstream eval/gleu.py with -n 4 --iter 500 four original references, raw whitespace tokenization"
+  },
+  "cweb": {
+    "revision": "08d1da0ff2b78885b1f060b4fa11460a98eb9218",
+    "license": "CC-BY-NC-SA-4.0",
+    "selection": "one combined-annotator M2 test file per G/S domain; sorted file name and evenly spaced first 96 eligible per domain (floor(j*N/96)); if combined identity ambiguous fail closed",
+    "metric": "ERRANT 3.0.0 official correction scorer, exact original M2 source tokenization, detokenize inference input; tokenize hypothesis with spaCy; preserve exact original tokens on unchanged; cat 3 and global"
+  },
+  "dedup": "exact NFC stripped; casefold NFKC token/punctuation key; token trigram Jaccard >= .70 against CP103 1633 normalized strings, extra CP103b, previous JFLEG24, whole JFLEG test (for both), and for CWEB all JFLEG dev; duplicate external source; report all exclusions; known source sets do not prove unknown pretraining/document independence",
+  "checkpoint": "atomic per-row JSON + flushed JSONL CI logs; exact row identity and protocol SHA validation before reusing completed; no paid artifact storage; preserve output receipts and selected data in separate NC-SA licensed research evidence only",
+  "family": "JFLEG gold-reference pattern proxy object-case, separable particle reorder, enough reorder, so/such; non-target = none of those reference changes. Clean only all refs same under NFC whitespace; mixed refs separately; unmatched not harm. CWEB gold ERRANT categories; no independent semantic labels",
+  "constraints": [
+    "no training",
+    "no application writes",
+    "no tuning",
+    "no paid runners/storage",
+    "no independent final claimed",
+    "blind reviewer key separate"
+  ]
+}

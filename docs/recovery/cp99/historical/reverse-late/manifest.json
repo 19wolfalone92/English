@@ -1,0 +1,71 @@
+{
+  "sources": [
+    [
+      "reverse105",
+      "incremental-0.10.5.patch",
+      127,
+      266
+    ],
+    [
+      "reverse106",
+      "incremental-0.10.6.patch",
+      70,
+      188
+    ],
+    [
+      "index106",
+      "combined-0.10.6.patch",
+      886,
+      948
+    ],
+    [
+      "test105",
+      "incremental-0.10.5.patch",
+      2509,
+      2522
+    ],
+    [
+      "test106",
+      "incremental-0.10.6.patch",
+      14305,
+      14320
+    ],
+    [
+      "test107",
+      "combined-0.10.8.patch",
+      52244,
+      52259
+    ]
+  ],
+  "chunks": {
+    "reverse105": [
+      "390ccf1c7c6d64919dc7b7925ce468ea919725d3",
+      "a020cd31217332a11c02db538ba6cc0466f47521",
+      "bacdeb980d3e7bfa52a7370adff8cfafd50fc1a4",
+      "b28a05ad1ed60909a517f6c2ca123a71af933bbb"
+    ],
+    "reverse106": [
+      "e718057f374e328cde8a55c54bb0ebacb75ccd4e",
+      "fa4faa05a9c4c701c3141b1e2e4431acdeb1c618",
+      "ecf1f22e76b7fc262ad3fe0d3f7bc396d84a9a08",
+      "14f68a8ec30e6bd938b0de2306c17ef5fd17d4c7",
+      "f5c01f84c928d527d368e44578be68bdf5a580fd",
+      "3e0154213f7d7be33c38e754c7e2f4ad3d209d40",
+      "69311cca1a1e67f4b570530662eac65299c33b95",
+      "d23eee805b9ed9e2023b8ccfaa5942482fed7c47"
+    ],
+    "index106": [
+      "56d09578eb10d265a79bbe888245bc577b311e4a"
+    ],
+    "test105": [
+      "ef3caeec59ba852aa105db628a351792b120d724"
+    ],
+    "test106": [
+      "cda76fac1e616d433998fbf9b20870edea069045"
+    ],
+    "test107": [
+      "96987ee6def9b0d8c70ca6bb95f55f66eba0902f"
+    ]
+  },
+  "scope": "original text patch ranges; all applicable original index checks required; no current course substitutions"
+}

@@ -1,0 +1,50 @@
+итуацию'),el('p','Новые короткие задания по изученной теме. Сначала отвечай самостоятельно. Проверка по эталонным вариантам, не независимый экзамен.'));e.filter(x=>x.stage==='final').forEach(quiz);draft('transfer',p.transfer);const report=el('section',undefined,'studio-card');report.setAttribute('aria-live','polite');body.append(report);refreshFinal=()=>{report.replaceChildren();const r=result(p,s,cardList);if(s.answers.xL)report.append(el('p','Дополнительное аудирование: первый ответ '+(s.answers.xL.firstAssisted?'с текстом':'без раскрытия текста')+'; последний '+(s.answers.xL.lastAssisted?'с текстом':'без раскрытия текста')+'. Факт восприятия не измерен.'));report.append(el('h2','Результат практики'),el('p','Проверок: '+r.checked+'/'+r.total+'; верно сейчас: '+r.correct+'; верно с первой попытки: '+r.firstCorrect+'. Самоотчёты: '+r.productionSelfReported+'/'+(extra?5:3)+'.'),el('p','Перенос: '+r.transferChecked+'/3 проверок; верно сейчас: '+r.transferCorrect+'.'),el('p',r.objectiveComplete?'Эталонные проверки пройдены. Это не доказательство уровня или полноценного урока.':'Эталонные проверки ещё не завершены.'));const recs=reviewSuggestions(p,s,cardList);if(recs.length){report.append(el('h3','Что повторить по твоим ответам'));for(const g of recs)report.append(button(label[g.stage]+' · осталось ошибок '+g.unresolved+' · исправлено '+g.corrected,()=>{s.stage=g.stage;save();lesson(p);}));}};refreshFinal();break;}
+   }
+   const i=stages.indexOf(s.stage);if(i+1<stages.length)root.append(button('Следующий блок →',()=>{s.stage=stages[i+1];save();lesson(p);},'primary'));const marker=el('p','Оценка активного времени: '+Math.floor(s.activeMs/60000)+' мин','muted');root.append(marker);timer=window.WOLFIE_ACTIVE_TIME?.attach({root:view,marker,initialMs:s.activeMs,onChange:ms=>{s.activeMs=ms;marker.textContent='Оценка активного времени: '+Math.floor(ms/60000)+' мин';},onSave:save});if(typeof window.scrollTo==='function')window.scrollTo(0,0);
+  }
+  map();
+ }
+-window.WOLFIE_FOUNDATIONS={lessons,supplements,cards,dueCards,route,migration,blank,state,exercises,answer,record,result,mount};
++window.WOLFIE_FOUNDATIONS={lessons,supplements,transfer,cards,dueCards,route,migration,blank,state,exercises,answer,record,result,reviewSuggestions,mount};
+ })();
+diff --git a/app/src/main/assets/index.html b/app/src/main/assets/index.html
+index c198d39..1bc0200 100644
+--- a/app/src/main/assets/index.html
++++ b/app/src/main/assets/index.html
+@@ -59,6 +59,7 @@
+ <script src="context_packs_y.js" defer></script>
+ <script src="context_packs_z.js" defer></script>
+ <script src="context_packs_aa.js" defer></script>
++<script src="context_packs_ab.js" defer></script>
+ <script src="context_checks.js" defer></script>
+ <script src="context_checks_d.js" defer></script>
+ <script src="context_checks_e.js" defer></script>
+@@ -84,6 +85,7 @@
+ <script src="context_checks_y.js" defer></script>
+ <script src="context_checks_z.js" defer></script>
+ <script src="context_checks_aa.js" defer></script>
++<script src="context_checks_ab.js" defer></script>
+ <script src="context.js" defer></script>
+ <script src="neural_audio/index.js" defer></script>
+ <script src="neural_dialogue/index.js" defer></script>
+@@ -100,6 +102,7 @@
+ <script src="professional.js" defer></script>
+ <script src="foundations_data.js" defer></script>
+ <script src="foundation_practice.js" defer></script>
++<script src="foundation_transfer.js" defer></script>
+ <script src="foundations.js" defer></script>
+ <script src="app.js" defer></script>
+ <script src="teacher_hybrid_ui.js" defer></script>
+diff --git a/app/src/main/assets/progress.js b/app/src/main/assets/progress.js
+index cc3e4b7..a341ad8 100644
+--- a/app/src/main/assets/progress.js
++++ b/app/src/main/assets/progress.js
+@@ -32,7 +32,7 @@ function validate(raw){
+   if(own(x,'reviewItems')&&(!Array.isArray(x.reviewItems)||x.reviewItems.length>8||x.reviewItems.some(r=>!map(r)||typeof r.id!=='string'||typeof r.en!=='string'||typeof r.ru!=='string')))throw Error('Некорректное повторение миссии.');
+   if(own(x,'writingIndex')&&(!integer(x.writingIndex)||x.writingIndex>2))throw Error('Некорректный вариант письма.');
+  }
+- if(own(v,'foundations')){if(!map(v.foundations)||Object.keys(v.foundations).length>60)throw Error('Некорректный начальный курс.');for(const [id,f] of Object.entries(v.foundations)){if(!/^foundation-v1-(00[1-9]|0[1-5][0-9]|060)$/.test(id)||!map(f)||f.version!==1||!['review','vocab','grammar','reading','listening','speaking','writing','final'].includes(f.stage)||!map(f.answers)||!map(f.drafts)||!map(f.practice)||typeof f.audioRequested!=='boolean'||!integer(f.activeMs)||!integer(f.reviewedAt))throw Error('Некорректный прогресс начального курса.');for(const [k,r] of Object.entries(f.answers)){if(!/^(v[0-7]|p[0-3]|g|r|d|xG|xL|xD|xC|xO)$/.test(k)||!map(r)||typeof r.firstCorrect!=='boolean'||typeof r.lastCorrect!=='boolean'||!integer(r.at)||!integer(r.attempts)||r.attempts<1||r.attempts>1000000)throw Error('Некорректный ответ начального курса.');}if(f.answers.d&&!f.audioRequested)throw Error('Диктант без запроса TTS.');if(own(f,'extraAudio')&&(!map(f.extraAudio)||Object.entries(f.extraAudio).some(([k,v])=>!['xL','xD'].includes(k)||typeof v!=='boolean')))throw Error('Некорректное дополнительное аудирование.');if(own(f,'extraTranscriptSeen')&&typeof f.extraTranscriptSeen!=='boolean')throw Error('Некорректная отметка подсказки.');for(const k of ['xL','xD'])if(f.answers[k]&&!f.extraAudio?.[k])throw Error('Дополнительный ответ без запроса аудио.');if(f.answers.xL&&(typeof f.answers.xL.firstAssisted!=='boolean'||typeof f.answers.xL.lastAssisted!=='boolean'))throw Error('Нет признака подсказки.');for(const [k,r] of Object.entries(f.drafts))if(!['speaking','writing','transfer','extraSpeaking','extraWriting'].includes(k)||typeof r!=='string'||r.length>4000)throw Error('Некорректный черновик начального курса.');for(const [k,r] of Object.entries(f.practice))if(!['speaking','writing','transfer','extraSpeaking','extraWriting'].includes(k)||typeof r!=='boolean'||(r&&!f.drafts[k]?.trim()))throw Error('Некорректная самооценка начального курса.');}}
++ if(own(v,'foundations')){if(!map(v.foundations)||Object.keys(v.foundations).length>60)throw Error('Некорректный начальный курс.');for(const [id,f] of Object.entries(v.foundations)){if(!/^foundation-v1-(00[1-9]|0[1-5][0-9]|060)$/.test(id)||!map(f)||f.version!==1||!['review','vocab','grammar','reading','listening','speaking','writing','final'].includes(f.stage)||!map(f.answers)||!map(f.drafts)||!map(f.practice)||typeof f.audioRequested!=='boolean'||!integer(f.activeMs)||!integer(f.reviewedAt))throw Error('Некорректный прогресс начального курса.');for(const [k,r] of Object.entries(f.answers)){if(!/^(v[0-7]|p[0-3]|g|r|d|xG|xL|xD|xC|xO|t[0-2])$/.test(k)||!map(r)||typeof r.firstCorrect!=='boolean'||typeof r.lastCorrect!=='boolean'||!integer(r.at)||!integer(r.attempts)||r.attempts<1||r.attempts>1000000)throw Error('Некорректный ответ начального курса.');}if(f.answers.d&&!f.audioRequested)throw Error('Диктант без запроса TTS.');if(own(f,'extraAudio')&&(!map(f.extraAudio)||Object.entries(f.extraAudio).some(([k,v])=>!['xL','xD'].includes(k)||typeof v!=='boolean')))throw Error('Некорректное дополнительное аудирование.');if(own(f,'extraTranscriptSeen')&&typeof f.extraTranscriptSeen!=='boolean')throw Error('Некорректная отметка подсказки.');for(const k of ['xL','xD'])if(f.answers[k]&&!f.extraAudio?.[k])throw Error('Дополнительный ответ без запроса аудио.');if(f.answers.xL&&(typeof f.answers.xL.firstAssisted!=='boolean'||typeof f.answers.xL.lastAssisted!=='boolean'))throw Error('Нет признака подсказки.');for(const [k,r] of Object.entries(f.drafts))if(!['speaking','writing','transfer','extraSpeaking','extraWriting'].includes(k)||typeof r!=='string'||r.length>4000)throw Error('Некорректный черновик начального курса.');for(const [k,r] of Object.entries(f.practice))if(!['speaking','writing','transfer','extraSpeaking','extraWriting'].includes(k)||typeof r!=='boolean'||(r&&!f.drafts[k]?.trim()))throw Error('Некорректная самооценка начального курса.');}}
+  if(own(v,'professional')){const p=v.professional;if(!map(p))throw Error('Некорректный раздел РЗА.');for(const [id,r] of Object.entries(p)){if(!/^RZA-(0[1-9]|[12][0-9]|30)$/.test(id)||!map(r)||Object.keys(r).some(k=>!['reviewed','draft','activeMs','check'].includes(k))||typeof r.reviewed!=='boolean'||typeof r.draft!=='string'||r.draft.length>4000||!integer(r.activeMs)||(own(r,'check')&&(!map(r.check)||!integer(r.check.attempts)||r.check.attempts<1||r.check.attempts>1000000||typeof r.check.firstCorrect!=='boolean'||typeof r.check.lastCorrect!=='boolean'||Object.keys(r.check).some(k=>!['attempts','firstCorrect','lastCorrect'].includes(k)))))throw Error('Некорректный прогресс РЗА.');}}
+  if(own(v,'studio')){
+   const s=v.studio;

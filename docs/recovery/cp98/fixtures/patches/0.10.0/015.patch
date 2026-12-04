@@ -1,0 +1,24 @@
+diff --git a/app/src/main/assets/local_tools.js b/app/src/main/assets/local_tools.js
+new file mode 100644
+index 0000000..f433103
+--- /dev/null
++++ b/app/src/main/assets/local_tools.js
+@@ -0,0 +1,18 @@
++(()=>{'use strict';
++let panel=null;
++const bridge=()=>window.WolfieLocal;
++function text(tag,value){const el=document.createElement(tag);el.textContent=value;return el;}
++function button(label,fn){const b=text('button',label);b.type='button';b.className='secondary';b.onclick=fn;return b;}
++function refresh(raw){if(!panel)return;let data;try{data=JSON.parse(raw||bridge()?.inventory?.()||'{}');}catch{data={};}
++ const list=panel.querySelector('#local-audio-list'),select=panel.querySelector('#local-model-select');list.replaceChildren();select.replaceChildren();
++ for(const row of data.audio||[]){const item=text('section',row.module+' · '+row.digest.slice(0,12)+' · '+(row.state==='active'?'активен':'неактивен'));item.append(button('Активировать',()=>bridge()?.activateAudio(row.module,row.digest)),button('Удалить версию',()=>{if(confirm('Удалить только выбранный аудиопакет? Прогресс останется.'))bridge()?.removeAudio(row.module,row.digest);}));list.append(item);}
++ for(const model of data.models||[]){const option=text('option',model.digest.slice(0,16)+' · '+Math.round(model.bytes/1048576)+' МБ');option.value=model.digest;select.append(option);}
++ panel.querySelector('#local-native').textContent=data.native?'Нативная библиотека загружена; качество inference проверяется отдельно.':'Нативная библиотека недоступна. Детерминированный преподаватель продолжает работать.';
++}
++function open(){if(panel){panel.hidden=false;refresh();return;}panel=document.createElement('section');panel.className='local-tools-panel';panel.setAttribute('role','dialog');panel.setAttribute('aria-label','Локальные ресурсы');panel.innerHTML='<header><h2>Локальные ресурсы</h2><button type="button" class="secondary" id="local-close">Закрыть</button></header><p id="local-status" role="status">Пакеты хранятся на устройстве.</p><h3>Нейросетевые диалоги</h3><button type="button" class="secondary" id="local-audio-import">Импорт ZIP</button><div id="local-audio-list"></div><h3>Локальная модель</h3><p id="local-native"></p><label for="local-digest">SHA-256 из доверенного источника</label><input id="local-digest" class="study-input" autocomplete="off" maxlength="64"><button type="button" id="local-model-import" class="secondary">Импорт GGUF</button><label for="local-model-select">Установленная модель</label><select id="local-model-select" class="input"></select><label for="local-prompt">Вопрос преподавателю (RU / EN)</label><textarea id="local-prompt" class="study-input" rows="4" maxlength="1000"></textarea><button type="button" id="local-generate" class="primary">Ответить локально</button><button type="button" id="local-cancel" class="secondary">Остановить</button><pre id="local-output" aria-live="polite"></pre><p>Ответ модели не изменяет оценки и прогресс. Для грамматических проверок используй проверяемый детерминированный режим.</p>';
++ document.body.append(panel);const q=id=>panel.querySelector('#'+id);q('local-close').onclick=()=>{bridge()?.cancel();panel.hidden=true;};q('local-audio-import').onclick=()=>bridge()?.chooseAudio();q('local-model-import').onclick=()=>bridge()?.chooseModel(q('local-digest').value.trim().toLowerCase());q('local-generate').onclick=()=>bridge()?.generate(q('local-model-select').value,q('local-prompt').value);q('local-cancel').onclick=()=>bridge()?.cancel();refresh();if(!bridge())q('local-status').textContent='Локальный Android-интерфейс недоступен в браузере.';
++}
++window.WOLFIE_LOCAL_EVENT=(type,value)=>{if(!panel)return;const q=id=>panel.querySelector('#'+id);if(type==='refresh')refresh(value);else if(type==='status')q('local-status').textContent=value;else if(type==='start')q('local-output').textContent='';else if(type==='token'){const out=q('local-output');if(out.textContent.length<20000)out.textContent+=value;}};
++window.addEventListener('DOMContentLoaded',()=>document.getElementById('local-tools-button')?.addEventListener('click',open));
++window.WOLFIE_LOCAL={audio(p){try{const a=window.WolfieAndroid,b=bridge();if(!a||!b)return '';return b.audioUrl(p.id,a.progressHash(p.dialogue.map(r=>r[1]).join('\n')))||'';}catch{return '';}}};
++})();

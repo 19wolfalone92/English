@@ -1,0 +1,11 @@
+diff --git a/scripts/test_curriculum_100.mjs b/scripts/test_curriculum_100.mjs
+new file mode 100644
+index 0000000..44b79e3
+--- /dev/null
++++ b/scripts/test_curriculum_100.mjs
+@@ -0,0 +1,5 @@
++import fs from 'node:fs';import path from 'node:path';import vm from 'node:vm';import assert from 'node:assert/strict';
++function load(dir){const w={},ctx=vm.createContext({window:w,Date,Math,TextEncoder,console,document:{hidden:false},setInterval:()=>1,clearInterval:()=>{},setTimeout:()=>1,clearTimeout:()=>{}});for(const [,name] of fs.readFileSync(path.join(dir,'index.html'),'utf8').matchAll(/<script src="([^"]+)" defer><\/script>/g)){if(['app.js','studio.js','teacher.js','local_tools.js'].includes(name))continue;vm.runInContext(fs.readFileSync(path.join(dir,name),'utf8'),ctx,{filename:name});}return w;}
++const old=load(process.argv[2]),candidate=load(process.argv[3]),before=old.WOLFIE_CONTEXT.packs,after=candidate.WOLFIE_CONTEXT.packs;let checked=0;const fail=[];
++for(const p of before){const n=after.find(x=>x.id===p.id);assert(n,`missing ${p.id}`);for(const k of ['words','phrases','dialogue','speaking','writing'])assert.equal(JSON.stringify(n[k].slice(0,p[k].length)),JSON.stringify(p[k]),`${p.id} ${k}`);assert.equal(JSON.stringify(n.grammar.exercises.slice(0,p.grammar.exercises.length)),JSON.stringify(p.grammar.exercises));assert.equal(JSON.stringify(n.reading.questions.slice(0,p.reading.questions.length)),JSON.stringify(p.reading.questions));assert.equal(JSON.stringify(candidate.WOLFIE_CONTEXT_CHECKS[p.id]),JSON.stringify(old.WOLFIE_CONTEXT_CHECKS[p.id]));for(const c of p.cards){const a=n.cards.find(x=>x.en===c.en&&x.kind===c.kind);checked++;if(!a||a.id!==c.id)fail.push({day:p.day,english:c.en,before:c.id,after:a?.id});}}
++console.log(JSON.stringify({old_contexts:before.length,new_contexts:after.length,old_cards_checked:checked,changed_card_ids:fail},null,2));assert.equal(fail.length,0,'existing card ID changed');assert.equal(after.length,158);assert.equal(after.filter(x=>x.profile==='extended-v1').length,116);for(let i=1;i<=104;i++)assert(after.some(x=>x.day===i&&x.profile==='extended-v1'));assert.equal(candidate.WOLFIE_STUDY.stages.reduce((s,x)=>s+x.minutes,0),60);console.log('PASS existing lesson slots, stable IDs, 104 sequential extended days, 60 min planning');

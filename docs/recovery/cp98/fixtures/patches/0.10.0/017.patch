@@ -1,0 +1,20 @@
+diff --git a/app/src/main/assets/studio.js b/app/src/main/assets/studio.js
+index 2d2e04d..d7dc291 100644
+--- a/app/src/main/assets/studio.js
++++ b/app/src/main/assets/studio.js
+@@ -49,9 +49,12 @@ function mount(view,{store,save,all,speak,onExit,onDay},initial='library'){
+  const packs=window.WOLFIE_CONTEXT.packs,legacy=window.WOLFIE_READINGS||[],cards=Array.from(new Map(all.map(c=>[c.id,c])).values());
+  const tabs=[['library','Библиотека'],['words','Словарь'],['grammar','Грамматика'],['writing','Редактор'],['teacher','Наставник'],['errors','Ошибки'],['profile','Компетенции']];
+  const $=q=>view.querySelector(q);
+- let active=initial,search='',level='all',page=0;
+- function draw(html){view.innerHTML='<section class="studio"><button id="studio-back" class="secondary">← Главная</button><div class="studio-heading"><span class="eyebrow">WOLFIE · STUDY STUDIO</span><h1>'+esc(tabs.find(t=>t[0]===active)?.[1])+'</h1></div><div class="studio-nav">'+tabs.map(([k,t])=>'<button class="secondary" data-studio-tab="'+k+'" '+(active===k?'aria-current="page"':'')+'>'+t+'</button>').join('')+'</div><div id="studio-content">'+html+'</div></section>';
+-  $('#studio-back').onclick=onExit;view.querySelectorAll('[data-studio-tab]').forEach(b=>b.onclick=()=>open(b.dataset.studioTab));}
++ let active=initial,search='',level='all',page=0,activeTimer=null;data.activeTimeMsV1=data.activeTimeMsV1||{};
++ const tracked=new Set(['library','words','grammar','writing','teacher','errors']);
++ const timeText=ms=>Math.floor(ms/60000)+' мин '+Math.floor(ms/1000)%60+' с';
++ function draw(html){activeTimer?.close();activeTimer=null;view.innerHTML='<section class="studio"><button id="studio-back" class="secondary">← Главная</button><div class="studio-heading"><span class="eyebrow">WOLFIE · STUDY STUDIO</span><h1>'+esc(tabs.find(t=>t[0]===active)?.[1])+'</h1></div><div class="studio-nav">'+tabs.map(([k,t])=>'<button class="secondary" data-studio-tab="'+k+'" '+(active===k?'aria-current="page"':'')+'>'+t+'</button>').join('')+'</div><div id="studio-content">'+html+'</div></section>';
++  if(tracked.has(active)&&window.WOLFIE_ACTIVE_TIME){const key=active,old=data.activeTimeMsV1[key],initialMs=Number.isSafeInteger(old)&&old>=0?old:0;const el=document.createElement('p');el.className='muted';el.textContent='Оценка активного времени: '+timeText(initialMs);$('.studio').appendChild(el);activeTimer=window.WOLFIE_ACTIVE_TIME.attach({root:view,marker:el,initialMs,onChange:ms=>{data.activeTimeMsV1[key]=ms;el.textContent='Оценка активного времени: '+timeText(ms);},onSave:save});}
++  $('#studio-back').onclick=()=>{activeTimer?.close();activeTimer=null;onExit();};view.querySelectorAll('[data-studio-tab]').forEach(b=>b.onclick=()=>open(b.dataset.studioTab));}
+  const filterUI=()=>'<label for="studio-search">Поиск по названию, теме, тексту или переводу</label><input id="studio-search" class="study-input" type="search" value="'+esc(search)+'"><label for="studio-level">Уровень</label><select class="input" id="studio-level">'+[['all','Все'],['A2','A2'],['B1','B1'],['B2','B2'],['legacy','Без отдельной маркировки']].map(([k,t])=>'<option value="'+k+'" '+(k===level?'selected':'')+'>'+t+'</option>').join('')+'</select><div id="studio-results"></div>';
+  function bindFilter(render){$('#studio-search').oninput=e=>{search=e.target.value;page=0;render()};$('#studio-level').onchange=e=>{level=e.target.value;page=0;render()};render()}
+  function listPager(items,renderRow,bind){const size=24,n=items.length;page=Math.min(page,Math.max(0,Math.ceil(n/size)-1));$('#studio-results').innerHTML='<p role="status">Найдено: '+n+'</p>'+items.slice(page*size,(page+1)*size).map(renderRow).join('')+'<div class="studio-pager"><button id="studio-prev" class="secondary" '+(!page?'disabled':'')+'>Назад</button><span>'+ (page+1)+' / '+Math.max(1,Math.ceil(n/size))+'</span><button id="studio-next" class="secondary" '+((page+1)*size>=n?'disabled':'')+'>Далее</button></div>';

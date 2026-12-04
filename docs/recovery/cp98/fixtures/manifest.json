@@ -1,0 +1,74 @@
+{
+  "baseTree": "0a5ef87248c2d2a7e43a15ded9b48735afda6ae4",
+  "base_manifest_entries": 90,
+  "base_manifest_sha256": "83ac3fc53c8593d27abaebcc0ee747e6d796fb9401efdf99d42bfdd24b2facf5",
+  "patch_trees": [
+    {
+      "version": "0.9.9",
+      "file": "file_00000000a3248243befcd75cd1598b0d",
+      "ranges": [
+        [
+          1,
+          393
+        ],
+        [
+          509,
+          49
+        ],
+        [
+          7073,
+          24
+        ]
+      ],
+      "bytes": 970826,
+      "sha256": "b9aba9b340abdae52c4b3fb58b0301aa3215d9584c203d7fe2385cead8587afa",
+      "tree": "6658197de2b9404e50ec66d12f4afff98cab0583",
+      "chunks": 21
+    },
+    {
+      "version": "0.10.0",
+      "file": "file_000000000ca88210bc22b12036358067",
+      "ranges": [
+        [
+          40,
+          487
+        ],
+        [
+          920,
+          60
+        ],
+        [
+          12220,
+          48
+        ]
+      ],
+      "bytes": 1054881,
+      "sha256": "01f1d0ca67649a65a3d34ea6e84d7a6746c6e8c92467d3583a3a4b2b7d657a58",
+      "tree": "17c9e28b733bbd9029d40a017364cfe7a91efd18",
+      "chunks": 27
+    },
+    {
+      "version": "0.10.1",
+      "file": "file_00000000bfb881f493d512463ee3a864",
+      "ranges": [
+        [
+          80,
+          579
+        ],
+        [
+          1198,
+          82
+        ],
+        [
+          20642,
+          11
+        ]
+      ],
+      "bytes": 1280443,
+      "sha256": "56af2fb675272b6c0c512faa33e36bb4e3bf3a2358d0ab386f177979cc34b081",
+      "tree": "23a2b87160cda2924638e1f8049605d1c3e6934d",
+      "chunks": 29
+    }
+  ],
+  "scope": "original selected patch byte ranges; local SHA-256 reference; remote native SHA verification and git apply pending; no test status yet"
+}

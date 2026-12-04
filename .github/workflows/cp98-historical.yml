@@ -1,0 +1,23 @@
+name: CP98 exact historical generated asset recovery and five original tests
+on:
+  push:
+    branches: ['qualification/wolfie-cp96-neural-host-20261203']
+    paths: ['.github/workflows/cp98-historical.yml']
+permissions:
+  contents: read
+jobs:
+  historical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - name: Native Git hash verification and untouched historical tests
+        run: |
+          set -euo pipefail
+          node --version
+          python3 scripts/cp98_historical.py

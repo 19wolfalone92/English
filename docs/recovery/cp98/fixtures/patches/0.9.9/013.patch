@@ -1,0 +1,24 @@
+diff --git a/app/src/main/assets/progress.js b/app/src/main/assets/progress.js
+index c38474f..980105e 100644
+--- a/app/src/main/assets/progress.js
++++ b/app/src/main/assets/progress.js
+@@ -18,9 +18,10 @@ function validate(raw){
+  for(const [id,x] of Object.entries(v.items||{}))if(!map(x)||!integer(x.stage)||x.stage>5||!integer(x.due))throw Error('Некорректная карточка '+id);
+  for(const [id,x] of Object.entries(v.finished||{}))if(!map(x)||typeof x.done!=='boolean'||!integer(x.best))throw Error('Некорректный результат '+id);
+  for(const x of Object.values(v.days||{}))if(!integer(x))throw Error('Некорректная дневная статистика.');
+- for(const [id,x] of Object.entries(v.study||{})){if(!map(x))throw Error('Некорректный урок '+id);for(const k of ['done','answers','time','assessment','completedAt'])if(own(x,k)&&!map(x[k]))throw Error('Некорректный раздел урока '+k);}
++ for(const [id,x] of Object.entries(v.study||{})){if(!map(x))throw Error('Некорректный урок '+id);for(const k of ['done','answers','time','assessment','completedAt','activeTimeMsV1'])if(own(x,k)&&!map(x[k]))throw Error('Некорректный раздел урока '+k);if(own(x,'activeTimeMsV1'))for(const [k,ms] of Object.entries(x.activeTimeMsV1)){if(!['review','vocab','grammar','listening','reading','speaking','writing','exam'].includes(k)||!integer(ms))throw Error('Некорректное активное время урока '+id);}}
+  if(own(v,'contextLessons'))for(const [id,x] of Object.entries(v.contextLessons)){
+   if(!/^mission-v2-\d{3}$/.test(id)||!map(x)||!integer(x.version)||!['overview','review','vocab','grammar','reading','audio','speaking','writing','final','result'].includes(x.tab))throw Error('Некорректная тематическая миссия.');
++  if(own(x,'activeTimeMsV1')&&(!map(x.activeTimeMsV1)||Object.entries(x.activeTimeMsV1).some(([k,ms])=>!['review','vocab','grammar','reading','audio','speaking','writing','final'].includes(k)||!integer(ms))))throw Error('Некорректное активное время миссии.');
+   for(const k of ['answers','drafts','checks'])if(!map(x[k]))throw Error('Некорректный раздел миссии.');
+   for(const [k,a] of Object.entries(x.answers))if(!/^(v\d+|g\d+|r\d+|rev\d+|f\d+|audio)$/.test(k)||!(typeof a==='string'||integer(a)||Array.isArray(a)&&a.every(integer)))throw Error('Некорректный ответ миссии.');
+   for(const a of Object.values(x.drafts))if(typeof a!=='string')throw Error('Некорректный черновик миссии.');
+@@ -34,6 +35,7 @@ function validate(raw){
+  if(own(v,'studio')){
+   const s=v.studio;
+   if(!map(s)||!map(s.saved)||!map(s.corrections)||!map(s.charts)||typeof s.draft!=='string'||s.draft.length>4000||!Array.isArray(s.versions)||s.versions.length>20)throw Error('Некорректная учебная студия.');
++  if(own(s,'activeTimeMsV1')&&(!map(s.activeTimeMsV1)||Object.entries(s.activeTimeMsV1).some(([k,ms])=>!['library','words','grammar','writing','teacher','errors'].includes(k)||!integer(ms))))throw Error('Некорректное активное время студии.');
+   for(const [id,value] of Object.entries(s.saved))if(typeof id!=='string'||id.length>128||value!==true)throw Error('Некорректная сохранённая карточка.');
+   if(own(s,'teacher')){const t=s.teacher;if(!map(t)||typeof t.draft!=='string'||t.draft.length>500||!map(t.rules)||Object.keys(t.rules).length>32)throw Error('Некорректный профиль наставника.');for(const [id,r] of Object.entries(t.rules))if(!/^[a-z][a-z-]{1,39}$/.test(id)||!map(r)||!['pending','correct','incorrect'].includes(r.practice))throw Error('Некорректный результат наставника.');}
+   for(const v of s.versions)if(!map(v)||!integer(v.at)||typeof v.text!=='string'||v.text.length>4000)throw Error('Некорректная версия текста.');

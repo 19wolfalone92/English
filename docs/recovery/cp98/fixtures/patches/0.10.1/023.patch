@@ -1,0 +1,11 @@
+diff --git a/app/src/main/assets/styles.css b/app/src/main/assets/styles.css
+index 9a398ab..0d2fe5b 100644
+--- a/app/src/main/assets/styles.css
++++ b/app/src/main/assets/styles.css
+@@ -291,3 +291,6 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-vi
+ .context-shell audio{display:block;width:100%;margin:12px 0}
+ .context-shell details{padding:10px 0}.context-shell summary{cursor:pointer;min-height:44px}
+ .context-shell .study-input{display:block;margin:10px 0}
++
++.local-tools-panel{position:fixed;inset:8px;z-index:1000;overflow:auto;background:var(--surface,#fff);color:var(--text,#18243a);border:1px solid var(--border,#9ba8ba);border-radius:20px;padding:20px;box-shadow:0 12px 40px #0005}.local-tools-panel[hidden]{display:none}.local-tools-panel header{display:flex;justify-content:space-between;align-items:center;gap:12px}.local-tools-panel label{display:block;margin:10px 0 4px}.local-tools-panel button{margin:6px 6px 6px 0}.local-tools-panel pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}.local-tools-panel section{border-block-end:1px solid var(--border,#9ba8ba);padding:10px 0;overflow-wrap:anywhere}
++:root[data-theme="dark"] .local-tools-panel{background:#101b2c;color:#f0f4ff}

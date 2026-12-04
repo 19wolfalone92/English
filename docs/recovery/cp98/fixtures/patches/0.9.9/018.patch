@@ -1,0 +1,49 @@
+diff --git a/data/curriculum/inventory.json b/data/curriculum/inventory.json
+index 65c560e..7c08433 100644
+--- a/data/curriculum/inventory.json
++++ b/data/curriculum/inventory.json
+@@ -1,13 +1,13 @@
+ {
+   "schema": 1,
+-  "contexts": 143,
+-  "extended": 87,
+-  "newWords": 1153,
+-  "newPhrases": 1150,
+-  "contextGrammar": 690,
+-  "contextReadingQuestions": 516,
+-  "transfer": 429,
+-  "completeExtendedThroughDay": 61,
++  "contexts": 153,
++  "extended": 104,
++  "newWords": 1263,
++  "newPhrases": 1284,
++  "contextGrammar": 771,
++  "contextReadingQuestions": 563,
++  "transfer": 459,
++  "completeExtendedThroughDay": 90,
+   "reviewedIndependently": false,
+   "batches": [
+     {
+@@ -68,6 +68,22 @@
+         79,
+         80
+       ]
++    },
++    {
++      "file": "month03-3.json",
++      "shard": "s",
++      "days": [
++        81,
++        82,
++        83,
++        84,
++        85,
++        86,
++        87,
++        88,
++        89,
++        90
++      ]
+     }
+   ]
+ }

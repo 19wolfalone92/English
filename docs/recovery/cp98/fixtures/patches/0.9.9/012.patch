@@ -1,0 +1,28 @@
+diff --git a/app/src/main/assets/index.html b/app/src/main/assets/index.html
+index 589b27c..2478387 100644
+--- a/app/src/main/assets/index.html
++++ b/app/src/main/assets/index.html
+@@ -50,6 +50,7 @@
+ <script src="context_packs_p.js" defer></script>
+ <script src="context_packs_q.js" defer></script>
+ <script src="context_packs_r.js" defer></script>
++<script src="context_packs_s.js" defer></script>
+ <script src="context_checks.js" defer></script>
+ <script src="context_checks_d.js" defer></script>
+ <script src="context_checks_e.js" defer></script>
+@@ -66,12 +67,15 @@
+ <script src="context_checks_p.js" defer></script>
+ <script src="context_checks_q.js" defer></script>
+ <script src="context_checks_r.js" defer></script>
++<script src="context_checks_s.js" defer></script>
+ <script src="context.js" defer></script>
+ <script src="neural_audio/index.js" defer></script>
+ <script src="neural_dialogue/index.js" defer></script>
+ <script src="teacher_rules.js" defer></script>
++<script src="teacher_language.js" defer></script>
+ <script src="teacher.js" defer></script>
+ <script src="studio.js" defer></script>
++<script src="active_time.js" defer></script>
+ <script src="study.js" defer></script>
+ <script src="app.js" defer></script>
+ </head>

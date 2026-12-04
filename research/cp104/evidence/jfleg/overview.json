@@ -1,0 +1,25 @@
+{
+  "job": 145396090823,
+  "run": 47434502968,
+  "groups": {
+    "jfleg": {
+      "eligible": 730,
+      "excluded": {
+        "previously-measured-24": 24
+      },
+      "sample_excluded": 0,
+      "selected": 730,
+      "total": 754
+    }
+  },
+  "known_original_1633": 1633,
+  "known_exact": 5017,
+  "known_normalized": 4985,
+  "row_count": 730,
+  "checkpoint": {
+    "checkpoint_sha256": "6982efeef113fa5af28ec7001d7cf46e03e1a360db56b47c4c924769c28dada0",
+    "completed": 730,
+    "total": 730
+  },
+  "scope": "Inference completed; official scorer CLI failed before metrics. No rerun of inference."
+}

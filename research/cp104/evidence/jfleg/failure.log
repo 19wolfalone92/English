@@ -1,0 +1,10 @@
+2026-12-04T22:08:15.3146891Z Traceback (most recent call last):
+2026-12-04T22:08:15.3153593Z   File "/home/runner/work/English/English/jfleg/eval/gleu.py", line 222, in <module>
+2026-12-04T22:08:15.3155722Z   File "/home/runner/work/English/English/jfleg/eval/gleu.py", line 153, in run_iterations
+2026-12-04T22:08:15.3156890Z TypeError: 'str' object cannot be interpreted as an integer
+2026-12-04T22:08:15.4102776Z Traceback (most recent call last):
+2026-12-04T22:08:15.4103730Z   File "/home/runner/work/English/English/research/cp104/evaluate_external.py", line 267, in <module>
+2026-12-04T22:08:15.4105251Z   File "/home/runner/work/English/English/research/cp104/evaluate_external.py", line 264, in run
+2026-12-04T22:08:15.4107429Z   File "/home/runner/work/English/English/research/cp104/evaluate_external.py", line 239, in metrics_jfleg
+2026-12-04T22:08:15.4199970Z     raise CalledProcessError(retcode, process.args,
+2026-12-04T22:08:15.4201649Z subprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'jfleg/eval/gleu.py', '-r', 'cp104-out/jfleg/all/ref0.txt', 'cp104-out/jfleg/all/ref1.txt', 'cp104-out/jfleg/all/ref2.txt', 'cp104-out/jfleg/all/ref3.txt', '-s', 'cp104-out/jfleg/all/source.txt', '--hyp', 'cp104-out/jfleg/all/source.hyp', 'cp104-out/jfleg/all/t5.hyp', 'cp104-out/jfleg/all/cp102.hyp', 'cp104-out/jfleg/all/syntax_independent.hyp', '-n', '4', '--iter', '500']' returned non-zero exit status 1.

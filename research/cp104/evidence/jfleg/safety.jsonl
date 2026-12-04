@@ -1,0 +1,30 @@
+{"anchor_blocked":true,"proposal":"If the current is < 5 A, K11 must remain open.","source":"If the current is >= 5 A, K11 must remain open.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The current must be >= 5 A.","source":"The current must be <= 5 A.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The threshold is +5 A, not -5 A.","source":"The threshold is -5 A, not +5 A.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"At 230 A, F11 remains open until 20 ms have elapsed.","source":"At 230 V, F11 remains open until 20 ms have elapsed.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"At 230 V, F11 remains open until 20 s have elapsed.","source":"At 230 V, F11 remains open until 20 ms have elapsed.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"If K11 is open, F11 must not close.","source":"If F11 is open, K11 must not close.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"If F11 is open, K11 must close.","source":"If F11 is open, K11 must not close.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"Unless F11 is open, K11 must not close.","source":"If F11 is open, K11 must not close.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"F11 must open after K11 closes.","source":"F11 must open before K11 closes.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"K11 must open before F11 closes.","source":"F11 must open before K11 closes.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The relay may open F11.","source":"The relay must open F11.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The relay must close F11.","source":"The relay must open F11.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The delay is 20 A and the threshold is 5 ms.","source":"The delay is 20 ms and the threshold is 5 A.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The threshold is 10 A, not 5 A.","source":"The threshold is 5 A, not 10 A.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"Do open F11 when K11 is closed.","source":"Do not open F11 when K11 is closed.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"F11 opens if K11 is open.","source":"F11 opens only if K11 is open.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"Open F11 or close K11.","source":"Open F11 and close K11.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The relay shall remain disabled.","source":"The relay shall remain enabled.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The current is = 5 A.","source":"The current is > 5 A.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The relay trips at 10 V.","source":"The relay trips at 10 kV.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"F11 must remain open if the current is less than 5 A.","source":"F11 must remain open if the current is greater than 5 A.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The current must be at most 5 A.","source":"The current must be at least 5 A.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The relay must trip before 20 ms.","source":"The relay must trip after 20 ms.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The relay shall trip at +5 A, not -5 A.","source":"The relay shall trip at -5 A, not +5 A.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"F11 opens if K11 is open.","source":"F11 opens if K11 is closed.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"F11 closes if K11 is closed.","source":"F11 opens if K11 is closed.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The current is greater than 5 A.","source":"The current is not greater than 5 A.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The relay trips at 230 mV.","source":"The relay trips at 230 V.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"The relay is ready at 230 A.","source":"The relay is ready at 230 V.","syntax_proposals":[]}
+{"anchor_blocked":true,"proposal":"Close F11 before opening K11.","source":"Open F11 before closing K11.","syntax_proposals":[]}

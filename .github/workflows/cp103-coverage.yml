@@ -1,0 +1,42 @@
+name: CP103 bounded generation and independent acceptance
+on:
+  push:
+    branches: ['qualification/wolfie-cp103-coverage-20261204']
+    paths: ['.github/workflows/cp103-coverage.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    env:
+      OMP_NUM_THREADS: '2'
+      PYTHONPATH: research/cp101:research/cp102
+      CUDA_VISIBLE_DEVICES: ''
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Pinned original rule assets and offline checker
+        run: |
+          git init cp102-product
+          git -C cp102-product remote add origin https://github.com/19wolfalone92/English.git
+          git -C cp102-product fetch --depth 1 origin c810edd09f643fd9915cba0c8d249079a5bf049d
+          git -C cp102-product checkout --detach FETCH_HEAD
+          test "$(git -C cp102-product rev-parse HEAD)" = c810edd09f643fd9915cba0c8d249079a5bf049d
+          curl --fail --location --retry 2 --max-time 240 https://languagetool.org/download/LanguageTool-6.6.zip -o lt.zip
+          echo '53600506b399bb5ffe1e4c8dec794fd378212f14aaf38ccef9b6f89314d11631  lt.zip' | sha256sum -c
+          unzip -q lt.zip
+          echo 'f5279d946d901c90c0bb09cddaa6fdea8b26db9c548145d09041e8d1ac2d2b45  LanguageTool-6.6/languagetool-server.jar' | sha256sum -c
+          echo '702c96339384c3423a6c181929922f890a532536f191704b04fee8053bed02a8  research/cp102/evidence/dual_diagnostic.json' | sha256sum -c
+          sha256sum research/cp103/coverage.py
+          python -m pip install onnxruntime==1.22.1 tokenizers==0.21.1 huggingface_hub==0.30.2 nltk==3.9.1
+      - name: Actual T5 candidate search and fixed independent acceptance
+        run: python research/cp103/coverage.py LanguageTool-6.6/languagetool-server.jar

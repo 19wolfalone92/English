@@ -18,7 +18,7 @@ jobs:
           python-version: '3.12'
       - name: Install exact notebook dependencies
         run: |
-          echo 'a280a6297e76ed291a6a1b3c202cf9c6a41906a2fedaa9d971a6650d3736d30c  research/cp100/cp100_common.py' | sha256sum -c
+          echo 'e87f82da9df2c171bd627d236badcc3ca6fc255e36fa82799914d58f88828a0b  research/cp100/cp100_common.py' | sha256sum -c
           python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
           python -m pip install transformers==4.51.3 datasets==3.5.0 accelerate==1.6.0 peft==0.15.2 sentencepiece==0.2.0 onnx==1.17.0 onnxruntime==1.22.1 nltk==3.9.1 huggingface_hub==0.30.2
       - name: Actual one-step LoRA and real Q4_K_M export

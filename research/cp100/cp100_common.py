@@ -6,7 +6,7 @@ T5_ID='visheratin/t5-efficient-tiny-grammar-correction'
 T5_REV='a98f126664317cf2e68d33234c7072fdd6b289f3'
 T5_SHA={'encoder_model_quant.onnx':'ba0b3277cd0b956070d41d9fd57d36620171a4325e1a2a946afaee2354dd784d','init_decoder_quant.onnx':'472a1609d7cc004424826ed61dc99a59dc7ec07d9c43e9394fbeb3595734a596','tokenizer.json':'d7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335'}
 BERT_ID='google/bert_uncased_L-4_H-256_A-4'; BERT_REV='e202cd790ed869c2af754c3ce19de62ccb3d5f26'
-QWEN_ID='Qwen/Qwen2.5-0.5B-Instruct'; LLAMA_REV='a7a98e0fffed794396b3fbad4dcdbbc184963645'
+QWEN_ID='Qwen/Qwen2.5-0.5B-Instruct'; QWEN_REV='7ae557604adf67be50417f59c2c2f167def9a775'; LLAMA_REV='a7a98e0fffed794396b3fbad4dcdbbc184963645'
 REPO_REV='c810edd09f643fd9915cba0c8d249079a5bf049d'
 TARGETS={'precision':.60,'recall':.35,'f05':.45,'meaning':.99,'clean_false_rate':.02}
 URLS={'wi':'https://www.cl.cam.ac.uk/research/nl/bea2019st/data/wi+locness_v2.1.bea19.tar.gz','fce':'https://www.cl.cam.ac.uk/research/nl/bea2019st/data/fce_v2.1.bea19.tar.gz','conll':'https://www.comp.nus.edu.sg/~nlp/conll14st/conll14st-test-data.tar.gz','m2':'https://www.comp.nus.edu.sg/~nlp/sw/m2scorer.tar.gz'}
@@ -276,7 +276,7 @@ def train_qwen(out,steps=800,resume=None,require_gpu=True,reviewed_train=None,re
  if not pilot_only and not(reviewed_train and reviewed_valid):raise ValueError('Production research requires educator-reviewed dialogue and explanation train/validation sets')
  if resume:
   old=json.loads((Path(resume)/'contract.json').read_text());base_revision=old['revision']
- revision=base_revision or model_info(QWEN_ID).sha
+ revision=base_revision or QWEN_REV
  assert re.fullmatch('[a-f0-9]{40}',revision)
  root=Path(snapshot_download(QWEN_ID,revision=revision,allow_patterns=['*.json','*.safetensors','*.txt','LICENSE','README.md']))
  tok=AutoTokenizer.from_pretrained(root,local_files_only=True);model=AutoModelForCausalLM.from_pretrained(root,local_files_only=True,torch_dtype=torch.float32)
@@ -308,20 +308,25 @@ def train_qwen(out,steps=800,resume=None,require_gpu=True,reviewed_train=None,re
  return out/'merged'
 
 def export_qwen(out):
- out=Path(out);root=out/'llama.cpp';merged=out/'merged';assert (merged/'config.json').exists()
- if not root.exists():run('git','clone','https://github.com/ggml-org/llama.cpp.git',root)
- run('git','checkout','--detach',LLAMA_REV,cwd=root)
- assert subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip()==LLAMA_REV
- # Install requirements for the exact converter, not arbitrary remote model code.
- req=root/'requirements'/'requirements-convert_hf_to_gguf.txt'
- if not req.exists():raise RuntimeError('Pinned converter requirements unavailable; inspect exact source')
- run(sys.executable,'-m','pip','install','-r',req)
- run('cmake','-S',root,'-B',root/'build','-DGGML_CUDA=OFF','-DLLAMA_BUILD_TESTS=OFF','-DLLAMA_BUILD_EXAMPLES=OFF','-DLLAMA_BUILD_TOOLS=ON')
- run('cmake','--build',root/'build','--target','llama-quantize','-j','2')
- mobile=out/'mobile';mobile.mkdir(exist_ok=True);f16=mobile/'qwen-f16.gguf';q4=mobile/'qwen-q4_k_m.gguf'
- run(sys.executable,root/'convert_hf_to_gguf.py',merged,'--outfile',f16,'--outtype','f16');run(root/'build/bin/llama-quantize',f16,q4,'Q4_K_M')
- with q4.open('rb') as f:assert f.read(4)==b'GGUF'
- save(mobile/'export.json',{'llama_revision':LLAMA_REV,'size':q4.stat().st_size,'size_baseline':491400032,'within_baseline_size':q4.stat().st_size<=491400032,'sha256':sha(q4),'qualification':'UNVERIFIED; requires native inference and human pedagogy evaluation'});finish(mobile)
+ out=Path(out).resolve();merged=out/'merged';assert (merged/'config.json').exists()
+ # Converter dependencies differ from the training stack. Use a disposable isolated CPU env.
+ with tempfile.TemporaryDirectory(prefix='cp100-llama-') as tmp:
+  root=Path(tmp)/'llama.cpp';venv=Path(tmp)/'converter'
+  run('git','init',root);run('git','remote','add','origin','https://github.com/ggml-org/llama.cpp.git',cwd=root)
+  run('git','fetch','--depth','1','origin',LLAMA_REV,cwd=root);run('git','checkout','--detach','FETCH_HEAD',cwd=root)
+  assert subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip()==LLAMA_REV
+  req=root/'requirements'/'requirements-convert_hf_to_gguf.txt'
+  if not req.exists():raise RuntimeError('Pinned converter requirements unavailable; inspect exact source')
+  run(sys.executable,'-m','venv',venv);py=venv/'bin/python'
+  run(py,'-m','pip','install','--index-url','https://download.pytorch.org/whl/cpu','torch==2.6.0')
+  run(py,'-m','pip','install','-r',req)
+  run('cmake','-S',root,'-B',root/'build','-DGGML_CUDA=OFF','-DLLAMA_CURL=OFF','-DLLAMA_BUILD_TESTS=OFF','-DLLAMA_BUILD_EXAMPLES=OFF','-DLLAMA_BUILD_TOOLS=ON')
+  run('cmake','--build',root/'build','--target','llama-quantize','-j','2')
+  mobile=out/'mobile';mobile.mkdir(exist_ok=True);f16=mobile/'qwen-f16.gguf';q4=mobile/'qwen-q4_k_m.gguf'
+  run(py,root/'convert_hf_to_gguf.py',merged,'--outfile',f16,'--outtype','f16');run(root/'build/bin/llama-quantize',f16,q4,'Q4_K_M')
+  with q4.open('rb') as f:assert f.read(4)==b'GGUF'
+  with (mobile/'converter-freeze.txt').open('w') as f:run(py,'-m','pip','freeze',stdout=f)
+  save(mobile/'export.json',{'llama_revision':LLAMA_REV,'size':q4.stat().st_size,'size_baseline':491400032,'within_baseline_size':q4.stat().st_size<=491400032,'sha256':sha(q4),'qualification':'UNVERIFIED; requires native inference and human pedagogy evaluation'});finish(mobile)
  return q4
 
 def export_t5(model_path,out,check_texts):

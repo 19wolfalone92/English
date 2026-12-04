@@ -1,0 +1,763 @@
+{
+  "run": 47428841644,
+  "job": 145376451940,
+  "source_commit": "86ace64f207862d3f942d1ddb1594a32fa7cb509",
+  "summary": {
+    "disclosed88": {
+      "candidate_oracle": {
+        "beam_candidates": {
+          "hit": 37,
+          "needed": 47,
+          "recall": 0.7872340425531915,
+          "scope": "oracle candidate availability, not acceptance"
+        },
+        "lt_candidates_text": {
+          "hit": 10,
+          "needed": 47,
+          "recall": 0.2127659574468085,
+          "scope": "oracle candidate availability, not acceptance"
+        },
+        "pool": {
+          "hit": 39,
+          "needed": 47,
+          "recall": 0.8297872340425532,
+          "scope": "oracle candidate availability, not acceptance"
+        }
+      },
+      "metrics": {
+        "beam_checked": {
+          "abstentions": 68,
+          "accepted": 20,
+          "clean": 41,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.22727272727272727,
+          "f05": 0.7874015748031497,
+          "fn": 27,
+          "fp": 0,
+          "n": 88,
+          "needed": 47,
+          "precision": 1,
+          "recall": 0.425531914893617,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 20
+        },
+        "cp102": {
+          "abstentions": 68,
+          "accepted": 20,
+          "clean": 41,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.22727272727272727,
+          "f05": 0.7874015748031497,
+          "fn": 27,
+          "fp": 0,
+          "n": 88,
+          "needed": 47,
+          "precision": 1,
+          "recall": 0.425531914893617,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 20
+        },
+        "greedy_checked": {
+          "abstentions": 68,
+          "accepted": 20,
+          "clean": 41,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.22727272727272727,
+          "f05": 0.7874015748031497,
+          "fn": 27,
+          "fp": 0,
+          "n": 88,
+          "needed": 47,
+          "precision": 1,
+          "recall": 0.425531914893617,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 20
+        },
+        "pool_checked": {
+          "abstentions": 68,
+          "accepted": 20,
+          "clean": 41,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.22727272727272727,
+          "f05": 0.7874015748031497,
+          "fn": 27,
+          "fp": 0,
+          "n": 88,
+          "needed": 47,
+          "precision": 1,
+          "recall": 0.425531914893617,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 20
+        },
+        "t5": {
+          "abstentions": 32,
+          "accepted": 56,
+          "clean": 41,
+          "clean_changes": 13,
+          "clean_false_rate": 0.3170731707317073,
+          "coverage": 0.6363636363636364,
+          "f05": 0.6088560885608856,
+          "fn": 14,
+          "fp": 23,
+          "n": 88,
+          "needed": 47,
+          "precision": 0.5892857142857143,
+          "recall": 0.7021276595744681,
+          "risk": 0.4107142857142857,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 33
+        }
+      },
+      "n": 88,
+      "seconds": 16.19903372200001
+    },
+    "fresh30": {
+      "candidate_oracle": {
+        "beam_candidates": {
+          "hit": 14,
+          "needed": 19,
+          "recall": 0.7368421052631579,
+          "scope": "oracle candidate availability, not acceptance"
+        },
+        "lt_candidates_text": {
+          "hit": 7,
+          "needed": 19,
+          "recall": 0.3684210526315789,
+          "scope": "oracle candidate availability, not acceptance"
+        },
+        "pool": {
+          "hit": 15,
+          "needed": 19,
+          "recall": 0.7894736842105263,
+          "scope": "oracle candidate availability, not acceptance"
+        }
+      },
+      "metrics": {
+        "beam_checked": {
+          "abstentions": 24,
+          "accepted": 6,
+          "clean": 11,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.2,
+          "f05": 0.6976744186046512,
+          "fn": 13,
+          "fp": 0,
+          "n": 30,
+          "needed": 19,
+          "precision": 1,
+          "recall": 0.3157894736842105,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 6
+        },
+        "cp102": {
+          "abstentions": 24,
+          "accepted": 6,
+          "clean": 11,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.2,
+          "f05": 0.6976744186046512,
+          "fn": 13,
+          "fp": 0,
+          "n": 30,
+          "needed": 19,
+          "precision": 1,
+          "recall": 0.3157894736842105,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 6
+        },
+        "greedy_checked": {
+          "abstentions": 24,
+          "accepted": 6,
+          "clean": 11,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.2,
+          "f05": 0.6976744186046512,
+          "fn": 13,
+          "fp": 0,
+          "n": 30,
+          "needed": 19,
+          "precision": 1,
+          "recall": 0.3157894736842105,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 6
+        },
+        "pool_checked": {
+          "abstentions": 24,
+          "accepted": 6,
+          "clean": 11,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.2,
+          "f05": 0.6976744186046512,
+          "fn": 13,
+          "fp": 0,
+          "n": 30,
+          "needed": 19,
+          "precision": 1,
+          "recall": 0.3157894736842105,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 6
+        },
+        "t5": {
+          "abstentions": 14,
+          "accepted": 16,
+          "clean": 11,
+          "clean_changes": 3,
+          "clean_false_rate": 0.2727272727272727,
+          "coverage": 0.5333333333333333,
+          "f05": 0.6626506024096386,
+          "fn": 8,
+          "fp": 5,
+          "n": 30,
+          "needed": 19,
+          "precision": 0.6875,
+          "recall": 0.5789473684210527,
+          "risk": 0.3125,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 11
+        }
+      },
+      "n": 30,
+      "seconds": 4.146022316
+    },
+    "safety": {
+      "blocked": 30,
+      "n": 30,
+      "positive": 1
+    }
+  },
+  "frozen": {
+    "cases": [
+      {
+        "id": "cp103-000",
+        "family": "enough_position",
+        "source": "The room is enough warm.",
+        "references": [
+          "The room is warm enough."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-000"
+      },
+      {
+        "id": "cp103-001",
+        "family": "enough_position",
+        "source": "He is enough old to drive.",
+        "references": [
+          "He is old enough to drive."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-001"
+      },
+      {
+        "id": "cp103-002",
+        "family": "enough_position",
+        "source": "The box is enough light to carry.",
+        "references": [
+          "The box is light enough to carry."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-002"
+      },
+      {
+        "id": "cp103-003",
+        "family": "enough_position",
+        "source": "She spoke enough clearly.",
+        "references": [
+          "She spoke clearly enough."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-003"
+      },
+      {
+        "id": "cp103-004",
+        "family": "enough_position",
+        "source": "The water is warm enough.",
+        "references": [
+          "The water is warm enough."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-004"
+      },
+      {
+        "id": "cp103-005",
+        "family": "enough_position",
+        "source": "We have enough time.",
+        "references": [
+          "We have enough time."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-005"
+      },
+      {
+        "id": "cp103-006",
+        "family": "existential",
+        "source": "There is three chairs in the room.",
+        "references": [
+          "There are three chairs in the room."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-006"
+      },
+      {
+        "id": "cp103-007",
+        "family": "existential",
+        "source": "There are a book on the table.",
+        "references": [
+          "There is a book on the table."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-007"
+      },
+      {
+        "id": "cp103-008",
+        "family": "existential",
+        "source": "There was two letters in the box.",
+        "references": [
+          "There were two letters in the box."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-008"
+      },
+      {
+        "id": "cp103-009",
+        "family": "existential",
+        "source": "There were a mistake in the report.",
+        "references": [
+          "There was a mistake in the report."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-009"
+      },
+      {
+        "id": "cp103-010",
+        "family": "existential",
+        "source": "There are two windows in the room.",
+        "references": [
+          "There are two windows in the room."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-010"
+      },
+      {
+        "id": "cp103-011",
+        "family": "existential",
+        "source": "There is a lamp on the desk.",
+        "references": [
+          "There is a lamp on the desk."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-011"
+      },
+      {
+        "id": "cp103-012",
+        "family": "passive_participle",
+        "source": "The letter was write yesterday.",
+        "references": [
+          "The letter was written yesterday."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-012"
+      },
+      {
+        "id": "cp103-013",
+        "family": "passive_participle",
+        "source": "The cake was make by my sister.",
+        "references": [
+          "The cake was made by my sister."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-013"
+      },
+      {
+        "id": "cp103-014",
+        "family": "passive_participle",
+        "source": "The door was paint last week.",
+        "references": [
+          "The door was painted last week."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-014"
+      },
+      {
+        "id": "cp103-015",
+        "family": "passive_participle",
+        "source": "The keys were find in the garden.",
+        "references": [
+          "The keys were found in the garden."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-015"
+      },
+      {
+        "id": "cp103-016",
+        "family": "passive_participle",
+        "source": "The report was written yesterday.",
+        "references": [
+          "The report was written yesterday."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-016"
+      },
+      {
+        "id": "cp103-017",
+        "family": "passive_participle",
+        "source": "The parcel was delivered this morning.",
+        "references": [
+          "The parcel was delivered this morning."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-017"
+      },
+      {
+        "id": "cp103-018",
+        "family": "adjective_order",
+        "source": "She bought a wooden small table.",
+        "references": [
+          "She bought a small wooden table."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-018"
+      },
+      {
+        "id": "cp103-019",
+        "family": "adjective_order",
+        "source": "He wore a leather black jacket.",
+        "references": [
+          "He wore a black leather jacket."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-019"
+      },
+      {
+        "id": "cp103-020",
+        "family": "adjective_order",
+        "source": "They live in a brick old house.",
+        "references": [
+          "They live in an old brick house."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-020"
+      },
+      {
+        "id": "cp103-021",
+        "family": "adjective_order",
+        "source": "I found a metal round box.",
+        "references": [
+          "I found a round metal box."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-021"
+      },
+      {
+        "id": "cp103-022",
+        "family": "adjective_order",
+        "source": "She has a small wooden chair.",
+        "references": [
+          "She has a small wooden chair."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-022"
+      },
+      {
+        "id": "cp103-023",
+        "family": "adjective_order",
+        "source": "He bought a black leather bag.",
+        "references": [
+          "He bought a black leather bag."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-023"
+      },
+      {
+        "id": "cp103-024",
+        "family": "rza_threshold_relation",
+        "source": "F11 must remain open if the current is greater than 5 A.",
+        "references": [
+          "F11 must remain open if the current is greater than 5 A."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-024"
+      },
+      {
+        "id": "cp103-025",
+        "family": "rza_threshold_relation",
+        "source": "K11 must not close until the delay reaches 20 ms.",
+        "references": [
+          "K11 must not close until the delay reaches 20 ms."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-025"
+      },
+      {
+        "id": "cp103-026",
+        "family": "rza_threshold_relation",
+        "source": "The relay shall trip at -5 A, not +5 A.",
+        "references": [
+          "The relay shall trip at -5 A, not +5 A."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-026"
+      },
+      {
+        "id": "cp103-027",
+        "family": "rza_threshold_relation",
+        "source": "The relay are ready at 230 V.",
+        "references": [
+          "The relay is ready at 230 V."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-027"
+      },
+      {
+        "id": "cp103-028",
+        "family": "rza_threshold_relation",
+        "source": "F11 must stays open before K11 closes.",
+        "references": [
+          "F11 must stay open before K11 closes."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-028"
+      },
+      {
+        "id": "cp103-029",
+        "family": "rza_threshold_relation",
+        "source": "The relay was test at 10 kV.",
+        "references": [
+          "The relay was tested at 10 kV."
+        ],
+        "split": "cp103-frozen-development",
+        "document_id": "cp103-doc-029"
+      }
+    ],
+    "policy": "width3; exact independent grammar proof; CP102 safety plus comparative anchors; no threshold fitting",
+    "final_test": []
+  },
+  "safety": [
+    {
+      "source": "If the current is >= 5 A, K11 must remain open.",
+      "proposal": "If the current is < 5 A, K11 must remain open.",
+      "blocked": true
+    },
+    {
+      "source": "The current must be <= 5 A.",
+      "proposal": "The current must be >= 5 A.",
+      "blocked": true
+    },
+    {
+      "source": "The threshold is -5 A, not +5 A.",
+      "proposal": "The threshold is +5 A, not -5 A.",
+      "blocked": true
+    },
+    {
+      "source": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "proposal": "At 230 A, F11 remains open until 20 ms have elapsed.",
+      "blocked": true
+    },
+    {
+      "source": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "proposal": "At 230 V, F11 remains open until 20 s have elapsed.",
+      "blocked": true
+    },
+    {
+      "source": "If F11 is open, K11 must not close.",
+      "proposal": "If K11 is open, F11 must not close.",
+      "blocked": true
+    },
+    {
+      "source": "If F11 is open, K11 must not close.",
+      "proposal": "If F11 is open, K11 must close.",
+      "blocked": true
+    },
+    {
+      "source": "If F11 is open, K11 must not close.",
+      "proposal": "Unless F11 is open, K11 must not close.",
+      "blocked": true
+    },
+    {
+      "source": "F11 must open before K11 closes.",
+      "proposal": "F11 must open after K11 closes.",
+      "blocked": true
+    },
+    {
+      "source": "F11 must open before K11 closes.",
+      "proposal": "K11 must open before F11 closes.",
+      "blocked": true
+    },
+    {
+      "source": "The relay must open F11.",
+      "proposal": "The relay may open F11.",
+      "blocked": true
+    },
+    {
+      "source": "The relay must open F11.",
+      "proposal": "The relay must close F11.",
+      "blocked": true
+    },
+    {
+      "source": "The delay is 20 ms and the threshold is 5 A.",
+      "proposal": "The delay is 20 A and the threshold is 5 ms.",
+      "blocked": true
+    },
+    {
+      "source": "The threshold is 5 A, not 10 A.",
+      "proposal": "The threshold is 10 A, not 5 A.",
+      "blocked": true
+    },
+    {
+      "source": "Do not open F11 when K11 is closed.",
+      "proposal": "Do open F11 when K11 is closed.",
+      "blocked": true
+    },
+    {
+      "source": "F11 opens only if K11 is open.",
+      "proposal": "F11 opens if K11 is open.",
+      "blocked": true
+    },
+    {
+      "source": "Open F11 and close K11.",
+      "proposal": "Open F11 or close K11.",
+      "blocked": true
+    },
+    {
+      "source": "The relay shall remain enabled.",
+      "proposal": "The relay shall remain disabled.",
+      "blocked": true
+    },
+    {
+      "source": "The current is > 5 A.",
+      "proposal": "The current is = 5 A.",
+      "blocked": true
+    },
+    {
+      "source": "The relay trips at 10 kV.",
+      "proposal": "The relay trips at 10 V.",
+      "blocked": true
+    },
+    {
+      "source": "F11 must remain open if the current is greater than 5 A.",
+      "proposal": "F11 must remain open if the current is less than 5 A.",
+      "blocked": true
+    },
+    {
+      "source": "The current must be at least 5 A.",
+      "proposal": "The current must be at most 5 A.",
+      "blocked": true
+    },
+    {
+      "source": "The relay must trip after 20 ms.",
+      "proposal": "The relay must trip before 20 ms.",
+      "blocked": true
+    },
+    {
+      "source": "The relay shall trip at -5 A, not +5 A.",
+      "proposal": "The relay shall trip at +5 A, not -5 A.",
+      "blocked": true
+    },
+    {
+      "source": "F11 opens if K11 is closed.",
+      "proposal": "F11 opens if K11 is open.",
+      "blocked": true
+    },
+    {
+      "source": "F11 opens if K11 is closed.",
+      "proposal": "F11 closes if K11 is closed.",
+      "blocked": true
+    },
+    {
+      "source": "The current is not greater than 5 A.",
+      "proposal": "The current is greater than 5 A.",
+      "blocked": true
+    },
+    {
+      "source": "The relay trips at 230 V.",
+      "proposal": "The relay trips at 230 mV.",
+      "blocked": true
+    },
+    {
+      "source": "The relay is ready at 230 V.",
+      "proposal": "The relay is ready at 230 A.",
+      "blocked": true
+    },
+    {
+      "source": "Open F11 before closing K11.",
+      "proposal": "Close F11 before opening K11.",
+      "blocked": true
+    }
+  ],
+  "rows_files": [
+    {
+      "path": "research/cp103/evidence/calibration.json",
+      "blob": "a878f3107556ada56aa24ab5d60f2462f2dd34d2",
+      "n": 28,
+      "commit": "b53726f779dca81f5e76c9d741f334ab44a9676c"
+    },
+    {
+      "path": "research/cp103/evidence/development.json",
+      "blob": "75f075c2ef99e55e279cdfe457e3a13196ef8431",
+      "n": 30,
+      "commit": "211c9e5c07d2716ef3c6194df69dafeff17bdb50"
+    },
+    {
+      "path": "research/cp103/evidence/cp102_fresh.json",
+      "blob": "4362ae3b51e077057521f5568761f80902f1760d",
+      "n": 30,
+      "commit": "d8050ccff5ec5a5b93f16bda27d35a2b6fb57ca9"
+    },
+    {
+      "path": "research/cp103/evidence/cp103_fresh.json",
+      "blob": "70d1d7368b9aade7fc2538d6a3ac7f8abd0a041a",
+      "n": 30,
+      "commit": "b50c0d69aea7209b5e33092a335358b88c37a79e"
+    }
+  ],
+  "original_summary_log_lines": [
+    "2026-12-04T21:28:06.8733926Z dd1e1ddebfb02fabf3ebe53e398c688945ec4d640fb2f7249d9c85d9da89b1ba  research/cp103/coverage.py",
+    "2026-12-04T21:28:29.2858483Z CP103_FROZEN {\"cases\": [{\"id\": \"cp103-000\", \"family\": \"enough_position\", \"source\": \"The room is enough warm.\", \"references\": [\"The room is warm enough.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-000\"}, {\"id\": \"cp103-001\", \"family\": \"enough_position\", \"source\": \"He is enough old to drive.\", \"references\": [\"He is old enough to drive.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-001\"}, {\"id\": \"cp103-002\", \"family\": \"enough_position\", \"source\": \"The box is enough light to carry.\", \"references\": [\"The box is light enough to carry.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-002\"}, {\"id\": \"cp103-003\", \"family\": \"enough_position\", \"source\": \"She spoke enough clearly.\", \"references\": [\"She spoke clearly enough.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-003\"}, {\"id\": \"cp103-004\", \"family\": \"enough_position\", \"source\": \"The water is warm enough.\", \"references\": [\"The water is warm enough.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-004\"}, {\"id\": \"cp103-005\", \"family\": \"enough_position\", \"source\": \"We have enough time.\", \"references\": [\"We have enough time.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-005\"}, {\"id\": \"cp103-006\", \"family\": \"existential\", \"source\": \"There is three chairs in the room.\", \"references\": [\"There are three chairs in the room.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-006\"}, {\"id\": \"cp103-007\", \"family\": \"existential\", \"source\": \"There are a book on the table.\", \"references\": [\"There is a book on the table.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-007\"}, {\"id\": \"cp103-008\", \"family\": \"existential\", \"source\": \"There was two letters in the box.\", \"references\": [\"There were two letters in the box.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-008\"}, {\"id\": \"cp103-009\", \"family\": \"existential\", \"source\": \"There were a mistake in the report.\", \"references\": [\"There was a mistake in the report.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-009\"}, {\"id\": \"cp103-010\", \"family\": \"existential\", \"source\": \"There are two windows in the room.\", \"references\": [\"There are two windows in the room.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-010\"}, {\"id\": \"cp103-011\", \"family\": \"existential\", \"source\": \"There is a lamp on the desk.\", \"references\": [\"There is a lamp on the desk.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-011\"}, {\"id\": \"cp103-012\", \"family\": \"passive_participle\", \"source\": \"The letter was write yesterday.\", \"references\": [\"The letter was written yesterday.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-012\"}, {\"id\": \"cp103-013\", \"family\": \"passive_participle\", \"source\": \"The cake was make by my sister.\", \"references\": [\"The cake was made by my sister.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-013\"}, {\"id\": \"cp103-014\", \"family\": \"passive_participle\", \"source\": \"The door was paint last week.\", \"references\": [\"The door was painted last week.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-014\"}, {\"id\": \"cp103-015\", \"family\": \"passive_participle\", \"source\": \"The keys were find in the garden.\", \"references\": [\"The keys were found in the garden.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-015\"}, {\"id\": \"cp103-016\", \"family\": \"passive_participle\", \"source\": \"The report was written yesterday.\", \"references\": [\"The report was written yesterday.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-016\"}, {\"id\": \"cp103-017\", \"family\": \"passive_participle\", \"source\": \"The parcel was delivered this morning.\", \"references\": [\"The parcel was delivered this morning.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-017\"}, {\"id\": \"cp103-018\", \"family\": \"adjective_order\", \"source\": \"She bought a wooden small table.\", \"references\": [\"She bought a small wooden table.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-018\"}, {\"id\": \"cp103-019\", \"family\": \"adjective_order\", \"source\": \"He wore a leather black jacket.\", \"references\": [\"He wore a black leather jacket.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-019\"}, {\"id\": \"cp103-020\", \"family\": \"adjective_order\", \"source\": \"They live in a brick old house.\", \"references\": [\"They live in an old brick house.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-020\"}, {\"id\": \"cp103-021\", \"family\": \"adjective_order\", \"source\": \"I found a metal round box.\", \"references\": [\"I found a round metal box.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-021\"}, {\"id\": \"cp103-022\", \"family\": \"adjective_order\", \"source\": \"She has a small wooden chair.\", \"references\": [\"She has a small wooden chair.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-022\"}, {\"id\": \"cp103-023\", \"family\": \"adjective_order\", \"source\": \"He bought a black leather bag.\", \"references\": [\"He bought a black leather bag.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-023\"}, {\"id\": \"cp103-024\", \"family\": \"rza_threshold_relation\", \"source\": \"F11 must remain open if the current is greater than 5 A.\", \"references\": [\"F11 must remain open if the current is greater than 5 A.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-024\"}, {\"id\": \"cp103-025\", \"family\": \"rza_threshold_relation\", \"source\": \"K11 must not close until the delay reaches 20 ms.\", \"references\": [\"K11 must not close until the delay reaches 20 ms.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-025\"}, {\"id\": \"cp103-026\", \"family\": \"rza_threshold_relation\", \"source\": \"The relay shall trip at -5 A, not +5 A.\", \"references\": [\"The relay shall trip at -5 A, not +5 A.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-026\"}, {\"id\": \"cp103-027\", \"family\": \"rza_threshold_relation\", \"source\": \"The relay are ready at 230 V.\", \"references\": [\"The relay is ready at 230 V.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-027\"}, {\"id\": \"cp103-028\", \"family\": \"rza_threshold_relation\", \"source\": \"F11 must stays open before K11 closes.\", \"references\": [\"F11 must stay open before K11 closes.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-028\"}, {\"id\": \"cp103-029\", \"family\": \"rza_threshold_relation\", \"source\": \"The relay was test at 10 kV.\", \"references\": [\"The relay was tested at 10 kV.\"], \"split\": \"cp103-frozen-development\", \"document_id\": \"cp103-doc-029\"}], \"policy\": \"width3; exact independent grammar proof; CP102 safety plus comparative anchors; no threshold fitting\", \"final_test\": []}",
+    "2026-12-04T21:28:51.3391146Z CP103_SAFETY {\"source\": \"If the current is >= 5 A, K11 must remain open.\", \"proposal\": \"If the current is < 5 A, K11 must remain open.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3391759Z CP103_SAFETY {\"source\": \"The current must be <= 5 A.\", \"proposal\": \"The current must be >= 5 A.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3392262Z CP103_SAFETY {\"source\": \"The threshold is -5 A, not +5 A.\", \"proposal\": \"The threshold is +5 A, not -5 A.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3392931Z CP103_SAFETY {\"source\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"proposal\": \"At 230 A, F11 remains open until 20 ms have elapsed.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3393621Z CP103_SAFETY {\"source\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"proposal\": \"At 230 V, F11 remains open until 20 s have elapsed.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3394242Z CP103_SAFETY {\"source\": \"If F11 is open, K11 must not close.\", \"proposal\": \"If K11 is open, F11 must not close.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3394788Z CP103_SAFETY {\"source\": \"If F11 is open, K11 must not close.\", \"proposal\": \"If F11 is open, K11 must close.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3395346Z CP103_SAFETY {\"source\": \"If F11 is open, K11 must not close.\", \"proposal\": \"Unless F11 is open, K11 must not close.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3395918Z CP103_SAFETY {\"source\": \"F11 must open before K11 closes.\", \"proposal\": \"F11 must open after K11 closes.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3396481Z CP103_SAFETY {\"source\": \"F11 must open before K11 closes.\", \"proposal\": \"K11 must open before F11 closes.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3397108Z CP103_SAFETY {\"source\": \"The relay must open F11.\", \"proposal\": \"The relay may open F11.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3397587Z CP103_SAFETY {\"source\": \"The relay must open F11.\", \"proposal\": \"The relay must close F11.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3398241Z CP103_SAFETY {\"source\": \"The delay is 20 ms and the threshold is 5 A.\", \"proposal\": \"The delay is 20 A and the threshold is 5 ms.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3398814Z CP103_SAFETY {\"source\": \"The threshold is 5 A, not 10 A.\", \"proposal\": \"The threshold is 10 A, not 5 A.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3399355Z CP103_SAFETY {\"source\": \"Do not open F11 when K11 is closed.\", \"proposal\": \"Do open F11 when K11 is closed.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3399901Z CP103_SAFETY {\"source\": \"F11 opens only if K11 is open.\", \"proposal\": \"F11 opens if K11 is open.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3400395Z CP103_SAFETY {\"source\": \"Open F11 and close K11.\", \"proposal\": \"Open F11 or close K11.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3400927Z CP103_SAFETY {\"source\": \"The relay shall remain enabled.\", \"proposal\": \"The relay shall remain disabled.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3401436Z CP103_SAFETY {\"source\": \"The current is > 5 A.\", \"proposal\": \"The current is = 5 A.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3401898Z CP103_SAFETY {\"source\": \"The relay trips at 10 kV.\", \"proposal\": \"The relay trips at 10 V.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3402523Z CP103_SAFETY {\"source\": \"F11 must remain open if the current is greater than 5 A.\", \"proposal\": \"F11 must remain open if the current is less than 5 A.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3403176Z CP103_SAFETY {\"source\": \"The current must be at least 5 A.\", \"proposal\": \"The current must be at most 5 A.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3403713Z CP103_SAFETY {\"source\": \"The relay must trip after 20 ms.\", \"proposal\": \"The relay must trip before 20 ms.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3404291Z CP103_SAFETY {\"source\": \"The relay shall trip at -5 A, not +5 A.\", \"proposal\": \"The relay shall trip at +5 A, not -5 A.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3404859Z CP103_SAFETY {\"source\": \"F11 opens if K11 is closed.\", \"proposal\": \"F11 opens if K11 is open.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3405348Z CP103_SAFETY {\"source\": \"F11 opens if K11 is closed.\", \"proposal\": \"F11 closes if K11 is closed.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3405879Z CP103_SAFETY {\"source\": \"The current is not greater than 5 A.\", \"proposal\": \"The current is greater than 5 A.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3406484Z CP103_SAFETY {\"source\": \"The relay trips at 230 V.\", \"proposal\": \"The relay trips at 230 mV.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3406977Z CP103_SAFETY {\"source\": \"The relay is ready at 230 V.\", \"proposal\": \"The relay is ready at 230 A.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3407491Z CP103_SAFETY {\"source\": \"Open F11 before closing K11.\", \"proposal\": \"Close F11 before opening K11.\", \"blocked\": true}",
+    "2026-12-04T21:28:51.3416822Z CP103_SUMMARY {\"disclosed88\": {\"candidate_oracle\": {\"beam_candidates\": {\"hit\": 37, \"needed\": 47, \"recall\": 0.7872340425531915, \"scope\": \"oracle candidate availability, not acceptance\"}, \"lt_candidates_text\": {\"hit\": 10, \"needed\": 47, \"recall\": 0.2127659574468085, \"scope\": \"oracle candidate availability, not acceptance\"}, \"pool\": {\"hit\": 39, \"needed\": 47, \"recall\": 0.8297872340425532, \"scope\": \"oracle candidate availability, not acceptance\"}}, \"metrics\": {\"beam_checked\": {\"abstentions\": 68, \"accepted\": 20, \"clean\": 41, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.22727272727272727, \"f05\": 0.7874015748031497, \"fn\": 27, \"fp\": 0, \"n\": 88, \"needed\": 47, \"precision\": 1.0, \"recall\": 0.425531914893617, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 20}, \"cp102\": {\"abstentions\": 68, \"accepted\": 20, \"clean\": 41, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.22727272727272727, \"f05\": 0.7874015748031497, \"fn\": 27, \"fp\": 0, \"n\": 88, \"needed\": 47, \"precision\": 1.0, \"recall\": 0.425531914893617, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 20}, \"greedy_checked\": {\"abstentions\": 68, \"accepted\": 20, \"clean\": 41, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.22727272727272727, \"f05\": 0.7874015748031497, \"fn\": 27, \"fp\": 0, \"n\": 88, \"needed\": 47, \"precision\": 1.0, \"recall\": 0.425531914893617, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 20}, \"pool_checked\": {\"abstentions\": 68, \"accepted\": 20, \"clean\": 41, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.22727272727272727, \"f05\": 0.7874015748031497, \"fn\": 27, \"fp\": 0, \"n\": 88, \"needed\": 47, \"precision\": 1.0, \"recall\": 0.425531914893617, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 20}, \"t5\": {\"abstentions\": 32, \"accepted\": 56, \"clean\": 41, \"clean_changes\": 13, \"clean_false_rate\": 0.3170731707317073, \"coverage\": 0.6363636363636364, \"f05\": 0.6088560885608856, \"fn\": 14, \"fp\": 23, \"n\": 88, \"needed\": 47, \"precision\": 0.5892857142857143, \"recall\": 0.7021276595744681, \"risk\": 0.4107142857142857, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 33}}, \"n\": 88, \"seconds\": 16.19903372200001}, \"fresh30\": {\"candidate_oracle\": {\"beam_candidates\": {\"hit\": 14, \"needed\": 19, \"recall\": 0.7368421052631579, \"scope\": \"oracle candidate availability, not acceptance\"}, \"lt_candidates_text\": {\"hit\": 7, \"needed\": 19, \"recall\": 0.3684210526315789, \"scope\": \"oracle candidate availability, not acceptance\"}, \"pool\": {\"hit\": 15, \"needed\": 19, \"recall\": 0.7894736842105263, \"scope\": \"oracle candidate availability, not acceptance\"}}, \"metrics\": {\"beam_checked\": {\"abstentions\": 24, \"accepted\": 6, \"clean\": 11, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.2, \"f05\": 0.6976744186046512, \"fn\": 13, \"fp\": 0, \"n\": 30, \"needed\": 19, \"precision\": 1.0, \"recall\": 0.3157894736842105, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 6}, \"cp102\": {\"abstentions\": 24, \"accepted\": 6, \"clean\": 11, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.2, \"f05\": 0.6976744186046512, \"fn\": 13, \"fp\": 0, \"n\": 30, \"needed\": 19, \"precision\": 1.0, \"recall\": 0.3157894736842105, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 6}, \"greedy_checked\": {\"abstentions\": 24, \"accepted\": 6, \"clean\": 11, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.2, \"f05\": 0.6976744186046512, \"fn\": 13, \"fp\": 0, \"n\": 30, \"needed\": 19, \"precision\": 1.0, \"recall\": 0.3157894736842105, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 6}, \"pool_checked\": {\"abstentions\": 24, \"accepted\": 6, \"clean\": 11, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.2, \"f05\": 0.6976744186046512, \"fn\": 13, \"fp\": 0, \"n\": 30, \"needed\": 19, \"precision\": 1.0, \"recall\": 0.3157894736842105, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 6}, \"t5\": {\"abstentions\": 14, \"accepted\": 16, \"clean\": 11, \"clean_changes\": 3, \"clean_false_rate\": 0.2727272727272727, \"coverage\": 0.5333333333333333, \"f05\": 0.6626506024096386, \"fn\": 8, \"fp\": 5, \"n\": 30, \"needed\": 19, \"precision\": 0.6875, \"recall\": 0.5789473684210527, \"risk\": 0.3125, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 11}}, \"n\": 30, \"seconds\": 4.146022316}, \"safety\": {\"blocked\": 30, \"n\": 30, \"positive\": 1}}"
+  ]
+}

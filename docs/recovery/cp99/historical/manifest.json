@@ -1,0 +1,74 @@
+[
+  {
+    "version": "0.10.2",
+    "file": "file_00000000f89c82438bc1fb7e77907a99",
+    "groups": [
+      {
+        "name": "a",
+        "ranges": [
+          [
+            69,
+            117
+          ]
+        ],
+        "chunks": 9,
+        "tree": "d02094bc3ca81d66846ffb0e4de41f0e48a9636f"
+      },
+      {
+        "name": "b",
+        "ranges": [
+          [
+            118,
+            145
+          ]
+        ],
+        "chunks": 11,
+        "tree": "2f05ab4304caf080a26b6cc22e7d00cb7cc00e86"
+      },
+      {
+        "name": "c",
+        "ranges": [
+          [
+            146,
+            214
+          ],
+          [
+            231,
+            319
+          ],
+          [
+            11051,
+            11061
+          ]
+        ],
+        "chunks": 4,
+        "tree": "b2db699227665b2dd68f065fc79f9d31c4265be5"
+      }
+    ],
+    "test": "test_curriculum_102",
+    "testBlob": "21eba2d"
+  },
+  {
+    "version": "0.10.3",
+    "file": "file_00000000ecf482109849c4eef0ef5ef8",
+    "groups": [
+      {
+        "name": "a",
+        "ranges": [
+          [
+            1492,
+            1525
+          ],
+          [
+            5787,
+            5797
+          ]
+        ],
+        "chunks": 1,
+        "tree": "aeb3d038c88d4386208bfb7b9832c2d155cae0b0"
+      }
+    ],
+    "test": "test_curriculum_103",
+    "testBlob": "565dd6d"
+  }
+]

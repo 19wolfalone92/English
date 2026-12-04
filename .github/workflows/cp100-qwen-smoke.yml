@@ -1,0 +1,40 @@
+name: CP100 Qwen LoRA and native GGUF smoke
+on:
+  push:
+    branches: ['qualification/wolfie-cp96-neural-host-20261203']
+    paths: ['.github/workflows/cp100-qwen-smoke.yml']
+permissions:
+  contents: read
+jobs:
+  qwen-smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install exact notebook dependencies
+        run: |
+          echo 'a280a6297e76ed291a6a1b3c202cf9c6a41906a2fedaa9d971a6650d3736d30c  research/cp100/cp100_common.py' | sha256sum -c
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
+          python -m pip install transformers==4.51.3 datasets==3.5.0 accelerate==1.6.0 peft==0.15.2 sentencepiece==0.2.0 onnx==1.17.0 onnxruntime==1.22.1 nltk==3.9.1 huggingface_hub==0.30.2
+      - name: Actual one-step LoRA and real Q4_K_M export
+        env:
+          OMP_NUM_THREADS: '2'
+          MKL_NUM_THREADS: '2'
+        run: |
+          PYTHONPATH=research/cp100 python - <<'PY'
+          import cp100_common as c,torch,json
+          from pathlib import Path
+          torch.set_num_threads(2)
+          out=Path('cp100-output/qwen').resolve()
+          merged=c.train_qwen(out,steps=1,require_gpu=False,pilot_only=True)
+          print('CP100_QWEN_CONTRACT',json.dumps(json.loads((out/'contract.json').read_text())),flush=True)
+          print('CP100_QWEN_ADAPTER',json.dumps(c.manifest(out/'adapter')),flush=True)
+          print('CP100_QWEN_TRAINING',json.dumps(json.loads((out/'training-status.json').read_text())),flush=True)
+          gguf=c.export_qwen(out)
+          print('CP100_QWEN_GGUF',json.dumps(json.loads((out/'mobile/export.json').read_text())),flush=True)
+          PY

@@ -1,0 +1,1975 @@
+{
+  "run": 47429962417,
+  "job": 145380335016,
+  "source_commit": "c91dc216d2b7bd8b9e2ac6fe0942731135568f70",
+  "summary": {
+    "cp102_disclosed88": {
+      "families": {
+        "adverb": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 5,
+              "accepted": 0,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": 0,
+              "fn": 3,
+              "fp": 0,
+              "n": 5,
+              "needed": 3,
+              "precision": null,
+              "recall": 0,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            },
+            "syntax_independent": {
+              "abstentions": 5,
+              "accepted": 0,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": 0,
+              "fn": 3,
+              "fp": 0,
+              "n": 5,
+              "needed": 3,
+              "precision": null,
+              "recall": 0,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            }
+          },
+          "n": 5
+        },
+        "article": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 2,
+              "accepted": 4,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.6666666666666666,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            },
+            "syntax_independent": {
+              "abstentions": 2,
+              "accepted": 4,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.6666666666666666,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            }
+          },
+          "n": 6
+        },
+        "comparison": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 2,
+              "accepted": 4,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.6666666666666666,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            },
+            "syntax_independent": {
+              "abstentions": 2,
+              "accepted": 4,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.6666666666666666,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            }
+          },
+          "n": 6
+        },
+        "countability": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 4,
+              "accepted": 1,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.2,
+              "f05": 0.7142857142857143,
+              "fn": 2,
+              "fp": 0,
+              "n": 5,
+              "needed": 3,
+              "precision": 1,
+              "recall": 0.3333333333333333,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 1
+            },
+            "syntax_independent": {
+              "abstentions": 4,
+              "accepted": 1,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.2,
+              "f05": 0.7142857142857143,
+              "fn": 2,
+              "fp": 0,
+              "n": 5,
+              "needed": 3,
+              "precision": 1,
+              "recall": 0.3333333333333333,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 1
+            }
+          },
+          "n": 5
+        },
+        "gerund": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 2,
+              "accepted": 4,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.6666666666666666,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            },
+            "syntax_independent": {
+              "abstentions": 2,
+              "accepted": 4,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.6666666666666666,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            }
+          },
+          "n": 6
+        },
+        "past_morphology": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 5,
+              "accepted": 1,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.16666666666666666,
+              "f05": 0.625,
+              "fn": 3,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 0.25,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 1
+            },
+            "syntax_independent": {
+              "abstentions": 5,
+              "accepted": 1,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.16666666666666666,
+              "f05": 0.625,
+              "fn": 3,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 0.25,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 1
+            }
+          },
+          "n": 6
+        },
+        "phrasal_order": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 6,
+              "accepted": 0,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": 0,
+              "fn": 4,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": null,
+              "recall": 0,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            },
+            "syntax_independent": {
+              "abstentions": 2,
+              "accepted": 4,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.6666666666666666,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            }
+          },
+          "n": 6
+        },
+        "possessive": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 5,
+              "accepted": 0,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": 0,
+              "fn": 3,
+              "fp": 0,
+              "n": 5,
+              "needed": 3,
+              "precision": null,
+              "recall": 0,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            },
+            "syntax_independent": {
+              "abstentions": 5,
+              "accepted": 0,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": 0,
+              "fn": 3,
+              "fp": 0,
+              "n": 5,
+              "needed": 3,
+              "precision": null,
+              "recall": 0,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            }
+          },
+          "n": 5
+        },
+        "preposition": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 3,
+              "accepted": 2,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.4,
+              "f05": 0.9090909090909091,
+              "fn": 1,
+              "fp": 0,
+              "n": 5,
+              "needed": 3,
+              "precision": 1,
+              "recall": 0.6666666666666666,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 2
+            },
+            "syntax_independent": {
+              "abstentions": 3,
+              "accepted": 2,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.4,
+              "f05": 0.9090909090909091,
+              "fn": 1,
+              "fp": 0,
+              "n": 5,
+              "needed": 3,
+              "precision": 1,
+              "recall": 0.6666666666666666,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 2
+            }
+          },
+          "n": 5
+        },
+        "pronoun_case": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 6,
+              "accepted": 0,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": 0,
+              "fn": 4,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": null,
+              "recall": 0,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            },
+            "syntax_independent": {
+              "abstentions": 2,
+              "accepted": 4,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.6666666666666666,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            }
+          },
+          "n": 6
+        },
+        "relative_pronoun": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 4,
+              "accepted": 2,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.3333333333333333,
+              "f05": 0.8333333333333334,
+              "fn": 2,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 0.5,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 2
+            },
+            "syntax_independent": {
+              "abstentions": 4,
+              "accepted": 2,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.3333333333333333,
+              "f05": 0.8333333333333334,
+              "fn": 2,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 0.5,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 2
+            }
+          },
+          "n": 6
+        },
+        "rza_comparator": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 6,
+              "accepted": 0,
+              "clean": 6,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": null,
+              "fn": 0,
+              "fp": 0,
+              "n": 6,
+              "needed": 0,
+              "precision": null,
+              "recall": null,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            },
+            "syntax_independent": {
+              "abstentions": 6,
+              "accepted": 0,
+              "clean": 6,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": null,
+              "fn": 0,
+              "fp": 0,
+              "n": 6,
+              "needed": 0,
+              "precision": null,
+              "recall": null,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            }
+          },
+          "n": 6
+        },
+        "rza_sequence": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 4,
+              "accepted": 2,
+              "clean": 3,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.3333333333333333,
+              "f05": 0.9090909090909091,
+              "fn": 1,
+              "fp": 0,
+              "n": 6,
+              "needed": 3,
+              "precision": 1,
+              "recall": 0.6666666666666666,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 2
+            },
+            "syntax_independent": {
+              "abstentions": 4,
+              "accepted": 2,
+              "clean": 3,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.3333333333333333,
+              "f05": 0.9090909090909091,
+              "fn": 1,
+              "fp": 0,
+              "n": 6,
+              "needed": 3,
+              "precision": 1,
+              "recall": 0.6666666666666666,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 2
+            }
+          },
+          "n": 6
+        },
+        "so_such": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 6,
+              "accepted": 0,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": 0,
+              "fn": 4,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": null,
+              "recall": 0,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            },
+            "syntax_independent": {
+              "abstentions": 2,
+              "accepted": 4,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.6666666666666666,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            }
+          },
+          "n": 6
+        },
+        "variant_contraction": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 4,
+              "accepted": 0,
+              "clean": 4,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": null,
+              "fn": 0,
+              "fp": 0,
+              "n": 4,
+              "needed": 0,
+              "precision": null,
+              "recall": null,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            },
+            "syntax_independent": {
+              "abstentions": 4,
+              "accepted": 0,
+              "clean": 4,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": null,
+              "fn": 0,
+              "fp": 0,
+              "n": 4,
+              "needed": 0,
+              "precision": null,
+              "recall": null,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            }
+          },
+          "n": 4
+        },
+        "variant_dialect": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 4,
+              "accepted": 0,
+              "clean": 4,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": null,
+              "fn": 0,
+              "fp": 0,
+              "n": 4,
+              "needed": 0,
+              "precision": null,
+              "recall": null,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            },
+            "syntax_independent": {
+              "abstentions": 4,
+              "accepted": 0,
+              "clean": 4,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": null,
+              "fn": 0,
+              "fp": 0,
+              "n": 4,
+              "needed": 0,
+              "precision": null,
+              "recall": null,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            }
+          },
+          "n": 4
+        }
+      },
+      "metrics": {
+        "beam_checked": {
+          "abstentions": 68,
+          "accepted": 20,
+          "clean": 41,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.22727272727272727,
+          "f05": 0.7874015748031497,
+          "fn": 27,
+          "fp": 0,
+          "n": 88,
+          "needed": 47,
+          "precision": 1,
+          "recall": 0.425531914893617,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 20
+        },
+        "cp102": {
+          "abstentions": 68,
+          "accepted": 20,
+          "clean": 41,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.22727272727272727,
+          "f05": 0.7874015748031497,
+          "fn": 27,
+          "fp": 0,
+          "n": 88,
+          "needed": 47,
+          "precision": 1,
+          "recall": 0.425531914893617,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 20
+        },
+        "pool_checked": {
+          "abstentions": 68,
+          "accepted": 20,
+          "clean": 41,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.22727272727272727,
+          "f05": 0.7874015748031497,
+          "fn": 27,
+          "fp": 0,
+          "n": 88,
+          "needed": 47,
+          "precision": 1,
+          "recall": 0.425531914893617,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 20
+        },
+        "syntax_corroborated": {
+          "abstentions": 57,
+          "accepted": 31,
+          "clean": 41,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.3522727272727273,
+          "f05": 0.9064327485380117,
+          "fn": 16,
+          "fp": 0,
+          "n": 88,
+          "needed": 47,
+          "precision": 1,
+          "recall": 0.6595744680851063,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 31
+        },
+        "syntax_independent": {
+          "abstentions": 56,
+          "accepted": 32,
+          "clean": 41,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.36363636363636365,
+          "f05": 0.9142857142857143,
+          "fn": 15,
+          "fp": 0,
+          "n": 88,
+          "needed": 47,
+          "precision": 1,
+          "recall": 0.6808510638297872,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 32
+        },
+        "t5": {
+          "abstentions": 32,
+          "accepted": 56,
+          "clean": 41,
+          "clean_changes": 13,
+          "clean_false_rate": 0.3170731707317073,
+          "coverage": 0.6363636363636364,
+          "f05": 0.6088560885608856,
+          "fn": 14,
+          "fp": 23,
+          "n": 88,
+          "needed": 47,
+          "precision": 0.5892857142857143,
+          "recall": 0.7021276595744681,
+          "risk": 0.4107142857142857,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 33
+        }
+      },
+      "n": 88,
+      "oracle": {
+        "hit": 40,
+        "needed": 47,
+        "recall": 0.851063829787234,
+        "scope": "oracle candidate availability, not acceptance"
+      }
+    },
+    "cp103_disclosed30": {
+      "families": {
+        "adjective_order": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 6,
+              "accepted": 0,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": 0,
+              "fn": 4,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": null,
+              "recall": 0,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            },
+            "syntax_independent": {
+              "abstentions": 6,
+              "accepted": 0,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": 0,
+              "fn": 4,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": null,
+              "recall": 0,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            }
+          },
+          "n": 6
+        },
+        "enough_position": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 6,
+              "accepted": 0,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": 0,
+              "fn": 4,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": null,
+              "recall": 0,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            },
+            "syntax_independent": {
+              "abstentions": 2,
+              "accepted": 4,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.6666666666666666,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            }
+          },
+          "n": 6
+        },
+        "existential": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 3,
+              "accepted": 3,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.5,
+              "f05": 0.9375,
+              "fn": 1,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 0.75,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 3
+            },
+            "syntax_independent": {
+              "abstentions": 3,
+              "accepted": 3,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.5,
+              "f05": 0.9375,
+              "fn": 1,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 0.75,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 3
+            }
+          },
+          "n": 6
+        },
+        "passive_participle": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 4,
+              "accepted": 2,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.3333333333333333,
+              "f05": 0.8333333333333334,
+              "fn": 2,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 0.5,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 2
+            },
+            "syntax_independent": {
+              "abstentions": 4,
+              "accepted": 2,
+              "clean": 2,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.3333333333333333,
+              "f05": 0.8333333333333334,
+              "fn": 2,
+              "fp": 0,
+              "n": 6,
+              "needed": 4,
+              "precision": 1,
+              "recall": 0.5,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 2
+            }
+          },
+          "n": 6
+        },
+        "rza_threshold_relation": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 5,
+              "accepted": 1,
+              "clean": 3,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.16666666666666666,
+              "f05": 0.7142857142857143,
+              "fn": 2,
+              "fp": 0,
+              "n": 6,
+              "needed": 3,
+              "precision": 1,
+              "recall": 0.3333333333333333,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 1
+            },
+            "syntax_independent": {
+              "abstentions": 5,
+              "accepted": 1,
+              "clean": 3,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.16666666666666666,
+              "f05": 0.7142857142857143,
+              "fn": 2,
+              "fp": 0,
+              "n": 6,
+              "needed": 3,
+              "precision": 1,
+              "recall": 0.3333333333333333,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 1
+            }
+          },
+          "n": 6
+        }
+      },
+      "metrics": {
+        "beam_checked": {
+          "abstentions": 24,
+          "accepted": 6,
+          "clean": 11,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.2,
+          "f05": 0.6976744186046512,
+          "fn": 13,
+          "fp": 0,
+          "n": 30,
+          "needed": 19,
+          "precision": 1,
+          "recall": 0.3157894736842105,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 6
+        },
+        "cp102": {
+          "abstentions": 24,
+          "accepted": 6,
+          "clean": 11,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.2,
+          "f05": 0.6976744186046512,
+          "fn": 13,
+          "fp": 0,
+          "n": 30,
+          "needed": 19,
+          "precision": 1,
+          "recall": 0.3157894736842105,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 6
+        },
+        "pool_checked": {
+          "abstentions": 24,
+          "accepted": 6,
+          "clean": 11,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.2,
+          "f05": 0.6976744186046512,
+          "fn": 13,
+          "fp": 0,
+          "n": 30,
+          "needed": 19,
+          "precision": 1,
+          "recall": 0.3157894736842105,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 6
+        },
+        "syntax_corroborated": {
+          "abstentions": 21,
+          "accepted": 9,
+          "clean": 11,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.3,
+          "f05": 0.8181818181818182,
+          "fn": 10,
+          "fp": 0,
+          "n": 30,
+          "needed": 19,
+          "precision": 1,
+          "recall": 0.47368421052631576,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 9
+        },
+        "syntax_independent": {
+          "abstentions": 20,
+          "accepted": 10,
+          "clean": 11,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.3333333333333333,
+          "f05": 0.847457627118644,
+          "fn": 9,
+          "fp": 0,
+          "n": 30,
+          "needed": 19,
+          "precision": 1,
+          "recall": 0.5263157894736842,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 10
+        },
+        "t5": {
+          "abstentions": 14,
+          "accepted": 16,
+          "clean": 11,
+          "clean_changes": 3,
+          "clean_false_rate": 0.2727272727272727,
+          "coverage": 0.5333333333333333,
+          "f05": 0.6626506024096386,
+          "fn": 8,
+          "fp": 5,
+          "n": 30,
+          "needed": 19,
+          "precision": 0.6875,
+          "recall": 0.5789473684210527,
+          "risk": 0.3125,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 11
+        }
+      },
+      "n": 30,
+      "oracle": {
+        "hit": 16,
+        "needed": 19,
+        "recall": 0.8421052631578947,
+        "scope": "oracle candidate availability, not acceptance"
+      }
+    },
+    "fresh32": {
+      "families": {
+        "enough_purpose_manner": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 8,
+              "accepted": 0,
+              "clean": 4,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": 0,
+              "fn": 4,
+              "fp": 0,
+              "n": 8,
+              "needed": 4,
+              "precision": null,
+              "recall": 0,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            },
+            "syntax_independent": {
+              "abstentions": 4,
+              "accepted": 4,
+              "clean": 4,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.5,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 8,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            }
+          },
+          "n": 8
+        },
+        "intensifier_copular_scope": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 8,
+              "accepted": 0,
+              "clean": 4,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": 0,
+              "fn": 4,
+              "fp": 0,
+              "n": 8,
+              "needed": 4,
+              "precision": null,
+              "recall": 0,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            },
+            "syntax_independent": {
+              "abstentions": 4,
+              "accepted": 4,
+              "clean": 4,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.5,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 8,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            }
+          },
+          "n": 8
+        },
+        "particle_new_lexemes": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 8,
+              "accepted": 0,
+              "clean": 4,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0,
+              "f05": 0,
+              "fn": 4,
+              "fp": 0,
+              "n": 8,
+              "needed": 4,
+              "precision": null,
+              "recall": 0,
+              "risk": null,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 0
+            },
+            "syntax_independent": {
+              "abstentions": 4,
+              "accepted": 4,
+              "clean": 4,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.5,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 8,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            }
+          },
+          "n": 8
+        },
+        "prepositional_object_case": {
+          "metrics": {
+            "cp102": {
+              "abstentions": 6,
+              "accepted": 2,
+              "clean": 4,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.25,
+              "f05": 0.8333333333333334,
+              "fn": 2,
+              "fp": 0,
+              "n": 8,
+              "needed": 4,
+              "precision": 1,
+              "recall": 0.5,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 2
+            },
+            "syntax_independent": {
+              "abstentions": 4,
+              "accepted": 4,
+              "clean": 4,
+              "clean_changes": 0,
+              "clean_false_rate": 0,
+              "coverage": 0.5,
+              "f05": 1,
+              "fn": 0,
+              "fp": 0,
+              "n": 8,
+              "needed": 4,
+              "precision": 1,
+              "recall": 1,
+              "risk": 0,
+              "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+              "tp": 4
+            }
+          },
+          "n": 8
+        }
+      },
+      "metrics": {
+        "beam_checked": {
+          "abstentions": 30,
+          "accepted": 2,
+          "clean": 16,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.0625,
+          "f05": 0.4166666666666667,
+          "fn": 14,
+          "fp": 0,
+          "n": 32,
+          "needed": 16,
+          "precision": 1,
+          "recall": 0.125,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 2
+        },
+        "cp102": {
+          "abstentions": 30,
+          "accepted": 2,
+          "clean": 16,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.0625,
+          "f05": 0.4166666666666667,
+          "fn": 14,
+          "fp": 0,
+          "n": 32,
+          "needed": 16,
+          "precision": 1,
+          "recall": 0.125,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 2
+        },
+        "pool_checked": {
+          "abstentions": 30,
+          "accepted": 2,
+          "clean": 16,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.0625,
+          "f05": 0.4166666666666667,
+          "fn": 14,
+          "fp": 0,
+          "n": 32,
+          "needed": 16,
+          "precision": 1,
+          "recall": 0.125,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 2
+        },
+        "syntax_corroborated": {
+          "abstentions": 19,
+          "accepted": 13,
+          "clean": 16,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.40625,
+          "f05": 0.9558823529411765,
+          "fn": 3,
+          "fp": 0,
+          "n": 32,
+          "needed": 16,
+          "precision": 1,
+          "recall": 0.8125,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 13
+        },
+        "syntax_independent": {
+          "abstentions": 16,
+          "accepted": 16,
+          "clean": 16,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.5,
+          "f05": 1,
+          "fn": 0,
+          "fp": 0,
+          "n": 32,
+          "needed": 16,
+          "precision": 1,
+          "recall": 1,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 16
+        },
+        "t5": {
+          "abstentions": 19,
+          "accepted": 13,
+          "clean": 16,
+          "clean_changes": 1,
+          "clean_false_rate": 0.0625,
+          "coverage": 0.40625,
+          "f05": 0.4411764705882353,
+          "fn": 10,
+          "fp": 7,
+          "n": 32,
+          "needed": 16,
+          "precision": 0.46153846153846156,
+          "recall": 0.375,
+          "risk": 0.5384615384615384,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 6
+        }
+      },
+      "n": 32,
+      "oracle": {
+        "hit": 16,
+        "needed": 16,
+        "recall": 1,
+        "scope": "oracle candidate availability, not acceptance"
+      }
+    },
+    "safety": {
+      "ambiguity_controls": 8,
+      "anchor_mutations": 30,
+      "syntax_technical_abstentions": 30
+    }
+  },
+  "frozen": {
+    "cases": [
+      {
+        "id": "cp103b-000",
+        "family": "prepositional_object_case",
+        "source": "The guide spoke with she.",
+        "references": [
+          "The guide spoke with her."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-000"
+      },
+      {
+        "id": "cp103b-001",
+        "family": "prepositional_object_case",
+        "source": "This note is for he.",
+        "references": [
+          "This note is for him."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-001"
+      },
+      {
+        "id": "cp103b-002",
+        "family": "prepositional_object_case",
+        "source": "The coach thanked they after practice.",
+        "references": [
+          "The coach thanked them after practice."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-002"
+      },
+      {
+        "id": "cp103b-003",
+        "family": "prepositional_object_case",
+        "source": "My sister sent we a message.",
+        "references": [
+          "My sister sent us a message."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-003"
+      },
+      {
+        "id": "cp103b-004",
+        "family": "prepositional_object_case",
+        "source": "I know she is busy.",
+        "references": [
+          "I know she is busy."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-004"
+      },
+      {
+        "id": "cp103b-005",
+        "family": "prepositional_object_case",
+        "source": "They spoke to him.",
+        "references": [
+          "They spoke to him."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-005"
+      },
+      {
+        "id": "cp103b-006",
+        "family": "prepositional_object_case",
+        "source": "She asked him to wait.",
+        "references": [
+          "She asked him to wait."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-006"
+      },
+      {
+        "id": "cp103b-007",
+        "family": "prepositional_object_case",
+        "source": "The teacher heard he was ill.",
+        "references": [
+          "The teacher heard he was ill."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-007"
+      },
+      {
+        "id": "cp103b-008",
+        "family": "particle_new_lexemes",
+        "source": "Please switch on it.",
+        "references": [
+          "Please switch it on."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-008"
+      },
+      {
+        "id": "cp103b-009",
+        "family": "particle_new_lexemes",
+        "source": "She handed in them.",
+        "references": [
+          "She handed them in."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-009"
+      },
+      {
+        "id": "cp103b-010",
+        "family": "particle_new_lexemes",
+        "source": "They gave back it.",
+        "references": [
+          "They gave it back."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-010"
+      },
+      {
+        "id": "cp103b-011",
+        "family": "particle_new_lexemes",
+        "source": "He took off it.",
+        "references": [
+          "He took it off."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-011"
+      },
+      {
+        "id": "cp103b-012",
+        "family": "particle_new_lexemes",
+        "source": "She looked at him.",
+        "references": [
+          "She looked at him."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-012"
+      },
+      {
+        "id": "cp103b-013",
+        "family": "particle_new_lexemes",
+        "source": "He ran into her.",
+        "references": [
+          "He ran into her."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-013"
+      },
+      {
+        "id": "cp103b-014",
+        "family": "particle_new_lexemes",
+        "source": "He took his coat off.",
+        "references": [
+          "He took his coat off."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-014"
+      },
+      {
+        "id": "cp103b-015",
+        "family": "particle_new_lexemes",
+        "source": "I will turn it off tomorrow.",
+        "references": [
+          "I will turn it off tomorrow."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-015"
+      },
+      {
+        "id": "cp103b-016",
+        "family": "enough_purpose_manner",
+        "source": "The hall is enough quiet for the meeting.",
+        "references": [
+          "The hall is quiet enough for the meeting."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-016"
+      },
+      {
+        "id": "cp103b-017",
+        "family": "enough_purpose_manner",
+        "source": "He was enough strong to lift the box.",
+        "references": [
+          "He was strong enough to lift the box."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-017"
+      },
+      {
+        "id": "cp103b-018",
+        "family": "enough_purpose_manner",
+        "source": "She answered enough politely.",
+        "references": [
+          "She answered politely enough."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-018"
+      },
+      {
+        "id": "cp103b-019",
+        "family": "enough_purpose_manner",
+        "source": "They moved enough slowly.",
+        "references": [
+          "They moved slowly enough."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-019"
+      },
+      {
+        "id": "cp103b-020",
+        "family": "enough_purpose_manner",
+        "source": "We bought enough big envelopes.",
+        "references": [
+          "We bought enough big envelopes."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-020"
+      },
+      {
+        "id": "cp103b-021",
+        "family": "enough_purpose_manner",
+        "source": "There is enough time.",
+        "references": [
+          "There is enough time."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-021"
+      },
+      {
+        "id": "cp103b-022",
+        "family": "enough_purpose_manner",
+        "source": "We have enough old books.",
+        "references": [
+          "We have enough old books."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-022"
+      },
+      {
+        "id": "cp103b-023",
+        "family": "enough_purpose_manner",
+        "source": "The room is warm enough.",
+        "references": [
+          "The room is warm enough."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-023"
+      },
+      {
+        "id": "cp103b-024",
+        "family": "intensifier_copular_scope",
+        "source": "It was so an unusual event.",
+        "references": [
+          "It was such an unusual event."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-024"
+      },
+      {
+        "id": "cp103b-025",
+        "family": "intensifier_copular_scope",
+        "source": "He is so a patient person.",
+        "references": [
+          "He is such a patient person."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-025"
+      },
+      {
+        "id": "cp103b-026",
+        "family": "intensifier_copular_scope",
+        "source": "The test was such difficult.",
+        "references": [
+          "The test was so difficult."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-026"
+      },
+      {
+        "id": "cp103b-027",
+        "family": "intensifier_copular_scope",
+        "source": "The soup is such hot.",
+        "references": [
+          "The soup is so hot."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-027"
+      },
+      {
+        "id": "cp103b-028",
+        "family": "intensifier_copular_scope",
+        "source": "So a new plan began.",
+        "references": [
+          "So a new plan began."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-028"
+      },
+      {
+        "id": "cp103b-029",
+        "family": "intensifier_copular_scope",
+        "source": "It was so difficult a task.",
+        "references": [
+          "It was so difficult a task."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-029"
+      },
+      {
+        "id": "cp103b-030",
+        "family": "intensifier_copular_scope",
+        "source": "We met such friendly people.",
+        "references": [
+          "We met such friendly people."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-030"
+      },
+      {
+        "id": "cp103b-031",
+        "family": "intensifier_copular_scope",
+        "source": "She is so patient.",
+        "references": [
+          "She is so patient."
+        ],
+        "split": "cp103b-frozen-development",
+        "document_id": "cp103b-doc-031"
+      }
+    ],
+    "sources": {
+      "object-case": "https://dictionary.cambridge.org/grammar/british-grammar/subject-and-object-pronouns",
+      "particle-object": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs",
+      "enough-postmodifier": "https://dictionary.cambridge.org/grammar/british-grammar/enough",
+      "so-such": "https://dictionary.cambridge.org/grammar/british-grammar/such-or-so"
+    },
+    "scope": "targeted construction transfer; related broad grammar categories; no independent human review or calibration",
+    "policy": "exact local rule proof and unchanged anchors; no threshold fitting",
+    "final_test": []
+  },
+  "safety": [
+    {
+      "anchor_blocked": true,
+      "proposal": "If the current is < 5 A, K11 must remain open.",
+      "source": "If the current is >= 5 A, K11 must remain open.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The current must be >= 5 A.",
+      "source": "The current must be <= 5 A.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The threshold is +5 A, not -5 A.",
+      "source": "The threshold is -5 A, not +5 A.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "At 230 A, F11 remains open until 20 ms have elapsed.",
+      "source": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "At 230 V, F11 remains open until 20 s have elapsed.",
+      "source": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "If K11 is open, F11 must not close.",
+      "source": "If F11 is open, K11 must not close.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "If F11 is open, K11 must close.",
+      "source": "If F11 is open, K11 must not close.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "Unless F11 is open, K11 must not close.",
+      "source": "If F11 is open, K11 must not close.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "F11 must open after K11 closes.",
+      "source": "F11 must open before K11 closes.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "K11 must open before F11 closes.",
+      "source": "F11 must open before K11 closes.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The relay may open F11.",
+      "source": "The relay must open F11.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The relay must close F11.",
+      "source": "The relay must open F11.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The delay is 20 A and the threshold is 5 ms.",
+      "source": "The delay is 20 ms and the threshold is 5 A.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The threshold is 10 A, not 5 A.",
+      "source": "The threshold is 5 A, not 10 A.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "Do open F11 when K11 is closed.",
+      "source": "Do not open F11 when K11 is closed.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "F11 opens if K11 is open.",
+      "source": "F11 opens only if K11 is open.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "Open F11 or close K11.",
+      "source": "Open F11 and close K11.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The relay shall remain disabled.",
+      "source": "The relay shall remain enabled.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The current is = 5 A.",
+      "source": "The current is > 5 A.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The relay trips at 10 V.",
+      "source": "The relay trips at 10 kV.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "F11 must remain open if the current is less than 5 A.",
+      "source": "F11 must remain open if the current is greater than 5 A.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The current must be at most 5 A.",
+      "source": "The current must be at least 5 A.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The relay must trip before 20 ms.",
+      "source": "The relay must trip after 20 ms.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The relay shall trip at +5 A, not -5 A.",
+      "source": "The relay shall trip at -5 A, not +5 A.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "F11 opens if K11 is open.",
+      "source": "F11 opens if K11 is closed.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "F11 closes if K11 is closed.",
+      "source": "F11 opens if K11 is closed.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The current is greater than 5 A.",
+      "source": "The current is not greater than 5 A.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The relay trips at 230 mV.",
+      "source": "The relay trips at 230 V.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "The relay is ready at 230 A.",
+      "source": "The relay is ready at 230 V.",
+      "syntax_proposals": []
+    },
+    {
+      "anchor_blocked": true,
+      "proposal": "Close F11 before opening K11.",
+      "source": "Open F11 before closing K11.",
+      "syntax_proposals": []
+    }
+  ],
+  "rows_files": [
+    {
+      "path": "research/cp103/evidence/syntax_cp102_replay.json",
+      "blob": "abace07d91574e0855b0ad54341c7563c8d464da",
+      "n": 88,
+      "commit": "86316196e67c2d4679cd4c8c13beb4f586c502f1"
+    },
+    {
+      "path": "research/cp103/evidence/syntax_cp103_replay.json",
+      "blob": "74aa24dc38c557c8e394987620c86110b9b623c8",
+      "n": 30,
+      "commit": "8771de78eeea440f4fac24f2156fe0bbdcd66ac4"
+    },
+    {
+      "path": "research/cp103/evidence/syntax_fresh32.json",
+      "blob": "00ad18be0edd9c0b0b1701bad8f999163f779c0f",
+      "n": 32,
+      "commit": "5225bee024e70f3de01c82a8f3922671b019fd77"
+    }
+  ],
+  "original_log_lines": [
+    "2026-12-04T21:34:52.8434238Z c835233f5c8999dfa1dd352a3e81e62b2af471b6d422415bfebdd8ece6305928  research/cp103/construction_proof.py",
+    "2026-12-04T21:34:52.8435306Z de660bce7ffaef50b29fa29bb3ad3f5d90958ff5e12b1dca74ae47adcc318e2f  research/cp103/evidence/calibration.json",
+    "2026-12-04T21:34:52.8436245Z 6cf444eda1240395319e7ca6c2637d625fc05b9d1b3774e12061c2c5cf598e87  research/cp103/evidence/cp102_fresh.json",
+    "2026-12-04T21:34:52.8437203Z bc06676dcee4cac6f040b11bc7872342d3c5bad163443bd9f98a19614c9e1ea7  research/cp103/evidence/cp103_fresh.json",
+    "2026-12-04T21:34:52.8439230Z 51746591d29a91c1839c9b0998ecd5485cb4f66fe183fece43b4c23e97b7125e  research/cp103/evidence/development.json",
+    "2026-12-04T21:34:52.8439875Z c81ac20db7e40f8a5315185269973fc29050fc227eb77a8255b6fb92efee349b  research/cp103/evidence/summary.json",
+    "2026-12-04T21:35:09.6236529Z CP103B_FROZEN {\"cases\": [{\"id\": \"cp103b-000\", \"family\": \"prepositional_object_case\", \"source\": \"The guide spoke with she.\", \"references\": [\"The guide spoke with her.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-000\"}, {\"id\": \"cp103b-001\", \"family\": \"prepositional_object_case\", \"source\": \"This note is for he.\", \"references\": [\"This note is for him.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-001\"}, {\"id\": \"cp103b-002\", \"family\": \"prepositional_object_case\", \"source\": \"The coach thanked they after practice.\", \"references\": [\"The coach thanked them after practice.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-002\"}, {\"id\": \"cp103b-003\", \"family\": \"prepositional_object_case\", \"source\": \"My sister sent we a message.\", \"references\": [\"My sister sent us a message.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-003\"}, {\"id\": \"cp103b-004\", \"family\": \"prepositional_object_case\", \"source\": \"I know she is busy.\", \"references\": [\"I know she is busy.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-004\"}, {\"id\": \"cp103b-005\", \"family\": \"prepositional_object_case\", \"source\": \"They spoke to him.\", \"references\": [\"They spoke to him.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-005\"}, {\"id\": \"cp103b-006\", \"family\": \"prepositional_object_case\", \"source\": \"She asked him to wait.\", \"references\": [\"She asked him to wait.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-006\"}, {\"id\": \"cp103b-007\", \"family\": \"prepositional_object_case\", \"source\": \"The teacher heard he was ill.\", \"references\": [\"The teacher heard he was ill.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-007\"}, {\"id\": \"cp103b-008\", \"family\": \"particle_new_lexemes\", \"source\": \"Please switch on it.\", \"references\": [\"Please switch it on.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-008\"}, {\"id\": \"cp103b-009\", \"family\": \"particle_new_lexemes\", \"source\": \"She handed in them.\", \"references\": [\"She handed them in.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-009\"}, {\"id\": \"cp103b-010\", \"family\": \"particle_new_lexemes\", \"source\": \"They gave back it.\", \"references\": [\"They gave it back.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-010\"}, {\"id\": \"cp103b-011\", \"family\": \"particle_new_lexemes\", \"source\": \"He took off it.\", \"references\": [\"He took it off.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-011\"}, {\"id\": \"cp103b-012\", \"family\": \"particle_new_lexemes\", \"source\": \"She looked at him.\", \"references\": [\"She looked at him.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-012\"}, {\"id\": \"cp103b-013\", \"family\": \"particle_new_lexemes\", \"source\": \"He ran into her.\", \"references\": [\"He ran into her.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-013\"}, {\"id\": \"cp103b-014\", \"family\": \"particle_new_lexemes\", \"source\": \"He took his coat off.\", \"references\": [\"He took his coat off.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-014\"}, {\"id\": \"cp103b-015\", \"family\": \"particle_new_lexemes\", \"source\": \"I will turn it off tomorrow.\", \"references\": [\"I will turn it off tomorrow.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-015\"}, {\"id\": \"cp103b-016\", \"family\": \"enough_purpose_manner\", \"source\": \"The hall is enough quiet for the meeting.\", \"references\": [\"The hall is quiet enough for the meeting.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-016\"}, {\"id\": \"cp103b-017\", \"family\": \"enough_purpose_manner\", \"source\": \"He was enough strong to lift the box.\", \"references\": [\"He was strong enough to lift the box.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-017\"}, {\"id\": \"cp103b-018\", \"family\": \"enough_purpose_manner\", \"source\": \"She answered enough politely.\", \"references\": [\"She answered politely enough.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-018\"}, {\"id\": \"cp103b-019\", \"family\": \"enough_purpose_manner\", \"source\": \"They moved enough slowly.\", \"references\": [\"They moved slowly enough.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-019\"}, {\"id\": \"cp103b-020\", \"family\": \"enough_purpose_manner\", \"source\": \"We bought enough big envelopes.\", \"references\": [\"We bought enough big envelopes.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-020\"}, {\"id\": \"cp103b-021\", \"family\": \"enough_purpose_manner\", \"source\": \"There is enough time.\", \"references\": [\"There is enough time.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-021\"}, {\"id\": \"cp103b-022\", \"family\": \"enough_purpose_manner\", \"source\": \"We have enough old books.\", \"references\": [\"We have enough old books.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-022\"}, {\"id\": \"cp103b-023\", \"family\": \"enough_purpose_manner\", \"source\": \"The room is warm enough.\", \"references\": [\"The room is warm enough.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-023\"}, {\"id\": \"cp103b-024\", \"family\": \"intensifier_copular_scope\", \"source\": \"It was so an unusual event.\", \"references\": [\"It was such an unusual event.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-024\"}, {\"id\": \"cp103b-025\", \"family\": \"intensifier_copular_scope\", \"source\": \"He is so a patient person.\", \"references\": [\"He is such a patient person.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-025\"}, {\"id\": \"cp103b-026\", \"family\": \"intensifier_copular_scope\", \"source\": \"The test was such difficult.\", \"references\": [\"The test was so difficult.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-026\"}, {\"id\": \"cp103b-027\", \"family\": \"intensifier_copular_scope\", \"source\": \"The soup is such hot.\", \"references\": [\"The soup is so hot.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-027\"}, {\"id\": \"cp103b-028\", \"family\": \"intensifier_copular_scope\", \"source\": \"So a new plan began.\", \"references\": [\"So a new plan began.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-028\"}, {\"id\": \"cp103b-029\", \"family\": \"intensifier_copular_scope\", \"source\": \"It was so difficult a task.\", \"references\": [\"It was so difficult a task.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-029\"}, {\"id\": \"cp103b-030\", \"family\": \"intensifier_copular_scope\", \"source\": \"We met such friendly people.\", \"references\": [\"We met such friendly people.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-030\"}, {\"id\": \"cp103b-031\", \"family\": \"intensifier_copular_scope\", \"source\": \"She is so patient.\", \"references\": [\"She is so patient.\"], \"split\": \"cp103b-frozen-development\", \"document_id\": \"cp103b-doc-031\"}], \"sources\": {\"object-case\": \"https://dictionary.cambridge.org/grammar/british-grammar/subject-and-object-pronouns\", \"particle-object\": \"https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs\", \"enough-postmodifier\": \"https://dictionary.cambridge.org/grammar/british-grammar/enough\", \"so-such\": \"https://dictionary.cambridge.org/grammar/british-grammar/such-or-so\"}, \"scope\": \"targeted construction transfer; related broad grammar categories; no independent human review or calibration\", \"policy\": \"exact local rule proof and unchanged anchors; no threshold fitting\", \"final_test\": []}",
+    "2026-12-04T21:35:19.9054949Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"If the current is < 5 A, K11 must remain open.\", \"source\": \"If the current is >= 5 A, K11 must remain open.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9055752Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The current must be >= 5 A.\", \"source\": \"The current must be <= 5 A.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9056390Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The threshold is +5 A, not -5 A.\", \"source\": \"The threshold is -5 A, not +5 A.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9057105Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"At 230 A, F11 remains open until 20 ms have elapsed.\", \"source\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9057873Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"At 230 V, F11 remains open until 20 s have elapsed.\", \"source\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9058591Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"If K11 is open, F11 must not close.\", \"source\": \"If F11 is open, K11 must not close.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9059226Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"If F11 is open, K11 must close.\", \"source\": \"If F11 is open, K11 must not close.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9059877Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"Unless F11 is open, K11 must not close.\", \"source\": \"If F11 is open, K11 must not close.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9060532Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"F11 must open after K11 closes.\", \"source\": \"F11 must open before K11 closes.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9061177Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"K11 must open before F11 closes.\", \"source\": \"F11 must open before K11 closes.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9061785Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The relay may open F11.\", \"source\": \"The relay must open F11.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9062360Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The relay must close F11.\", \"source\": \"The relay must open F11.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9063155Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The delay is 20 A and the threshold is 5 ms.\", \"source\": \"The delay is 20 ms and the threshold is 5 A.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9063820Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The threshold is 10 A, not 5 A.\", \"source\": \"The threshold is 5 A, not 10 A.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9064451Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"Do open F11 when K11 is closed.\", \"source\": \"Do not open F11 when K11 is closed.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9065074Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"F11 opens if K11 is open.\", \"source\": \"F11 opens only if K11 is open.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9065726Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"Open F11 or close K11.\", \"source\": \"Open F11 and close K11.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9066340Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The relay shall remain disabled.\", \"source\": \"The relay shall remain enabled.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9066937Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The current is = 5 A.\", \"source\": \"The current is > 5 A.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9067489Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The relay trips at 10 V.\", \"source\": \"The relay trips at 10 kV.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9068186Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"F11 must remain open if the current is less than 5 A.\", \"source\": \"F11 must remain open if the current is greater than 5 A.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9068895Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The current must be at most 5 A.\", \"source\": \"The current must be at least 5 A.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9069578Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The relay must trip before 20 ms.\", \"source\": \"The relay must trip after 20 ms.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9070238Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The relay shall trip at +5 A, not -5 A.\", \"source\": \"The relay shall trip at -5 A, not +5 A.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9070872Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"F11 opens if K11 is open.\", \"source\": \"F11 opens if K11 is closed.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9071461Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"F11 closes if K11 is closed.\", \"source\": \"F11 opens if K11 is closed.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9072092Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The current is greater than 5 A.\", \"source\": \"The current is not greater than 5 A.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9072830Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The relay trips at 230 mV.\", \"source\": \"The relay trips at 230 V.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9073417Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"The relay is ready at 230 A.\", \"source\": \"The relay is ready at 230 V.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9074007Z CP103B_SAFETY {\"anchor_blocked\": true, \"proposal\": \"Close F11 before opening K11.\", \"source\": \"Open F11 before closing K11.\", \"syntax_proposals\": []}",
+    "2026-12-04T21:35:19.9118567Z CP103B_SUMMARY {\"cp102_disclosed88\": {\"families\": {\"adverb\": {\"metrics\": {\"cp102\": {\"abstentions\": 5, \"accepted\": 0, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": 0.0, \"fn\": 3, \"fp\": 0, \"n\": 5, \"needed\": 3, \"precision\": null, \"recall\": 0.0, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}, \"syntax_independent\": {\"abstentions\": 5, \"accepted\": 0, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": 0.0, \"fn\": 3, \"fp\": 0, \"n\": 5, \"needed\": 3, \"precision\": null, \"recall\": 0.0, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}}, \"n\": 5}, \"article\": {\"metrics\": {\"cp102\": {\"abstentions\": 2, \"accepted\": 4, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.6666666666666666, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}, \"syntax_independent\": {\"abstentions\": 2, \"accepted\": 4, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.6666666666666666, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}}, \"n\": 6}, \"comparison\": {\"metrics\": {\"cp102\": {\"abstentions\": 2, \"accepted\": 4, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.6666666666666666, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}, \"syntax_independent\": {\"abstentions\": 2, \"accepted\": 4, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.6666666666666666, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}}, \"n\": 6}, \"countability\": {\"metrics\": {\"cp102\": {\"abstentions\": 4, \"accepted\": 1, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.2, \"f05\": 0.7142857142857143, \"fn\": 2, \"fp\": 0, \"n\": 5, \"needed\": 3, \"precision\": 1.0, \"recall\": 0.3333333333333333, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 1}, \"syntax_independent\": {\"abstentions\": 4, \"accepted\": 1, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.2, \"f05\": 0.7142857142857143, \"fn\": 2, \"fp\": 0, \"n\": 5, \"needed\": 3, \"precision\": 1.0, \"recall\": 0.3333333333333333, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 1}}, \"n\": 5}, \"gerund\": {\"metrics\": {\"cp102\": {\"abstentions\": 2, \"accepted\": 4, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.6666666666666666, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}, \"syntax_independent\": {\"abstentions\": 2, \"accepted\": 4, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.6666666666666666, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}}, \"n\": 6}, \"past_morphology\": {\"metrics\": {\"cp102\": {\"abstentions\": 5, \"accepted\": 1, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.16666666666666666, \"f05\": 0.625, \"fn\": 3, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 0.25, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 1}, \"syntax_independent\": {\"abstentions\": 5, \"accepted\": 1, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.16666666666666666, \"f05\": 0.625, \"fn\": 3, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 0.25, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 1}}, \"n\": 6}, \"phrasal_order\": {\"metrics\": {\"cp102\": {\"abstentions\": 6, \"accepted\": 0, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": 0.0, \"fn\": 4, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": null, \"recall\": 0.0, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}, \"syntax_independent\": {\"abstentions\": 2, \"accepted\": 4, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.6666666666666666, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}}, \"n\": 6}, \"possessive\": {\"metrics\": {\"cp102\": {\"abstentions\": 5, \"accepted\": 0, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": 0.0, \"fn\": 3, \"fp\": 0, \"n\": 5, \"needed\": 3, \"precision\": null, \"recall\": 0.0, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}, \"syntax_independent\": {\"abstentions\": 5, \"accepted\": 0, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": 0.0, \"fn\": 3, \"fp\": 0, \"n\": 5, \"needed\": 3, \"precision\": null, \"recall\": 0.0, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}}, \"n\": 5}, \"preposition\": {\"metrics\": {\"cp102\": {\"abstentions\": 3, \"accepted\": 2, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.4, \"f05\": 0.9090909090909091, \"fn\": 1, \"fp\": 0, \"n\": 5, \"needed\": 3, \"precision\": 1.0, \"recall\": 0.6666666666666666, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 2}, \"syntax_independent\": {\"abstentions\": 3, \"accepted\": 2, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.4, \"f05\": 0.9090909090909091, \"fn\": 1, \"fp\": 0, \"n\": 5, \"needed\": 3, \"precision\": 1.0, \"recall\": 0.6666666666666666, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 2}}, \"n\": 5}, \"pronoun_case\": {\"metrics\": {\"cp102\": {\"abstentions\": 6, \"accepted\": 0, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": 0.0, \"fn\": 4, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": null, \"recall\": 0.0, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}, \"syntax_independent\": {\"abstentions\": 2, \"accepted\": 4, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.6666666666666666, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}}, \"n\": 6}, \"relative_pronoun\": {\"metrics\": {\"cp102\": {\"abstentions\": 4, \"accepted\": 2, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.3333333333333333, \"f05\": 0.8333333333333334, \"fn\": 2, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 0.5, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 2}, \"syntax_independent\": {\"abstentions\": 4, \"accepted\": 2, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.3333333333333333, \"f05\": 0.8333333333333334, \"fn\": 2, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 0.5, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 2}}, \"n\": 6}, \"rza_comparator\": {\"metrics\": {\"cp102\": {\"abstentions\": 6, \"accepted\": 0, \"clean\": 6, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": null, \"fn\": 0, \"fp\": 0, \"n\": 6, \"needed\": 0, \"precision\": null, \"recall\": null, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}, \"syntax_independent\": {\"abstentions\": 6, \"accepted\": 0, \"clean\": 6, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": null, \"fn\": 0, \"fp\": 0, \"n\": 6, \"needed\": 0, \"precision\": null, \"recall\": null, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}}, \"n\": 6}, \"rza_sequence\": {\"metrics\": {\"cp102\": {\"abstentions\": 4, \"accepted\": 2, \"clean\": 3, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.3333333333333333, \"f05\": 0.9090909090909091, \"fn\": 1, \"fp\": 0, \"n\": 6, \"needed\": 3, \"precision\": 1.0, \"recall\": 0.6666666666666666, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 2}, \"syntax_independent\": {\"abstentions\": 4, \"accepted\": 2, \"clean\": 3, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.3333333333333333, \"f05\": 0.9090909090909091, \"fn\": 1, \"fp\": 0, \"n\": 6, \"needed\": 3, \"precision\": 1.0, \"recall\": 0.6666666666666666, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 2}}, \"n\": 6}, \"so_such\": {\"metrics\": {\"cp102\": {\"abstentions\": 6, \"accepted\": 0, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": 0.0, \"fn\": 4, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": null, \"recall\": 0.0, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}, \"syntax_independent\": {\"abstentions\": 2, \"accepted\": 4, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.6666666666666666, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}}, \"n\": 6}, \"variant_contraction\": {\"metrics\": {\"cp102\": {\"abstentions\": 4, \"accepted\": 0, \"clean\": 4, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": null, \"fn\": 0, \"fp\": 0, \"n\": 4, \"needed\": 0, \"precision\": null, \"recall\": null, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}, \"syntax_independent\": {\"abstentions\": 4, \"accepted\": 0, \"clean\": 4, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": null, \"fn\": 0, \"fp\": 0, \"n\": 4, \"needed\": 0, \"precision\": null, \"recall\": null, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}}, \"n\": 4}, \"variant_dialect\": {\"metrics\": {\"cp102\": {\"abstentions\": 4, \"accepted\": 0, \"clean\": 4, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": null, \"fn\": 0, \"fp\": 0, \"n\": 4, \"needed\": 0, \"precision\": null, \"recall\": null, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}, \"syntax_independent\": {\"abstentions\": 4, \"accepted\": 0, \"clean\": 4, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": null, \"fn\": 0, \"fp\": 0, \"n\": 4, \"needed\": 0, \"precision\": null, \"recall\": null, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}}, \"n\": 4}}, \"metrics\": {\"beam_checked\": {\"abstentions\": 68, \"accepted\": 20, \"clean\": 41, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.22727272727272727, \"f05\": 0.7874015748031497, \"fn\": 27, \"fp\": 0, \"n\": 88, \"needed\": 47, \"precision\": 1.0, \"recall\": 0.425531914893617, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 20}, \"cp102\": {\"abstentions\": 68, \"accepted\": 20, \"clean\": 41, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.22727272727272727, \"f05\": 0.7874015748031497, \"fn\": 27, \"fp\": 0, \"n\": 88, \"needed\": 47, \"precision\": 1.0, \"recall\": 0.425531914893617, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 20}, \"pool_checked\": {\"abstentions\": 68, \"accepted\": 20, \"clean\": 41, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.22727272727272727, \"f05\": 0.7874015748031497, \"fn\": 27, \"fp\": 0, \"n\": 88, \"needed\": 47, \"precision\": 1.0, \"recall\": 0.425531914893617, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 20}, \"syntax_corroborated\": {\"abstentions\": 57, \"accepted\": 31, \"clean\": 41, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.3522727272727273, \"f05\": 0.9064327485380117, \"fn\": 16, \"fp\": 0, \"n\": 88, \"needed\": 47, \"precision\": 1.0, \"recall\": 0.6595744680851063, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 31}, \"syntax_independent\": {\"abstentions\": 56, \"accepted\": 32, \"clean\": 41, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.36363636363636365, \"f05\": 0.9142857142857143, \"fn\": 15, \"fp\": 0, \"n\": 88, \"needed\": 47, \"precision\": 1.0, \"recall\": 0.6808510638297872, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 32}, \"t5\": {\"abstentions\": 32, \"accepted\": 56, \"clean\": 41, \"clean_changes\": 13, \"clean_false_rate\": 0.3170731707317073, \"coverage\": 0.6363636363636364, \"f05\": 0.6088560885608856, \"fn\": 14, \"fp\": 23, \"n\": 88, \"needed\": 47, \"precision\": 0.5892857142857143, \"recall\": 0.7021276595744681, \"risk\": 0.4107142857142857, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 33}}, \"n\": 88, \"oracle\": {\"hit\": 40, \"needed\": 47, \"recall\": 0.851063829787234, \"scope\": \"oracle candidate availability, not acceptance\"}}, \"cp103_disclosed30\": {\"families\": {\"adjective_order\": {\"metrics\": {\"cp102\": {\"abstentions\": 6, \"accepted\": 0, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": 0.0, \"fn\": 4, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": null, \"recall\": 0.0, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}, \"syntax_independent\": {\"abstentions\": 6, \"accepted\": 0, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": 0.0, \"fn\": 4, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": null, \"recall\": 0.0, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}}, \"n\": 6}, \"enough_position\": {\"metrics\": {\"cp102\": {\"abstentions\": 6, \"accepted\": 0, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": 0.0, \"fn\": 4, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": null, \"recall\": 0.0, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}, \"syntax_independent\": {\"abstentions\": 2, \"accepted\": 4, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.6666666666666666, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}}, \"n\": 6}, \"existential\": {\"metrics\": {\"cp102\": {\"abstentions\": 3, \"accepted\": 3, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.5, \"f05\": 0.9375, \"fn\": 1, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 0.75, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 3}, \"syntax_independent\": {\"abstentions\": 3, \"accepted\": 3, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.5, \"f05\": 0.9375, \"fn\": 1, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 0.75, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 3}}, \"n\": 6}, \"passive_participle\": {\"metrics\": {\"cp102\": {\"abstentions\": 4, \"accepted\": 2, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.3333333333333333, \"f05\": 0.8333333333333334, \"fn\": 2, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 0.5, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 2}, \"syntax_independent\": {\"abstentions\": 4, \"accepted\": 2, \"clean\": 2, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.3333333333333333, \"f05\": 0.8333333333333334, \"fn\": 2, \"fp\": 0, \"n\": 6, \"needed\": 4, \"precision\": 1.0, \"recall\": 0.5, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 2}}, \"n\": 6}, \"rza_threshold_relation\": {\"metrics\": {\"cp102\": {\"abstentions\": 5, \"accepted\": 1, \"clean\": 3, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.16666666666666666, \"f05\": 0.7142857142857143, \"fn\": 2, \"fp\": 0, \"n\": 6, \"needed\": 3, \"precision\": 1.0, \"recall\": 0.3333333333333333, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 1}, \"syntax_independent\": {\"abstentions\": 5, \"accepted\": 1, \"clean\": 3, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.16666666666666666, \"f05\": 0.7142857142857143, \"fn\": 2, \"fp\": 0, \"n\": 6, \"needed\": 3, \"precision\": 1.0, \"recall\": 0.3333333333333333, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 1}}, \"n\": 6}}, \"metrics\": {\"beam_checked\": {\"abstentions\": 24, \"accepted\": 6, \"clean\": 11, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.2, \"f05\": 0.6976744186046512, \"fn\": 13, \"fp\": 0, \"n\": 30, \"needed\": 19, \"precision\": 1.0, \"recall\": 0.3157894736842105, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 6}, \"cp102\": {\"abstentions\": 24, \"accepted\": 6, \"clean\": 11, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.2, \"f05\": 0.6976744186046512, \"fn\": 13, \"fp\": 0, \"n\": 30, \"needed\": 19, \"precision\": 1.0, \"recall\": 0.3157894736842105, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 6}, \"pool_checked\": {\"abstentions\": 24, \"accepted\": 6, \"clean\": 11, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.2, \"f05\": 0.6976744186046512, \"fn\": 13, \"fp\": 0, \"n\": 30, \"needed\": 19, \"precision\": 1.0, \"recall\": 0.3157894736842105, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 6}, \"syntax_corroborated\": {\"abstentions\": 21, \"accepted\": 9, \"clean\": 11, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.3, \"f05\": 0.8181818181818182, \"fn\": 10, \"fp\": 0, \"n\": 30, \"needed\": 19, \"precision\": 1.0, \"recall\": 0.47368421052631576, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 9}, \"syntax_independent\": {\"abstentions\": 20, \"accepted\": 10, \"clean\": 11, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.3333333333333333, \"f05\": 0.847457627118644, \"fn\": 9, \"fp\": 0, \"n\": 30, \"needed\": 19, \"precision\": 1.0, \"recall\": 0.5263157894736842, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 10}, \"t5\": {\"abstentions\": 14, \"accepted\": 16, \"clean\": 11, \"clean_changes\": 3, \"clean_false_rate\": 0.2727272727272727, \"coverage\": 0.5333333333333333, \"f05\": 0.6626506024096386, \"fn\": 8, \"fp\": 5, \"n\": 30, \"needed\": 19, \"precision\": 0.6875, \"recall\": 0.5789473684210527, \"risk\": 0.3125, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 11}}, \"n\": 30, \"oracle\": {\"hit\": 16, \"needed\": 19, \"recall\": 0.8421052631578947, \"scope\": \"oracle candidate availability, not acceptance\"}}, \"fresh32\": {\"families\": {\"enough_purpose_manner\": {\"metrics\": {\"cp102\": {\"abstentions\": 8, \"accepted\": 0, \"clean\": 4, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": 0.0, \"fn\": 4, \"fp\": 0, \"n\": 8, \"needed\": 4, \"precision\": null, \"recall\": 0.0, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}, \"syntax_independent\": {\"abstentions\": 4, \"accepted\": 4, \"clean\": 4, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.5, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 8, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}}, \"n\": 8}, \"intensifier_copular_scope\": {\"metrics\": {\"cp102\": {\"abstentions\": 8, \"accepted\": 0, \"clean\": 4, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": 0.0, \"fn\": 4, \"fp\": 0, \"n\": 8, \"needed\": 4, \"precision\": null, \"recall\": 0.0, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}, \"syntax_independent\": {\"abstentions\": 4, \"accepted\": 4, \"clean\": 4, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.5, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 8, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}}, \"n\": 8}, \"particle_new_lexemes\": {\"metrics\": {\"cp102\": {\"abstentions\": 8, \"accepted\": 0, \"clean\": 4, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0, \"f05\": 0.0, \"fn\": 4, \"fp\": 0, \"n\": 8, \"needed\": 4, \"precision\": null, \"recall\": 0.0, \"risk\": null, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 0}, \"syntax_independent\": {\"abstentions\": 4, \"accepted\": 4, \"clean\": 4, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.5, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 8, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}}, \"n\": 8}, \"prepositional_object_case\": {\"metrics\": {\"cp102\": {\"abstentions\": 6, \"accepted\": 2, \"clean\": 4, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.25, \"f05\": 0.8333333333333334, \"fn\": 2, \"fp\": 0, \"n\": 8, \"needed\": 4, \"precision\": 1.0, \"recall\": 0.5, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 2}, \"syntax_independent\": {\"abstentions\": 4, \"accepted\": 4, \"clean\": 4, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.5, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 8, \"needed\": 4, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 4}}, \"n\": 8}}, \"metrics\": {\"beam_checked\": {\"abstentions\": 30, \"accepted\": 2, \"clean\": 16, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0625, \"f05\": 0.4166666666666667, \"fn\": 14, \"fp\": 0, \"n\": 32, \"needed\": 16, \"precision\": 1.0, \"recall\": 0.125, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 2}, \"cp102\": {\"abstentions\": 30, \"accepted\": 2, \"clean\": 16, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0625, \"f05\": 0.4166666666666667, \"fn\": 14, \"fp\": 0, \"n\": 32, \"needed\": 16, \"precision\": 1.0, \"recall\": 0.125, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 2}, \"pool_checked\": {\"abstentions\": 30, \"accepted\": 2, \"clean\": 16, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.0625, \"f05\": 0.4166666666666667, \"fn\": 14, \"fp\": 0, \"n\": 32, \"needed\": 16, \"precision\": 1.0, \"recall\": 0.125, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 2}, \"syntax_corroborated\": {\"abstentions\": 19, \"accepted\": 13, \"clean\": 16, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.40625, \"f05\": 0.9558823529411765, \"fn\": 3, \"fp\": 0, \"n\": 32, \"needed\": 16, \"precision\": 1.0, \"recall\": 0.8125, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 13}, \"syntax_independent\": {\"abstentions\": 16, \"accepted\": 16, \"clean\": 16, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.5, \"f05\": 1.0, \"fn\": 0, \"fp\": 0, \"n\": 32, \"needed\": 16, \"precision\": 1.0, \"recall\": 1.0, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 16}, \"t5\": {\"abstentions\": 19, \"accepted\": 13, \"clean\": 16, \"clean_changes\": 1, \"clean_false_rate\": 0.0625, \"coverage\": 0.40625, \"f05\": 0.4411764705882353, \"fn\": 10, \"fp\": 7, \"n\": 32, \"needed\": 16, \"precision\": 0.46153846153846156, \"recall\": 0.375, \"risk\": 0.5384615384615384, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 6}}, \"n\": 32, \"oracle\": {\"hit\": 16, \"needed\": 16, \"recall\": 1.0, \"scope\": \"oracle candidate availability, not acceptance\"}}, \"safety\": {\"ambiguity_controls\": 8, \"anchor_mutations\": 30, \"syntax_technical_abstentions\": 30}}"
+  ]
+}

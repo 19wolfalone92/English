@@ -1,0 +1,40 @@
+{
+  "scope": "Clarification of pre-run protocol wording; no model, selection, scoring, or code change. The optional CP100 code path adds JFLEG dev to validation only when allow_research; the observed run did not enable it. Prior 24 dev inferences and all JFLEG test remain disclosed. Other unobserved historical use and upstream pretraining unknown.",
+  "original_job": 145122703608,
+  "original_log_line": "2026-12-04T14:42:40.7453900Z CP100_EXTERNAL_CONTRACT {\"benchmarks_sha256\": \"b676ce37026867636aeb856e00e5f3ac5b2bbf7f6dfcd564794735860b008c01\", \"counts_after\": [800, 120, 5508], \"counts_before\": [800, 120, 120], \"exact_normalized_source_target_overlap\": 0, \"independent_review\": false, \"near_duplicate_and_pretraining_overlap\": \"UNVERIFIED\", \"provenance\": [], \"research_license_accepted\": false, \"scope\": \"original synthetic training only; official CoNLL and JFLEG evaluation; no test training; pretraining and near duplicate overlap unverified\", \"split_sha256\": {\"train\": \"bae392507bf58f0d54e4cc1b6af9f8888e4c5b801a712fff1c6eaa52c074e87f\", \"valid\": \"7429b889ce26eb17b425ffc6f4433791ccd2386fda44de99b1faa197e3deca75\", \"test\": \"709f7ef8b2d928dc5a56b77caed2af15e55df865fb4352cfbae343e45b039d09\"}, \"benchmark_sources\": {\"conll_archive_sha256\": \"d45784ef928b47521d2fb30f4fa24e59d316357f1567eae922ce02560ba6cf04\", \"conll_gold_sha256\": \"07771f4653844f2732e1d93a5711181995ff2ae0828016a276ad1e7335c96085\", \"jfleg\": {\"test.src\": \"893db119162487aa7f956b65978453576919e6797cd6c1955f93b7a8b9f4bbd8\", \"test.ref0\": \"875953280a3ea1dea2827337b1778c0105f0c0aa79f2517a6e0e42db5e5e170c\", \"test.ref1\": \"190d3398f2765f54a39b5489d1e96c483412a656086c731f8712ad0591087d80\", \"test.ref2\": \"0e3c6abe934ccd16c9dffb2fd889d6f55afc3ad13a63c1e148c720bb4e99046b\", \"test.ref3\": \"19f49de6eff813b26505ecf756c20dc301aeb80696696b01ca950298f6e58441\"}}}",
+  "contract": {
+    "benchmarks_sha256": "b676ce37026867636aeb856e00e5f3ac5b2bbf7f6dfcd564794735860b008c01",
+    "counts_after": [
+      800,
+      120,
+      5508
+    ],
+    "counts_before": [
+      800,
+      120,
+      120
+    ],
+    "exact_normalized_source_target_overlap": 0,
+    "independent_review": false,
+    "near_duplicate_and_pretraining_overlap": "UNVERIFIED",
+    "provenance": [],
+    "research_license_accepted": false,
+    "scope": "original synthetic training only; official CoNLL and JFLEG evaluation; no test training; pretraining and near duplicate overlap unverified",
+    "split_sha256": {
+      "train": "bae392507bf58f0d54e4cc1b6af9f8888e4c5b801a712fff1c6eaa52c074e87f",
+      "valid": "7429b889ce26eb17b425ffc6f4433791ccd2386fda44de99b1faa197e3deca75",
+      "test": "709f7ef8b2d928dc5a56b77caed2af15e55df865fb4352cfbae343e45b039d09"
+    },
+    "benchmark_sources": {
+      "conll_archive_sha256": "d45784ef928b47521d2fb30f4fa24e59d316357f1567eae922ce02560ba6cf04",
+      "conll_gold_sha256": "07771f4653844f2732e1d93a5711181995ff2ae0828016a276ad1e7335c96085",
+      "jfleg": {
+        "test.src": "893db119162487aa7f956b65978453576919e6797cd6c1955f93b7a8b9f4bbd8",
+        "test.ref0": "875953280a3ea1dea2827337b1778c0105f0c0aa79f2517a6e0e42db5e5e170c",
+        "test.ref1": "190d3398f2765f54a39b5489d1e96c483412a656086c731f8712ad0591087d80",
+        "test.ref2": "0e3c6abe934ccd16c9dffb2fd889d6f55afc3ad13a63c1e148c720bb4e99046b",
+        "test.ref3": "19f49de6eff813b26505ecf756c20dc301aeb80696696b01ca950298f6e58441"
+      }
+    }
+  }
+}

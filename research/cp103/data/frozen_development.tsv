@@ -1,0 +1,62 @@
+cp103-000	enough_position	The room is enough warm.	The room is warm enough.
+cp103-001	enough_position	He is enough old to drive.	He is old enough to drive.
+cp103-002	enough_position	The box is enough light to carry.	The box is light enough to carry.
+cp103-003	enough_position	She spoke enough clearly.	She spoke clearly enough.
+cp103-004	enough_position	The water is warm enough.	The water is warm enough.
+cp103-005	enough_position	We have enough time.	We have enough time.
+cp103-006	existential	There is three chairs in the room.	There are three chairs in the room.
+cp103-007	existential	There are a book on the table.	There is a book on the table.
+cp103-008	existential	There was two letters in the box.	There were two letters in the box.
+cp103-009	existential	There were a mistake in the report.	There was a mistake in the report.
+cp103-010	existential	There are two windows in the room.	There are two windows in the room.
+cp103-011	existential	There is a lamp on the desk.	There is a lamp on the desk.
+cp103-012	passive_participle	The letter was write yesterday.	The letter was written yesterday.
+cp103-013	passive_participle	The cake was make by my sister.	The cake was made by my sister.
+cp103-014	passive_participle	The door was paint last week.	The door was painted last week.
+cp103-015	passive_participle	The keys were find in the garden.	The keys were found in the garden.
+cp103-016	passive_participle	The report was written yesterday.	The report was written yesterday.
+cp103-017	passive_participle	The parcel was delivered this morning.	The parcel was delivered this morning.
+cp103-018	adjective_order	She bought a wooden small table.	She bought a small wooden table.
+cp103-019	adjective_order	He wore a leather black jacket.	He wore a black leather jacket.
+cp103-020	adjective_order	They live in a brick old house.	They live in an old brick house.
+cp103-021	adjective_order	I found a metal round box.	I found a round metal box.
+cp103-022	adjective_order	She has a small wooden chair.	She has a small wooden chair.
+cp103-023	adjective_order	He bought a black leather bag.	He bought a black leather bag.
+cp103-024	rza_threshold_relation	F11 must remain open if the current is greater than 5 A.	F11 must remain open if the current is greater than 5 A.
+cp103-025	rza_threshold_relation	K11 must not close until the delay reaches 20 ms.	K11 must not close until the delay reaches 20 ms.
+cp103-026	rza_threshold_relation	The relay shall trip at -5 A, not +5 A.	The relay shall trip at -5 A, not +5 A.
+cp103-027	rza_threshold_relation	The relay are ready at 230 V.	The relay is ready at 230 V.
+cp103-028	rza_threshold_relation	F11 must stays open before K11 closes.	F11 must stay open before K11 closes.
+cp103-029	rza_threshold_relation	The relay was test at 10 kV.	The relay was tested at 10 kV.
+cp103b-000	prepositional_object_case	The guide spoke with she.	The guide spoke with her.
+cp103b-001	prepositional_object_case	This note is for he.	This note is for him.
+cp103b-002	prepositional_object_case	The coach thanked they after practice.	The coach thanked them after practice.
+cp103b-003	prepositional_object_case	My sister sent we a message.	My sister sent us a message.
+cp103b-004	prepositional_object_case	I know she is busy.	I know she is busy.
+cp103b-005	prepositional_object_case	They spoke to him.	They spoke to him.
+cp103b-006	prepositional_object_case	She asked him to wait.	She asked him to wait.
+cp103b-007	prepositional_object_case	The teacher heard he was ill.	The teacher heard he was ill.
+cp103b-008	particle_new_lexemes	Please switch on it.	Please switch it on.
+cp103b-009	particle_new_lexemes	She handed in them.	She handed them in.
+cp103b-010	particle_new_lexemes	They gave back it.	They gave it back.
+cp103b-011	particle_new_lexemes	He took off it.	He took it off.
+cp103b-012	particle_new_lexemes	She looked at him.	She looked at him.
+cp103b-013	particle_new_lexemes	He ran into her.	He ran into her.
+cp103b-014	particle_new_lexemes	He took his coat off.	He took his coat off.
+cp103b-015	particle_new_lexemes	I will turn it off tomorrow.	I will turn it off tomorrow.
+cp103b-016	enough_purpose_manner	The hall is enough quiet for the meeting.	The hall is quiet enough for the meeting.
+cp103b-017	enough_purpose_manner	He was enough strong to lift the box.	He was strong enough to lift the box.
+cp103b-018	enough_purpose_manner	She answered enough politely.	She answered politely enough.
+cp103b-019	enough_purpose_manner	They moved enough slowly.	They moved slowly enough.
+cp103b-020	enough_purpose_manner	We bought enough big envelopes.	We bought enough big envelopes.
+cp103b-021	enough_purpose_manner	There is enough time.	There is enough time.
+cp103b-022	enough_purpose_manner	We have enough old books.	We have enough old books.
+cp103b-023	enough_purpose_manner	The room is warm enough.	The room is warm enough.
+cp103b-024	intensifier_copular_scope	It was so an unusual event.	It was such an unusual event.
+cp103b-025	intensifier_copular_scope	He is so a patient person.	He is such a patient person.
+cp103b-026	intensifier_copular_scope	The test was such difficult.	The test was so difficult.
+cp103b-027	intensifier_copular_scope	The soup is such hot.	The soup is so hot.
+cp103b-028	intensifier_copular_scope	So a new plan began.	So a new plan began.
+cp103b-029	intensifier_copular_scope	It was so difficult a task.	It was so difficult a task.
+cp103b-030	intensifier_copular_scope	We met such friendly people.	We met such friendly people.
+cp103b-031	intensifier_copular_scope	She is so patient.	She is so patient.

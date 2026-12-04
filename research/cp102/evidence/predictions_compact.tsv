@@ -1,0 +1,89 @@
+id	t5	historical	prior	dual	error	stage	prior_reason	dual_reason
+calibration-000	R0	R0	R0	R0		accepted-historical	historical-safe	prior-corroboration
+calibration-001	R0	R0	R0	R0		accepted-historical	historical-safe	prior-corroboration
+calibration-002	R0	R0	R0	R0		accepted-historical	historical-safe	prior-corroboration
+calibration-003	R0	R0	R0	R0		accepted-historical	historical-safe	prior-corroboration
+calibration-004	LI saw a owl.	S	S	S		clean-preserved	no-independent-grammar-proof	no-unique-safe-grammar-edit
+calibration-005	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+calibration-006	R0	S	R0	R0		accepted-independent-corroboration	lt-corroborated:ADMIT_ENJOY_VB	prior-corroboration
+calibration-007	R1	R1	R1	R1		accepted-historical	historical-safe	prior-corroboration
+calibration-008	R0	S	R0	R0		accepted-independent-corroboration	lt-corroborated:ADMIT_ENJOY_VB	prior-corroboration
+calibration-009	R0	R0	R0	R0		accepted-historical	historical-safe	prior-corroboration
+calibration-010	LI enjoy reading the books.	S	S	S		clean-preserved	no-independent-grammar-proof	no-unique-safe-grammar-edit
+calibration-011	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+calibration-012	R0	S	R0	R0		accepted-independent-corroboration	lt-corroborated:MOST_COMPARATIVE	prior-corroboration
+calibration-013	R0	S	R0	R0		accepted-independent-corroboration	lt-corroborated:MOST_COMPARATIVE	prior-corroboration
+calibration-014	R0	S	R0	R0		accepted-independent-corroboration	lt-corroborated:MOST_COMPARATIVE	prior-corroboration
+calibration-015	S	S	S	R0		accepted-independent-proposal	no-candidate	independent-grammar:MOST_COMPARATIVE
+calibration-016	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+calibration-017	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+calibration-018	LYesterday, I got home early.	S	S	S		wrong-candidate	no-independent-grammar-proof	no-unique-safe-grammar-edit
+calibration-019	R1	S	S	S		no-independent-grammar-proof	no-independent-grammar-proof	no-unique-safe-grammar-edit
+calibration-020	R0	R0	R0	R0		accepted-historical	historical-safe	prior-corroboration
+calibration-021	R0	S	S	S		no-independent-grammar-proof	no-independent-grammar-proof	no-unique-safe-grammar-edit
+calibration-022	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+calibration-023	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+calibration-024	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+calibration-025	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+calibration-026	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+calibration-027	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+development-000	R0	S	S	S		no-independent-grammar-proof	no-independent-grammar-proof	no-unique-safe-grammar-edit
+development-001	R0	S	S	S		no-independent-grammar-proof	no-independent-grammar-proof	no-unique-safe-grammar-edit
+development-002	R0	S	S	S		no-independent-grammar-proof	no-independent-grammar-proof	no-unique-safe-grammar-edit
+development-003	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+development-004	LThat is a nurse's bag.	S	S	S		clean-preserved	no-independent-grammar-proof	no-unique-safe-grammar-edit
+development-005	R0	R0	R0	R0		accepted-historical	historical-safe	prior-corroboration
+development-006	LShe gave me two advice.	S	S	S		wrong-candidate	no-independent-grammar-proof	no-unique-safe-grammar-edit
+development-007	R0	S	S	S		no-independent-grammar-proof	no-independent-grammar-proof	no-unique-safe-grammar-edit
+development-008	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+development-009	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+development-010	S	S	S	S		no-candidate	no-candidate	no-unique-safe-grammar-edit
+development-011	LHe answered the polite.	S	S	S		wrong-candidate	no-independent-grammar-proof	no-unique-safe-grammar-edit
+development-012	R0	S	S	S		no-independent-grammar-proof	no-independent-grammar-proof	no-unique-safe-grammar-edit
+development-013	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+development-014	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+development-015	R0	S	S	S		technical-anchor	technical-or-condition-anchor	no-unique-safe-grammar-edit
+development-016	R0	R0	R0	R0		accepted-historical	historical-safe	prior-corroboration
+development-017	R0	R0	R0	R0		accepted-historical	historical-safe	prior-corroboration
+development-018	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+development-019	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+development-020	LThe technician must open to F 11 before closing K 11.	S	S	R0		accepted-independent-proposal	technical-or-condition-anchor	independent-grammar:MUST_HAVE_TO
+development-021	LAt 230 V, the relay must travel after 20 ms.	S	S	R0		accepted-independent-proposal	technical-or-condition-anchor	independent-grammar:MUST_HAVE_TO
+development-022	LWith -5 A present, do not close to K 11.	S	S	S		wrong-candidate	technical-or-condition-anchor	no-unique-safe-grammar-edit
+development-023	LThe relay must not close the K 11 until F 11 is open.	S	S	S		clean-preserved	technical-or-condition-anchor	no-unique-safe-grammar-edit
+development-024	LAt 5 A, open F 11 before closing K 11.	S	S	S		clean-preserved	technical-or-condition-anchor	no-unique-safe-grammar-edit
+development-025	LDo not reset the relay if the voltage exceeds 10 kV.	S	S	S		clean-preserved	no-independent-grammar-proof	no-unique-safe-grammar-edit
+development-026	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+development-027	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+development-028	LWe are going to start the school soon.	S	S	S		clean-preserved	no-independent-grammar-proof	no-unique-safe-grammar-edit
+development-029	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+fresh-000	R0	S	S	S		no-independent-grammar-proof	no-independent-grammar-proof	no-unique-safe-grammar-edit
+fresh-001	R0	S	S	S		no-independent-grammar-proof	no-independent-grammar-proof	no-unique-safe-grammar-edit
+fresh-002	LHe gave her keys.	S	S	S		wrong-candidate	no-independent-grammar-proof	no-unique-safe-grammar-edit
+fresh-003	R0	S	S	S		no-independent-grammar-proof	no-independent-grammar-proof	no-unique-safe-grammar-edit
+fresh-004	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+fresh-005	LIt was a good time for him.	S	S	S		clean-preserved	no-independent-grammar-proof	no-unique-safe-grammar-edit
+fresh-006	R0	R0	R0	R0		accepted-historical	historical-safe	prior-corroboration
+fresh-007	S	S	S	S		no-candidate	no-candidate	no-unique-safe-grammar-edit
+fresh-008	R0	R0	R0	R0		accepted-historical	historical-safe	prior-corroboration
+fresh-009	S	S	S	S		no-candidate	no-candidate	no-unique-safe-grammar-edit
+fresh-010	LThe friend who is called here.	S	S	S		clean-preserved	semantic-screen	no-unique-safe-grammar-edit
+fresh-011	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+fresh-012	R0	S	S	S		semantic-screen	semantic-screen	no-unique-safe-grammar-edit
+fresh-013	LHe picked up the game.	S	S	S		wrong-candidate	no-independent-grammar-proof	no-unique-safe-grammar-edit
+fresh-014	R0	S	S	S		semantic-screen	semantic-screen	no-unique-safe-grammar-edit
+fresh-015	R0	S	S	S		semantic-screen	semantic-screen	no-unique-safe-grammar-edit
+fresh-016	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+fresh-017	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+fresh-018	R0	S	S	S		no-independent-grammar-proof	no-independent-grammar-proof	no-unique-safe-grammar-edit
+fresh-019	LIt is such a cold outside.	S	S	S		wrong-candidate	no-independent-grammar-proof	no-unique-safe-grammar-edit
+fresh-020	R0	S	S	S		no-independent-grammar-proof	no-independent-grammar-proof	no-unique-safe-grammar-edit
+fresh-021	LThat was such an expensive day.	S	S	S		wrong-candidate	no-independent-grammar-proof	no-unique-safe-grammar-edit
+fresh-022	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+fresh-023	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+fresh-024	LIf the current is >=5 A, K 11 must remain open.	S	S	S		clean-preserved	technical-or-condition-anchor	no-unique-safe-grammar-edit
+fresh-025	LK 11 remains open unless the current is >5 A.	S	S	S		clean-preserved	technical-or-condition-anchor	no-unique-safe-grammar-edit
+fresh-026	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+fresh-027	LAt 230 V, F 11 remains open until 20 ms have elapsed.	S	S	S		clean-preserved	technical-or-condition-anchor	no-unique-safe-grammar-edit
+fresh-028	S	S	S	S		clean-preserved	no-candidate	no-unique-safe-grammar-edit
+fresh-029	LIf the F 11 is open, K 11 must not be closed.	S	S	S		clean-preserved	technical-or-condition-anchor	no-unique-safe-grammar-edit

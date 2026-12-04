@@ -56,7 +56,7 @@ const unique=[...new Map(candidates.map(x=>[x.correction,x])).values()];if(uniqu
  const edits=unique.sort((a,b)=>a.start-b.start);if(edits.some((e,i)=>e.end<=e.start||i&&e.start<edits[i-1].end))return null;
  if(edits.some(e=>!e.replacement&&e.r.id!=='aux-base'))return null;
  let correction=text;for(const e of edits.slice().reverse())correction=correction.slice(0,e.start)+e.replacement+correction.slice(e.end);
- return {status:'supported-pattern',ruleId:'multiple-local',title:'Независимые грамматические ошибки',level:'A2–B2',original:text,correction,explanation:edits.map(e=>e.r.explanation).join(' '),example:edits[0].r.example,source:'Wolfie deterministic disjoint edits',practice:edits[0].r.practice};
+ return {status:'supported-pattern',ruleId:'multiple-local',title:'Независимые грамматические ошибки',level:'A2–B2',original:text,correction,explanation:edits.map(e=>e.r.explanation).join(' '),example:edits[0].r.example,source:'Wolfie deterministic disjoint edits',practice:edits[0].r.practice,components:edits.map(e=>({ruleId:e.r.id,start:e.start,end:e.end,replacement:e.replacement,correction:e.correction}))};
 }if(unique.length!==1)return null;const {r,correction}=candidates[0];return {status:'supported-pattern',ruleId:r.id,title:r.title,level:r.level,original:text,correction,explanation:r.explanation,example:r.example,source:r.source,practice:r.practice};}
 window.WOLFIE_LANGUAGE={rules:rules.map(({find,...r})=>r),analyze,tokenize};
 })();

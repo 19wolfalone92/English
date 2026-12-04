@@ -26,7 +26,13 @@ function analyze(input){
  }
  const candidate=language?.analyze(text);
  if(matches.length===1){
-  if(candidate&&canonical(candidate.correction)!==canonical(matches[0].correction))return {status:'unsupported',reason:'Несогласованные варианты исправления; требуется контекст.'};
+  if(candidate&&canonical(candidate.correction)!==canonical(matches[0].correction)){
+   // A legacy full-sentence pattern may verify only one of several independent edits.
+   // Accept the composition only if that exact edit is a component of the already
+   // disjoint-checked language result. Conflicting alternatives still abstain.
+   if(candidate.ruleId==='multiple-local'&&Array.isArray(candidate.components)&&candidate.components.length>1&&candidate.components.some(e=>canonical(e.correction)===canonical(matches[0].correction)))return candidate;
+   return {status:'unsupported',reason:'Несогласованные варианты исправления; требуется контекст.'};
+  }
   return matches[0];
  }
  if(matches.length===0&&candidate)return candidate;

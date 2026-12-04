@@ -1,0 +1,53 @@
+name: CP99 applicable integrated host regression
+on:
+  push:
+    branches: ['qualification/wolfie-cp96-neural-host-20261203']
+    paths: ['.github/workflows/cp99-host-regression.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore exact verified current frozen audio only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p old-inputs
+          curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15613383049/zip" -o "$RUNNER_TEMP/old.zip"
+          printf '%s  %s\n' 28b3022da7fd293bb83d6402f3d537f79850e63d0f2d402f5799229e9684e4a0 "$RUNNER_TEMP/old.zip" | sha256sum -c
+          unzip -tq "$RUNNER_TEMP/old.zip"
+          unzip -q "$RUNNER_TEMP/old.zip" -d old-inputs
+          (cd old-inputs; sha256sum -c SHA256SUMS)
+          test "$(cat old-inputs/commit.txt)" = 17c94e4d218efbcdfba904b2243e51ab84113e22
+          git worktree add --detach "$RUNNER_TEMP/baseline" 17c94e4d218efbcdfba904b2243e51ab84113e22
+          (cd "$RUNNER_TEMP/baseline"; python3 -c 'from scripts.restore_frozen_audio_from_apk import restore; from pathlib import Path; import sys; print("Restored audio count",len(restore(Path(sys.argv[1]))))' "$GITHUB_WORKSPACE/old-inputs/app-debug.apk")
+          for dir in context_audio reading_audio neural_audio neural_dialogue foundation_audio foundation_practice_audio main_neural; do
+            cp -a "$RUNNER_TEMP/baseline/app/src/main/assets/$dir" app/src/main/assets/
+          done
+          git worktree add --detach "../prior" 7ae2e99085d7502c6924c23e4ea940eadf57fdd1
+      - name: Run exact CP96 28 applicable suites plus CP99 grounding on integrated source
+        run: |
+          set -uo pipefail
+          failures=0
+          for s in test_hybrid_102 test_voice_gec_guard_cp87 test_knowledge_cp90 test_guidance_101 test_recovery_cp88 test_cp91_semantic_safety verify_teacher verify_assessment test_cp96_when_inversion test_progress_99 test_diagnostic_extension_109 test_active_time test_active_time_lifecycle_111 test_b2_route_107 test_diagnostic_import_security_111 test_exams_110 test_extended_route_108 test_extended_route_109 test_foundation_practice_105 test_foundations_104 test_main_neural_112 test_professional_101 test_rza_depth_104 verify_context verify_course verify_diagnostic verify_progress verify_studio test_cp98_grounding test_cp99_arbitration test_cp99_local_arbitration test_cp98_voice_vocabulary; do
+            echo "CP99_HOST_BEGIN $s"
+            args=()
+            if [ "$s" = test_progress_99 ]; then args=("../prior/app/src/main/assets" app/src/main/assets); fi
+            if node "scripts/$s.mjs" "${args[@]}"; then echo "CP99_HOST_PASS $s"; else echo "CP99_HOST_FAIL $s"; failures=$((failures+1)); fi
+          done
+          echo "CP99_HOST_FAILURES $failures"
+          test "$failures" -eq 0

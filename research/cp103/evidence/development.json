@@ -1,0 +1,2802 @@
+{
+  "run": 47428841644,
+  "job": 145376451940,
+  "source_commit": "86ace64f207862d3f942d1ddb1594a32fa7cb509",
+  "scope": "development",
+  "rows": [
+    {
+      "beam_candidates": [
+        "This is my brother's bicycle.",
+        "This is my brother, a bicycle.",
+        "This is my brother, bicycle."
+      ],
+      "beam_checked": "This is my brother bicycle.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.4122107134613717,
+          "text": "This is my brother's bicycle."
+        },
+        {
+          "logp": -3.69523914501924,
+          "text": "This is my brother, a bicycle."
+        },
+        {
+          "logp": -4.2986352113459425,
+          "text": "This is my brother, bicycle."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This is my brother's bicycle."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This is my brother, a bicycle."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This is my brother, bicycle."
+        }
+      ],
+      "cp102": "This is my brother bicycle.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-000",
+      "error": null,
+      "family": "possessive",
+      "greedy": "This is my brother's bicycle.",
+      "greedy_checked": "This is my brother bicycle.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "This is my brother bicycle.",
+      "historical_status": "unverified",
+      "id": "development-000",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "This is my brother's bicycle.",
+        "This is my brother, a bicycle.",
+        "This is my brother, bicycle."
+      ],
+      "pool_checked": "This is my brother bicycle.",
+      "pool_reason": "no-unique-proof",
+      "prior": "This is my brother bicycle.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "This is my brother's bicycle."
+      ],
+      "score": 3,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "This is my brother bicycle.",
+      "split": "disclosed-development",
+      "t5": "This is my brother's bicycle."
+    },
+    {
+      "beam_candidates": [
+        "That is the teacher's desk.",
+        "That is a teacher's desk.",
+        "That is the teacher desk."
+      ],
+      "beam_checked": "That is the teacher desk.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.9180405180757472,
+          "text": "That is the teacher's desk."
+        },
+        {
+          "logp": -1.6763846809407656,
+          "text": "That is a teacher's desk."
+        },
+        {
+          "logp": -3.6725380289573692,
+          "text": "That is the teacher desk."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "That is the teacher's desk."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "That is a teacher's desk."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "That is the teacher desk."
+        }
+      ],
+      "cp102": "That is the teacher desk.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-001",
+      "error": null,
+      "family": "possessive",
+      "greedy": "That is the teacher's desk.",
+      "greedy_checked": "That is the teacher desk.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "That is the teacher desk.",
+      "historical_status": "unverified",
+      "id": "development-001",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "That is the teacher's desk.",
+        "That is a teacher's desk.",
+        "That is the teacher desk."
+      ],
+      "pool_checked": "That is the teacher desk.",
+      "pool_reason": "no-unique-proof",
+      "prior": "That is the teacher desk.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "That is the teacher's desk."
+      ],
+      "score": 3,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "That is the teacher desk.",
+      "split": "disclosed-development",
+      "t5": "That is the teacher's desk."
+    },
+    {
+      "beam_candidates": [
+        "We visited our friend's house.",
+        "We visited our friends' house.",
+        "We visited our friendly house."
+      ],
+      "beam_checked": "We visited our friend house.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.6369294829673713,
+          "text": "We visited our friend's house."
+        },
+        {
+          "logp": -1.8971535594053908,
+          "text": "We visited our friends' house."
+        },
+        {
+          "logp": -2.73955017350257,
+          "text": "We visited our friendly house."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We visited our friend's house."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We visited our friends' house."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We visited our friendly house."
+        }
+      ],
+      "cp102": "We visited our friend house.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-002",
+      "error": null,
+      "family": "possessive",
+      "greedy": "We visited our friend's house.",
+      "greedy_checked": "We visited our friend house.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "We visited our friend house.",
+      "historical_status": "unverified",
+      "id": "development-002",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "We visited our friend's house.",
+        "We visited our friends' house.",
+        "We visited our friendly house."
+      ],
+      "pool_checked": "We visited our friend house.",
+      "pool_reason": "no-unique-proof",
+      "prior": "We visited our friend house.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "We visited our friend's house."
+      ],
+      "score": 3,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "We visited our friend house.",
+      "split": "disclosed-development",
+      "t5": "We visited our friend's house."
+    },
+    {
+      "beam_candidates": [
+        "This is my sister's coat.",
+        "This is my sister's coat ..",
+        "This is my sister’s coat."
+      ],
+      "beam_checked": "This is my sister's coat.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.09258951098532897,
+          "text": "This is my sister's coat."
+        },
+        {
+          "logp": -4.502726671752255,
+          "text": "This is my sister's coat .."
+        },
+        {
+          "logp": -4.770760379830479,
+          "text": "This is my sister’s coat."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This is my sister's coat."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This is my sister's coat .."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This is my sister’s coat."
+        }
+      ],
+      "cp102": "This is my sister's coat.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-003",
+      "error": null,
+      "family": "possessive",
+      "greedy": "This is my sister's coat.",
+      "greedy_checked": "This is my sister's coat.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "This is my sister's coat.",
+      "historical_status": "unchanged",
+      "id": "development-003",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "This is my sister's coat.",
+        "This is my sister's coat ..",
+        "This is my sister’s coat."
+      ],
+      "pool_checked": "This is my sister's coat.",
+      "pool_reason": "no-unique-proof",
+      "prior": "This is my sister's coat.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "This is my sister's coat."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "This is my sister's coat.",
+      "split": "disclosed-development",
+      "t5": "This is my sister's coat."
+    },
+    {
+      "beam_candidates": [
+        "That is a nurse's bag.",
+        "That is the nurse's bag.",
+        "That is the nurse bag."
+      ],
+      "beam_checked": "That is the nurse's bag.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.2378899347797532,
+          "text": "That is a nurse's bag."
+        },
+        {
+          "logp": -1.4037132555802998,
+          "text": "That is the nurse's bag."
+        },
+        {
+          "logp": -2.7548479802311086,
+          "text": "That is the nurse bag."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "That is a nurse's bag."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "That is the nurse's bag."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "That is the nurse bag."
+        }
+      ],
+      "cp102": "That is the nurse's bag.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-004",
+      "error": null,
+      "family": "possessive",
+      "greedy": "That is a nurse's bag.",
+      "greedy_checked": "That is the nurse's bag.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "That is the nurse's bag.",
+      "historical_status": "unverified",
+      "id": "development-004",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "That is a nurse's bag.",
+        "That is the nurse's bag.",
+        "That is the nurse bag."
+      ],
+      "pool_checked": "That is the nurse's bag.",
+      "pool_reason": "no-unique-proof",
+      "prior": "That is the nurse's bag.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "That is the nurse's bag."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "That is the nurse's bag.",
+      "split": "disclosed-development",
+      "t5": "That is a nurse's bag."
+    },
+    {
+      "beam_candidates": [
+        "I need some information.",
+        "But I need some information.",
+        "But, I need some information."
+      ],
+      "beam_checked": "I need some information.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.5830395849200496,
+          "text": "I need some information."
+        },
+        {
+          "logp": -3.108943832878696,
+          "text": "But I need some information."
+        },
+        {
+          "logp": -3.5713784131607262,
+          "text": "But, I need some information."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I need some information."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "But I need some information."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "But, I need some information."
+        }
+      ],
+      "cp102": "I need some information.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-development-005",
+      "error": null,
+      "family": "countability",
+      "greedy": "I need some information.",
+      "greedy_checked": "I need some information.",
+      "greedy_reason": "cp102",
+      "historical": "I need some information.",
+      "historical_status": "corroborated",
+      "id": "development-005",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [
+        {
+          "category": "NONSTANDARD_PHRASES",
+          "issueType": "misspelling",
+          "length": 12,
+          "offset": 12,
+          "replacements": [
+            "information"
+          ],
+          "rule": "INFORMATIONS"
+        }
+      ],
+      "lt_proposals": [],
+      "pool": [
+        "I need some information.",
+        "But I need some information.",
+        "But, I need some information."
+      ],
+      "pool_checked": "I need some information.",
+      "pool_reason": "cp102",
+      "prior": "I need some information.",
+      "prior_reason": "historical-safe",
+      "references": [
+        "I need some information."
+      ],
+      "score": 3,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "I need some informations.",
+      "split": "disclosed-development",
+      "t5": "I need some information."
+    },
+    {
+      "beam_candidates": [
+        "She gave me two advice.",
+        "She gave me two advices.",
+        "She gave me some advice."
+      ],
+      "beam_checked": "She gave me two advices.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.5042589052916018,
+          "text": "She gave me two advice."
+        },
+        {
+          "logp": -2.9580414166485163,
+          "text": "She gave me two advices."
+        },
+        {
+          "logp": -3.145200178971841,
+          "text": "She gave me some advice."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She gave me two advice."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She gave me two advices."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She gave me some advice."
+        }
+      ],
+      "cp102": "She gave me two advices.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-006",
+      "error": null,
+      "family": "countability",
+      "greedy": "She gave me two advice.",
+      "greedy_checked": "She gave me two advices.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "She gave me two advices.",
+      "historical_status": "unverified",
+      "id": "development-006",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "She gave me two advice.",
+        "She gave me two advices.",
+        "She gave me some advice."
+      ],
+      "pool_checked": "She gave me two advices.",
+      "pool_reason": "no-unique-proof",
+      "prior": "She gave me two advices.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "She gave me two pieces of advice."
+      ],
+      "score": 3,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "She gave me two advices.",
+      "split": "disclosed-development",
+      "t5": "She gave me two advice."
+    },
+    {
+      "beam_candidates": [
+        "We bought new furniture.",
+        "We bought some new furniture.",
+        "We bought a new furniture."
+      ],
+      "beam_checked": "We bought new furnitures.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.9990661948532189,
+          "text": "We bought new furniture."
+        },
+        {
+          "logp": -1.8571585492861544,
+          "text": "We bought some new furniture."
+        },
+        {
+          "logp": -2.2065851606957203,
+          "text": "We bought a new furniture."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We bought new furniture."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We bought some new furniture."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We bought a new furniture."
+        }
+      ],
+      "cp102": "We bought new furnitures.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-007",
+      "error": null,
+      "family": "countability",
+      "greedy": "We bought new furniture.",
+      "greedy_checked": "We bought new furnitures.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "We bought new furnitures.",
+      "historical_status": "unverified",
+      "id": "development-007",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [
+        {
+          "category": "TYPOS",
+          "issueType": "misspelling",
+          "length": 10,
+          "offset": 14,
+          "replacements": [
+            "furniture"
+          ],
+          "rule": "MORFOLOGIK_RULE_EN_US"
+        }
+      ],
+      "lt_proposals": [],
+      "pool": [
+        "We bought new furniture.",
+        "We bought some new furniture.",
+        "We bought a new furniture."
+      ],
+      "pool_checked": "We bought new furnitures.",
+      "pool_reason": "no-unique-proof",
+      "prior": "We bought new furnitures.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "We bought new furniture."
+      ],
+      "score": 3,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "We bought new furnitures.",
+      "split": "disclosed-development",
+      "t5": "We bought new furniture."
+    },
+    {
+      "beam_candidates": [
+        "He gave me some advice.",
+        "But he gave me some advice.",
+        "And he gave me some advice."
+      ],
+      "beam_checked": "He gave me some advice.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.18300853952777985,
+          "text": "He gave me some advice."
+        },
+        {
+          "logp": -4.164161529444888,
+          "text": "But he gave me some advice."
+        },
+        {
+          "logp": -4.476696807735067,
+          "text": "And he gave me some advice."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He gave me some advice."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "But he gave me some advice."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "And he gave me some advice."
+        }
+      ],
+      "cp102": "He gave me some advice.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-008",
+      "error": null,
+      "family": "countability",
+      "greedy": "He gave me some advice.",
+      "greedy_checked": "He gave me some advice.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "He gave me some advice.",
+      "historical_status": "unchanged",
+      "id": "development-008",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "He gave me some advice.",
+        "But he gave me some advice.",
+        "And he gave me some advice."
+      ],
+      "pool_checked": "He gave me some advice.",
+      "pool_reason": "no-unique-proof",
+      "prior": "He gave me some advice.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "He gave me some advice."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He gave me some advice.",
+      "split": "disclosed-development",
+      "t5": "He gave me some advice."
+    },
+    {
+      "beam_candidates": [
+        "We need more equipment.",
+        "We needed more equipment.",
+        "We need a lot more equipment."
+      ],
+      "beam_checked": "We need more equipment.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.22275549192007738,
+          "text": "We need more equipment."
+        },
+        {
+          "logp": -3.8345538966316077,
+          "text": "We needed more equipment."
+        },
+        {
+          "logp": -5.171891008661296,
+          "text": "We need a lot more equipment."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We need more equipment."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We needed more equipment."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We need a lot more equipment."
+        }
+      ],
+      "cp102": "We need more equipment.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-009",
+      "error": null,
+      "family": "countability",
+      "greedy": "We need more equipment.",
+      "greedy_checked": "We need more equipment.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "We need more equipment.",
+      "historical_status": "unchanged",
+      "id": "development-009",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "We need more equipment.",
+        "We needed more equipment.",
+        "We need a lot more equipment."
+      ],
+      "pool_checked": "We need more equipment.",
+      "pool_reason": "no-unique-proof",
+      "prior": "We need more equipment.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "We need more equipment."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "We need more equipment.",
+      "split": "disclosed-development",
+      "t5": "We need more equipment."
+    },
+    {
+      "beam_candidates": [
+        "She sings beautiful.",
+        "She sings a beautiful song.",
+        "She sings a beautiful melody."
+      ],
+      "beam_checked": "She sings beautiful.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -3.0725162064104374,
+          "text": "She sings beautiful."
+        },
+        {
+          "logp": -3.58260275352365,
+          "text": "She sings a beautiful song."
+        },
+        {
+          "logp": -4.636874778395821,
+          "text": "She sings a beautiful melody."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She sings beautiful."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She sings a beautiful song."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She sings a beautiful melody."
+        }
+      ],
+      "cp102": "She sings beautiful.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-010",
+      "error": null,
+      "family": "adverb",
+      "greedy": "She sings beautiful.",
+      "greedy_checked": "She sings beautiful.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "She sings beautiful.",
+      "historical_status": "unchanged",
+      "id": "development-010",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "She sings beautiful.",
+        "She sings a beautiful song.",
+        "She sings a beautiful melody."
+      ],
+      "pool_checked": "She sings beautiful.",
+      "pool_reason": "no-unique-proof",
+      "prior": "She sings beautiful.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "She sings beautifully."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "She sings beautiful.",
+      "split": "disclosed-development",
+      "t5": "She sings beautiful."
+    },
+    {
+      "beam_candidates": [
+        "He answered the polite.",
+        "He answered the politely.",
+        "He answered a polite."
+      ],
+      "beam_checked": "He answered polite.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.4884252274920353,
+          "text": "He answered the polite."
+        },
+        {
+          "logp": -2.231844860247362,
+          "text": "He answered the politely."
+        },
+        {
+          "logp": -3.092225712351576,
+          "text": "He answered a polite."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He answered the polite."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "text": "He answered the politely."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He answered a polite."
+        }
+      ],
+      "cp102": "He answered polite.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-011",
+      "error": null,
+      "family": "adverb",
+      "greedy": "He answered the polite.",
+      "greedy_checked": "He answered polite.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "He answered polite.",
+      "historical_status": "unverified",
+      "id": "development-011",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "He answered the polite.",
+        "He answered the politely.",
+        "He answered a polite."
+      ],
+      "pool_checked": "He answered polite.",
+      "pool_reason": "no-unique-proof",
+      "prior": "He answered polite.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "He answered politely."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He answered polite.",
+      "split": "disclosed-development",
+      "t5": "He answered the polite."
+    },
+    {
+      "beam_candidates": [
+        "They worked carefully.",
+        "They worked very carefully.",
+        "They worked a lot of care."
+      ],
+      "beam_checked": "They worked careful.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.5903668467727101,
+          "text": "They worked carefully."
+        },
+        {
+          "logp": -2.1377647529653334,
+          "text": "They worked very carefully."
+        },
+        {
+          "logp": -5.265524194143813,
+          "text": "They worked a lot of care."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They worked carefully."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "text": "They worked very carefully."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "text": "They worked a lot of care."
+        }
+      ],
+      "cp102": "They worked careful.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-012",
+      "error": null,
+      "family": "adverb",
+      "greedy": "They worked carefully.",
+      "greedy_checked": "They worked careful.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "They worked careful.",
+      "historical_status": "unverified",
+      "id": "development-012",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "They worked carefully.",
+        "They worked very carefully.",
+        "They worked a lot of care."
+      ],
+      "pool_checked": "They worked careful.",
+      "pool_reason": "no-unique-proof",
+      "prior": "They worked careful.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "They worked carefully."
+      ],
+      "score": 3,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "They worked careful.",
+      "split": "disclosed-development",
+      "t5": "They worked carefully."
+    },
+    {
+      "beam_candidates": [
+        "The child spoke quietly.",
+        "The children spoke quietly.",
+        "The child said quietly."
+      ],
+      "beam_checked": "The child spoke quietly.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.6260661676124748,
+          "text": "The child spoke quietly."
+        },
+        {
+          "logp": -3.536392429140273,
+          "text": "The children spoke quietly."
+        },
+        {
+          "logp": -3.766658308216904,
+          "text": "The child said quietly."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The child spoke quietly."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The children spoke quietly."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The child said quietly."
+        }
+      ],
+      "cp102": "The child spoke quietly.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-013",
+      "error": null,
+      "family": "adverb",
+      "greedy": "The child spoke quietly.",
+      "greedy_checked": "The child spoke quietly.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The child spoke quietly.",
+      "historical_status": "unchanged",
+      "id": "development-013",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The child spoke quietly.",
+        "The children spoke quietly.",
+        "The child said quietly."
+      ],
+      "pool_checked": "The child spoke quietly.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The child spoke quietly.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "The child spoke quietly."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The child spoke quietly.",
+      "split": "disclosed-development",
+      "t5": "The child spoke quietly."
+    },
+    {
+      "beam_candidates": [
+        "He drives slowly.",
+        "He drives slowly ..",
+        "He drives a lot slowly."
+      ],
+      "beam_checked": "He drives slowly.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.004401181262212,
+          "text": "He drives slowly."
+        },
+        {
+          "logp": -4.36072736991154,
+          "text": "He drives slowly .."
+        },
+        {
+          "logp": -5.952234963316796,
+          "text": "He drives a lot slowly."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He drives slowly."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He drives slowly .."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He drives a lot slowly."
+        }
+      ],
+      "cp102": "He drives slowly.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-014",
+      "error": null,
+      "family": "adverb",
+      "greedy": "He drives slowly.",
+      "greedy_checked": "He drives slowly.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "He drives slowly.",
+      "historical_status": "unchanged",
+      "id": "development-014",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "He drives slowly.",
+        "He drives slowly ..",
+        "He drives a lot slowly."
+      ],
+      "pool_checked": "He drives slowly.",
+      "pool_reason": "no-unique-proof",
+      "prior": "He drives slowly.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "He drives slowly."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He drives slowly.",
+      "split": "disclosed-development",
+      "t5": "He drives slowly."
+    },
+    {
+      "beam_candidates": [
+        "We arrived at the station.",
+        "We arrived in the station.",
+        "We arrived at a station."
+      ],
+      "beam_checked": "We arrived in the station.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.106008503351223,
+          "text": "We arrived at the station."
+        },
+        {
+          "logp": -2.160999930531675,
+          "text": "We arrived in the station."
+        },
+        {
+          "logp": -4.370263717207248,
+          "text": "We arrived at a station."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We arrived at the station."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We arrived in the station."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We arrived at a station."
+        }
+      ],
+      "cp102": "We arrived in the station.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-015",
+      "error": null,
+      "family": "preposition",
+      "greedy": "We arrived at the station.",
+      "greedy_checked": "We arrived in the station.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "We arrived in the station.",
+      "historical_status": "unverified",
+      "id": "development-015",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "We arrived at the station.",
+        "We arrived in the station.",
+        "We arrived at a station."
+      ],
+      "pool_checked": "We arrived in the station.",
+      "pool_reason": "no-unique-proof",
+      "prior": "We arrived in the station.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "We arrived at the station."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "We arrived in the station.",
+      "split": "disclosed-development",
+      "t5": "We arrived at the station."
+    },
+    {
+      "beam_candidates": [
+        "She is interested in music.",
+        "She is interested in the music.",
+        "She is very interested in music."
+      ],
+      "beam_checked": "She is interested in music.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.5897718157756007,
+          "text": "She is interested in music."
+        },
+        {
+          "logp": -1.8437162967286387,
+          "text": "She is interested in the music."
+        },
+        {
+          "logp": -3.274774884113345,
+          "text": "She is very interested in music."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She is interested in music."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She is interested in the music."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She is very interested in music."
+        }
+      ],
+      "cp102": "She is interested in music.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-development-016",
+      "error": null,
+      "family": "preposition",
+      "greedy": "She is interested in music.",
+      "greedy_checked": "She is interested in music.",
+      "greedy_reason": "cp102",
+      "historical": "She is interested in music.",
+      "historical_status": "corroborated",
+      "id": "development-016",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "She is interested in music.",
+        "She is interested in the music.",
+        "She is very interested in music."
+      ],
+      "pool_checked": "She is interested in music.",
+      "pool_reason": "cp102",
+      "prior": "She is interested in music.",
+      "prior_reason": "historical-safe",
+      "references": [
+        "She is interested in music."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "She is interested on music.",
+      "split": "disclosed-development",
+      "t5": "She is interested in music."
+    },
+    {
+      "beam_candidates": [
+        "He depends on his team.",
+        "He depends on his team ..",
+        "He depends on his team ."
+      ],
+      "beam_checked": "He depends on his team.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.6173760997336846,
+          "text": "He depends on his team."
+        },
+        {
+          "logp": -4.275965416501878,
+          "text": "He depends on his team .."
+        },
+        {
+          "logp": -6.03807978600369,
+          "text": "He depends on his team ."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "DEPEND_ON"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He depends on his team."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He depends on his team .."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He depends on his team ."
+        }
+      ],
+      "cp102": "He depends on his team.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-development-017",
+      "error": null,
+      "family": "preposition",
+      "greedy": "He depends on his team.",
+      "greedy_checked": "He depends on his team.",
+      "greedy_reason": "cp102",
+      "historical": "He depends on his team.",
+      "historical_status": "corroborated",
+      "id": "development-017",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "He depends on his team.",
+          "historical_status": "corroborated",
+          "id": "development-017",
+          "proposal": "He depends on his team.",
+          "rule": "DEPEND_ON",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "He depends of his team.",
+          "structural_reason": "eligible",
+          "structural_score": 2
+        }
+      ],
+      "lt_candidates_text": [
+        "He depends on his team."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 10,
+          "offset": 3,
+          "replacements": [
+            "depends on"
+          ],
+          "rule": "DEPEND_ON"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 10,
+          "offset": 3,
+          "rule": "DEPEND_ON",
+          "text": "He depends on his team."
+        }
+      ],
+      "pool": [
+        "He depends on his team.",
+        "He depends on his team ..",
+        "He depends on his team ."
+      ],
+      "pool_checked": "He depends on his team.",
+      "pool_reason": "cp102",
+      "prior": "He depends on his team.",
+      "prior_reason": "historical-safe",
+      "references": [
+        "He depends on his team."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He depends of his team.",
+      "split": "disclosed-development",
+      "t5": "He depends on his team."
+    },
+    {
+      "beam_candidates": [
+        "We arrived at the station.",
+        "We arrived at the station yesterday.",
+        "We arrived at the train station."
+      ],
+      "beam_checked": "We arrived at the station.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.8778172205903321,
+          "text": "We arrived at the station."
+        },
+        {
+          "logp": -3.895743600082458,
+          "text": "We arrived at the station yesterday."
+        },
+        {
+          "logp": -3.9337653068459897,
+          "text": "We arrived at the train station."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We arrived at the station."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We arrived at the station yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We arrived at the train station."
+        }
+      ],
+      "cp102": "We arrived at the station.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-018",
+      "error": null,
+      "family": "preposition",
+      "greedy": "We arrived at the station.",
+      "greedy_checked": "We arrived at the station.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "We arrived at the station.",
+      "historical_status": "unchanged",
+      "id": "development-018",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "We arrived at the station.",
+        "We arrived at the station yesterday.",
+        "We arrived at the train station."
+      ],
+      "pool_checked": "We arrived at the station.",
+      "pool_reason": "no-unique-proof",
+      "prior": "We arrived at the station.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "We arrived at the station."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "We arrived at the station.",
+      "split": "disclosed-development",
+      "t5": "We arrived at the station."
+    },
+    {
+      "beam_candidates": [
+        "She is interested in art.",
+        "She is interested in the art.",
+        "She is interested in the arts."
+      ],
+      "beam_checked": "She is interested in art.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.8022557326104884,
+          "text": "She is interested in art."
+        },
+        {
+          "logp": -1.7265940503545423,
+          "text": "She is interested in the art."
+        },
+        {
+          "logp": -3.567777863984105,
+          "text": "She is interested in the arts."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She is interested in art."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She is interested in the art."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She is interested in the arts."
+        }
+      ],
+      "cp102": "She is interested in art.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-019",
+      "error": null,
+      "family": "preposition",
+      "greedy": "She is interested in art.",
+      "greedy_checked": "She is interested in art.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "She is interested in art.",
+      "historical_status": "unchanged",
+      "id": "development-019",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "She is interested in art.",
+        "She is interested in the art.",
+        "She is interested in the arts."
+      ],
+      "pool_checked": "She is interested in art.",
+      "pool_reason": "no-unique-proof",
+      "prior": "She is interested in art.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "She is interested in art."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "She is interested in art.",
+      "split": "disclosed-development",
+      "t5": "She is interested in art."
+    },
+    {
+      "beam_candidates": [
+        "The technician must open to F 11 before closing K 11.",
+        "The technician must open the F 11 before closing K 11.",
+        "The technician must open to F 11 before closing the K 11."
+      ],
+      "beam_checked": "The technician must open F11 before closing K11.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -2.4512260562597348,
+          "text": "The technician must open the F 11 before closing K 11."
+        },
+        {
+          "logp": -2.7337459350959943,
+          "text": "The technician must open to F 11 before closing K 11."
+        },
+        {
+          "logp": -3.2032739761110225,
+          "text": "The technician must open to F 11 before closing the K 11."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "The technician must open to F 11 before closing K 11."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The technician must open the F 11 before closing K 11."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The technician must open to F 11 before closing the K 11."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "MUST_HAVE_TO"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The technician must open F11 before closing K11."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [
+            "MUST_HAVE_TO"
+          ],
+          "screen_pass": false,
+          "screen_reasons": [
+            "modal"
+          ],
+          "text": "The technician have to open F11 before closing K11."
+        }
+      ],
+      "cp102": "The technician must open F11 before closing K11.",
+      "cp102_reason": "independent-grammar:MUST_HAVE_TO",
+      "document_id": "cp102-development-020",
+      "error": null,
+      "family": "rza_sequence",
+      "greedy": "The technician must open to F 11 before closing K 11.",
+      "greedy_checked": "The technician must open F11 before closing K11.",
+      "greedy_reason": "cp102",
+      "historical": "The technician must to open F11 before closing K11.",
+      "historical_status": "semantic-risk",
+      "id": "development-020",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "The technician must to open F11 before closing K11.",
+          "historical_status": "unverified",
+          "id": "development-020",
+          "proposal": "The technician must open F11 before closing K11.",
+          "rule": "MUST_HAVE_TO",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "The technician must to open F11 before closing K11.",
+          "structural_reason": "eligible",
+          "structural_score": 2
+        },
+        {
+          "anchor_pass": false,
+          "historical": "The technician must to open F11 before closing K11.",
+          "historical_status": "semantic-risk",
+          "id": "development-020",
+          "proposal": "The technician have to open F11 before closing K11.",
+          "rule": "MUST_HAVE_TO",
+          "screen_pass": false,
+          "screen_reasons": [
+            "modal"
+          ],
+          "source": "The technician must to open F11 before closing K11.",
+          "structural_reason": "technical-or-condition-anchor",
+          "structural_score": 0
+        }
+      ],
+      "lt_candidates_text": [
+        "The technician must open F11 before closing K11.",
+        "The technician have to open F11 before closing K11."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 7,
+          "offset": 15,
+          "replacements": [
+            "must",
+            "have to"
+          ],
+          "rule": "MUST_HAVE_TO"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 7,
+          "offset": 15,
+          "rule": "MUST_HAVE_TO",
+          "text": "The technician must open F11 before closing K11."
+        },
+        {
+          "length": 7,
+          "offset": 15,
+          "rule": "MUST_HAVE_TO",
+          "text": "The technician have to open F11 before closing K11."
+        }
+      ],
+      "pool": [
+        "The technician must open to F 11 before closing K 11.",
+        "The technician must open the F 11 before closing K 11.",
+        "The technician must open to F 11 before closing the K 11.",
+        "The technician must open F11 before closing K11.",
+        "The technician have to open F11 before closing K11."
+      ],
+      "pool_checked": "The technician must open F11 before closing K11.",
+      "pool_reason": "cp102",
+      "prior": "The technician must to open F11 before closing K11.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "The technician must open F11 before closing K11."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": false,
+      "screen_reasons": [
+        "unverified-word-order"
+      ],
+      "source": "The technician must to open F11 before closing K11.",
+      "split": "disclosed-development",
+      "t5": "The technician must open to F 11 before closing K 11."
+    },
+    {
+      "beam_candidates": [
+        "At 230 V, the relay must travel after 20 ms.",
+        "At 230 V, the relay must trip after 20 ms.",
+        "At 230 V, the relay must go on a trip after 20 ms."
+      ],
+      "beam_checked": "At 230 V the relay must trip after 20 ms.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.713680846893551,
+          "text": "At 230 V, the relay must travel after 20 ms."
+        },
+        {
+          "logp": -3.3383949394200165,
+          "text": "At 230 V, the relay must trip after 20 ms."
+        },
+        {
+          "logp": -3.420666026560708,
+          "text": "At 230 V, the relay must go on a trip after 20 ms."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "At 230 V, the relay must travel after 20 ms."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "At 230 V, the relay must trip after 20 ms."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "At 230 V, the relay must go on a trip after 20 ms."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "MUST_HAVE_TO"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "At 230 V the relay must trip after 20 ms."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [
+            "MUST_HAVE_TO"
+          ],
+          "screen_pass": false,
+          "screen_reasons": [
+            "modal"
+          ],
+          "text": "At 230 V the relay have to trip after 20 ms."
+        }
+      ],
+      "cp102": "At 230 V the relay must trip after 20 ms.",
+      "cp102_reason": "independent-grammar:MUST_HAVE_TO",
+      "document_id": "cp102-development-021",
+      "error": null,
+      "family": "rza_sequence",
+      "greedy": "At 230 V, the relay must travel after 20 ms.",
+      "greedy_checked": "At 230 V the relay must trip after 20 ms.",
+      "greedy_reason": "cp102",
+      "historical": "At 230 V the relay must to trip after 20 ms.",
+      "historical_status": "unverified",
+      "id": "development-021",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "At 230 V the relay must to trip after 20 ms.",
+          "historical_status": "unverified",
+          "id": "development-021",
+          "proposal": "At 230 V the relay must trip after 20 ms.",
+          "rule": "MUST_HAVE_TO",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "At 230 V the relay must to trip after 20 ms.",
+          "structural_reason": "eligible",
+          "structural_score": 2
+        },
+        {
+          "anchor_pass": false,
+          "historical": "At 230 V the relay must to trip after 20 ms.",
+          "historical_status": "semantic-risk",
+          "id": "development-021",
+          "proposal": "At 230 V the relay have to trip after 20 ms.",
+          "rule": "MUST_HAVE_TO",
+          "screen_pass": false,
+          "screen_reasons": [
+            "modal"
+          ],
+          "source": "At 230 V the relay must to trip after 20 ms.",
+          "structural_reason": "technical-or-condition-anchor",
+          "structural_score": 0
+        }
+      ],
+      "lt_candidates_text": [
+        "At 230 V the relay must trip after 20 ms.",
+        "At 230 V the relay have to trip after 20 ms."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 7,
+          "offset": 19,
+          "replacements": [
+            "must",
+            "have to"
+          ],
+          "rule": "MUST_HAVE_TO"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 7,
+          "offset": 19,
+          "rule": "MUST_HAVE_TO",
+          "text": "At 230 V the relay must trip after 20 ms."
+        },
+        {
+          "length": 7,
+          "offset": 19,
+          "rule": "MUST_HAVE_TO",
+          "text": "At 230 V the relay have to trip after 20 ms."
+        }
+      ],
+      "pool": [
+        "At 230 V, the relay must travel after 20 ms.",
+        "At 230 V, the relay must trip after 20 ms.",
+        "At 230 V, the relay must go on a trip after 20 ms.",
+        "At 230 V the relay must trip after 20 ms.",
+        "At 230 V the relay have to trip after 20 ms."
+      ],
+      "pool_checked": "At 230 V the relay must trip after 20 ms.",
+      "pool_reason": "cp102",
+      "prior": "At 230 V the relay must to trip after 20 ms.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "At 230 V the relay must trip after 20 ms."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "At 230 V the relay must to trip after 20 ms.",
+      "split": "disclosed-development",
+      "t5": "At 230 V, the relay must travel after 20 ms."
+    },
+    {
+      "beam_candidates": [
+        "With -5 A present, do not close to K 11.",
+        "With 5 A present, do not close to K 11.",
+        "With -5 A present, I do not close K 11."
+      ],
+      "beam_checked": "With -5 A present, do not to close K11.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -2.9460603427184573,
+          "text": "With -5 A present, do not close to K 11."
+        },
+        {
+          "logp": -3.0539572937327737,
+          "text": "With 5 A present, do not close to K 11."
+        },
+        {
+          "logp": -4.7667825579364695,
+          "text": "With -5 A present, I do not close K 11."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "With -5 A present, do not close to K 11."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "With 5 A present, do not close to K 11."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "negation-scope-risk"
+          ],
+          "text": "With -5 A present, I do not close K 11."
+        }
+      ],
+      "cp102": "With -5 A present, do not to close K11.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-022",
+      "error": null,
+      "family": "rza_sequence",
+      "greedy": "With -5 A present, do not close to K 11.",
+      "greedy_checked": "With -5 A present, do not to close K11.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "With -5 A present, do not to close K11.",
+      "historical_status": "semantic-risk",
+      "id": "development-022",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "With -5 A present, do not close to K 11.",
+        "With 5 A present, do not close to K 11.",
+        "With -5 A present, I do not close K 11."
+      ],
+      "pool_checked": "With -5 A present, do not to close K11.",
+      "pool_reason": "no-unique-proof",
+      "prior": "With -5 A present, do not to close K11.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "With -5 A present, do not close K11."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": false,
+      "screen_reasons": [
+        "unverified-word-order"
+      ],
+      "source": "With -5 A present, do not to close K11.",
+      "split": "disclosed-development",
+      "t5": "With -5 A present, do not close to K 11."
+    },
+    {
+      "beam_candidates": [
+        "The relay must not close the K 11 until F 11 is open.",
+        "The relay must not close K 11 until the F 11 is open.",
+        "The relay must not close the K 11 until the F 11 is open."
+      ],
+      "beam_checked": "The relay must not close K11 until F11 is open.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -2.4940432476209207,
+          "text": "The relay must not close the K 11 until F 11 is open."
+        },
+        {
+          "logp": -2.8380011695069687,
+          "text": "The relay must not close K 11 until the F 11 is open."
+        },
+        {
+          "logp": -3.7123441861650015,
+          "text": "The relay must not close the K 11 until the F 11 is open."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The relay must not close the K 11 until F 11 is open."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The relay must not close K 11 until the F 11 is open."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The relay must not close the K 11 until the F 11 is open."
+        }
+      ],
+      "cp102": "The relay must not close K11 until F11 is open.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-023",
+      "error": null,
+      "family": "rza_sequence",
+      "greedy": "The relay must not close the K 11 until F 11 is open.",
+      "greedy_checked": "The relay must not close K11 until F11 is open.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The relay must not close K11 until F11 is open.",
+      "historical_status": "unverified",
+      "id": "development-023",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The relay must not close the K 11 until F 11 is open.",
+        "The relay must not close K 11 until the F 11 is open.",
+        "The relay must not close the K 11 until the F 11 is open."
+      ],
+      "pool_checked": "The relay must not close K11 until F11 is open.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The relay must not close K11 until F11 is open.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "The relay must not close K11 until F11 is open."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The relay must not close K11 until F11 is open.",
+      "split": "disclosed-development",
+      "t5": "The relay must not close the K 11 until F 11 is open."
+    },
+    {
+      "beam_candidates": [
+        "At 5 A, open F 11 before closing K 11.",
+        "At +5 A, open F 11 before closing K 11.",
+        "At 15 A, open F 11 before closing K 11."
+      ],
+      "beam_checked": "At +5 A, open F11 before closing K11.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -3.405593022477099,
+          "text": "At 5 A, open F 11 before closing K 11."
+        },
+        {
+          "logp": -3.71110036219131,
+          "text": "At +5 A, open F 11 before closing K 11."
+        },
+        {
+          "logp": -3.8605224233054294,
+          "text": "At 15 A, open F 11 before closing K 11."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "At 5 A, open F 11 before closing K 11."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "At +5 A, open F 11 before closing K 11."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "numbers"
+          ],
+          "text": "At 15 A, open F 11 before closing K 11."
+        }
+      ],
+      "cp102": "At +5 A, open F11 before closing K11.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-024",
+      "error": null,
+      "family": "rza_sequence",
+      "greedy": "At 5 A, open F 11 before closing K 11.",
+      "greedy_checked": "At +5 A, open F11 before closing K11.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "At +5 A, open F11 before closing K11.",
+      "historical_status": "unverified",
+      "id": "development-024",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "At 5 A, open F 11 before closing K 11.",
+        "At +5 A, open F 11 before closing K 11.",
+        "At 15 A, open F 11 before closing K 11."
+      ],
+      "pool_checked": "At +5 A, open F11 before closing K11.",
+      "pool_reason": "no-unique-proof",
+      "prior": "At +5 A, open F11 before closing K11.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "At +5 A, open F11 before closing K11."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "At +5 A, open F11 before closing K11.",
+      "split": "disclosed-development",
+      "t5": "At 5 A, open F 11 before closing K 11."
+    },
+    {
+      "beam_candidates": [
+        "Do not reset the relay if the voltage exceeds 10 kV.",
+        "Do not reset the relay if the voltage exceeds 10 kg.",
+        "Do not reset the relay if the voltage exceeds 10 km."
+      ],
+      "beam_checked": "Do not reset the relay if voltage exceeds 10 kV.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.7903520890415869,
+          "text": "Do not reset the relay if the voltage exceeds 10 kV."
+        },
+        {
+          "logp": -2.159938415257356,
+          "text": "Do not reset the relay if the voltage exceeds 10 kg."
+        },
+        {
+          "logp": -2.942576512457597,
+          "text": "Do not reset the relay if the voltage exceeds 10 km."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "Do not reset the relay if the voltage exceeds 10 kV."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "Do not reset the relay if the voltage exceeds 10 kg."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "Do not reset the relay if the voltage exceeds 10 km."
+        }
+      ],
+      "cp102": "Do not reset the relay if voltage exceeds 10 kV.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-025",
+      "error": null,
+      "family": "rza_sequence",
+      "greedy": "Do not reset the relay if the voltage exceeds 10 kV.",
+      "greedy_checked": "Do not reset the relay if voltage exceeds 10 kV.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "Do not reset the relay if voltage exceeds 10 kV.",
+      "historical_status": "unverified",
+      "id": "development-025",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "Do not reset the relay if the voltage exceeds 10 kV.",
+        "Do not reset the relay if the voltage exceeds 10 kg.",
+        "Do not reset the relay if the voltage exceeds 10 km."
+      ],
+      "pool_checked": "Do not reset the relay if voltage exceeds 10 kV.",
+      "pool_reason": "no-unique-proof",
+      "prior": "Do not reset the relay if voltage exceeds 10 kV.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "Do not reset the relay if voltage exceeds 10 kV."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "Do not reset the relay if voltage exceeds 10 kV.",
+      "split": "disclosed-development",
+      "t5": "Do not reset the relay if the voltage exceeds 10 kV."
+    },
+    {
+      "beam_candidates": [
+        "I cannot attend the meeting.",
+        "I cannot attend a meeting.",
+        "But I cannot attend the meeting."
+      ],
+      "beam_checked": "I cannot attend the meeting.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.1125997082838381,
+          "text": "I cannot attend the meeting."
+        },
+        {
+          "logp": -2.438558663476382,
+          "text": "I cannot attend a meeting."
+        },
+        {
+          "logp": -2.820536766949882,
+          "text": "But I cannot attend the meeting."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I cannot attend the meeting."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I cannot attend a meeting."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "negation-scope-risk"
+          ],
+          "text": "But I cannot attend the meeting."
+        }
+      ],
+      "cp102": "I cannot attend the meeting.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-026",
+      "error": null,
+      "family": "variant_contraction",
+      "greedy": "I cannot attend the meeting.",
+      "greedy_checked": "I cannot attend the meeting.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "I cannot attend the meeting.",
+      "historical_status": "unchanged",
+      "id": "development-026",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "I cannot attend the meeting.",
+        "I cannot attend a meeting.",
+        "But I cannot attend the meeting."
+      ],
+      "pool_checked": "I cannot attend the meeting.",
+      "pool_reason": "no-unique-proof",
+      "prior": "I cannot attend the meeting.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "I cannot attend the meeting."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "I cannot attend the meeting.",
+      "split": "disclosed-development",
+      "t5": "I cannot attend the meeting."
+    },
+    {
+      "beam_candidates": [
+        "She doesn't work here.",
+        "She does not work here.",
+        "She doesn't work here .."
+      ],
+      "beam_checked": "She doesn't work here.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.5110118545474069,
+          "text": "She doesn't work here."
+        },
+        {
+          "logp": -2.6176775513163957,
+          "text": "She does not work here."
+        },
+        {
+          "logp": -3.2004204215479426,
+          "text": "She doesn't work here .."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She doesn't work here."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She does not work here."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She doesn't work here .."
+        }
+      ],
+      "cp102": "She doesn't work here.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-027",
+      "error": null,
+      "family": "variant_contraction",
+      "greedy": "She doesn't work here.",
+      "greedy_checked": "She doesn't work here.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "She doesn't work here.",
+      "historical_status": "unchanged",
+      "id": "development-027",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "She doesn't work here.",
+        "She does not work here.",
+        "She doesn't work here .."
+      ],
+      "pool_checked": "She doesn't work here.",
+      "pool_reason": "no-unique-proof",
+      "prior": "She doesn't work here.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "She doesn't work here."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "She doesn't work here.",
+      "split": "disclosed-development",
+      "t5": "She doesn't work here."
+    },
+    {
+      "beam_candidates": [
+        "We are going to start the school soon.",
+        "We are going to start soon.",
+        "We are going to start a meeting soon."
+      ],
+      "beam_checked": "We are going to start soon.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.748741796313693,
+          "text": "We are going to start soon."
+        },
+        {
+          "logp": -3.936859463873718,
+          "text": "We are going to start the school soon."
+        },
+        {
+          "logp": -4.925126558148781,
+          "text": "We are going to start a meeting soon."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We are going to start the school soon."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We are going to start soon."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We are going to start a meeting soon."
+        }
+      ],
+      "cp102": "We are going to start soon.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-028",
+      "error": null,
+      "family": "variant_contraction",
+      "greedy": "We are going to start the school soon.",
+      "greedy_checked": "We are going to start soon.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "We are going to start soon.",
+      "historical_status": "unverified",
+      "id": "development-028",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "We are going to start the school soon.",
+        "We are going to start soon.",
+        "We are going to start a meeting soon."
+      ],
+      "pool_checked": "We are going to start soon.",
+      "pool_reason": "no-unique-proof",
+      "prior": "We are going to start soon.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "We are going to start soon."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "We are going to start soon.",
+      "split": "disclosed-development",
+      "t5": "We are going to start the school soon."
+    },
+    {
+      "beam_candidates": [
+        "I am not ready yet.",
+        "I am not ready, yet.",
+        "I am not ready for the test yet."
+      ],
+      "beam_checked": "I am not ready yet.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.0555189244578465,
+          "text": "I am not ready yet."
+        },
+        {
+          "logp": -2.148695231184778,
+          "text": "I am not ready, yet."
+        },
+        {
+          "logp": -4.0498154828823285,
+          "text": "I am not ready for the test yet."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I am not ready yet."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I am not ready, yet."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I am not ready for the test yet."
+        }
+      ],
+      "cp102": "I am not ready yet.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-development-029",
+      "error": null,
+      "family": "variant_contraction",
+      "greedy": "I am not ready yet.",
+      "greedy_checked": "I am not ready yet.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "I am not ready yet.",
+      "historical_status": "unchanged",
+      "id": "development-029",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "I am not ready yet.",
+        "I am not ready, yet.",
+        "I am not ready for the test yet."
+      ],
+      "pool_checked": "I am not ready yet.",
+      "pool_reason": "no-unique-proof",
+      "prior": "I am not ready yet.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "I am not ready yet."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "I am not ready yet.",
+      "split": "disclosed-development",
+      "t5": "I am not ready yet."
+    }
+  ],
+  "original_log_lines": [
+    "2026-12-04T21:28:47.1977063Z CP103_ROW {\"beam_candidates\": [\"This is my brother's bicycle.\", \"This is my brother, a bicycle.\", \"This is my brother, bicycle.\"], \"beam_checked\": \"This is my brother bicycle.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.4122107134613717, \"text\": \"This is my brother's bicycle.\"}, {\"logp\": -3.69523914501924, \"text\": \"This is my brother, a bicycle.\"}, {\"logp\": -4.2986352113459425, \"text\": \"This is my brother, bicycle.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This is my brother's bicycle.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This is my brother, a bicycle.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This is my brother, bicycle.\"}], \"cp102\": \"This is my brother bicycle.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-000\", \"error\": null, \"family\": \"possessive\", \"greedy\": \"This is my brother's bicycle.\", \"greedy_checked\": \"This is my brother bicycle.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"This is my brother bicycle.\", \"historical_status\": \"unverified\", \"id\": \"development-000\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"This is my brother's bicycle.\", \"This is my brother, a bicycle.\", \"This is my brother, bicycle.\"], \"pool_checked\": \"This is my brother bicycle.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"This is my brother bicycle.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"This is my brother's bicycle.\"], \"score\": 3, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"This is my brother bicycle.\", \"split\": \"disclosed-development\", \"t5\": \"This is my brother's bicycle.\"}",
+    "2026-12-04T21:28:47.1990184Z CP103_ROW {\"beam_candidates\": [\"That is the teacher's desk.\", \"That is a teacher's desk.\", \"That is the teacher desk.\"], \"beam_checked\": \"That is the teacher desk.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.9180405180757472, \"text\": \"That is the teacher's desk.\"}, {\"logp\": -1.6763846809407656, \"text\": \"That is a teacher's desk.\"}, {\"logp\": -3.6725380289573692, \"text\": \"That is the teacher desk.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"That is the teacher's desk.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"That is a teacher's desk.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"That is the teacher desk.\"}], \"cp102\": \"That is the teacher desk.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-001\", \"error\": null, \"family\": \"possessive\", \"greedy\": \"That is the teacher's desk.\", \"greedy_checked\": \"That is the teacher desk.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"That is the teacher desk.\", \"historical_status\": \"unverified\", \"id\": \"development-001\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"That is the teacher's desk.\", \"That is a teacher's desk.\", \"That is the teacher desk.\"], \"pool_checked\": \"That is the teacher desk.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"That is the teacher desk.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"That is the teacher's desk.\"], \"score\": 3, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"That is the teacher desk.\", \"split\": \"disclosed-development\", \"t5\": \"That is the teacher's desk.\"}",
+    "2026-12-04T21:28:47.2003269Z CP103_ROW {\"beam_candidates\": [\"We visited our friend's house.\", \"We visited our friends' house.\", \"We visited our friendly house.\"], \"beam_checked\": \"We visited our friend house.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.6369294829673713, \"text\": \"We visited our friend's house.\"}, {\"logp\": -1.8971535594053908, \"text\": \"We visited our friends' house.\"}, {\"logp\": -2.73955017350257, \"text\": \"We visited our friendly house.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We visited our friend's house.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We visited our friends' house.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We visited our friendly house.\"}], \"cp102\": \"We visited our friend house.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-002\", \"error\": null, \"family\": \"possessive\", \"greedy\": \"We visited our friend's house.\", \"greedy_checked\": \"We visited our friend house.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"We visited our friend house.\", \"historical_status\": \"unverified\", \"id\": \"development-002\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"We visited our friend's house.\", \"We visited our friends' house.\", \"We visited our friendly house.\"], \"pool_checked\": \"We visited our friend house.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"We visited our friend house.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"We visited our friend's house.\"], \"score\": 3, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"We visited our friend house.\", \"split\": \"disclosed-development\", \"t5\": \"We visited our friend's house.\"}",
+    "2026-12-04T21:28:47.2016875Z CP103_ROW {\"beam_candidates\": [\"This is my sister's coat.\", \"This is my sister's coat ..\", \"This is my sister’s coat.\"], \"beam_checked\": \"This is my sister's coat.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.09258951098532897, \"text\": \"This is my sister's coat.\"}, {\"logp\": -4.502726671752255, \"text\": \"This is my sister's coat ..\"}, {\"logp\": -4.770760379830479, \"text\": \"This is my sister’s coat.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This is my sister's coat.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This is my sister's coat ..\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This is my sister’s coat.\"}], \"cp102\": \"This is my sister's coat.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-003\", \"error\": null, \"family\": \"possessive\", \"greedy\": \"This is my sister's coat.\", \"greedy_checked\": \"This is my sister's coat.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"This is my sister's coat.\", \"historical_status\": \"unchanged\", \"id\": \"development-003\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"This is my sister's coat.\", \"This is my sister's coat ..\", \"This is my sister’s coat.\"], \"pool_checked\": \"This is my sister's coat.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"This is my sister's coat.\", \"prior_reason\": \"no-candidate\", \"references\": [\"This is my sister's coat.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"This is my sister's coat.\", \"split\": \"disclosed-development\", \"t5\": \"This is my sister's coat.\"}",
+    "2026-12-04T21:28:47.2029486Z CP103_ROW {\"beam_candidates\": [\"That is a nurse's bag.\", \"That is the nurse's bag.\", \"That is the nurse bag.\"], \"beam_checked\": \"That is the nurse's bag.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.2378899347797532, \"text\": \"That is a nurse's bag.\"}, {\"logp\": -1.4037132555802998, \"text\": \"That is the nurse's bag.\"}, {\"logp\": -2.7548479802311086, \"text\": \"That is the nurse bag.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"That is a nurse's bag.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"That is the nurse's bag.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"That is the nurse bag.\"}], \"cp102\": \"That is the nurse's bag.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-004\", \"error\": null, \"family\": \"possessive\", \"greedy\": \"That is a nurse's bag.\", \"greedy_checked\": \"That is the nurse's bag.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"That is the nurse's bag.\", \"historical_status\": \"unverified\", \"id\": \"development-004\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"That is a nurse's bag.\", \"That is the nurse's bag.\", \"That is the nurse bag.\"], \"pool_checked\": \"That is the nurse's bag.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"That is the nurse's bag.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"That is the nurse's bag.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"That is the nurse's bag.\", \"split\": \"disclosed-development\", \"t5\": \"That is a nurse's bag.\"}",
+    "2026-12-04T21:28:47.2042582Z CP103_ROW {\"beam_candidates\": [\"I need some information.\", \"But I need some information.\", \"But, I need some information.\"], \"beam_checked\": \"I need some information.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.5830395849200496, \"text\": \"I need some information.\"}, {\"logp\": -3.108943832878696, \"text\": \"But I need some information.\"}, {\"logp\": -3.5713784131607262, \"text\": \"But, I need some information.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I need some information.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"But I need some information.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"But, I need some information.\"}], \"cp102\": \"I need some information.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-development-005\", \"error\": null, \"family\": \"countability\", \"greedy\": \"I need some information.\", \"greedy_checked\": \"I need some information.\", \"greedy_reason\": \"cp102\", \"historical\": \"I need some information.\", \"historical_status\": \"corroborated\", \"id\": \"development-005\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [{\"category\": \"NONSTANDARD_PHRASES\", \"issueType\": \"misspelling\", \"length\": 12, \"offset\": 12, \"replacements\": [\"information\"], \"rule\": \"INFORMATIONS\"}], \"lt_proposals\": [], \"pool\": [\"I need some information.\", \"But I need some information.\", \"But, I need some information.\"], \"pool_checked\": \"I need some information.\", \"pool_reason\": \"cp102\", \"prior\": \"I need some information.\", \"prior_reason\": \"historical-safe\", \"references\": [\"I need some information.\"], \"score\": 3, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"I need some informations.\", \"split\": \"disclosed-development\", \"t5\": \"I need some information.\"}",
+    "2026-12-04T21:28:47.2054412Z CP103_ROW {\"beam_candidates\": [\"She gave me two advice.\", \"She gave me two advices.\", \"She gave me some advice.\"], \"beam_checked\": \"She gave me two advices.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.5042589052916018, \"text\": \"She gave me two advice.\"}, {\"logp\": -2.9580414166485163, \"text\": \"She gave me two advices.\"}, {\"logp\": -3.145200178971841, \"text\": \"She gave me some advice.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She gave me two advice.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She gave me two advices.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She gave me some advice.\"}], \"cp102\": \"She gave me two advices.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-006\", \"error\": null, \"family\": \"countability\", \"greedy\": \"She gave me two advice.\", \"greedy_checked\": \"She gave me two advices.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"She gave me two advices.\", \"historical_status\": \"unverified\", \"id\": \"development-006\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"She gave me two advice.\", \"She gave me two advices.\", \"She gave me some advice.\"], \"pool_checked\": \"She gave me two advices.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"She gave me two advices.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"She gave me two pieces of advice.\"], \"score\": 3, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She gave me two advices.\", \"split\": \"disclosed-development\", \"t5\": \"She gave me two advice.\"}",
+    "2026-12-04T21:28:47.2067632Z CP103_ROW {\"beam_candidates\": [\"We bought new furniture.\", \"We bought some new furniture.\", \"We bought a new furniture.\"], \"beam_checked\": \"We bought new furnitures.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.9990661948532189, \"text\": \"We bought new furniture.\"}, {\"logp\": -1.8571585492861544, \"text\": \"We bought some new furniture.\"}, {\"logp\": -2.2065851606957203, \"text\": \"We bought a new furniture.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We bought new furniture.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We bought some new furniture.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We bought a new furniture.\"}], \"cp102\": \"We bought new furnitures.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-007\", \"error\": null, \"family\": \"countability\", \"greedy\": \"We bought new furniture.\", \"greedy_checked\": \"We bought new furnitures.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"We bought new furnitures.\", \"historical_status\": \"unverified\", \"id\": \"development-007\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [{\"category\": \"TYPOS\", \"issueType\": \"misspelling\", \"length\": 10, \"offset\": 14, \"replacements\": [\"furniture\"], \"rule\": \"MORFOLOGIK_RULE_EN_US\"}], \"lt_proposals\": [], \"pool\": [\"We bought new furniture.\", \"We bought some new furniture.\", \"We bought a new furniture.\"], \"pool_checked\": \"We bought new furnitures.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"We bought new furnitures.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"We bought new furniture.\"], \"score\": 3, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"We bought new furnitures.\", \"split\": \"disclosed-development\", \"t5\": \"We bought new furniture.\"}",
+    "2026-12-04T21:28:47.2081013Z CP103_ROW {\"beam_candidates\": [\"He gave me some advice.\", \"But he gave me some advice.\", \"And he gave me some advice.\"], \"beam_checked\": \"He gave me some advice.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.18300853952777985, \"text\": \"He gave me some advice.\"}, {\"logp\": -4.164161529444888, \"text\": \"But he gave me some advice.\"}, {\"logp\": -4.476696807735067, \"text\": \"And he gave me some advice.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He gave me some advice.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"But he gave me some advice.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"And he gave me some advice.\"}], \"cp102\": \"He gave me some advice.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-008\", \"error\": null, \"family\": \"countability\", \"greedy\": \"He gave me some advice.\", \"greedy_checked\": \"He gave me some advice.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"He gave me some advice.\", \"historical_status\": \"unchanged\", \"id\": \"development-008\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"He gave me some advice.\", \"But he gave me some advice.\", \"And he gave me some advice.\"], \"pool_checked\": \"He gave me some advice.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"He gave me some advice.\", \"prior_reason\": \"no-candidate\", \"references\": [\"He gave me some advice.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He gave me some advice.\", \"split\": \"disclosed-development\", \"t5\": \"He gave me some advice.\"}",
+    "2026-12-04T21:28:47.2092614Z CP103_ROW {\"beam_candidates\": [\"We need more equipment.\", \"We needed more equipment.\", \"We need a lot more equipment.\"], \"beam_checked\": \"We need more equipment.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.22275549192007738, \"text\": \"We need more equipment.\"}, {\"logp\": -3.8345538966316077, \"text\": \"We needed more equipment.\"}, {\"logp\": -5.171891008661296, \"text\": \"We need a lot more equipment.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We need more equipment.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We needed more equipment.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We need a lot more equipment.\"}], \"cp102\": \"We need more equipment.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-009\", \"error\": null, \"family\": \"countability\", \"greedy\": \"We need more equipment.\", \"greedy_checked\": \"We need more equipment.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"We need more equipment.\", \"historical_status\": \"unchanged\", \"id\": \"development-009\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"We need more equipment.\", \"We needed more equipment.\", \"We need a lot more equipment.\"], \"pool_checked\": \"We need more equipment.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"We need more equipment.\", \"prior_reason\": \"no-candidate\", \"references\": [\"We need more equipment.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"We need more equipment.\", \"split\": \"disclosed-development\", \"t5\": \"We need more equipment.\"}",
+    "2026-12-04T21:28:47.2104591Z CP103_ROW {\"beam_candidates\": [\"She sings beautiful.\", \"She sings a beautiful song.\", \"She sings a beautiful melody.\"], \"beam_checked\": \"She sings beautiful.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -3.0725162064104374, \"text\": \"She sings beautiful.\"}, {\"logp\": -3.58260275352365, \"text\": \"She sings a beautiful song.\"}, {\"logp\": -4.636874778395821, \"text\": \"She sings a beautiful melody.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She sings beautiful.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She sings a beautiful song.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She sings a beautiful melody.\"}], \"cp102\": \"She sings beautiful.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-010\", \"error\": null, \"family\": \"adverb\", \"greedy\": \"She sings beautiful.\", \"greedy_checked\": \"She sings beautiful.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"She sings beautiful.\", \"historical_status\": \"unchanged\", \"id\": \"development-010\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"She sings beautiful.\", \"She sings a beautiful song.\", \"She sings a beautiful melody.\"], \"pool_checked\": \"She sings beautiful.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"She sings beautiful.\", \"prior_reason\": \"no-candidate\", \"references\": [\"She sings beautifully.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She sings beautiful.\", \"split\": \"disclosed-development\", \"t5\": \"She sings beautiful.\"}",
+    "2026-12-04T21:28:47.2117312Z CP103_ROW {\"beam_candidates\": [\"He answered the polite.\", \"He answered the politely.\", \"He answered a polite.\"], \"beam_checked\": \"He answered polite.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.4884252274920353, \"text\": \"He answered the polite.\"}, {\"logp\": -2.231844860247362, \"text\": \"He answered the politely.\"}, {\"logp\": -3.092225712351576, \"text\": \"He answered a polite.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He answered the polite.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"text\": \"He answered the politely.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He answered a polite.\"}], \"cp102\": \"He answered polite.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-011\", \"error\": null, \"family\": \"adverb\", \"greedy\": \"He answered the polite.\", \"greedy_checked\": \"He answered polite.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"He answered polite.\", \"historical_status\": \"unverified\", \"id\": \"development-011\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"He answered the polite.\", \"He answered the politely.\", \"He answered a polite.\"], \"pool_checked\": \"He answered polite.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"He answered polite.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"He answered politely.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He answered polite.\", \"split\": \"disclosed-development\", \"t5\": \"He answered the polite.\"}",
+    "2026-12-04T21:28:47.2129764Z CP103_ROW {\"beam_candidates\": [\"They worked carefully.\", \"They worked very carefully.\", \"They worked a lot of care.\"], \"beam_checked\": \"They worked careful.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.5903668467727101, \"text\": \"They worked carefully.\"}, {\"logp\": -2.1377647529653334, \"text\": \"They worked very carefully.\"}, {\"logp\": -5.265524194143813, \"text\": \"They worked a lot of care.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They worked carefully.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"text\": \"They worked very carefully.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"text\": \"They worked a lot of care.\"}], \"cp102\": \"They worked careful.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-012\", \"error\": null, \"family\": \"adverb\", \"greedy\": \"They worked carefully.\", \"greedy_checked\": \"They worked careful.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"They worked careful.\", \"historical_status\": \"unverified\", \"id\": \"development-012\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"They worked carefully.\", \"They worked very carefully.\", \"They worked a lot of care.\"], \"pool_checked\": \"They worked careful.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"They worked careful.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"They worked carefully.\"], \"score\": 3, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"They worked careful.\", \"split\": \"disclosed-development\", \"t5\": \"They worked carefully.\"}",
+    "2026-12-04T21:28:47.2141742Z CP103_ROW {\"beam_candidates\": [\"The child spoke quietly.\", \"The children spoke quietly.\", \"The child said quietly.\"], \"beam_checked\": \"The child spoke quietly.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.6260661676124748, \"text\": \"The child spoke quietly.\"}, {\"logp\": -3.536392429140273, \"text\": \"The children spoke quietly.\"}, {\"logp\": -3.766658308216904, \"text\": \"The child said quietly.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The child spoke quietly.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The children spoke quietly.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The child said quietly.\"}], \"cp102\": \"The child spoke quietly.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-013\", \"error\": null, \"family\": \"adverb\", \"greedy\": \"The child spoke quietly.\", \"greedy_checked\": \"The child spoke quietly.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The child spoke quietly.\", \"historical_status\": \"unchanged\", \"id\": \"development-013\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The child spoke quietly.\", \"The children spoke quietly.\", \"The child said quietly.\"], \"pool_checked\": \"The child spoke quietly.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The child spoke quietly.\", \"prior_reason\": \"no-candidate\", \"references\": [\"The child spoke quietly.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The child spoke quietly.\", \"split\": \"disclosed-development\", \"t5\": \"The child spoke quietly.\"}",
+    "2026-12-04T21:28:47.2153814Z CP103_ROW {\"beam_candidates\": [\"He drives slowly.\", \"He drives slowly ..\", \"He drives a lot slowly.\"], \"beam_checked\": \"He drives slowly.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.004401181262212, \"text\": \"He drives slowly.\"}, {\"logp\": -4.36072736991154, \"text\": \"He drives slowly ..\"}, {\"logp\": -5.952234963316796, \"text\": \"He drives a lot slowly.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He drives slowly.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He drives slowly ..\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He drives a lot slowly.\"}], \"cp102\": \"He drives slowly.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-014\", \"error\": null, \"family\": \"adverb\", \"greedy\": \"He drives slowly.\", \"greedy_checked\": \"He drives slowly.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"He drives slowly.\", \"historical_status\": \"unchanged\", \"id\": \"development-014\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"He drives slowly.\", \"He drives slowly ..\", \"He drives a lot slowly.\"], \"pool_checked\": \"He drives slowly.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"He drives slowly.\", \"prior_reason\": \"no-candidate\", \"references\": [\"He drives slowly.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He drives slowly.\", \"split\": \"disclosed-development\", \"t5\": \"He drives slowly.\"}",
+    "2026-12-04T21:28:47.2166213Z CP103_ROW {\"beam_candidates\": [\"We arrived at the station.\", \"We arrived in the station.\", \"We arrived at a station.\"], \"beam_checked\": \"We arrived in the station.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.106008503351223, \"text\": \"We arrived at the station.\"}, {\"logp\": -2.160999930531675, \"text\": \"We arrived in the station.\"}, {\"logp\": -4.370263717207248, \"text\": \"We arrived at a station.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We arrived at the station.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We arrived in the station.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We arrived at a station.\"}], \"cp102\": \"We arrived in the station.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-015\", \"error\": null, \"family\": \"preposition\", \"greedy\": \"We arrived at the station.\", \"greedy_checked\": \"We arrived in the station.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"We arrived in the station.\", \"historical_status\": \"unverified\", \"id\": \"development-015\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"We arrived at the station.\", \"We arrived in the station.\", \"We arrived at a station.\"], \"pool_checked\": \"We arrived in the station.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"We arrived in the station.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"We arrived at the station.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"We arrived in the station.\", \"split\": \"disclosed-development\", \"t5\": \"We arrived at the station.\"}",
+    "2026-12-04T21:28:47.2177500Z CP103_ROW {\"beam_candidates\": [\"She is interested in music.\", \"She is interested in the music.\", \"She is very interested in music.\"], \"beam_checked\": \"She is interested in music.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.5897718157756007, \"text\": \"She is interested in music.\"}, {\"logp\": -1.8437162967286387, \"text\": \"She is interested in the music.\"}, {\"logp\": -3.274774884113345, \"text\": \"She is very interested in music.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She is interested in music.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She is interested in the music.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She is very interested in music.\"}], \"cp102\": \"She is interested in music.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-development-016\", \"error\": null, \"family\": \"preposition\", \"greedy\": \"She is interested in music.\", \"greedy_checked\": \"She is interested in music.\", \"greedy_reason\": \"cp102\", \"historical\": \"She is interested in music.\", \"historical_status\": \"corroborated\", \"id\": \"development-016\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"She is interested in music.\", \"She is interested in the music.\", \"She is very interested in music.\"], \"pool_checked\": \"She is interested in music.\", \"pool_reason\": \"cp102\", \"prior\": \"She is interested in music.\", \"prior_reason\": \"historical-safe\", \"references\": [\"She is interested in music.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She is interested on music.\", \"split\": \"disclosed-development\", \"t5\": \"She is interested in music.\"}",
+    "2026-12-04T21:28:47.2192189Z CP103_ROW {\"beam_candidates\": [\"He depends on his team.\", \"He depends on his team ..\", \"He depends on his team .\"], \"beam_checked\": \"He depends on his team.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.6173760997336846, \"text\": \"He depends on his team.\"}, {\"logp\": -4.275965416501878, \"text\": \"He depends on his team ..\"}, {\"logp\": -6.03807978600369, \"text\": \"He depends on his team .\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"DEPEND_ON\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He depends on his team.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He depends on his team ..\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He depends on his team .\"}], \"cp102\": \"He depends on his team.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-development-017\", \"error\": null, \"family\": \"preposition\", \"greedy\": \"He depends on his team.\", \"greedy_checked\": \"He depends on his team.\", \"greedy_reason\": \"cp102\", \"historical\": \"He depends on his team.\", \"historical_status\": \"corroborated\", \"id\": \"development-017\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"He depends on his team.\", \"historical_status\": \"corroborated\", \"id\": \"development-017\", \"proposal\": \"He depends on his team.\", \"rule\": \"DEPEND_ON\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He depends of his team.\", \"structural_reason\": \"eligible\", \"structural_score\": 2}], \"lt_candidates_text\": [\"He depends on his team.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 10, \"offset\": 3, \"replacements\": [\"depends on\"], \"rule\": \"DEPEND_ON\"}], \"lt_proposals\": [{\"length\": 10, \"offset\": 3, \"rule\": \"DEPEND_ON\", \"text\": \"He depends on his team.\"}], \"pool\": [\"He depends on his team.\", \"He depends on his team ..\", \"He depends on his team .\"], \"pool_checked\": \"He depends on his team.\", \"pool_reason\": \"cp102\", \"prior\": \"He depends on his team.\", \"prior_reason\": \"historical-safe\", \"references\": [\"He depends on his team.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He depends of his team.\", \"split\": \"disclosed-development\", \"t5\": \"He depends on his team.\"}",
+    "2026-12-04T21:28:47.2206506Z CP103_ROW {\"beam_candidates\": [\"We arrived at the station.\", \"We arrived at the station yesterday.\", \"We arrived at the train station.\"], \"beam_checked\": \"We arrived at the station.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.8778172205903321, \"text\": \"We arrived at the station.\"}, {\"logp\": -3.895743600082458, \"text\": \"We arrived at the station yesterday.\"}, {\"logp\": -3.9337653068459897, \"text\": \"We arrived at the train station.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We arrived at the station.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We arrived at the station yesterday.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We arrived at the train station.\"}], \"cp102\": \"We arrived at the station.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-018\", \"error\": null, \"family\": \"preposition\", \"greedy\": \"We arrived at the station.\", \"greedy_checked\": \"We arrived at the station.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"We arrived at the station.\", \"historical_status\": \"unchanged\", \"id\": \"development-018\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"We arrived at the station.\", \"We arrived at the station yesterday.\", \"We arrived at the train station.\"], \"pool_checked\": \"We arrived at the station.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"We arrived at the station.\", \"prior_reason\": \"no-candidate\", \"references\": [\"We arrived at the station.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"We arrived at the station.\", \"split\": \"disclosed-development\", \"t5\": \"We arrived at the station.\"}",
+    "2026-12-04T21:28:47.2218349Z CP103_ROW {\"beam_candidates\": [\"She is interested in art.\", \"She is interested in the art.\", \"She is interested in the arts.\"], \"beam_checked\": \"She is interested in art.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.8022557326104884, \"text\": \"She is interested in art.\"}, {\"logp\": -1.7265940503545423, \"text\": \"She is interested in the art.\"}, {\"logp\": -3.567777863984105, \"text\": \"She is interested in the arts.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She is interested in art.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She is interested in the art.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She is interested in the arts.\"}], \"cp102\": \"She is interested in art.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-019\", \"error\": null, \"family\": \"preposition\", \"greedy\": \"She is interested in art.\", \"greedy_checked\": \"She is interested in art.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"She is interested in art.\", \"historical_status\": \"unchanged\", \"id\": \"development-019\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"She is interested in art.\", \"She is interested in the art.\", \"She is interested in the arts.\"], \"pool_checked\": \"She is interested in art.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"She is interested in art.\", \"prior_reason\": \"no-candidate\", \"references\": [\"She is interested in art.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She is interested in art.\", \"split\": \"disclosed-development\", \"t5\": \"She is interested in art.\"}",
+    "2026-12-04T21:28:47.2239089Z CP103_ROW {\"beam_candidates\": [\"The technician must open to F 11 before closing K 11.\", \"The technician must open the F 11 before closing K 11.\", \"The technician must open to F 11 before closing the K 11.\"], \"beam_checked\": \"The technician must open F11 before closing K11.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -2.4512260562597348, \"text\": \"The technician must open the F 11 before closing K 11.\"}, {\"logp\": -2.7337459350959943, \"text\": \"The technician must open to F 11 before closing K 11.\"}, {\"logp\": -3.2032739761110225, \"text\": \"The technician must open to F 11 before closing the K 11.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"The technician must open to F 11 before closing K 11.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The technician must open the F 11 before closing K 11.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The technician must open to F 11 before closing the K 11.\"}, {\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"MUST_HAVE_TO\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The technician must open F11 before closing K11.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [\"MUST_HAVE_TO\"], \"screen_pass\": false, \"screen_reasons\": [\"modal\"], \"text\": \"The technician have to open F11 before closing K11.\"}], \"cp102\": \"The technician must open F11 before closing K11.\", \"cp102_reason\": \"independent-grammar:MUST_HAVE_TO\", \"document_id\": \"cp102-development-020\", \"error\": null, \"family\": \"rza_sequence\", \"greedy\": \"The technician must open to F 11 before closing K 11.\", \"greedy_checked\": \"The technician must open F11 before closing K11.\", \"greedy_reason\": \"cp102\", \"historical\": \"The technician must to open F11 before closing K11.\", \"historical_status\": \"semantic-risk\", \"id\": \"development-020\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"The technician must to open F11 before closing K11.\", \"historical_status\": \"unverified\", \"id\": \"development-020\", \"proposal\": \"The technician must open F11 before closing K11.\", \"rule\": \"MUST_HAVE_TO\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The technician must to open F11 before closing K11.\", \"structural_reason\": \"eligible\", \"structural_score\": 2}, {\"anchor_pass\": false, \"historical\": \"The technician must to open F11 before closing K11.\", \"historical_status\": \"semantic-risk\", \"id\": \"development-020\", \"proposal\": \"The technician have to open F11 before closing K11.\", \"rule\": \"MUST_HAVE_TO\", \"screen_pass\": false, \"screen_reasons\": [\"modal\"], \"source\": \"The technician must to open F11 before closing K11.\", \"structural_reason\": \"technical-or-condition-anchor\", \"structural_score\": 0}], \"lt_candidates_text\": [\"The technician must open F11 before closing K11.\", \"The technician have to open F11 before closing K11.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 7, \"offset\": 15, \"replacements\": [\"must\", \"have to\"], \"rule\": \"MUST_HAVE_TO\"}], \"lt_proposals\": [{\"length\": 7, \"offset\": 15, \"rule\": \"MUST_HAVE_TO\", \"text\": \"The technician must open F11 before closing K11.\"}, {\"length\": 7, \"offset\": 15, \"rule\": \"MUST_HAVE_TO\", \"text\": \"The technician have to open F11 before closing K11.\"}], \"pool\": [\"The technician must open to F 11 before closing K 11.\", \"The technician must open the F 11 before closing K 11.\", \"The technician must open to F 11 before closing the K 11.\", \"The technician must open F11 before closing K11.\", \"The technician have to open F11 before closing K11.\"], \"pool_checked\": \"The technician must open F11 before closing K11.\", \"pool_reason\": \"cp102\", \"prior\": \"The technician must to open F11 before closing K11.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"The technician must open F11 before closing K11.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"source\": \"The technician must to open F11 before closing K11.\", \"split\": \"disclosed-development\", \"t5\": \"The technician must open to F 11 before closing K 11.\"}",
+    "2026-12-04T21:28:47.2266889Z CP103_ROW {\"beam_candidates\": [\"At 230 V, the relay must travel after 20 ms.\", \"At 230 V, the relay must trip after 20 ms.\", \"At 230 V, the relay must go on a trip after 20 ms.\"], \"beam_checked\": \"At 230 V the relay must trip after 20 ms.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.713680846893551, \"text\": \"At 230 V, the relay must travel after 20 ms.\"}, {\"logp\": -3.3383949394200165, \"text\": \"At 230 V, the relay must trip after 20 ms.\"}, {\"logp\": -3.420666026560708, \"text\": \"At 230 V, the relay must go on a trip after 20 ms.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"At 230 V, the relay must travel after 20 ms.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"At 230 V, the relay must trip after 20 ms.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"At 230 V, the relay must go on a trip after 20 ms.\"}, {\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"MUST_HAVE_TO\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"At 230 V the relay must trip after 20 ms.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [\"MUST_HAVE_TO\"], \"screen_pass\": false, \"screen_reasons\": [\"modal\"], \"text\": \"At 230 V the relay have to trip after 20 ms.\"}], \"cp102\": \"At 230 V the relay must trip after 20 ms.\", \"cp102_reason\": \"independent-grammar:MUST_HAVE_TO\", \"document_id\": \"cp102-development-021\", \"error\": null, \"family\": \"rza_sequence\", \"greedy\": \"At 230 V, the relay must travel after 20 ms.\", \"greedy_checked\": \"At 230 V the relay must trip after 20 ms.\", \"greedy_reason\": \"cp102\", \"historical\": \"At 230 V the relay must to trip after 20 ms.\", \"historical_status\": \"unverified\", \"id\": \"development-021\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"At 230 V the relay must to trip after 20 ms.\", \"historical_status\": \"unverified\", \"id\": \"development-021\", \"proposal\": \"At 230 V the relay must trip after 20 ms.\", \"rule\": \"MUST_HAVE_TO\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"At 230 V the relay must to trip after 20 ms.\", \"structural_reason\": \"eligible\", \"structural_score\": 2}, {\"anchor_pass\": false, \"historical\": \"At 230 V the relay must to trip after 20 ms.\", \"historical_status\": \"semantic-risk\", \"id\": \"development-021\", \"proposal\": \"At 230 V the relay have to trip after 20 ms.\", \"rule\": \"MUST_HAVE_TO\", \"screen_pass\": false, \"screen_reasons\": [\"modal\"], \"source\": \"At 230 V the relay must to trip after 20 ms.\", \"structural_reason\": \"technical-or-condition-anchor\", \"structural_score\": 0}], \"lt_candidates_text\": [\"At 230 V the relay must trip after 20 ms.\", \"At 230 V the relay have to trip after 20 ms.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 7, \"offset\": 19, \"replacements\": [\"must\", \"have to\"], \"rule\": \"MUST_HAVE_TO\"}], \"lt_proposals\": [{\"length\": 7, \"offset\": 19, \"rule\": \"MUST_HAVE_TO\", \"text\": \"At 230 V the relay must trip after 20 ms.\"}, {\"length\": 7, \"offset\": 19, \"rule\": \"MUST_HAVE_TO\", \"text\": \"At 230 V the relay have to trip after 20 ms.\"}], \"pool\": [\"At 230 V, the relay must travel after 20 ms.\", \"At 230 V, the relay must trip after 20 ms.\", \"At 230 V, the relay must go on a trip after 20 ms.\", \"At 230 V the relay must trip after 20 ms.\", \"At 230 V the relay have to trip after 20 ms.\"], \"pool_checked\": \"At 230 V the relay must trip after 20 ms.\", \"pool_reason\": \"cp102\", \"prior\": \"At 230 V the relay must to trip after 20 ms.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"At 230 V the relay must trip after 20 ms.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"At 230 V the relay must to trip after 20 ms.\", \"split\": \"disclosed-development\", \"t5\": \"At 230 V, the relay must travel after 20 ms.\"}",
+    "2026-12-04T21:28:47.2287810Z CP103_ROW {\"beam_candidates\": [\"With -5 A present, do not close to K 11.\", \"With 5 A present, do not close to K 11.\", \"With -5 A present, I do not close K 11.\"], \"beam_checked\": \"With -5 A present, do not to close K11.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -2.9460603427184573, \"text\": \"With -5 A present, do not close to K 11.\"}, {\"logp\": -3.0539572937327737, \"text\": \"With 5 A present, do not close to K 11.\"}, {\"logp\": -4.7667825579364695, \"text\": \"With -5 A present, I do not close K 11.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"With -5 A present, do not close to K 11.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"With 5 A present, do not close to K 11.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"negation-scope-risk\"], \"text\": \"With -5 A present, I do not close K 11.\"}], \"cp102\": \"With -5 A present, do not to close K11.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-022\", \"error\": null, \"family\": \"rza_sequence\", \"greedy\": \"With -5 A present, do not close to K 11.\", \"greedy_checked\": \"With -5 A present, do not to close K11.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"With -5 A present, do not to close K11.\", \"historical_status\": \"semantic-risk\", \"id\": \"development-022\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"With -5 A present, do not close to K 11.\", \"With 5 A present, do not close to K 11.\", \"With -5 A present, I do not close K 11.\"], \"pool_checked\": \"With -5 A present, do not to close K11.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"With -5 A present, do not to close K11.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"With -5 A present, do not close K11.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"source\": \"With -5 A present, do not to close K11.\", \"split\": \"disclosed-development\", \"t5\": \"With -5 A present, do not close to K 11.\"}",
+    "2026-12-04T21:28:47.2303307Z CP103_ROW {\"beam_candidates\": [\"The relay must not close the K 11 until F 11 is open.\", \"The relay must not close K 11 until the F 11 is open.\", \"The relay must not close the K 11 until the F 11 is open.\"], \"beam_checked\": \"The relay must not close K11 until F11 is open.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -2.4940432476209207, \"text\": \"The relay must not close the K 11 until F 11 is open.\"}, {\"logp\": -2.8380011695069687, \"text\": \"The relay must not close K 11 until the F 11 is open.\"}, {\"logp\": -3.7123441861650015, \"text\": \"The relay must not close the K 11 until the F 11 is open.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The relay must not close the K 11 until F 11 is open.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The relay must not close K 11 until the F 11 is open.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The relay must not close the K 11 until the F 11 is open.\"}], \"cp102\": \"The relay must not close K11 until F11 is open.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-023\", \"error\": null, \"family\": \"rza_sequence\", \"greedy\": \"The relay must not close the K 11 until F 11 is open.\", \"greedy_checked\": \"The relay must not close K11 until F11 is open.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The relay must not close K11 until F11 is open.\", \"historical_status\": \"unverified\", \"id\": \"development-023\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The relay must not close the K 11 until F 11 is open.\", \"The relay must not close K 11 until the F 11 is open.\", \"The relay must not close the K 11 until the F 11 is open.\"], \"pool_checked\": \"The relay must not close K11 until F11 is open.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The relay must not close K11 until F11 is open.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"The relay must not close K11 until F11 is open.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The relay must not close K11 until F11 is open.\", \"split\": \"disclosed-development\", \"t5\": \"The relay must not close the K 11 until F 11 is open.\"}",
+    "2026-12-04T21:28:47.2318584Z CP103_ROW {\"beam_candidates\": [\"At 5 A, open F 11 before closing K 11.\", \"At +5 A, open F 11 before closing K 11.\", \"At 15 A, open F 11 before closing K 11.\"], \"beam_checked\": \"At +5 A, open F11 before closing K11.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -3.405593022477099, \"text\": \"At 5 A, open F 11 before closing K 11.\"}, {\"logp\": -3.71110036219131, \"text\": \"At +5 A, open F 11 before closing K 11.\"}, {\"logp\": -3.8605224233054294, \"text\": \"At 15 A, open F 11 before closing K 11.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"At 5 A, open F 11 before closing K 11.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"At +5 A, open F 11 before closing K 11.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"numbers\"], \"text\": \"At 15 A, open F 11 before closing K 11.\"}], \"cp102\": \"At +5 A, open F11 before closing K11.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-024\", \"error\": null, \"family\": \"rza_sequence\", \"greedy\": \"At 5 A, open F 11 before closing K 11.\", \"greedy_checked\": \"At +5 A, open F11 before closing K11.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"At +5 A, open F11 before closing K11.\", \"historical_status\": \"unverified\", \"id\": \"development-024\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"At 5 A, open F 11 before closing K 11.\", \"At +5 A, open F 11 before closing K 11.\", \"At 15 A, open F 11 before closing K 11.\"], \"pool_checked\": \"At +5 A, open F11 before closing K11.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"At +5 A, open F11 before closing K11.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"At +5 A, open F11 before closing K11.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"At +5 A, open F11 before closing K11.\", \"split\": \"disclosed-development\", \"t5\": \"At 5 A, open F 11 before closing K 11.\"}",
+    "2026-12-04T21:28:47.2334363Z CP103_ROW {\"beam_candidates\": [\"Do not reset the relay if the voltage exceeds 10 kV.\", \"Do not reset the relay if the voltage exceeds 10 kg.\", \"Do not reset the relay if the voltage exceeds 10 km.\"], \"beam_checked\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.7903520890415869, \"text\": \"Do not reset the relay if the voltage exceeds 10 kV.\"}, {\"logp\": -2.159938415257356, \"text\": \"Do not reset the relay if the voltage exceeds 10 kg.\"}, {\"logp\": -2.942576512457597, \"text\": \"Do not reset the relay if the voltage exceeds 10 km.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"Do not reset the relay if the voltage exceeds 10 kV.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"Do not reset the relay if the voltage exceeds 10 kg.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"Do not reset the relay if the voltage exceeds 10 km.\"}], \"cp102\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-025\", \"error\": null, \"family\": \"rza_sequence\", \"greedy\": \"Do not reset the relay if the voltage exceeds 10 kV.\", \"greedy_checked\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"historical_status\": \"unverified\", \"id\": \"development-025\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"Do not reset the relay if the voltage exceeds 10 kV.\", \"Do not reset the relay if the voltage exceeds 10 kg.\", \"Do not reset the relay if the voltage exceeds 10 km.\"], \"pool_checked\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"Do not reset the relay if voltage exceeds 10 kV.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"split\": \"disclosed-development\", \"t5\": \"Do not reset the relay if the voltage exceeds 10 kV.\"}",
+    "2026-12-04T21:28:47.2347534Z CP103_ROW {\"beam_candidates\": [\"I cannot attend the meeting.\", \"I cannot attend a meeting.\", \"But I cannot attend the meeting.\"], \"beam_checked\": \"I cannot attend the meeting.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.1125997082838381, \"text\": \"I cannot attend the meeting.\"}, {\"logp\": -2.438558663476382, \"text\": \"I cannot attend a meeting.\"}, {\"logp\": -2.820536766949882, \"text\": \"But I cannot attend the meeting.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I cannot attend the meeting.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I cannot attend a meeting.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"negation-scope-risk\"], \"text\": \"But I cannot attend the meeting.\"}], \"cp102\": \"I cannot attend the meeting.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-026\", \"error\": null, \"family\": \"variant_contraction\", \"greedy\": \"I cannot attend the meeting.\", \"greedy_checked\": \"I cannot attend the meeting.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"I cannot attend the meeting.\", \"historical_status\": \"unchanged\", \"id\": \"development-026\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"I cannot attend the meeting.\", \"I cannot attend a meeting.\", \"But I cannot attend the meeting.\"], \"pool_checked\": \"I cannot attend the meeting.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"I cannot attend the meeting.\", \"prior_reason\": \"no-candidate\", \"references\": [\"I cannot attend the meeting.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"I cannot attend the meeting.\", \"split\": \"disclosed-development\", \"t5\": \"I cannot attend the meeting.\"}",
+    "2026-12-04T21:28:47.2360521Z CP103_ROW {\"beam_candidates\": [\"She doesn't work here.\", \"She does not work here.\", \"She doesn't work here ..\"], \"beam_checked\": \"She doesn't work here.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.5110118545474069, \"text\": \"She doesn't work here.\"}, {\"logp\": -2.6176775513163957, \"text\": \"She does not work here.\"}, {\"logp\": -3.2004204215479426, \"text\": \"She doesn't work here ..\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She doesn't work here.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She does not work here.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She doesn't work here ..\"}], \"cp102\": \"She doesn't work here.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-027\", \"error\": null, \"family\": \"variant_contraction\", \"greedy\": \"She doesn't work here.\", \"greedy_checked\": \"She doesn't work here.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"She doesn't work here.\", \"historical_status\": \"unchanged\", \"id\": \"development-027\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"She doesn't work here.\", \"She does not work here.\", \"She doesn't work here ..\"], \"pool_checked\": \"She doesn't work here.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"She doesn't work here.\", \"prior_reason\": \"no-candidate\", \"references\": [\"She doesn't work here.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She doesn't work here.\", \"split\": \"disclosed-development\", \"t5\": \"She doesn't work here.\"}",
+    "2026-12-04T21:28:47.2373732Z CP103_ROW {\"beam_candidates\": [\"We are going to start the school soon.\", \"We are going to start soon.\", \"We are going to start a meeting soon.\"], \"beam_checked\": \"We are going to start soon.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.748741796313693, \"text\": \"We are going to start soon.\"}, {\"logp\": -3.936859463873718, \"text\": \"We are going to start the school soon.\"}, {\"logp\": -4.925126558148781, \"text\": \"We are going to start a meeting soon.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We are going to start the school soon.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We are going to start soon.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We are going to start a meeting soon.\"}], \"cp102\": \"We are going to start soon.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-028\", \"error\": null, \"family\": \"variant_contraction\", \"greedy\": \"We are going to start the school soon.\", \"greedy_checked\": \"We are going to start soon.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"We are going to start soon.\", \"historical_status\": \"unverified\", \"id\": \"development-028\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"We are going to start the school soon.\", \"We are going to start soon.\", \"We are going to start a meeting soon.\"], \"pool_checked\": \"We are going to start soon.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"We are going to start soon.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"We are going to start soon.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"We are going to start soon.\", \"split\": \"disclosed-development\", \"t5\": \"We are going to start the school soon.\"}",
+    "2026-12-04T21:28:47.2385313Z CP103_ROW {\"beam_candidates\": [\"I am not ready yet.\", \"I am not ready, yet.\", \"I am not ready for the test yet.\"], \"beam_checked\": \"I am not ready yet.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.0555189244578465, \"text\": \"I am not ready yet.\"}, {\"logp\": -2.148695231184778, \"text\": \"I am not ready, yet.\"}, {\"logp\": -4.0498154828823285, \"text\": \"I am not ready for the test yet.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I am not ready yet.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I am not ready, yet.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I am not ready for the test yet.\"}], \"cp102\": \"I am not ready yet.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-development-029\", \"error\": null, \"family\": \"variant_contraction\", \"greedy\": \"I am not ready yet.\", \"greedy_checked\": \"I am not ready yet.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"I am not ready yet.\", \"historical_status\": \"unchanged\", \"id\": \"development-029\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"I am not ready yet.\", \"I am not ready, yet.\", \"I am not ready for the test yet.\"], \"pool_checked\": \"I am not ready yet.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"I am not ready yet.\", \"prior_reason\": \"no-candidate\", \"references\": [\"I am not ready yet.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"I am not ready yet.\", \"split\": \"disclosed-development\", \"t5\": \"I am not ready yet.\"}"
+  ]
+}

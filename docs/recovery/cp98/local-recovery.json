@@ -1,0 +1,20 @@
+{
+  "scope": "current container minimal probes and streaming SHA256 of existing original model, no inference rerun",
+  "disk_free_gib_approx": 29,
+  "ram_available_mib": 4671,
+  "node": "22.16.0",
+  "java": true,
+  "python": true,
+  "git": true,
+  "cmake": true,
+  "ninja": true,
+  "cxx": true,
+  "adb": false,
+  "gradle": false,
+  "onnxruntime": false,
+  "tokenizers": false,
+  "network_dns": "github.com and huggingface.co did not resolve",
+  "qwen_bytes": 491400032,
+  "qwen_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "original_runtime_zip_sha256": "28b3022da7fd293bb83d6402f3d537f79850e63d0f2d402f5799229e9684e4a0"
+}

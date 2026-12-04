@@ -1,0 +1,2945 @@
+{
+  "run": 47428841644,
+  "job": 145376451940,
+  "source_commit": "86ace64f207862d3f942d1ddb1594a32fa7cb509",
+  "scope": "cp103_fresh",
+  "rows": [
+    {
+      "beam_candidates": [
+        "The room is warm enough.",
+        "The room is very warm enough.",
+        "The room is very warm."
+      ],
+      "beam_checked": "The room is enough warm.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.570660062241366,
+          "text": "The room is warm enough."
+        },
+        {
+          "logp": -2.6469484805819423,
+          "text": "The room is very warm enough."
+        },
+        {
+          "logp": -3.339708230192615,
+          "text": "The room is very warm."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "The room is warm enough."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The room is very warm enough."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The room is very warm."
+        }
+      ],
+      "cp102": "The room is enough warm.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-000",
+      "error": null,
+      "family": "enough_position",
+      "greedy": "The room is warm enough.",
+      "greedy_checked": "The room is enough warm.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The room is enough warm.",
+      "historical_status": "semantic-risk",
+      "id": "cp103-000",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The room is warm enough.",
+        "The room is very warm enough.",
+        "The room is very warm."
+      ],
+      "pool_checked": "The room is enough warm.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The room is enough warm.",
+      "prior_reason": "semantic-screen",
+      "references": [
+        "The room is warm enough."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": false,
+      "screen_reasons": [
+        "unverified-word-order"
+      ],
+      "source": "The room is enough warm.",
+      "split": "cp103-frozen-development",
+      "t5": "The room is warm enough."
+    },
+    {
+      "beam_candidates": [
+        "He is enough old to drive.",
+        "He is old enough to drive.",
+        "He is enough to drive."
+      ],
+      "beam_checked": "He is enough old to drive.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.9490888831776232,
+          "text": "He is old enough to drive."
+        },
+        {
+          "logp": -1.9955929848784901,
+          "text": "He is enough old to drive."
+        },
+        {
+          "logp": -4.530666149056314,
+          "text": "He is enough to drive."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He is enough old to drive."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "He is old enough to drive."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He is enough to drive."
+        }
+      ],
+      "cp102": "He is enough old to drive.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-001",
+      "error": null,
+      "family": "enough_position",
+      "greedy": "He is enough old to drive.",
+      "greedy_checked": "He is enough old to drive.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "He is enough old to drive.",
+      "historical_status": "unchanged",
+      "id": "cp103-001",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "He is enough old to drive.",
+        "He is old enough to drive.",
+        "He is enough to drive."
+      ],
+      "pool_checked": "He is enough old to drive.",
+      "pool_reason": "no-unique-proof",
+      "prior": "He is enough old to drive.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "He is old enough to drive."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He is enough old to drive.",
+      "split": "cp103-frozen-development",
+      "t5": "He is enough old to drive."
+    },
+    {
+      "beam_candidates": [
+        "The box is enough light to carry.",
+        "The box is light enough to carry.",
+        "The box is enough light to carry .."
+      ],
+      "beam_checked": "The box is enough light to carry.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.2513050658071911,
+          "text": "The box is enough light to carry."
+        },
+        {
+          "logp": -2.847799040142805,
+          "text": "The box is light enough to carry."
+        },
+        {
+          "logp": -6.640027354688799,
+          "text": "The box is enough light to carry .."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The box is enough light to carry."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "The box is light enough to carry."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The box is enough light to carry .."
+        }
+      ],
+      "cp102": "The box is enough light to carry.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-002",
+      "error": null,
+      "family": "enough_position",
+      "greedy": "The box is enough light to carry.",
+      "greedy_checked": "The box is enough light to carry.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The box is enough light to carry.",
+      "historical_status": "unchanged",
+      "id": "cp103-002",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The box is enough light to carry.",
+        "The box is light enough to carry.",
+        "The box is enough light to carry .."
+      ],
+      "pool_checked": "The box is enough light to carry.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The box is enough light to carry.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "The box is light enough to carry."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The box is enough light to carry.",
+      "split": "cp103-frozen-development",
+      "t5": "The box is enough light to carry."
+    },
+    {
+      "beam_candidates": [
+        "She spoke enough clearly.",
+        "She spoke enough, clearly.",
+        "She spoke enough clearly .."
+      ],
+      "beam_checked": "She spoke enough clearly.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.5011042344653198,
+          "text": "She spoke enough clearly."
+        },
+        {
+          "logp": -3.2319348476042506,
+          "text": "She spoke enough, clearly."
+        },
+        {
+          "logp": -4.154492640500232,
+          "text": "She spoke enough clearly .."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She spoke enough clearly."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She spoke enough, clearly."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She spoke enough clearly .."
+        }
+      ],
+      "cp102": "She spoke enough clearly.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-003",
+      "error": null,
+      "family": "enough_position",
+      "greedy": "She spoke enough clearly.",
+      "greedy_checked": "She spoke enough clearly.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "She spoke enough clearly.",
+      "historical_status": "unchanged",
+      "id": "cp103-003",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "She spoke enough clearly.",
+        "She spoke enough, clearly.",
+        "She spoke enough clearly .."
+      ],
+      "pool_checked": "She spoke enough clearly.",
+      "pool_reason": "no-unique-proof",
+      "prior": "She spoke enough clearly.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "She spoke clearly enough."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "She spoke enough clearly.",
+      "split": "cp103-frozen-development",
+      "t5": "She spoke enough clearly."
+    },
+    {
+      "beam_candidates": [
+        "The water is warm enough.",
+        "The water is very warm enough.",
+        "The water is warm enough .."
+      ],
+      "beam_checked": "The water is warm enough.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.43467126507131404,
+          "text": "The water is warm enough."
+        },
+        {
+          "logp": -3.6289142064143753,
+          "text": "The water is very warm enough."
+        },
+        {
+          "logp": -3.650423995200308,
+          "text": "The water is warm enough .."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The water is warm enough."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The water is very warm enough."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The water is warm enough .."
+        }
+      ],
+      "cp102": "The water is warm enough.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-004",
+      "error": null,
+      "family": "enough_position",
+      "greedy": "The water is warm enough.",
+      "greedy_checked": "The water is warm enough.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The water is warm enough.",
+      "historical_status": "unchanged",
+      "id": "cp103-004",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The water is warm enough.",
+        "The water is very warm enough.",
+        "The water is warm enough .."
+      ],
+      "pool_checked": "The water is warm enough.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The water is warm enough.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "The water is warm enough."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The water is warm enough.",
+      "split": "cp103-frozen-development",
+      "t5": "The water is warm enough."
+    },
+    {
+      "beam_candidates": [
+        "We have enough time.",
+        "We had enough time.",
+        "We have a lot of time."
+      ],
+      "beam_checked": "We have enough time.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.3226275256553546,
+          "text": "We have enough time."
+        },
+        {
+          "logp": -1.954790420912845,
+          "text": "We had enough time."
+        },
+        {
+          "logp": -4.905270036054619,
+          "text": "We have a lot of time."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We have enough time."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We had enough time."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We have a lot of time."
+        }
+      ],
+      "cp102": "We have enough time.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-005",
+      "error": null,
+      "family": "enough_position",
+      "greedy": "We have enough time.",
+      "greedy_checked": "We have enough time.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "We have enough time.",
+      "historical_status": "unchanged",
+      "id": "cp103-005",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "We have enough time.",
+        "We had enough time.",
+        "We have a lot of time."
+      ],
+      "pool_checked": "We have enough time.",
+      "pool_reason": "no-unique-proof",
+      "prior": "We have enough time.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "We have enough time."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "We have enough time.",
+      "split": "cp103-frozen-development",
+      "t5": "We have enough time."
+    },
+    {
+      "beam_candidates": [
+        "There are three chairs in the room.",
+        "There were three chairs in the room.",
+        "There is three chairs in the room."
+      ],
+      "beam_checked": "There are three chairs in the room.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.8303443905866317,
+          "text": "There are three chairs in the room."
+        },
+        {
+          "logp": -2.4658642047518704,
+          "text": "There were three chairs in the room."
+        },
+        {
+          "logp": -4.093768710108021,
+          "text": "There is three chairs in the room."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "THERE_S_MANY"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There are three chairs in the room."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There were three chairs in the room."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There is three chairs in the room."
+        }
+      ],
+      "cp102": "There are three chairs in the room.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp103-doc-006",
+      "error": null,
+      "family": "existential",
+      "greedy": "There are three chairs in the room.",
+      "greedy_checked": "There are three chairs in the room.",
+      "greedy_reason": "cp102",
+      "historical": "There is three chairs in the room.",
+      "historical_status": "unverified",
+      "id": "cp103-006",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "There is three chairs in the room.",
+          "historical_status": "unverified",
+          "id": "cp103-006",
+          "proposal": "There are three chairs in the room.",
+          "rule": "THERE_S_MANY",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "There is three chairs in the room.",
+          "structural_reason": "unsupported-lexical-edit",
+          "structural_score": 0
+        }
+      ],
+      "lt_candidates_text": [
+        "There are three chairs in the room."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 21,
+          "offset": 0,
+          "replacements": [
+            "There are three chairs"
+          ],
+          "rule": "THERE_S_MANY"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 21,
+          "offset": 0,
+          "rule": "THERE_S_MANY",
+          "text": "There are three chairs in the room."
+        }
+      ],
+      "pool": [
+        "There are three chairs in the room.",
+        "There were three chairs in the room.",
+        "There is three chairs in the room."
+      ],
+      "pool_checked": "There are three chairs in the room.",
+      "pool_reason": "cp102",
+      "prior": "There are three chairs in the room.",
+      "prior_reason": "lt-corroborated:THERE_S_MANY",
+      "references": [
+        "There are three chairs in the room."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "There is three chairs in the room.",
+      "split": "cp103-frozen-development",
+      "t5": "There are three chairs in the room."
+    },
+    {
+      "beam_candidates": [
+        "There is a book on the table.",
+        "There are a book on the table.",
+        "There are a lot of books on the table."
+      ],
+      "beam_checked": "There is a book on the table.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.1830256790805258,
+          "text": "There is a book on the table."
+        },
+        {
+          "logp": -2.018617840502813,
+          "text": "There are a book on the table."
+        },
+        {
+          "logp": -3.092609094209095,
+          "text": "There are a lot of books on the table."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "THERE_VBP_NN"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There is a book on the table."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There are a book on the table."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There are a lot of books on the table."
+        }
+      ],
+      "cp102": "There is a book on the table.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp103-doc-007",
+      "error": null,
+      "family": "existential",
+      "greedy": "There is a book on the table.",
+      "greedy_checked": "There is a book on the table.",
+      "greedy_reason": "cp102",
+      "historical": "There are a book on the table.",
+      "historical_status": "unverified",
+      "id": "cp103-007",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "There are a book on the table.",
+          "historical_status": "unverified",
+          "id": "cp103-007",
+          "proposal": "There is a book on the table.",
+          "rule": "THERE_VBP_NN",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "There are a book on the table.",
+          "structural_reason": "unsupported-lexical-edit",
+          "structural_score": 0
+        }
+      ],
+      "lt_candidates_text": [
+        "There is a book on the table."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 3,
+          "offset": 6,
+          "replacements": [
+            "is"
+          ],
+          "rule": "THERE_VBP_NN"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 3,
+          "offset": 6,
+          "rule": "THERE_VBP_NN",
+          "text": "There is a book on the table."
+        }
+      ],
+      "pool": [
+        "There is a book on the table.",
+        "There are a book on the table.",
+        "There are a lot of books on the table."
+      ],
+      "pool_checked": "There is a book on the table.",
+      "pool_reason": "cp102",
+      "prior": "There is a book on the table.",
+      "prior_reason": "lt-corroborated:THERE_VBP_NN",
+      "references": [
+        "There is a book on the table."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "There are a book on the table.",
+      "split": "cp103-frozen-development",
+      "t5": "There is a book on the table."
+    },
+    {
+      "beam_candidates": [
+        "There were two letters in the box.",
+        "There was two letters in the box.",
+        "There were two letters in a box."
+      ],
+      "beam_checked": "There were two letters in the box.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.301087989167522,
+          "text": "There were two letters in the box."
+        },
+        {
+          "logp": -3.6233000596990284,
+          "text": "There was two letters in the box."
+        },
+        {
+          "logp": -4.367673542077604,
+          "text": "There were two letters in a box."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "THERE_WAS_MANY"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There were two letters in the box."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There was two letters in the box."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There were two letters in a box."
+        }
+      ],
+      "cp102": "There were two letters in the box.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp103-doc-008",
+      "error": null,
+      "family": "existential",
+      "greedy": "There were two letters in the box.",
+      "greedy_checked": "There were two letters in the box.",
+      "greedy_reason": "cp102",
+      "historical": "There was two letters in the box.",
+      "historical_status": "unverified",
+      "id": "cp103-008",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "There was two letters in the box.",
+          "historical_status": "unverified",
+          "id": "cp103-008",
+          "proposal": "There were two letters in the box.",
+          "rule": "THERE_WAS_MANY",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "There was two letters in the box.",
+          "structural_reason": "unsupported-lexical-edit",
+          "structural_score": 0
+        }
+      ],
+      "lt_candidates_text": [
+        "There were two letters in the box."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 21,
+          "offset": 0,
+          "replacements": [
+            "There were two letters"
+          ],
+          "rule": "THERE_WAS_MANY"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 21,
+          "offset": 0,
+          "rule": "THERE_WAS_MANY",
+          "text": "There were two letters in the box."
+        }
+      ],
+      "pool": [
+        "There were two letters in the box.",
+        "There was two letters in the box.",
+        "There were two letters in a box."
+      ],
+      "pool_checked": "There were two letters in the box.",
+      "pool_reason": "cp102",
+      "prior": "There were two letters in the box.",
+      "prior_reason": "lt-corroborated:THERE_WAS_MANY",
+      "references": [
+        "There were two letters in the box."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "There was two letters in the box.",
+      "split": "cp103-frozen-development",
+      "t5": "There were two letters in the box."
+    },
+    {
+      "beam_candidates": [
+        "There was a mistake in the report.",
+        "There were a mistake in the report.",
+        "There were some mistakes in the report."
+      ],
+      "beam_checked": "There were a mistake in the report.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.7756596090622949,
+          "text": "There was a mistake in the report."
+        },
+        {
+          "logp": -1.974664692302122,
+          "text": "There were a mistake in the report."
+        },
+        {
+          "logp": -4.667504026035747,
+          "text": "There were some mistakes in the report."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There was a mistake in the report."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There were a mistake in the report."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There were some mistakes in the report."
+        }
+      ],
+      "cp102": "There were a mistake in the report.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-009",
+      "error": null,
+      "family": "existential",
+      "greedy": "There was a mistake in the report.",
+      "greedy_checked": "There were a mistake in the report.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "There were a mistake in the report.",
+      "historical_status": "unverified",
+      "id": "cp103-009",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "There was a mistake in the report.",
+        "There were a mistake in the report.",
+        "There were some mistakes in the report."
+      ],
+      "pool_checked": "There were a mistake in the report.",
+      "pool_reason": "no-unique-proof",
+      "prior": "There were a mistake in the report.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "There was a mistake in the report."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "There were a mistake in the report.",
+      "split": "cp103-frozen-development",
+      "t5": "There was a mistake in the report."
+    },
+    {
+      "beam_candidates": [
+        "There are two windows in the room.",
+        "There were two windows in the room.",
+        "There are two windows in the bathroom."
+      ],
+      "beam_checked": "There are two windows in the room.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.6825108439693786,
+          "text": "There are two windows in the room."
+        },
+        {
+          "logp": -2.2657314158564184,
+          "text": "There were two windows in the room."
+        },
+        {
+          "logp": -3.7531771771579496,
+          "text": "There are two windows in the bathroom."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There are two windows in the room."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There were two windows in the room."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There are two windows in the bathroom."
+        }
+      ],
+      "cp102": "There are two windows in the room.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-010",
+      "error": null,
+      "family": "existential",
+      "greedy": "There are two windows in the room.",
+      "greedy_checked": "There are two windows in the room.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "There are two windows in the room.",
+      "historical_status": "unchanged",
+      "id": "cp103-010",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "There are two windows in the room.",
+        "There were two windows in the room.",
+        "There are two windows in the bathroom."
+      ],
+      "pool_checked": "There are two windows in the room.",
+      "pool_reason": "no-unique-proof",
+      "prior": "There are two windows in the room.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "There are two windows in the room."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "There are two windows in the room.",
+      "split": "cp103-frozen-development",
+      "t5": "There are two windows in the room."
+    },
+    {
+      "beam_candidates": [
+        "There is a lamp on the desk.",
+        "There was a lamp on the desk.",
+        "There is a lamp in the desk."
+      ],
+      "beam_checked": "There is a lamp on the desk.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.5919299363512849,
+          "text": "There is a lamp on the desk."
+        },
+        {
+          "logp": -3.400382555767564,
+          "text": "There was a lamp on the desk."
+        },
+        {
+          "logp": -4.018367606710333,
+          "text": "There is a lamp in the desk."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There is a lamp on the desk."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There was a lamp on the desk."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "There is a lamp in the desk."
+        }
+      ],
+      "cp102": "There is a lamp on the desk.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-011",
+      "error": null,
+      "family": "existential",
+      "greedy": "There is a lamp on the desk.",
+      "greedy_checked": "There is a lamp on the desk.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "There is a lamp on the desk.",
+      "historical_status": "unchanged",
+      "id": "cp103-011",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "There is a lamp on the desk.",
+        "There was a lamp on the desk.",
+        "There is a lamp in the desk."
+      ],
+      "pool_checked": "There is a lamp on the desk.",
+      "pool_reason": "no-unique-proof",
+      "prior": "There is a lamp on the desk.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "There is a lamp on the desk."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "There is a lamp on the desk.",
+      "split": "cp103-frozen-development",
+      "t5": "There is a lamp on the desk."
+    },
+    {
+      "beam_candidates": [
+        "The letter was written yesterday.",
+        "The letter was written yesterday ..",
+        "The letter was written in the diary yesterday."
+      ],
+      "beam_checked": "The letter was written yesterday.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.35337458889702233,
+          "text": "The letter was written yesterday."
+        },
+        {
+          "logp": -4.487336161952918,
+          "text": "The letter was written yesterday .."
+        },
+        {
+          "logp": -6.509110806431101,
+          "text": "The letter was written in the diary yesterday."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "BEEN_PART_AGREEMENT"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The letter was written yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The letter was written yesterday .."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The letter was written in the diary yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "BEEN_PART_AGREEMENT"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The letter was writing yesterday."
+        }
+      ],
+      "cp102": "The letter was written yesterday.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp103-doc-012",
+      "error": null,
+      "family": "passive_participle",
+      "greedy": "The letter was written yesterday.",
+      "greedy_checked": "The letter was written yesterday.",
+      "greedy_reason": "cp102",
+      "historical": "The letter was write yesterday.",
+      "historical_status": "unverified",
+      "id": "cp103-012",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "The letter was write yesterday.",
+          "historical_status": "unverified",
+          "id": "cp103-012",
+          "proposal": "The letter was written yesterday.",
+          "rule": "BEEN_PART_AGREEMENT",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "The letter was write yesterday.",
+          "structural_reason": "unsupported-lexical-edit",
+          "structural_score": 0
+        },
+        {
+          "anchor_pass": true,
+          "historical": "The letter was write yesterday.",
+          "historical_status": "unverified",
+          "id": "cp103-012",
+          "proposal": "The letter was writing yesterday.",
+          "rule": "BEEN_PART_AGREEMENT",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "The letter was write yesterday.",
+          "structural_reason": "eligible",
+          "structural_score": 3
+        }
+      ],
+      "lt_candidates_text": [
+        "The letter was written yesterday.",
+        "The letter was writing yesterday."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 5,
+          "offset": 15,
+          "replacements": [
+            "written",
+            "writing"
+          ],
+          "rule": "BEEN_PART_AGREEMENT"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 5,
+          "offset": 15,
+          "rule": "BEEN_PART_AGREEMENT",
+          "text": "The letter was written yesterday."
+        },
+        {
+          "length": 5,
+          "offset": 15,
+          "rule": "BEEN_PART_AGREEMENT",
+          "text": "The letter was writing yesterday."
+        }
+      ],
+      "pool": [
+        "The letter was written yesterday.",
+        "The letter was written yesterday ..",
+        "The letter was written in the diary yesterday.",
+        "The letter was writing yesterday."
+      ],
+      "pool_checked": "The letter was written yesterday.",
+      "pool_reason": "cp102",
+      "prior": "The letter was written yesterday.",
+      "prior_reason": "lt-corroborated:BEEN_PART_AGREEMENT",
+      "references": [
+        "The letter was written yesterday."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The letter was write yesterday.",
+      "split": "cp103-frozen-development",
+      "t5": "The letter was written yesterday."
+    },
+    {
+      "beam_candidates": [
+        "The cake was made by my sister.",
+        "The cake was made with my sister.",
+        "The cake was made from my sister."
+      ],
+      "beam_checked": "The cake was make by my sister.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.25801286838161985,
+          "text": "The cake was made by my sister."
+        },
+        {
+          "logp": -3.4979261163967372,
+          "text": "The cake was made with my sister."
+        },
+        {
+          "logp": -4.130746455709522,
+          "text": "The cake was made from my sister."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The cake was made by my sister."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The cake was made with my sister."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The cake was made from my sister."
+        }
+      ],
+      "cp102": "The cake was make by my sister.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-013",
+      "error": null,
+      "family": "passive_participle",
+      "greedy": "The cake was made by my sister.",
+      "greedy_checked": "The cake was make by my sister.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The cake was make by my sister.",
+      "historical_status": "unverified",
+      "id": "cp103-013",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The cake was made by my sister.",
+        "The cake was made with my sister.",
+        "The cake was made from my sister."
+      ],
+      "pool_checked": "The cake was make by my sister.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The cake was make by my sister.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "The cake was made by my sister."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The cake was make by my sister.",
+      "split": "cp103-frozen-development",
+      "t5": "The cake was made by my sister."
+    },
+    {
+      "beam_candidates": [
+        "The door was painted last week.",
+        "The door was a paint last week.",
+        "The door was paint last week."
+      ],
+      "beam_checked": "The door was paint last week.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.4832685829795338,
+          "text": "The door was painted last week."
+        },
+        {
+          "logp": -3.657682618172851,
+          "text": "The door was a paint last week."
+        },
+        {
+          "logp": -3.992700167684042,
+          "text": "The door was paint last week."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The door was painted last week."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The door was a paint last week."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The door was paint last week."
+        }
+      ],
+      "cp102": "The door was paint last week.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-014",
+      "error": null,
+      "family": "passive_participle",
+      "greedy": "The door was painted last week.",
+      "greedy_checked": "The door was paint last week.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The door was paint last week.",
+      "historical_status": "unverified",
+      "id": "cp103-014",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The door was painted last week.",
+        "The door was a paint last week.",
+        "The door was paint last week."
+      ],
+      "pool_checked": "The door was paint last week.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The door was paint last week.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "The door was painted last week."
+      ],
+      "score": 3,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The door was paint last week.",
+      "split": "cp103-frozen-development",
+      "t5": "The door was painted last week."
+    },
+    {
+      "beam_candidates": [
+        "The keys were found in the garden.",
+        "The keys were found in a garden.",
+        "The keys were found on the garden."
+      ],
+      "beam_checked": "The keys were found in the garden.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.3403093871126224,
+          "text": "The keys were found in the garden."
+        },
+        {
+          "logp": -4.5548693800382765,
+          "text": "The keys were found in a garden."
+        },
+        {
+          "logp": -5.135880572471022,
+          "text": "The keys were found on the garden."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "BEEN_PART_AGREEMENT"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The keys were found in the garden."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The keys were found in a garden."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The keys were found on the garden."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "BEEN_PART_AGREEMENT"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The keys were finding in the garden."
+        }
+      ],
+      "cp102": "The keys were found in the garden.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp103-doc-015",
+      "error": null,
+      "family": "passive_participle",
+      "greedy": "The keys were found in the garden.",
+      "greedy_checked": "The keys were found in the garden.",
+      "greedy_reason": "cp102",
+      "historical": "The keys were find in the garden.",
+      "historical_status": "unverified",
+      "id": "cp103-015",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "The keys were find in the garden.",
+          "historical_status": "unverified",
+          "id": "cp103-015",
+          "proposal": "The keys were found in the garden.",
+          "rule": "BEEN_PART_AGREEMENT",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "The keys were find in the garden.",
+          "structural_reason": "unsupported-lexical-edit",
+          "structural_score": 0
+        },
+        {
+          "anchor_pass": true,
+          "historical": "The keys were find in the garden.",
+          "historical_status": "unverified",
+          "id": "cp103-015",
+          "proposal": "The keys were finding in the garden.",
+          "rule": "BEEN_PART_AGREEMENT",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "The keys were find in the garden.",
+          "structural_reason": "eligible",
+          "structural_score": 3
+        }
+      ],
+      "lt_candidates_text": [
+        "The keys were found in the garden.",
+        "The keys were finding in the garden."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 4,
+          "offset": 14,
+          "replacements": [
+            "found",
+            "finding"
+          ],
+          "rule": "BEEN_PART_AGREEMENT"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 4,
+          "offset": 14,
+          "rule": "BEEN_PART_AGREEMENT",
+          "text": "The keys were found in the garden."
+        },
+        {
+          "length": 4,
+          "offset": 14,
+          "rule": "BEEN_PART_AGREEMENT",
+          "text": "The keys were finding in the garden."
+        }
+      ],
+      "pool": [
+        "The keys were found in the garden.",
+        "The keys were found in a garden.",
+        "The keys were found on the garden.",
+        "The keys were finding in the garden."
+      ],
+      "pool_checked": "The keys were found in the garden.",
+      "pool_reason": "cp102",
+      "prior": "The keys were found in the garden.",
+      "prior_reason": "lt-corroborated:BEEN_PART_AGREEMENT",
+      "references": [
+        "The keys were found in the garden."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The keys were find in the garden.",
+      "split": "cp103-frozen-development",
+      "t5": "The keys were found in the garden."
+    },
+    {
+      "beam_candidates": [
+        "The report was written yesterday.",
+        "The report was written yesterday ..",
+        "The report was written in the newspaper yesterday."
+      ],
+      "beam_checked": "The report was written yesterday.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.4278978483273761,
+          "text": "The report was written yesterday."
+        },
+        {
+          "logp": -4.287557499029598,
+          "text": "The report was written yesterday .."
+        },
+        {
+          "logp": -6.257637540132677,
+          "text": "The report was written in the newspaper yesterday."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The report was written yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The report was written yesterday .."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The report was written in the newspaper yesterday."
+        }
+      ],
+      "cp102": "The report was written yesterday.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-016",
+      "error": null,
+      "family": "passive_participle",
+      "greedy": "The report was written yesterday.",
+      "greedy_checked": "The report was written yesterday.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The report was written yesterday.",
+      "historical_status": "unchanged",
+      "id": "cp103-016",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The report was written yesterday.",
+        "The report was written yesterday ..",
+        "The report was written in the newspaper yesterday."
+      ],
+      "pool_checked": "The report was written yesterday.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The report was written yesterday.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "The report was written yesterday."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The report was written yesterday.",
+      "split": "cp103-frozen-development",
+      "t5": "The report was written yesterday."
+    },
+    {
+      "beam_candidates": [
+        "The parcel was delivered this morning.",
+        "The parcel was delivered this morning ..",
+        "The parcel was delivered this morning ."
+      ],
+      "beam_checked": "The parcel was delivered this morning.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.3056098178038784,
+          "text": "The parcel was delivered this morning."
+        },
+        {
+          "logp": -4.461569360520617,
+          "text": "The parcel was delivered this morning .."
+        },
+        {
+          "logp": -5.359792590223716,
+          "text": "The parcel was delivered this morning ."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The parcel was delivered this morning."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The parcel was delivered this morning .."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The parcel was delivered this morning ."
+        }
+      ],
+      "cp102": "The parcel was delivered this morning.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-017",
+      "error": null,
+      "family": "passive_participle",
+      "greedy": "The parcel was delivered this morning.",
+      "greedy_checked": "The parcel was delivered this morning.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The parcel was delivered this morning.",
+      "historical_status": "unchanged",
+      "id": "cp103-017",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The parcel was delivered this morning.",
+        "The parcel was delivered this morning ..",
+        "The parcel was delivered this morning ."
+      ],
+      "pool_checked": "The parcel was delivered this morning.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The parcel was delivered this morning.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "The parcel was delivered this morning."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The parcel was delivered this morning.",
+      "split": "cp103-frozen-development",
+      "t5": "The parcel was delivered this morning."
+    },
+    {
+      "beam_candidates": [
+        "She bought a small wooden table.",
+        "She bought a wooden small table.",
+        "She bought a smaller wooden table."
+      ],
+      "beam_checked": "She bought a wooden small table.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.22572270373546033,
+          "text": "She bought a small wooden table."
+        },
+        {
+          "logp": -2.5045580452611595,
+          "text": "She bought a wooden small table."
+        },
+        {
+          "logp": -4.0225129979465475,
+          "text": "She bought a smaller wooden table."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "She bought a small wooden table."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She bought a wooden small table."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She bought a smaller wooden table."
+        }
+      ],
+      "cp102": "She bought a wooden small table.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-018",
+      "error": null,
+      "family": "adjective_order",
+      "greedy": "She bought a small wooden table.",
+      "greedy_checked": "She bought a wooden small table.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "She bought a wooden small table.",
+      "historical_status": "semantic-risk",
+      "id": "cp103-018",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "She bought a small wooden table.",
+        "She bought a wooden small table.",
+        "She bought a smaller wooden table."
+      ],
+      "pool_checked": "She bought a wooden small table.",
+      "pool_reason": "no-unique-proof",
+      "prior": "She bought a wooden small table.",
+      "prior_reason": "semantic-screen",
+      "references": [
+        "She bought a small wooden table."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": false,
+      "screen_reasons": [
+        "unverified-word-order"
+      ],
+      "source": "She bought a wooden small table.",
+      "split": "cp103-frozen-development",
+      "t5": "She bought a small wooden table."
+    },
+    {
+      "beam_candidates": [
+        "He wore a leather black jacket.",
+        "He wore a black leather jacket.",
+        "He was wearing a leather black jacket."
+      ],
+      "beam_checked": "He wore a leather black jacket.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.8536613310729066,
+          "text": "He wore a leather black jacket."
+        },
+        {
+          "logp": -1.0850949482147314,
+          "text": "He wore a black leather jacket."
+        },
+        {
+          "logp": -3.745455303917913,
+          "text": "He was wearing a leather black jacket."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He wore a leather black jacket."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "He wore a black leather jacket."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He was wearing a leather black jacket."
+        }
+      ],
+      "cp102": "He wore a leather black jacket.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-019",
+      "error": null,
+      "family": "adjective_order",
+      "greedy": "He wore a leather black jacket.",
+      "greedy_checked": "He wore a leather black jacket.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "He wore a leather black jacket.",
+      "historical_status": "unchanged",
+      "id": "cp103-019",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "He wore a leather black jacket.",
+        "He wore a black leather jacket.",
+        "He was wearing a leather black jacket."
+      ],
+      "pool_checked": "He wore a leather black jacket.",
+      "pool_reason": "no-unique-proof",
+      "prior": "He wore a leather black jacket.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "He wore a black leather jacket."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He wore a leather black jacket.",
+      "split": "cp103-frozen-development",
+      "t5": "He wore a leather black jacket."
+    },
+    {
+      "beam_candidates": [
+        "They live in a brick old house.",
+        "They live in a old brick house.",
+        "They live in a brick, old house."
+      ],
+      "beam_checked": "They live in a brick old house.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.1799538314973095,
+          "text": "They live in a brick old house."
+        },
+        {
+          "logp": -1.8386189565897304,
+          "text": "They live in a old brick house."
+        },
+        {
+          "logp": -2.842198626030946,
+          "text": "They live in a brick, old house."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They live in a brick old house."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "They live in a old brick house."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They live in a brick, old house."
+        }
+      ],
+      "cp102": "They live in a brick old house.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-020",
+      "error": null,
+      "family": "adjective_order",
+      "greedy": "They live in a brick old house.",
+      "greedy_checked": "They live in a brick old house.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "They live in a brick old house.",
+      "historical_status": "unchanged",
+      "id": "cp103-020",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "They live in a brick old house.",
+        "They live in a old brick house.",
+        "They live in a brick, old house."
+      ],
+      "pool_checked": "They live in a brick old house.",
+      "pool_reason": "no-unique-proof",
+      "prior": "They live in a brick old house.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "They live in an old brick house."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "They live in a brick old house.",
+      "split": "cp103-frozen-development",
+      "t5": "They live in a brick old house."
+    },
+    {
+      "beam_candidates": [
+        "I found a metal round box.",
+        "I found a metallic round box.",
+        "So I found a metal round box."
+      ],
+      "beam_checked": "I found a metal round box.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.44377926530756007,
+          "text": "I found a metal round box."
+        },
+        {
+          "logp": -4.207254592568937,
+          "text": "I found a metallic round box."
+        },
+        {
+          "logp": -4.6779142958663,
+          "text": "So I found a metal round box."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I found a metal round box."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I found a metallic round box."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "So I found a metal round box."
+        }
+      ],
+      "cp102": "I found a metal round box.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-021",
+      "error": null,
+      "family": "adjective_order",
+      "greedy": "I found a metal round box.",
+      "greedy_checked": "I found a metal round box.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "I found a metal round box.",
+      "historical_status": "unchanged",
+      "id": "cp103-021",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "I found a metal round box.",
+        "I found a metallic round box.",
+        "So I found a metal round box."
+      ],
+      "pool_checked": "I found a metal round box.",
+      "pool_reason": "no-unique-proof",
+      "prior": "I found a metal round box.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "I found a round metal box."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "I found a metal round box.",
+      "split": "cp103-frozen-development",
+      "t5": "I found a metal round box."
+    },
+    {
+      "beam_candidates": [
+        "She has a small wooden chair.",
+        "She had a small wooden chair.",
+        "She is a small wooden chair."
+      ],
+      "beam_checked": "She has a small wooden chair.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.16269986641789735,
+          "text": "She has a small wooden chair."
+        },
+        {
+          "logp": -3.4845592538355454,
+          "text": "She had a small wooden chair."
+        },
+        {
+          "logp": -4.385013926421291,
+          "text": "She is a small wooden chair."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She has a small wooden chair."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She had a small wooden chair."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She is a small wooden chair."
+        }
+      ],
+      "cp102": "She has a small wooden chair.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-022",
+      "error": null,
+      "family": "adjective_order",
+      "greedy": "She has a small wooden chair.",
+      "greedy_checked": "She has a small wooden chair.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "She has a small wooden chair.",
+      "historical_status": "unchanged",
+      "id": "cp103-022",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "She has a small wooden chair.",
+        "She had a small wooden chair.",
+        "She is a small wooden chair."
+      ],
+      "pool_checked": "She has a small wooden chair.",
+      "pool_reason": "no-unique-proof",
+      "prior": "She has a small wooden chair.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "She has a small wooden chair."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "She has a small wooden chair.",
+      "split": "cp103-frozen-development",
+      "t5": "She has a small wooden chair."
+    },
+    {
+      "beam_candidates": [
+        "He bought a black leather bag.",
+        "But he bought a black leather bag.",
+        "He bought a leather black bag."
+      ],
+      "beam_checked": "He bought a black leather bag.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.15940777178888688,
+          "text": "He bought a black leather bag."
+        },
+        {
+          "logp": -4.774992862129185,
+          "text": "But he bought a black leather bag."
+        },
+        {
+          "logp": -4.949461619294702,
+          "text": "He bought a leather black bag."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He bought a black leather bag."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "But he bought a black leather bag."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "He bought a leather black bag."
+        }
+      ],
+      "cp102": "He bought a black leather bag.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-023",
+      "error": null,
+      "family": "adjective_order",
+      "greedy": "He bought a black leather bag.",
+      "greedy_checked": "He bought a black leather bag.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "He bought a black leather bag.",
+      "historical_status": "unchanged",
+      "id": "cp103-023",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "He bought a black leather bag.",
+        "But he bought a black leather bag.",
+        "He bought a leather black bag."
+      ],
+      "pool_checked": "He bought a black leather bag.",
+      "pool_reason": "no-unique-proof",
+      "prior": "He bought a black leather bag.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "He bought a black leather bag."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He bought a black leather bag.",
+      "split": "cp103-frozen-development",
+      "t5": "He bought a black leather bag."
+    },
+    {
+      "beam_candidates": [
+        "I must remain open if the current is greater than 5 A.",
+        "F 11 must remain open if the current is greater than 5 A.",
+        "The full must remain open if the current is greater than 5 A."
+      ],
+      "beam_checked": "F11 must remain open if the current is greater than 5 A.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -2.160589006311355,
+          "text": "I must remain open if the current is greater than 5 A."
+        },
+        {
+          "logp": -3.1040902242454713,
+          "text": "F 11 must remain open if the current is greater than 5 A."
+        },
+        {
+          "logp": -3.3713401174520197,
+          "text": "The full must remain open if the current is greater than 5 A."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "numbers"
+          ],
+          "text": "I must remain open if the current is greater than 5 A."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "F 11 must remain open if the current is greater than 5 A."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "numbers"
+          ],
+          "text": "The full must remain open if the current is greater than 5 A."
+        }
+      ],
+      "cp102": "F11 must remain open if the current is greater than 5 A.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-024",
+      "error": null,
+      "family": "rza_threshold_relation",
+      "greedy": "I must remain open if the current is greater than 5 A.",
+      "greedy_checked": "F11 must remain open if the current is greater than 5 A.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "F11 must remain open if the current is greater than 5 A.",
+      "historical_status": "semantic-risk",
+      "id": "cp103-024",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "I must remain open if the current is greater than 5 A.",
+        "F 11 must remain open if the current is greater than 5 A.",
+        "The full must remain open if the current is greater than 5 A."
+      ],
+      "pool_checked": "F11 must remain open if the current is greater than 5 A.",
+      "pool_reason": "no-unique-proof",
+      "prior": "F11 must remain open if the current is greater than 5 A.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "F11 must remain open if the current is greater than 5 A."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": false,
+      "screen_reasons": [
+        "numbers"
+      ],
+      "source": "F11 must remain open if the current is greater than 5 A.",
+      "split": "cp103-frozen-development",
+      "t5": "I must remain open if the current is greater than 5 A."
+    },
+    {
+      "beam_candidates": [
+        "K 11 must not be close until the delay reaches 20 ms.",
+        "K 11 must not close until the delay reaches 20 ms.",
+        "K 11 must not be closed until the delay reaches 20 ms."
+      ],
+      "beam_checked": "K11 must not close until the delay reaches 20 ms.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -2.8203907944222486,
+          "text": "K 11 must not be close until the delay reaches 20 ms."
+        },
+        {
+          "logp": -3.1444426114431288,
+          "text": "K 11 must not close until the delay reaches 20 ms."
+        },
+        {
+          "logp": -3.1910461452034777,
+          "text": "K 11 must not be closed until the delay reaches 20 ms."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "K 11 must not be close until the delay reaches 20 ms."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "K 11 must not close until the delay reaches 20 ms."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "K 11 must not be closed until the delay reaches 20 ms."
+        }
+      ],
+      "cp102": "K11 must not close until the delay reaches 20 ms.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-025",
+      "error": null,
+      "family": "rza_threshold_relation",
+      "greedy": "K 11 must not be close until the delay reaches 20 ms.",
+      "greedy_checked": "K11 must not close until the delay reaches 20 ms.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "K11 must not close until the delay reaches 20 ms.",
+      "historical_status": "unverified",
+      "id": "cp103-025",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "K 11 must not be close until the delay reaches 20 ms.",
+        "K 11 must not close until the delay reaches 20 ms.",
+        "K 11 must not be closed until the delay reaches 20 ms."
+      ],
+      "pool_checked": "K11 must not close until the delay reaches 20 ms.",
+      "pool_reason": "no-unique-proof",
+      "prior": "K11 must not close until the delay reaches 20 ms.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "K11 must not close until the delay reaches 20 ms."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "K11 must not close until the delay reaches 20 ms.",
+      "split": "cp103-frozen-development",
+      "t5": "K 11 must not be close until the delay reaches 20 ms."
+    },
+    {
+      "beam_candidates": [
+        "The relay shall travel at -5 A, not +5 A.",
+        "The relay shall travel at -5 A, not 5 A.",
+        "The relay shall travel at 5 A, not 5 A."
+      ],
+      "beam_checked": "The relay shall trip at -5 A, not +5 A.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -3.303890911086164,
+          "text": "The relay shall travel at -5 A, not +5 A."
+        },
+        {
+          "logp": -3.599298989965135,
+          "text": "The relay shall travel at -5 A, not 5 A."
+        },
+        {
+          "logp": -3.967622141844357,
+          "text": "The relay shall travel at 5 A, not 5 A."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The relay shall travel at -5 A, not +5 A."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The relay shall travel at -5 A, not 5 A."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The relay shall travel at 5 A, not 5 A."
+        }
+      ],
+      "cp102": "The relay shall trip at -5 A, not +5 A.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-026",
+      "error": null,
+      "family": "rza_threshold_relation",
+      "greedy": "The relay shall travel at -5 A, not +5 A.",
+      "greedy_checked": "The relay shall trip at -5 A, not +5 A.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The relay shall trip at -5 A, not +5 A.",
+      "historical_status": "unverified",
+      "id": "cp103-026",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The relay shall travel at -5 A, not +5 A.",
+        "The relay shall travel at -5 A, not 5 A.",
+        "The relay shall travel at 5 A, not 5 A."
+      ],
+      "pool_checked": "The relay shall trip at -5 A, not +5 A.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The relay shall trip at -5 A, not +5 A.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "The relay shall trip at -5 A, not +5 A."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The relay shall trip at -5 A, not +5 A.",
+      "split": "cp103-frozen-development",
+      "t5": "The relay shall travel at -5 A, not +5 A."
+    },
+    {
+      "beam_candidates": [
+        "The relay is ready at 230 V.",
+        "The relay is ready for 230 V.",
+        "The relay is ready at 230 v."
+      ],
+      "beam_checked": "The relay is ready at 230 V.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.5038392535909963,
+          "text": "The relay is ready at 230 V."
+        },
+        {
+          "logp": -2.653294116151212,
+          "text": "The relay is ready for 230 V."
+        },
+        {
+          "logp": -3.7815234835441753,
+          "text": "The relay is ready at 230 v."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "SINGULAR_AGREEMENT_SENT_START"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The relay is ready at 230 V."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The relay is ready for 230 V."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The relay is ready at 230 v."
+        }
+      ],
+      "cp102": "The relay is ready at 230 V.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp103-doc-027",
+      "error": null,
+      "family": "rza_threshold_relation",
+      "greedy": "The relay is ready at 230 V.",
+      "greedy_checked": "The relay is ready at 230 V.",
+      "greedy_reason": "cp102",
+      "historical": "The relay are ready at 230 V.",
+      "historical_status": "unverified",
+      "id": "cp103-027",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "The relay are ready at 230 V.",
+          "historical_status": "unverified",
+          "id": "cp103-027",
+          "proposal": "The relay is ready at 230 V.",
+          "rule": "SINGULAR_AGREEMENT_SENT_START",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "The relay are ready at 230 V.",
+          "structural_reason": "unsupported-lexical-edit",
+          "structural_score": 0
+        }
+      ],
+      "lt_candidates_text": [
+        "The relay is ready at 230 V."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 3,
+          "offset": 10,
+          "replacements": [
+            "is"
+          ],
+          "rule": "SINGULAR_AGREEMENT_SENT_START"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 3,
+          "offset": 10,
+          "rule": "SINGULAR_AGREEMENT_SENT_START",
+          "text": "The relay is ready at 230 V."
+        }
+      ],
+      "pool": [
+        "The relay is ready at 230 V.",
+        "The relay is ready for 230 V.",
+        "The relay is ready at 230 v."
+      ],
+      "pool_checked": "The relay is ready at 230 V.",
+      "pool_reason": "cp102",
+      "prior": "The relay is ready at 230 V.",
+      "prior_reason": "lt-corroborated:SINGULAR_AGREEMENT_SENT_START",
+      "references": [
+        "The relay is ready at 230 V."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The relay are ready at 230 V.",
+      "split": "cp103-frozen-development",
+      "t5": "The relay is ready at 230 V."
+    },
+    {
+      "beam_candidates": [
+        "F 11 must stay open before the K 11 closes.",
+        "F 11 must stay open before K 11 closes.",
+        "The F 11 must stay open before K 11 closes."
+      ],
+      "beam_checked": "F11 must stays open before K11 closes.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.7561019986694362,
+          "text": "F 11 must stay open before the K 11 closes."
+        },
+        {
+          "logp": -2.6966278681752787,
+          "text": "F 11 must stay open before K 11 closes."
+        },
+        {
+          "logp": -3.054333862717108,
+          "text": "The F 11 must stay open before K 11 closes."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "F 11 must stay open before the K 11 closes."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "F 11 must stay open before K 11 closes."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The F 11 must stay open before K 11 closes."
+        }
+      ],
+      "cp102": "F11 must stays open before K11 closes.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-028",
+      "error": null,
+      "family": "rza_threshold_relation",
+      "greedy": "F 11 must stay open before the K 11 closes.",
+      "greedy_checked": "F11 must stays open before K11 closes.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "F11 must stays open before K11 closes.",
+      "historical_status": "unverified",
+      "id": "cp103-028",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "F 11 must stay open before the K 11 closes.",
+        "F 11 must stay open before K 11 closes.",
+        "The F 11 must stay open before K 11 closes."
+      ],
+      "pool_checked": "F11 must stays open before K11 closes.",
+      "pool_reason": "no-unique-proof",
+      "prior": "F11 must stays open before K11 closes.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "F11 must stay open before K11 closes."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "F11 must stays open before K11 closes.",
+      "split": "cp103-frozen-development",
+      "t5": "F 11 must stay open before the K 11 closes."
+    },
+    {
+      "beam_candidates": [
+        "The relay test was at 10 kV.",
+        "The relay test was at 10 km.",
+        "The relay was the test at 10 kV."
+      ],
+      "beam_checked": "The relay was test at 10 kV.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.6051033163159296,
+          "text": "The relay test was at 10 kV."
+        },
+        {
+          "logp": -2.7221514790647863,
+          "text": "The relay test was at 10 km."
+        },
+        {
+          "logp": -3.087983111672715,
+          "text": "The relay was the test at 10 kV."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "The relay test was at 10 kV."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The relay test was at 10 km."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The relay was the test at 10 kV."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "BEEN_PART_AGREEMENT"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The relay was tested at 10 kV."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "BEEN_PART_AGREEMENT"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The relay was testing at 10 kV."
+        }
+      ],
+      "cp102": "The relay was test at 10 kV.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp103-doc-029",
+      "error": null,
+      "family": "rza_threshold_relation",
+      "greedy": "The relay test was at 10 kV.",
+      "greedy_checked": "The relay was test at 10 kV.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The relay was test at 10 kV.",
+      "historical_status": "semantic-risk",
+      "id": "cp103-029",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "The relay was test at 10 kV.",
+          "historical_status": "unverified",
+          "id": "cp103-029",
+          "proposal": "The relay was tested at 10 kV.",
+          "rule": "BEEN_PART_AGREEMENT",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "The relay was test at 10 kV.",
+          "structural_reason": "eligible",
+          "structural_score": 3
+        },
+        {
+          "anchor_pass": true,
+          "historical": "The relay was test at 10 kV.",
+          "historical_status": "unverified",
+          "id": "cp103-029",
+          "proposal": "The relay was testing at 10 kV.",
+          "rule": "BEEN_PART_AGREEMENT",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "The relay was test at 10 kV.",
+          "structural_reason": "eligible",
+          "structural_score": 3
+        }
+      ],
+      "lt_candidates_text": [
+        "The relay was tested at 10 kV.",
+        "The relay was testing at 10 kV."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 4,
+          "offset": 14,
+          "replacements": [
+            "tested",
+            "testing"
+          ],
+          "rule": "BEEN_PART_AGREEMENT"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 4,
+          "offset": 14,
+          "rule": "BEEN_PART_AGREEMENT",
+          "text": "The relay was tested at 10 kV."
+        },
+        {
+          "length": 4,
+          "offset": 14,
+          "rule": "BEEN_PART_AGREEMENT",
+          "text": "The relay was testing at 10 kV."
+        }
+      ],
+      "pool": [
+        "The relay test was at 10 kV.",
+        "The relay test was at 10 km.",
+        "The relay was the test at 10 kV.",
+        "The relay was tested at 10 kV.",
+        "The relay was testing at 10 kV."
+      ],
+      "pool_checked": "The relay was test at 10 kV.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The relay was test at 10 kV.",
+      "prior_reason": "semantic-screen",
+      "references": [
+        "The relay was tested at 10 kV."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": false,
+      "screen_reasons": [
+        "unverified-word-order"
+      ],
+      "source": "The relay was test at 10 kV.",
+      "split": "cp103-frozen-development",
+      "t5": "The relay test was at 10 kV."
+    }
+  ],
+  "original_log_lines": [
+    "2026-12-04T21:28:51.3097461Z CP103_ROW {\"beam_candidates\": [\"The room is warm enough.\", \"The room is very warm enough.\", \"The room is very warm.\"], \"beam_checked\": \"The room is enough warm.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.570660062241366, \"text\": \"The room is warm enough.\"}, {\"logp\": -2.6469484805819423, \"text\": \"The room is very warm enough.\"}, {\"logp\": -3.339708230192615, \"text\": \"The room is very warm.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"The room is warm enough.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The room is very warm enough.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The room is very warm.\"}], \"cp102\": \"The room is enough warm.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-000\", \"error\": null, \"family\": \"enough_position\", \"greedy\": \"The room is warm enough.\", \"greedy_checked\": \"The room is enough warm.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The room is enough warm.\", \"historical_status\": \"semantic-risk\", \"id\": \"cp103-000\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The room is warm enough.\", \"The room is very warm enough.\", \"The room is very warm.\"], \"pool_checked\": \"The room is enough warm.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The room is enough warm.\", \"prior_reason\": \"semantic-screen\", \"references\": [\"The room is warm enough.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"source\": \"The room is enough warm.\", \"split\": \"cp103-frozen-development\", \"t5\": \"The room is warm enough.\"}",
+    "2026-12-04T21:28:51.3111734Z CP103_ROW {\"beam_candidates\": [\"He is enough old to drive.\", \"He is old enough to drive.\", \"He is enough to drive.\"], \"beam_checked\": \"He is enough old to drive.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.9490888831776232, \"text\": \"He is old enough to drive.\"}, {\"logp\": -1.9955929848784901, \"text\": \"He is enough old to drive.\"}, {\"logp\": -4.530666149056314, \"text\": \"He is enough to drive.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He is enough old to drive.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"He is old enough to drive.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He is enough to drive.\"}], \"cp102\": \"He is enough old to drive.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-001\", \"error\": null, \"family\": \"enough_position\", \"greedy\": \"He is enough old to drive.\", \"greedy_checked\": \"He is enough old to drive.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"He is enough old to drive.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-001\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"He is enough old to drive.\", \"He is old enough to drive.\", \"He is enough to drive.\"], \"pool_checked\": \"He is enough old to drive.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"He is enough old to drive.\", \"prior_reason\": \"no-candidate\", \"references\": [\"He is old enough to drive.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He is enough old to drive.\", \"split\": \"cp103-frozen-development\", \"t5\": \"He is enough old to drive.\"}",
+    "2026-12-04T21:28:51.3121797Z CP103_ROW {\"beam_candidates\": [\"The box is enough light to carry.\", \"The box is light enough to carry.\", \"The box is enough light to carry ..\"], \"beam_checked\": \"The box is enough light to carry.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.2513050658071911, \"text\": \"The box is enough light to carry.\"}, {\"logp\": -2.847799040142805, \"text\": \"The box is light enough to carry.\"}, {\"logp\": -6.640027354688799, \"text\": \"The box is enough light to carry ..\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The box is enough light to carry.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"The box is light enough to carry.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The box is enough light to carry ..\"}], \"cp102\": \"The box is enough light to carry.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-002\", \"error\": null, \"family\": \"enough_position\", \"greedy\": \"The box is enough light to carry.\", \"greedy_checked\": \"The box is enough light to carry.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The box is enough light to carry.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-002\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The box is enough light to carry.\", \"The box is light enough to carry.\", \"The box is enough light to carry ..\"], \"pool_checked\": \"The box is enough light to carry.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The box is enough light to carry.\", \"prior_reason\": \"no-candidate\", \"references\": [\"The box is light enough to carry.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The box is enough light to carry.\", \"split\": \"cp103-frozen-development\", \"t5\": \"The box is enough light to carry.\"}",
+    "2026-12-04T21:28:51.3130980Z CP103_ROW {\"beam_candidates\": [\"She spoke enough clearly.\", \"She spoke enough, clearly.\", \"She spoke enough clearly ..\"], \"beam_checked\": \"She spoke enough clearly.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.5011042344653198, \"text\": \"She spoke enough clearly.\"}, {\"logp\": -3.2319348476042506, \"text\": \"She spoke enough, clearly.\"}, {\"logp\": -4.154492640500232, \"text\": \"She spoke enough clearly ..\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She spoke enough clearly.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She spoke enough, clearly.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She spoke enough clearly ..\"}], \"cp102\": \"She spoke enough clearly.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-003\", \"error\": null, \"family\": \"enough_position\", \"greedy\": \"She spoke enough clearly.\", \"greedy_checked\": \"She spoke enough clearly.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"She spoke enough clearly.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-003\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"She spoke enough clearly.\", \"She spoke enough, clearly.\", \"She spoke enough clearly ..\"], \"pool_checked\": \"She spoke enough clearly.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"She spoke enough clearly.\", \"prior_reason\": \"no-candidate\", \"references\": [\"She spoke clearly enough.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She spoke enough clearly.\", \"split\": \"cp103-frozen-development\", \"t5\": \"She spoke enough clearly.\"}",
+    "2026-12-04T21:28:51.3139322Z CP103_ROW {\"beam_candidates\": [\"The water is warm enough.\", \"The water is very warm enough.\", \"The water is warm enough ..\"], \"beam_checked\": \"The water is warm enough.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.43467126507131404, \"text\": \"The water is warm enough.\"}, {\"logp\": -3.6289142064143753, \"text\": \"The water is very warm enough.\"}, {\"logp\": -3.650423995200308, \"text\": \"The water is warm enough ..\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The water is warm enough.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The water is very warm enough.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The water is warm enough ..\"}], \"cp102\": \"The water is warm enough.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-004\", \"error\": null, \"family\": \"enough_position\", \"greedy\": \"The water is warm enough.\", \"greedy_checked\": \"The water is warm enough.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The water is warm enough.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-004\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The water is warm enough.\", \"The water is very warm enough.\", \"The water is warm enough ..\"], \"pool_checked\": \"The water is warm enough.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The water is warm enough.\", \"prior_reason\": \"no-candidate\", \"references\": [\"The water is warm enough.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The water is warm enough.\", \"split\": \"cp103-frozen-development\", \"t5\": \"The water is warm enough.\"}",
+    "2026-12-04T21:28:51.3146829Z CP103_ROW {\"beam_candidates\": [\"We have enough time.\", \"We had enough time.\", \"We have a lot of time.\"], \"beam_checked\": \"We have enough time.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.3226275256553546, \"text\": \"We have enough time.\"}, {\"logp\": -1.954790420912845, \"text\": \"We had enough time.\"}, {\"logp\": -4.905270036054619, \"text\": \"We have a lot of time.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We have enough time.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We had enough time.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We have a lot of time.\"}], \"cp102\": \"We have enough time.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-005\", \"error\": null, \"family\": \"enough_position\", \"greedy\": \"We have enough time.\", \"greedy_checked\": \"We have enough time.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"We have enough time.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-005\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"We have enough time.\", \"We had enough time.\", \"We have a lot of time.\"], \"pool_checked\": \"We have enough time.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"We have enough time.\", \"prior_reason\": \"no-candidate\", \"references\": [\"We have enough time.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"We have enough time.\", \"split\": \"cp103-frozen-development\", \"t5\": \"We have enough time.\"}",
+    "2026-12-04T21:28:51.3156048Z CP103_ROW {\"beam_candidates\": [\"There are three chairs in the room.\", \"There were three chairs in the room.\", \"There is three chairs in the room.\"], \"beam_checked\": \"There are three chairs in the room.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.8303443905866317, \"text\": \"There are three chairs in the room.\"}, {\"logp\": -2.4658642047518704, \"text\": \"There were three chairs in the room.\"}, {\"logp\": -4.093768710108021, \"text\": \"There is three chairs in the room.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"THERE_S_MANY\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There are three chairs in the room.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There were three chairs in the room.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There is three chairs in the room.\"}], \"cp102\": \"There are three chairs in the room.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp103-doc-006\", \"error\": null, \"family\": \"existential\", \"greedy\": \"There are three chairs in the room.\", \"greedy_checked\": \"There are three chairs in the room.\", \"greedy_reason\": \"cp102\", \"historical\": \"There is three chairs in the room.\", \"historical_status\": \"unverified\", \"id\": \"cp103-006\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"There is three chairs in the room.\", \"historical_status\": \"unverified\", \"id\": \"cp103-006\", \"proposal\": \"There are three chairs in the room.\", \"rule\": \"THERE_S_MANY\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"There is three chairs in the room.\", \"structural_reason\": \"unsupported-lexical-edit\", \"structural_score\": 0}], \"lt_candidates_text\": [\"There are three chairs in the room.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 21, \"offset\": 0, \"replacements\": [\"There are three chairs\"], \"rule\": \"THERE_S_MANY\"}], \"lt_proposals\": [{\"length\": 21, \"offset\": 0, \"rule\": \"THERE_S_MANY\", \"text\": \"There are three chairs in the room.\"}], \"pool\": [\"There are three chairs in the room.\", \"There were three chairs in the room.\", \"There is three chairs in the room.\"], \"pool_checked\": \"There are three chairs in the room.\", \"pool_reason\": \"cp102\", \"prior\": \"There are three chairs in the room.\", \"prior_reason\": \"lt-corroborated:THERE_S_MANY\", \"references\": [\"There are three chairs in the room.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"There is three chairs in the room.\", \"split\": \"cp103-frozen-development\", \"t5\": \"There are three chairs in the room.\"}",
+    "2026-12-04T21:28:51.3166944Z CP103_ROW {\"beam_candidates\": [\"There is a book on the table.\", \"There are a book on the table.\", \"There are a lot of books on the table.\"], \"beam_checked\": \"There is a book on the table.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.1830256790805258, \"text\": \"There is a book on the table.\"}, {\"logp\": -2.018617840502813, \"text\": \"There are a book on the table.\"}, {\"logp\": -3.092609094209095, \"text\": \"There are a lot of books on the table.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"THERE_VBP_NN\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There is a book on the table.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There are a book on the table.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There are a lot of books on the table.\"}], \"cp102\": \"There is a book on the table.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp103-doc-007\", \"error\": null, \"family\": \"existential\", \"greedy\": \"There is a book on the table.\", \"greedy_checked\": \"There is a book on the table.\", \"greedy_reason\": \"cp102\", \"historical\": \"There are a book on the table.\", \"historical_status\": \"unverified\", \"id\": \"cp103-007\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"There are a book on the table.\", \"historical_status\": \"unverified\", \"id\": \"cp103-007\", \"proposal\": \"There is a book on the table.\", \"rule\": \"THERE_VBP_NN\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"There are a book on the table.\", \"structural_reason\": \"unsupported-lexical-edit\", \"structural_score\": 0}], \"lt_candidates_text\": [\"There is a book on the table.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 3, \"offset\": 6, \"replacements\": [\"is\"], \"rule\": \"THERE_VBP_NN\"}], \"lt_proposals\": [{\"length\": 3, \"offset\": 6, \"rule\": \"THERE_VBP_NN\", \"text\": \"There is a book on the table.\"}], \"pool\": [\"There is a book on the table.\", \"There are a book on the table.\", \"There are a lot of books on the table.\"], \"pool_checked\": \"There is a book on the table.\", \"pool_reason\": \"cp102\", \"prior\": \"There is a book on the table.\", \"prior_reason\": \"lt-corroborated:THERE_VBP_NN\", \"references\": [\"There is a book on the table.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"There are a book on the table.\", \"split\": \"cp103-frozen-development\", \"t5\": \"There is a book on the table.\"}",
+    "2026-12-04T21:28:51.3177860Z CP103_ROW {\"beam_candidates\": [\"There were two letters in the box.\", \"There was two letters in the box.\", \"There were two letters in a box.\"], \"beam_checked\": \"There were two letters in the box.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.301087989167522, \"text\": \"There were two letters in the box.\"}, {\"logp\": -3.6233000596990284, \"text\": \"There was two letters in the box.\"}, {\"logp\": -4.367673542077604, \"text\": \"There were two letters in a box.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"THERE_WAS_MANY\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There were two letters in the box.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There was two letters in the box.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There were two letters in a box.\"}], \"cp102\": \"There were two letters in the box.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp103-doc-008\", \"error\": null, \"family\": \"existential\", \"greedy\": \"There were two letters in the box.\", \"greedy_checked\": \"There were two letters in the box.\", \"greedy_reason\": \"cp102\", \"historical\": \"There was two letters in the box.\", \"historical_status\": \"unverified\", \"id\": \"cp103-008\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"There was two letters in the box.\", \"historical_status\": \"unverified\", \"id\": \"cp103-008\", \"proposal\": \"There were two letters in the box.\", \"rule\": \"THERE_WAS_MANY\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"There was two letters in the box.\", \"structural_reason\": \"unsupported-lexical-edit\", \"structural_score\": 0}], \"lt_candidates_text\": [\"There were two letters in the box.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 21, \"offset\": 0, \"replacements\": [\"There were two letters\"], \"rule\": \"THERE_WAS_MANY\"}], \"lt_proposals\": [{\"length\": 21, \"offset\": 0, \"rule\": \"THERE_WAS_MANY\", \"text\": \"There were two letters in the box.\"}], \"pool\": [\"There were two letters in the box.\", \"There was two letters in the box.\", \"There were two letters in a box.\"], \"pool_checked\": \"There were two letters in the box.\", \"pool_reason\": \"cp102\", \"prior\": \"There were two letters in the box.\", \"prior_reason\": \"lt-corroborated:THERE_WAS_MANY\", \"references\": [\"There were two letters in the box.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"There was two letters in the box.\", \"split\": \"cp103-frozen-development\", \"t5\": \"There were two letters in the box.\"}",
+    "2026-12-04T21:28:51.3190358Z CP103_ROW {\"beam_candidates\": [\"There was a mistake in the report.\", \"There were a mistake in the report.\", \"There were some mistakes in the report.\"], \"beam_checked\": \"There were a mistake in the report.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.7756596090622949, \"text\": \"There was a mistake in the report.\"}, {\"logp\": -1.974664692302122, \"text\": \"There were a mistake in the report.\"}, {\"logp\": -4.667504026035747, \"text\": \"There were some mistakes in the report.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There was a mistake in the report.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There were a mistake in the report.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There were some mistakes in the report.\"}], \"cp102\": \"There were a mistake in the report.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-009\", \"error\": null, \"family\": \"existential\", \"greedy\": \"There was a mistake in the report.\", \"greedy_checked\": \"There were a mistake in the report.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"There were a mistake in the report.\", \"historical_status\": \"unverified\", \"id\": \"cp103-009\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"There was a mistake in the report.\", \"There were a mistake in the report.\", \"There were some mistakes in the report.\"], \"pool_checked\": \"There were a mistake in the report.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"There were a mistake in the report.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"There was a mistake in the report.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"There were a mistake in the report.\", \"split\": \"cp103-frozen-development\", \"t5\": \"There was a mistake in the report.\"}",
+    "2026-12-04T21:28:51.3199588Z CP103_ROW {\"beam_candidates\": [\"There are two windows in the room.\", \"There were two windows in the room.\", \"There are two windows in the bathroom.\"], \"beam_checked\": \"There are two windows in the room.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.6825108439693786, \"text\": \"There are two windows in the room.\"}, {\"logp\": -2.2657314158564184, \"text\": \"There were two windows in the room.\"}, {\"logp\": -3.7531771771579496, \"text\": \"There are two windows in the bathroom.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There are two windows in the room.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There were two windows in the room.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There are two windows in the bathroom.\"}], \"cp102\": \"There are two windows in the room.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-010\", \"error\": null, \"family\": \"existential\", \"greedy\": \"There are two windows in the room.\", \"greedy_checked\": \"There are two windows in the room.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"There are two windows in the room.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-010\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"There are two windows in the room.\", \"There were two windows in the room.\", \"There are two windows in the bathroom.\"], \"pool_checked\": \"There are two windows in the room.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"There are two windows in the room.\", \"prior_reason\": \"no-candidate\", \"references\": [\"There are two windows in the room.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"There are two windows in the room.\", \"split\": \"cp103-frozen-development\", \"t5\": \"There are two windows in the room.\"}",
+    "2026-12-04T21:28:51.3207599Z CP103_ROW {\"beam_candidates\": [\"There is a lamp on the desk.\", \"There was a lamp on the desk.\", \"There is a lamp in the desk.\"], \"beam_checked\": \"There is a lamp on the desk.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.5919299363512849, \"text\": \"There is a lamp on the desk.\"}, {\"logp\": -3.400382555767564, \"text\": \"There was a lamp on the desk.\"}, {\"logp\": -4.018367606710333, \"text\": \"There is a lamp in the desk.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There is a lamp on the desk.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There was a lamp on the desk.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"There is a lamp in the desk.\"}], \"cp102\": \"There is a lamp on the desk.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-011\", \"error\": null, \"family\": \"existential\", \"greedy\": \"There is a lamp on the desk.\", \"greedy_checked\": \"There is a lamp on the desk.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"There is a lamp on the desk.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-011\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"There is a lamp on the desk.\", \"There was a lamp on the desk.\", \"There is a lamp in the desk.\"], \"pool_checked\": \"There is a lamp on the desk.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"There is a lamp on the desk.\", \"prior_reason\": \"no-candidate\", \"references\": [\"There is a lamp on the desk.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"There is a lamp on the desk.\", \"split\": \"cp103-frozen-development\", \"t5\": \"There is a lamp on the desk.\"}",
+    "2026-12-04T21:28:51.3219383Z CP103_ROW {\"beam_candidates\": [\"The letter was written yesterday.\", \"The letter was written yesterday ..\", \"The letter was written in the diary yesterday.\"], \"beam_checked\": \"The letter was written yesterday.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.35337458889702233, \"text\": \"The letter was written yesterday.\"}, {\"logp\": -4.487336161952918, \"text\": \"The letter was written yesterday ..\"}, {\"logp\": -6.509110806431101, \"text\": \"The letter was written in the diary yesterday.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"BEEN_PART_AGREEMENT\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The letter was written yesterday.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The letter was written yesterday ..\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The letter was written in the diary yesterday.\"}, {\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"BEEN_PART_AGREEMENT\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The letter was writing yesterday.\"}], \"cp102\": \"The letter was written yesterday.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp103-doc-012\", \"error\": null, \"family\": \"passive_participle\", \"greedy\": \"The letter was written yesterday.\", \"greedy_checked\": \"The letter was written yesterday.\", \"greedy_reason\": \"cp102\", \"historical\": \"The letter was write yesterday.\", \"historical_status\": \"unverified\", \"id\": \"cp103-012\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"The letter was write yesterday.\", \"historical_status\": \"unverified\", \"id\": \"cp103-012\", \"proposal\": \"The letter was written yesterday.\", \"rule\": \"BEEN_PART_AGREEMENT\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The letter was write yesterday.\", \"structural_reason\": \"unsupported-lexical-edit\", \"structural_score\": 0}, {\"anchor_pass\": true, \"historical\": \"The letter was write yesterday.\", \"historical_status\": \"unverified\", \"id\": \"cp103-012\", \"proposal\": \"The letter was writing yesterday.\", \"rule\": \"BEEN_PART_AGREEMENT\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The letter was write yesterday.\", \"structural_reason\": \"eligible\", \"structural_score\": 3}], \"lt_candidates_text\": [\"The letter was written yesterday.\", \"The letter was writing yesterday.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 5, \"offset\": 15, \"replacements\": [\"written\", \"writing\"], \"rule\": \"BEEN_PART_AGREEMENT\"}], \"lt_proposals\": [{\"length\": 5, \"offset\": 15, \"rule\": \"BEEN_PART_AGREEMENT\", \"text\": \"The letter was written yesterday.\"}, {\"length\": 5, \"offset\": 15, \"rule\": \"BEEN_PART_AGREEMENT\", \"text\": \"The letter was writing yesterday.\"}], \"pool\": [\"The letter was written yesterday.\", \"The letter was written yesterday ..\", \"The letter was written in the diary yesterday.\", \"The letter was writing yesterday.\"], \"pool_checked\": \"The letter was written yesterday.\", \"pool_reason\": \"cp102\", \"prior\": \"The letter was written yesterday.\", \"prior_reason\": \"lt-corroborated:BEEN_PART_AGREEMENT\", \"references\": [\"The letter was written yesterday.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The letter was write yesterday.\", \"split\": \"cp103-frozen-development\", \"t5\": \"The letter was written yesterday.\"}",
+    "2026-12-04T21:28:51.3231055Z CP103_ROW {\"beam_candidates\": [\"The cake was made by my sister.\", \"The cake was made with my sister.\", \"The cake was made from my sister.\"], \"beam_checked\": \"The cake was make by my sister.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.25801286838161985, \"text\": \"The cake was made by my sister.\"}, {\"logp\": -3.4979261163967372, \"text\": \"The cake was made with my sister.\"}, {\"logp\": -4.130746455709522, \"text\": \"The cake was made from my sister.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The cake was made by my sister.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The cake was made with my sister.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The cake was made from my sister.\"}], \"cp102\": \"The cake was make by my sister.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-013\", \"error\": null, \"family\": \"passive_participle\", \"greedy\": \"The cake was made by my sister.\", \"greedy_checked\": \"The cake was make by my sister.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The cake was make by my sister.\", \"historical_status\": \"unverified\", \"id\": \"cp103-013\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The cake was made by my sister.\", \"The cake was made with my sister.\", \"The cake was made from my sister.\"], \"pool_checked\": \"The cake was make by my sister.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The cake was make by my sister.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"The cake was made by my sister.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The cake was make by my sister.\", \"split\": \"cp103-frozen-development\", \"t5\": \"The cake was made by my sister.\"}",
+    "2026-12-04T21:28:51.3239595Z CP103_ROW {\"beam_candidates\": [\"The door was painted last week.\", \"The door was a paint last week.\", \"The door was paint last week.\"], \"beam_checked\": \"The door was paint last week.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.4832685829795338, \"text\": \"The door was painted last week.\"}, {\"logp\": -3.657682618172851, \"text\": \"The door was a paint last week.\"}, {\"logp\": -3.992700167684042, \"text\": \"The door was paint last week.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The door was painted last week.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The door was a paint last week.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The door was paint last week.\"}], \"cp102\": \"The door was paint last week.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-014\", \"error\": null, \"family\": \"passive_participle\", \"greedy\": \"The door was painted last week.\", \"greedy_checked\": \"The door was paint last week.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The door was paint last week.\", \"historical_status\": \"unverified\", \"id\": \"cp103-014\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The door was painted last week.\", \"The door was a paint last week.\", \"The door was paint last week.\"], \"pool_checked\": \"The door was paint last week.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The door was paint last week.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"The door was painted last week.\"], \"score\": 3, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The door was paint last week.\", \"split\": \"cp103-frozen-development\", \"t5\": \"The door was painted last week.\"}",
+    "2026-12-04T21:28:51.3250931Z CP103_ROW {\"beam_candidates\": [\"The keys were found in the garden.\", \"The keys were found in a garden.\", \"The keys were found on the garden.\"], \"beam_checked\": \"The keys were found in the garden.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.3403093871126224, \"text\": \"The keys were found in the garden.\"}, {\"logp\": -4.5548693800382765, \"text\": \"The keys were found in a garden.\"}, {\"logp\": -5.135880572471022, \"text\": \"The keys were found on the garden.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"BEEN_PART_AGREEMENT\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The keys were found in the garden.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The keys were found in a garden.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The keys were found on the garden.\"}, {\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"BEEN_PART_AGREEMENT\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The keys were finding in the garden.\"}], \"cp102\": \"The keys were found in the garden.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp103-doc-015\", \"error\": null, \"family\": \"passive_participle\", \"greedy\": \"The keys were found in the garden.\", \"greedy_checked\": \"The keys were found in the garden.\", \"greedy_reason\": \"cp102\", \"historical\": \"The keys were find in the garden.\", \"historical_status\": \"unverified\", \"id\": \"cp103-015\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"The keys were find in the garden.\", \"historical_status\": \"unverified\", \"id\": \"cp103-015\", \"proposal\": \"The keys were found in the garden.\", \"rule\": \"BEEN_PART_AGREEMENT\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The keys were find in the garden.\", \"structural_reason\": \"unsupported-lexical-edit\", \"structural_score\": 0}, {\"anchor_pass\": true, \"historical\": \"The keys were find in the garden.\", \"historical_status\": \"unverified\", \"id\": \"cp103-015\", \"proposal\": \"The keys were finding in the garden.\", \"rule\": \"BEEN_PART_AGREEMENT\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The keys were find in the garden.\", \"structural_reason\": \"eligible\", \"structural_score\": 3}], \"lt_candidates_text\": [\"The keys were found in the garden.\", \"The keys were finding in the garden.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 4, \"offset\": 14, \"replacements\": [\"found\", \"finding\"], \"rule\": \"BEEN_PART_AGREEMENT\"}], \"lt_proposals\": [{\"length\": 4, \"offset\": 14, \"rule\": \"BEEN_PART_AGREEMENT\", \"text\": \"The keys were found in the garden.\"}, {\"length\": 4, \"offset\": 14, \"rule\": \"BEEN_PART_AGREEMENT\", \"text\": \"The keys were finding in the garden.\"}], \"pool\": [\"The keys were found in the garden.\", \"The keys were found in a garden.\", \"The keys were found on the garden.\", \"The keys were finding in the garden.\"], \"pool_checked\": \"The keys were found in the garden.\", \"pool_reason\": \"cp102\", \"prior\": \"The keys were found in the garden.\", \"prior_reason\": \"lt-corroborated:BEEN_PART_AGREEMENT\", \"references\": [\"The keys were found in the garden.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The keys were find in the garden.\", \"split\": \"cp103-frozen-development\", \"t5\": \"The keys were found in the garden.\"}",
+    "2026-12-04T21:28:51.3262659Z CP103_ROW {\"beam_candidates\": [\"The report was written yesterday.\", \"The report was written yesterday ..\", \"The report was written in the newspaper yesterday.\"], \"beam_checked\": \"The report was written yesterday.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.4278978483273761, \"text\": \"The report was written yesterday.\"}, {\"logp\": -4.287557499029598, \"text\": \"The report was written yesterday ..\"}, {\"logp\": -6.257637540132677, \"text\": \"The report was written in the newspaper yesterday.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The report was written yesterday.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The report was written yesterday ..\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The report was written in the newspaper yesterday.\"}], \"cp102\": \"The report was written yesterday.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-016\", \"error\": null, \"family\": \"passive_participle\", \"greedy\": \"The report was written yesterday.\", \"greedy_checked\": \"The report was written yesterday.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The report was written yesterday.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-016\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The report was written yesterday.\", \"The report was written yesterday ..\", \"The report was written in the newspaper yesterday.\"], \"pool_checked\": \"The report was written yesterday.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The report was written yesterday.\", \"prior_reason\": \"no-candidate\", \"references\": [\"The report was written yesterday.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The report was written yesterday.\", \"split\": \"cp103-frozen-development\", \"t5\": \"The report was written yesterday.\"}",
+    "2026-12-04T21:28:51.3271847Z CP103_ROW {\"beam_candidates\": [\"The parcel was delivered this morning.\", \"The parcel was delivered this morning ..\", \"The parcel was delivered this morning .\"], \"beam_checked\": \"The parcel was delivered this morning.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.3056098178038784, \"text\": \"The parcel was delivered this morning.\"}, {\"logp\": -4.461569360520617, \"text\": \"The parcel was delivered this morning ..\"}, {\"logp\": -5.359792590223716, \"text\": \"The parcel was delivered this morning .\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The parcel was delivered this morning.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The parcel was delivered this morning ..\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The parcel was delivered this morning .\"}], \"cp102\": \"The parcel was delivered this morning.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-017\", \"error\": null, \"family\": \"passive_participle\", \"greedy\": \"The parcel was delivered this morning.\", \"greedy_checked\": \"The parcel was delivered this morning.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The parcel was delivered this morning.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-017\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The parcel was delivered this morning.\", \"The parcel was delivered this morning ..\", \"The parcel was delivered this morning .\"], \"pool_checked\": \"The parcel was delivered this morning.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The parcel was delivered this morning.\", \"prior_reason\": \"no-candidate\", \"references\": [\"The parcel was delivered this morning.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The parcel was delivered this morning.\", \"split\": \"cp103-frozen-development\", \"t5\": \"The parcel was delivered this morning.\"}",
+    "2026-12-04T21:28:51.3280899Z CP103_ROW {\"beam_candidates\": [\"She bought a small wooden table.\", \"She bought a wooden small table.\", \"She bought a smaller wooden table.\"], \"beam_checked\": \"She bought a wooden small table.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.22572270373546033, \"text\": \"She bought a small wooden table.\"}, {\"logp\": -2.5045580452611595, \"text\": \"She bought a wooden small table.\"}, {\"logp\": -4.0225129979465475, \"text\": \"She bought a smaller wooden table.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"She bought a small wooden table.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She bought a wooden small table.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She bought a smaller wooden table.\"}], \"cp102\": \"She bought a wooden small table.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-018\", \"error\": null, \"family\": \"adjective_order\", \"greedy\": \"She bought a small wooden table.\", \"greedy_checked\": \"She bought a wooden small table.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"She bought a wooden small table.\", \"historical_status\": \"semantic-risk\", \"id\": \"cp103-018\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"She bought a small wooden table.\", \"She bought a wooden small table.\", \"She bought a smaller wooden table.\"], \"pool_checked\": \"She bought a wooden small table.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"She bought a wooden small table.\", \"prior_reason\": \"semantic-screen\", \"references\": [\"She bought a small wooden table.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"source\": \"She bought a wooden small table.\", \"split\": \"cp103-frozen-development\", \"t5\": \"She bought a small wooden table.\"}",
+    "2026-12-04T21:28:51.3289929Z CP103_ROW {\"beam_candidates\": [\"He wore a leather black jacket.\", \"He wore a black leather jacket.\", \"He was wearing a leather black jacket.\"], \"beam_checked\": \"He wore a leather black jacket.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.8536613310729066, \"text\": \"He wore a leather black jacket.\"}, {\"logp\": -1.0850949482147314, \"text\": \"He wore a black leather jacket.\"}, {\"logp\": -3.745455303917913, \"text\": \"He was wearing a leather black jacket.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He wore a leather black jacket.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"He wore a black leather jacket.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He was wearing a leather black jacket.\"}], \"cp102\": \"He wore a leather black jacket.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-019\", \"error\": null, \"family\": \"adjective_order\", \"greedy\": \"He wore a leather black jacket.\", \"greedy_checked\": \"He wore a leather black jacket.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"He wore a leather black jacket.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-019\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"He wore a leather black jacket.\", \"He wore a black leather jacket.\", \"He was wearing a leather black jacket.\"], \"pool_checked\": \"He wore a leather black jacket.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"He wore a leather black jacket.\", \"prior_reason\": \"no-candidate\", \"references\": [\"He wore a black leather jacket.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He wore a leather black jacket.\", \"split\": \"cp103-frozen-development\", \"t5\": \"He wore a leather black jacket.\"}",
+    "2026-12-04T21:28:51.3298184Z CP103_ROW {\"beam_candidates\": [\"They live in a brick old house.\", \"They live in a old brick house.\", \"They live in a brick, old house.\"], \"beam_checked\": \"They live in a brick old house.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.1799538314973095, \"text\": \"They live in a brick old house.\"}, {\"logp\": -1.8386189565897304, \"text\": \"They live in a old brick house.\"}, {\"logp\": -2.842198626030946, \"text\": \"They live in a brick, old house.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They live in a brick old house.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"They live in a old brick house.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They live in a brick, old house.\"}], \"cp102\": \"They live in a brick old house.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-020\", \"error\": null, \"family\": \"adjective_order\", \"greedy\": \"They live in a brick old house.\", \"greedy_checked\": \"They live in a brick old house.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"They live in a brick old house.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-020\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"They live in a brick old house.\", \"They live in a old brick house.\", \"They live in a brick, old house.\"], \"pool_checked\": \"They live in a brick old house.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"They live in a brick old house.\", \"prior_reason\": \"no-candidate\", \"references\": [\"They live in an old brick house.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"They live in a brick old house.\", \"split\": \"cp103-frozen-development\", \"t5\": \"They live in a brick old house.\"}",
+    "2026-12-04T21:28:51.3306069Z CP103_ROW {\"beam_candidates\": [\"I found a metal round box.\", \"I found a metallic round box.\", \"So I found a metal round box.\"], \"beam_checked\": \"I found a metal round box.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.44377926530756007, \"text\": \"I found a metal round box.\"}, {\"logp\": -4.207254592568937, \"text\": \"I found a metallic round box.\"}, {\"logp\": -4.6779142958663, \"text\": \"So I found a metal round box.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I found a metal round box.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I found a metallic round box.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"So I found a metal round box.\"}], \"cp102\": \"I found a metal round box.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-021\", \"error\": null, \"family\": \"adjective_order\", \"greedy\": \"I found a metal round box.\", \"greedy_checked\": \"I found a metal round box.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"I found a metal round box.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-021\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"I found a metal round box.\", \"I found a metallic round box.\", \"So I found a metal round box.\"], \"pool_checked\": \"I found a metal round box.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"I found a metal round box.\", \"prior_reason\": \"no-candidate\", \"references\": [\"I found a round metal box.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"I found a metal round box.\", \"split\": \"cp103-frozen-development\", \"t5\": \"I found a metal round box.\"}",
+    "2026-12-04T21:28:51.3313740Z CP103_ROW {\"beam_candidates\": [\"She has a small wooden chair.\", \"She had a small wooden chair.\", \"She is a small wooden chair.\"], \"beam_checked\": \"She has a small wooden chair.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.16269986641789735, \"text\": \"She has a small wooden chair.\"}, {\"logp\": -3.4845592538355454, \"text\": \"She had a small wooden chair.\"}, {\"logp\": -4.385013926421291, \"text\": \"She is a small wooden chair.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She has a small wooden chair.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She had a small wooden chair.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She is a small wooden chair.\"}], \"cp102\": \"She has a small wooden chair.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-022\", \"error\": null, \"family\": \"adjective_order\", \"greedy\": \"She has a small wooden chair.\", \"greedy_checked\": \"She has a small wooden chair.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"She has a small wooden chair.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-022\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"She has a small wooden chair.\", \"She had a small wooden chair.\", \"She is a small wooden chair.\"], \"pool_checked\": \"She has a small wooden chair.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"She has a small wooden chair.\", \"prior_reason\": \"no-candidate\", \"references\": [\"She has a small wooden chair.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She has a small wooden chair.\", \"split\": \"cp103-frozen-development\", \"t5\": \"She has a small wooden chair.\"}",
+    "2026-12-04T21:28:51.3321917Z CP103_ROW {\"beam_candidates\": [\"He bought a black leather bag.\", \"But he bought a black leather bag.\", \"He bought a leather black bag.\"], \"beam_checked\": \"He bought a black leather bag.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.15940777178888688, \"text\": \"He bought a black leather bag.\"}, {\"logp\": -4.774992862129185, \"text\": \"But he bought a black leather bag.\"}, {\"logp\": -4.949461619294702, \"text\": \"He bought a leather black bag.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He bought a black leather bag.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"But he bought a black leather bag.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"He bought a leather black bag.\"}], \"cp102\": \"He bought a black leather bag.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-023\", \"error\": null, \"family\": \"adjective_order\", \"greedy\": \"He bought a black leather bag.\", \"greedy_checked\": \"He bought a black leather bag.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"He bought a black leather bag.\", \"historical_status\": \"unchanged\", \"id\": \"cp103-023\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"He bought a black leather bag.\", \"But he bought a black leather bag.\", \"He bought a leather black bag.\"], \"pool_checked\": \"He bought a black leather bag.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"He bought a black leather bag.\", \"prior_reason\": \"no-candidate\", \"references\": [\"He bought a black leather bag.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He bought a black leather bag.\", \"split\": \"cp103-frozen-development\", \"t5\": \"He bought a black leather bag.\"}",
+    "2026-12-04T21:28:51.3331622Z CP103_ROW {\"beam_candidates\": [\"I must remain open if the current is greater than 5 A.\", \"F 11 must remain open if the current is greater than 5 A.\", \"The full must remain open if the current is greater than 5 A.\"], \"beam_checked\": \"F11 must remain open if the current is greater than 5 A.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -2.160589006311355, \"text\": \"I must remain open if the current is greater than 5 A.\"}, {\"logp\": -3.1040902242454713, \"text\": \"F 11 must remain open if the current is greater than 5 A.\"}, {\"logp\": -3.3713401174520197, \"text\": \"The full must remain open if the current is greater than 5 A.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"numbers\"], \"text\": \"I must remain open if the current is greater than 5 A.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"F 11 must remain open if the current is greater than 5 A.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"numbers\"], \"text\": \"The full must remain open if the current is greater than 5 A.\"}], \"cp102\": \"F11 must remain open if the current is greater than 5 A.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-024\", \"error\": null, \"family\": \"rza_threshold_relation\", \"greedy\": \"I must remain open if the current is greater than 5 A.\", \"greedy_checked\": \"F11 must remain open if the current is greater than 5 A.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"F11 must remain open if the current is greater than 5 A.\", \"historical_status\": \"semantic-risk\", \"id\": \"cp103-024\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"I must remain open if the current is greater than 5 A.\", \"F 11 must remain open if the current is greater than 5 A.\", \"The full must remain open if the current is greater than 5 A.\"], \"pool_checked\": \"F11 must remain open if the current is greater than 5 A.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"F11 must remain open if the current is greater than 5 A.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"F11 must remain open if the current is greater than 5 A.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": false, \"screen_reasons\": [\"numbers\"], \"source\": \"F11 must remain open if the current is greater than 5 A.\", \"split\": \"cp103-frozen-development\", \"t5\": \"I must remain open if the current is greater than 5 A.\"}",
+    "2026-12-04T21:28:51.3342402Z CP103_ROW {\"beam_candidates\": [\"K 11 must not be close until the delay reaches 20 ms.\", \"K 11 must not close until the delay reaches 20 ms.\", \"K 11 must not be closed until the delay reaches 20 ms.\"], \"beam_checked\": \"K11 must not close until the delay reaches 20 ms.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -2.8203907944222486, \"text\": \"K 11 must not be close until the delay reaches 20 ms.\"}, {\"logp\": -3.1444426114431288, \"text\": \"K 11 must not close until the delay reaches 20 ms.\"}, {\"logp\": -3.1910461452034777, \"text\": \"K 11 must not be closed until the delay reaches 20 ms.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"K 11 must not be close until the delay reaches 20 ms.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"K 11 must not close until the delay reaches 20 ms.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"K 11 must not be closed until the delay reaches 20 ms.\"}], \"cp102\": \"K11 must not close until the delay reaches 20 ms.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-025\", \"error\": null, \"family\": \"rza_threshold_relation\", \"greedy\": \"K 11 must not be close until the delay reaches 20 ms.\", \"greedy_checked\": \"K11 must not close until the delay reaches 20 ms.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"K11 must not close until the delay reaches 20 ms.\", \"historical_status\": \"unverified\", \"id\": \"cp103-025\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"K 11 must not be close until the delay reaches 20 ms.\", \"K 11 must not close until the delay reaches 20 ms.\", \"K 11 must not be closed until the delay reaches 20 ms.\"], \"pool_checked\": \"K11 must not close until the delay reaches 20 ms.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"K11 must not close until the delay reaches 20 ms.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"K11 must not close until the delay reaches 20 ms.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"K11 must not close until the delay reaches 20 ms.\", \"split\": \"cp103-frozen-development\", \"t5\": \"K 11 must not be close until the delay reaches 20 ms.\"}",
+    "2026-12-04T21:28:51.3351868Z CP103_ROW {\"beam_candidates\": [\"The relay shall travel at -5 A, not +5 A.\", \"The relay shall travel at -5 A, not 5 A.\", \"The relay shall travel at 5 A, not 5 A.\"], \"beam_checked\": \"The relay shall trip at -5 A, not +5 A.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -3.303890911086164, \"text\": \"The relay shall travel at -5 A, not +5 A.\"}, {\"logp\": -3.599298989965135, \"text\": \"The relay shall travel at -5 A, not 5 A.\"}, {\"logp\": -3.967622141844357, \"text\": \"The relay shall travel at 5 A, not 5 A.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The relay shall travel at -5 A, not +5 A.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The relay shall travel at -5 A, not 5 A.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The relay shall travel at 5 A, not 5 A.\"}], \"cp102\": \"The relay shall trip at -5 A, not +5 A.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-026\", \"error\": null, \"family\": \"rza_threshold_relation\", \"greedy\": \"The relay shall travel at -5 A, not +5 A.\", \"greedy_checked\": \"The relay shall trip at -5 A, not +5 A.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The relay shall trip at -5 A, not +5 A.\", \"historical_status\": \"unverified\", \"id\": \"cp103-026\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The relay shall travel at -5 A, not +5 A.\", \"The relay shall travel at -5 A, not 5 A.\", \"The relay shall travel at 5 A, not 5 A.\"], \"pool_checked\": \"The relay shall trip at -5 A, not +5 A.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The relay shall trip at -5 A, not +5 A.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"The relay shall trip at -5 A, not +5 A.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The relay shall trip at -5 A, not +5 A.\", \"split\": \"cp103-frozen-development\", \"t5\": \"The relay shall travel at -5 A, not +5 A.\"}",
+    "2026-12-04T21:28:51.3361712Z CP103_ROW {\"beam_candidates\": [\"The relay is ready at 230 V.\", \"The relay is ready for 230 V.\", \"The relay is ready at 230 v.\"], \"beam_checked\": \"The relay is ready at 230 V.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.5038392535909963, \"text\": \"The relay is ready at 230 V.\"}, {\"logp\": -2.653294116151212, \"text\": \"The relay is ready for 230 V.\"}, {\"logp\": -3.7815234835441753, \"text\": \"The relay is ready at 230 v.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"SINGULAR_AGREEMENT_SENT_START\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The relay is ready at 230 V.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The relay is ready for 230 V.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The relay is ready at 230 v.\"}], \"cp102\": \"The relay is ready at 230 V.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp103-doc-027\", \"error\": null, \"family\": \"rza_threshold_relation\", \"greedy\": \"The relay is ready at 230 V.\", \"greedy_checked\": \"The relay is ready at 230 V.\", \"greedy_reason\": \"cp102\", \"historical\": \"The relay are ready at 230 V.\", \"historical_status\": \"unverified\", \"id\": \"cp103-027\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"The relay are ready at 230 V.\", \"historical_status\": \"unverified\", \"id\": \"cp103-027\", \"proposal\": \"The relay is ready at 230 V.\", \"rule\": \"SINGULAR_AGREEMENT_SENT_START\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The relay are ready at 230 V.\", \"structural_reason\": \"unsupported-lexical-edit\", \"structural_score\": 0}], \"lt_candidates_text\": [\"The relay is ready at 230 V.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 3, \"offset\": 10, \"replacements\": [\"is\"], \"rule\": \"SINGULAR_AGREEMENT_SENT_START\"}], \"lt_proposals\": [{\"length\": 3, \"offset\": 10, \"rule\": \"SINGULAR_AGREEMENT_SENT_START\", \"text\": \"The relay is ready at 230 V.\"}], \"pool\": [\"The relay is ready at 230 V.\", \"The relay is ready for 230 V.\", \"The relay is ready at 230 v.\"], \"pool_checked\": \"The relay is ready at 230 V.\", \"pool_reason\": \"cp102\", \"prior\": \"The relay is ready at 230 V.\", \"prior_reason\": \"lt-corroborated:SINGULAR_AGREEMENT_SENT_START\", \"references\": [\"The relay is ready at 230 V.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The relay are ready at 230 V.\", \"split\": \"cp103-frozen-development\", \"t5\": \"The relay is ready at 230 V.\"}",
+    "2026-12-04T21:28:51.3371887Z CP103_ROW {\"beam_candidates\": [\"F 11 must stay open before the K 11 closes.\", \"F 11 must stay open before K 11 closes.\", \"The F 11 must stay open before K 11 closes.\"], \"beam_checked\": \"F11 must stays open before K11 closes.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.7561019986694362, \"text\": \"F 11 must stay open before the K 11 closes.\"}, {\"logp\": -2.6966278681752787, \"text\": \"F 11 must stay open before K 11 closes.\"}, {\"logp\": -3.054333862717108, \"text\": \"The F 11 must stay open before K 11 closes.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"F 11 must stay open before the K 11 closes.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"F 11 must stay open before K 11 closes.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The F 11 must stay open before K 11 closes.\"}], \"cp102\": \"F11 must stays open before K11 closes.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-028\", \"error\": null, \"family\": \"rza_threshold_relation\", \"greedy\": \"F 11 must stay open before the K 11 closes.\", \"greedy_checked\": \"F11 must stays open before K11 closes.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"F11 must stays open before K11 closes.\", \"historical_status\": \"unverified\", \"id\": \"cp103-028\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"F 11 must stay open before the K 11 closes.\", \"F 11 must stay open before K 11 closes.\", \"The F 11 must stay open before K 11 closes.\"], \"pool_checked\": \"F11 must stays open before K11 closes.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"F11 must stays open before K11 closes.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"F11 must stay open before K11 closes.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"F11 must stays open before K11 closes.\", \"split\": \"cp103-frozen-development\", \"t5\": \"F 11 must stay open before the K 11 closes.\"}",
+    "2026-12-04T21:28:51.3383544Z CP103_ROW {\"beam_candidates\": [\"The relay test was at 10 kV.\", \"The relay test was at 10 km.\", \"The relay was the test at 10 kV.\"], \"beam_checked\": \"The relay was test at 10 kV.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.6051033163159296, \"text\": \"The relay test was at 10 kV.\"}, {\"logp\": -2.7221514790647863, \"text\": \"The relay test was at 10 km.\"}, {\"logp\": -3.087983111672715, \"text\": \"The relay was the test at 10 kV.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"The relay test was at 10 kV.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The relay test was at 10 km.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The relay was the test at 10 kV.\"}, {\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"BEEN_PART_AGREEMENT\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The relay was tested at 10 kV.\"}, {\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"BEEN_PART_AGREEMENT\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The relay was testing at 10 kV.\"}], \"cp102\": \"The relay was test at 10 kV.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp103-doc-029\", \"error\": null, \"family\": \"rza_threshold_relation\", \"greedy\": \"The relay test was at 10 kV.\", \"greedy_checked\": \"The relay was test at 10 kV.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The relay was test at 10 kV.\", \"historical_status\": \"semantic-risk\", \"id\": \"cp103-029\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"The relay was test at 10 kV.\", \"historical_status\": \"unverified\", \"id\": \"cp103-029\", \"proposal\": \"The relay was tested at 10 kV.\", \"rule\": \"BEEN_PART_AGREEMENT\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The relay was test at 10 kV.\", \"structural_reason\": \"eligible\", \"structural_score\": 3}, {\"anchor_pass\": true, \"historical\": \"The relay was test at 10 kV.\", \"historical_status\": \"unverified\", \"id\": \"cp103-029\", \"proposal\": \"The relay was testing at 10 kV.\", \"rule\": \"BEEN_PART_AGREEMENT\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The relay was test at 10 kV.\", \"structural_reason\": \"eligible\", \"structural_score\": 3}], \"lt_candidates_text\": [\"The relay was tested at 10 kV.\", \"The relay was testing at 10 kV.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 4, \"offset\": 14, \"replacements\": [\"tested\", \"testing\"], \"rule\": \"BEEN_PART_AGREEMENT\"}], \"lt_proposals\": [{\"length\": 4, \"offset\": 14, \"rule\": \"BEEN_PART_AGREEMENT\", \"text\": \"The relay was tested at 10 kV.\"}, {\"length\": 4, \"offset\": 14, \"rule\": \"BEEN_PART_AGREEMENT\", \"text\": \"The relay was testing at 10 kV.\"}], \"pool\": [\"The relay test was at 10 kV.\", \"The relay test was at 10 km.\", \"The relay was the test at 10 kV.\", \"The relay was tested at 10 kV.\", \"The relay was testing at 10 kV.\"], \"pool_checked\": \"The relay was test at 10 kV.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The relay was test at 10 kV.\", \"prior_reason\": \"semantic-screen\", \"references\": [\"The relay was tested at 10 kV.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"source\": \"The relay was test at 10 kV.\", \"split\": \"cp103-frozen-development\", \"t5\": \"The relay test was at 10 kV.\"}"
+  ]
+}

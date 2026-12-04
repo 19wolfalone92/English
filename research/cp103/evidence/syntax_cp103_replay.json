@@ -1,0 +1,789 @@
+{
+  "run": 47429962417,
+  "job": 145380335016,
+  "source_commit": "c91dc216d2b7bd8b9e2ac6fe0942731135568f70",
+  "rows": [
+    {
+      "beam_checked": "The room is enough warm.",
+      "cp102": "The room is enough warm.",
+      "document_id": "cp103-doc-000",
+      "family": "enough_position",
+      "id": "cp103-000",
+      "pool": [
+        "The room is warm enough.",
+        "The room is very warm enough.",
+        "The room is very warm."
+      ],
+      "pool_checked": "The room is enough warm.",
+      "references": [
+        "The room is warm enough."
+      ],
+      "source": "The room is enough warm.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "The room is warm enough.",
+      "syntax_corroborated_reason": "enough-postmodifier",
+      "syntax_independent": "The room is warm enough.",
+      "syntax_independent_reason": "enough-postmodifier",
+      "syntax_proposals": [
+        {
+          "rule": "enough-postmodifier",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/enough",
+          "text": "The room is warm enough."
+        }
+      ],
+      "t5": "The room is warm enough."
+    },
+    {
+      "beam_checked": "He is enough old to drive.",
+      "cp102": "He is enough old to drive.",
+      "document_id": "cp103-doc-001",
+      "family": "enough_position",
+      "id": "cp103-001",
+      "pool": [
+        "He is enough old to drive.",
+        "He is old enough to drive.",
+        "He is enough to drive."
+      ],
+      "pool_checked": "He is enough old to drive.",
+      "references": [
+        "He is old enough to drive."
+      ],
+      "source": "He is enough old to drive.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "He is old enough to drive.",
+      "syntax_corroborated_reason": "enough-postmodifier",
+      "syntax_independent": "He is old enough to drive.",
+      "syntax_independent_reason": "enough-postmodifier",
+      "syntax_proposals": [
+        {
+          "rule": "enough-postmodifier",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/enough",
+          "text": "He is old enough to drive."
+        }
+      ],
+      "t5": "He is enough old to drive."
+    },
+    {
+      "beam_checked": "The box is enough light to carry.",
+      "cp102": "The box is enough light to carry.",
+      "document_id": "cp103-doc-002",
+      "family": "enough_position",
+      "id": "cp103-002",
+      "pool": [
+        "The box is enough light to carry.",
+        "The box is light enough to carry.",
+        "The box is enough light to carry .."
+      ],
+      "pool_checked": "The box is enough light to carry.",
+      "references": [
+        "The box is light enough to carry."
+      ],
+      "source": "The box is enough light to carry.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "The box is light enough to carry.",
+      "syntax_corroborated_reason": "enough-postmodifier",
+      "syntax_independent": "The box is light enough to carry.",
+      "syntax_independent_reason": "enough-postmodifier",
+      "syntax_proposals": [
+        {
+          "rule": "enough-postmodifier",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/enough",
+          "text": "The box is light enough to carry."
+        }
+      ],
+      "t5": "The box is enough light to carry."
+    },
+    {
+      "beam_checked": "She spoke enough clearly.",
+      "cp102": "She spoke enough clearly.",
+      "document_id": "cp103-doc-003",
+      "family": "enough_position",
+      "id": "cp103-003",
+      "pool": [
+        "She spoke enough clearly.",
+        "She spoke enough, clearly.",
+        "She spoke enough clearly .."
+      ],
+      "pool_checked": "She spoke enough clearly.",
+      "references": [
+        "She spoke clearly enough."
+      ],
+      "source": "She spoke enough clearly.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "She spoke enough clearly.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "She spoke clearly enough.",
+      "syntax_independent_reason": "enough-postmodifier",
+      "syntax_proposals": [
+        {
+          "rule": "enough-postmodifier",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/enough",
+          "text": "She spoke clearly enough."
+        }
+      ],
+      "t5": "She spoke enough clearly."
+    },
+    {
+      "beam_checked": "The water is warm enough.",
+      "cp102": "The water is warm enough.",
+      "document_id": "cp103-doc-004",
+      "family": "enough_position",
+      "id": "cp103-004",
+      "pool": [
+        "The water is warm enough.",
+        "The water is very warm enough.",
+        "The water is warm enough .."
+      ],
+      "pool_checked": "The water is warm enough.",
+      "references": [
+        "The water is warm enough."
+      ],
+      "source": "The water is warm enough.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "The water is warm enough.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The water is warm enough.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The water is warm enough."
+    },
+    {
+      "beam_checked": "We have enough time.",
+      "cp102": "We have enough time.",
+      "document_id": "cp103-doc-005",
+      "family": "enough_position",
+      "id": "cp103-005",
+      "pool": [
+        "We have enough time.",
+        "We had enough time.",
+        "We have a lot of time."
+      ],
+      "pool_checked": "We have enough time.",
+      "references": [
+        "We have enough time."
+      ],
+      "source": "We have enough time.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "We have enough time.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "We have enough time.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "We have enough time."
+    },
+    {
+      "beam_checked": "There are three chairs in the room.",
+      "cp102": "There are three chairs in the room.",
+      "document_id": "cp103-doc-006",
+      "family": "existential",
+      "id": "cp103-006",
+      "pool": [
+        "There are three chairs in the room.",
+        "There were three chairs in the room.",
+        "There is three chairs in the room."
+      ],
+      "pool_checked": "There are three chairs in the room.",
+      "references": [
+        "There are three chairs in the room."
+      ],
+      "source": "There is three chairs in the room.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "There are three chairs in the room.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "There are three chairs in the room.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "There are three chairs in the room."
+    },
+    {
+      "beam_checked": "There is a book on the table.",
+      "cp102": "There is a book on the table.",
+      "document_id": "cp103-doc-007",
+      "family": "existential",
+      "id": "cp103-007",
+      "pool": [
+        "There is a book on the table.",
+        "There are a book on the table.",
+        "There are a lot of books on the table."
+      ],
+      "pool_checked": "There is a book on the table.",
+      "references": [
+        "There is a book on the table."
+      ],
+      "source": "There are a book on the table.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "There is a book on the table.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "There is a book on the table.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "There is a book on the table."
+    },
+    {
+      "beam_checked": "There were two letters in the box.",
+      "cp102": "There were two letters in the box.",
+      "document_id": "cp103-doc-008",
+      "family": "existential",
+      "id": "cp103-008",
+      "pool": [
+        "There were two letters in the box.",
+        "There was two letters in the box.",
+        "There were two letters in a box."
+      ],
+      "pool_checked": "There were two letters in the box.",
+      "references": [
+        "There were two letters in the box."
+      ],
+      "source": "There was two letters in the box.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "There were two letters in the box.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "There were two letters in the box.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "There were two letters in the box."
+    },
+    {
+      "beam_checked": "There were a mistake in the report.",
+      "cp102": "There were a mistake in the report.",
+      "document_id": "cp103-doc-009",
+      "family": "existential",
+      "id": "cp103-009",
+      "pool": [
+        "There was a mistake in the report.",
+        "There were a mistake in the report.",
+        "There were some mistakes in the report."
+      ],
+      "pool_checked": "There were a mistake in the report.",
+      "references": [
+        "There was a mistake in the report."
+      ],
+      "source": "There were a mistake in the report.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "There were a mistake in the report.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "There were a mistake in the report.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "There was a mistake in the report."
+    },
+    {
+      "beam_checked": "There are two windows in the room.",
+      "cp102": "There are two windows in the room.",
+      "document_id": "cp103-doc-010",
+      "family": "existential",
+      "id": "cp103-010",
+      "pool": [
+        "There are two windows in the room.",
+        "There were two windows in the room.",
+        "There are two windows in the bathroom."
+      ],
+      "pool_checked": "There are two windows in the room.",
+      "references": [
+        "There are two windows in the room."
+      ],
+      "source": "There are two windows in the room.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "There are two windows in the room.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "There are two windows in the room.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "There are two windows in the room."
+    },
+    {
+      "beam_checked": "There is a lamp on the desk.",
+      "cp102": "There is a lamp on the desk.",
+      "document_id": "cp103-doc-011",
+      "family": "existential",
+      "id": "cp103-011",
+      "pool": [
+        "There is a lamp on the desk.",
+        "There was a lamp on the desk.",
+        "There is a lamp in the desk."
+      ],
+      "pool_checked": "There is a lamp on the desk.",
+      "references": [
+        "There is a lamp on the desk."
+      ],
+      "source": "There is a lamp on the desk.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "There is a lamp on the desk.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "There is a lamp on the desk.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "There is a lamp on the desk."
+    },
+    {
+      "beam_checked": "The letter was written yesterday.",
+      "cp102": "The letter was written yesterday.",
+      "document_id": "cp103-doc-012",
+      "family": "passive_participle",
+      "id": "cp103-012",
+      "pool": [
+        "The letter was written yesterday.",
+        "The letter was written yesterday ..",
+        "The letter was written in the diary yesterday.",
+        "The letter was writing yesterday."
+      ],
+      "pool_checked": "The letter was written yesterday.",
+      "references": [
+        "The letter was written yesterday."
+      ],
+      "source": "The letter was write yesterday.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "The letter was written yesterday.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The letter was written yesterday.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The letter was written yesterday."
+    },
+    {
+      "beam_checked": "The cake was make by my sister.",
+      "cp102": "The cake was make by my sister.",
+      "document_id": "cp103-doc-013",
+      "family": "passive_participle",
+      "id": "cp103-013",
+      "pool": [
+        "The cake was made by my sister.",
+        "The cake was made with my sister.",
+        "The cake was made from my sister."
+      ],
+      "pool_checked": "The cake was make by my sister.",
+      "references": [
+        "The cake was made by my sister."
+      ],
+      "source": "The cake was make by my sister.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "The cake was make by my sister.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The cake was make by my sister.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The cake was made by my sister."
+    },
+    {
+      "beam_checked": "The door was paint last week.",
+      "cp102": "The door was paint last week.",
+      "document_id": "cp103-doc-014",
+      "family": "passive_participle",
+      "id": "cp103-014",
+      "pool": [
+        "The door was painted last week.",
+        "The door was a paint last week.",
+        "The door was paint last week."
+      ],
+      "pool_checked": "The door was paint last week.",
+      "references": [
+        "The door was painted last week."
+      ],
+      "source": "The door was paint last week.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "The door was paint last week.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The door was paint last week.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The door was painted last week."
+    },
+    {
+      "beam_checked": "The keys were found in the garden.",
+      "cp102": "The keys were found in the garden.",
+      "document_id": "cp103-doc-015",
+      "family": "passive_participle",
+      "id": "cp103-015",
+      "pool": [
+        "The keys were found in the garden.",
+        "The keys were found in a garden.",
+        "The keys were found on the garden.",
+        "The keys were finding in the garden."
+      ],
+      "pool_checked": "The keys were found in the garden.",
+      "references": [
+        "The keys were found in the garden."
+      ],
+      "source": "The keys were find in the garden.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "The keys were found in the garden.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The keys were found in the garden.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The keys were found in the garden."
+    },
+    {
+      "beam_checked": "The report was written yesterday.",
+      "cp102": "The report was written yesterday.",
+      "document_id": "cp103-doc-016",
+      "family": "passive_participle",
+      "id": "cp103-016",
+      "pool": [
+        "The report was written yesterday.",
+        "The report was written yesterday ..",
+        "The report was written in the newspaper yesterday."
+      ],
+      "pool_checked": "The report was written yesterday.",
+      "references": [
+        "The report was written yesterday."
+      ],
+      "source": "The report was written yesterday.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "The report was written yesterday.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The report was written yesterday.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The report was written yesterday."
+    },
+    {
+      "beam_checked": "The parcel was delivered this morning.",
+      "cp102": "The parcel was delivered this morning.",
+      "document_id": "cp103-doc-017",
+      "family": "passive_participle",
+      "id": "cp103-017",
+      "pool": [
+        "The parcel was delivered this morning.",
+        "The parcel was delivered this morning ..",
+        "The parcel was delivered this morning ."
+      ],
+      "pool_checked": "The parcel was delivered this morning.",
+      "references": [
+        "The parcel was delivered this morning."
+      ],
+      "source": "The parcel was delivered this morning.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "The parcel was delivered this morning.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The parcel was delivered this morning.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The parcel was delivered this morning."
+    },
+    {
+      "beam_checked": "She bought a wooden small table.",
+      "cp102": "She bought a wooden small table.",
+      "document_id": "cp103-doc-018",
+      "family": "adjective_order",
+      "id": "cp103-018",
+      "pool": [
+        "She bought a small wooden table.",
+        "She bought a wooden small table.",
+        "She bought a smaller wooden table."
+      ],
+      "pool_checked": "She bought a wooden small table.",
+      "references": [
+        "She bought a small wooden table."
+      ],
+      "source": "She bought a wooden small table.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "She bought a wooden small table.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "She bought a wooden small table.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "She bought a small wooden table."
+    },
+    {
+      "beam_checked": "He wore a leather black jacket.",
+      "cp102": "He wore a leather black jacket.",
+      "document_id": "cp103-doc-019",
+      "family": "adjective_order",
+      "id": "cp103-019",
+      "pool": [
+        "He wore a leather black jacket.",
+        "He wore a black leather jacket.",
+        "He was wearing a leather black jacket."
+      ],
+      "pool_checked": "He wore a leather black jacket.",
+      "references": [
+        "He wore a black leather jacket."
+      ],
+      "source": "He wore a leather black jacket.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "He wore a leather black jacket.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "He wore a leather black jacket.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "He wore a leather black jacket."
+    },
+    {
+      "beam_checked": "They live in a brick old house.",
+      "cp102": "They live in a brick old house.",
+      "document_id": "cp103-doc-020",
+      "family": "adjective_order",
+      "id": "cp103-020",
+      "pool": [
+        "They live in a brick old house.",
+        "They live in a old brick house.",
+        "They live in a brick, old house."
+      ],
+      "pool_checked": "They live in a brick old house.",
+      "references": [
+        "They live in an old brick house."
+      ],
+      "source": "They live in a brick old house.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "They live in a brick old house.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "They live in a brick old house.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "They live in a brick old house."
+    },
+    {
+      "beam_checked": "I found a metal round box.",
+      "cp102": "I found a metal round box.",
+      "document_id": "cp103-doc-021",
+      "family": "adjective_order",
+      "id": "cp103-021",
+      "pool": [
+        "I found a metal round box.",
+        "I found a metallic round box.",
+        "So I found a metal round box."
+      ],
+      "pool_checked": "I found a metal round box.",
+      "references": [
+        "I found a round metal box."
+      ],
+      "source": "I found a metal round box.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "I found a metal round box.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "I found a metal round box.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "I found a metal round box."
+    },
+    {
+      "beam_checked": "She has a small wooden chair.",
+      "cp102": "She has a small wooden chair.",
+      "document_id": "cp103-doc-022",
+      "family": "adjective_order",
+      "id": "cp103-022",
+      "pool": [
+        "She has a small wooden chair.",
+        "She had a small wooden chair.",
+        "She is a small wooden chair."
+      ],
+      "pool_checked": "She has a small wooden chair.",
+      "references": [
+        "She has a small wooden chair."
+      ],
+      "source": "She has a small wooden chair.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "She has a small wooden chair.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "She has a small wooden chair.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "She has a small wooden chair."
+    },
+    {
+      "beam_checked": "He bought a black leather bag.",
+      "cp102": "He bought a black leather bag.",
+      "document_id": "cp103-doc-023",
+      "family": "adjective_order",
+      "id": "cp103-023",
+      "pool": [
+        "He bought a black leather bag.",
+        "But he bought a black leather bag.",
+        "He bought a leather black bag."
+      ],
+      "pool_checked": "He bought a black leather bag.",
+      "references": [
+        "He bought a black leather bag."
+      ],
+      "source": "He bought a black leather bag.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "He bought a black leather bag.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "He bought a black leather bag.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "He bought a black leather bag."
+    },
+    {
+      "beam_checked": "F11 must remain open if the current is greater than 5 A.",
+      "cp102": "F11 must remain open if the current is greater than 5 A.",
+      "document_id": "cp103-doc-024",
+      "family": "rza_threshold_relation",
+      "id": "cp103-024",
+      "pool": [
+        "I must remain open if the current is greater than 5 A.",
+        "F 11 must remain open if the current is greater than 5 A.",
+        "The full must remain open if the current is greater than 5 A."
+      ],
+      "pool_checked": "F11 must remain open if the current is greater than 5 A.",
+      "references": [
+        "F11 must remain open if the current is greater than 5 A."
+      ],
+      "source": "F11 must remain open if the current is greater than 5 A.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "F11 must remain open if the current is greater than 5 A.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "F11 must remain open if the current is greater than 5 A.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "I must remain open if the current is greater than 5 A."
+    },
+    {
+      "beam_checked": "K11 must not close until the delay reaches 20 ms.",
+      "cp102": "K11 must not close until the delay reaches 20 ms.",
+      "document_id": "cp103-doc-025",
+      "family": "rza_threshold_relation",
+      "id": "cp103-025",
+      "pool": [
+        "K 11 must not be close until the delay reaches 20 ms.",
+        "K 11 must not close until the delay reaches 20 ms.",
+        "K 11 must not be closed until the delay reaches 20 ms."
+      ],
+      "pool_checked": "K11 must not close until the delay reaches 20 ms.",
+      "references": [
+        "K11 must not close until the delay reaches 20 ms."
+      ],
+      "source": "K11 must not close until the delay reaches 20 ms.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "K11 must not close until the delay reaches 20 ms.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "K11 must not close until the delay reaches 20 ms.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "K 11 must not be close until the delay reaches 20 ms."
+    },
+    {
+      "beam_checked": "The relay shall trip at -5 A, not +5 A.",
+      "cp102": "The relay shall trip at -5 A, not +5 A.",
+      "document_id": "cp103-doc-026",
+      "family": "rza_threshold_relation",
+      "id": "cp103-026",
+      "pool": [
+        "The relay shall travel at -5 A, not +5 A.",
+        "The relay shall travel at -5 A, not 5 A.",
+        "The relay shall travel at 5 A, not 5 A."
+      ],
+      "pool_checked": "The relay shall trip at -5 A, not +5 A.",
+      "references": [
+        "The relay shall trip at -5 A, not +5 A."
+      ],
+      "source": "The relay shall trip at -5 A, not +5 A.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "The relay shall trip at -5 A, not +5 A.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The relay shall trip at -5 A, not +5 A.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The relay shall travel at -5 A, not +5 A."
+    },
+    {
+      "beam_checked": "The relay is ready at 230 V.",
+      "cp102": "The relay is ready at 230 V.",
+      "document_id": "cp103-doc-027",
+      "family": "rza_threshold_relation",
+      "id": "cp103-027",
+      "pool": [
+        "The relay is ready at 230 V.",
+        "The relay is ready for 230 V.",
+        "The relay is ready at 230 v."
+      ],
+      "pool_checked": "The relay is ready at 230 V.",
+      "references": [
+        "The relay is ready at 230 V."
+      ],
+      "source": "The relay are ready at 230 V.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "The relay is ready at 230 V.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The relay is ready at 230 V.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The relay is ready at 230 V."
+    },
+    {
+      "beam_checked": "F11 must stays open before K11 closes.",
+      "cp102": "F11 must stays open before K11 closes.",
+      "document_id": "cp103-doc-028",
+      "family": "rza_threshold_relation",
+      "id": "cp103-028",
+      "pool": [
+        "F 11 must stay open before the K 11 closes.",
+        "F 11 must stay open before K 11 closes.",
+        "The F 11 must stay open before K 11 closes."
+      ],
+      "pool_checked": "F11 must stays open before K11 closes.",
+      "references": [
+        "F11 must stay open before K11 closes."
+      ],
+      "source": "F11 must stays open before K11 closes.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "F11 must stays open before K11 closes.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "F11 must stays open before K11 closes.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "F 11 must stay open before the K 11 closes."
+    },
+    {
+      "beam_checked": "The relay was test at 10 kV.",
+      "cp102": "The relay was test at 10 kV.",
+      "document_id": "cp103-doc-029",
+      "family": "rza_threshold_relation",
+      "id": "cp103-029",
+      "pool": [
+        "The relay test was at 10 kV.",
+        "The relay test was at 10 km.",
+        "The relay was the test at 10 kV.",
+        "The relay was tested at 10 kV.",
+        "The relay was testing at 10 kV."
+      ],
+      "pool_checked": "The relay was test at 10 kV.",
+      "references": [
+        "The relay was tested at 10 kV."
+      ],
+      "source": "The relay was test at 10 kV.",
+      "split": "cp103-frozen-development",
+      "syntax_corroborated": "The relay was test at 10 kV.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The relay was test at 10 kV.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The relay test was at 10 kV."
+    }
+  ],
+  "raw_fresh": [],
+  "original_log_lines": [
+    "2026-12-04T21:35:19.8317952Z CP103B_ROW {\"beam_checked\": \"The room is enough warm.\", \"cp102\": \"The room is enough warm.\", \"document_id\": \"cp103-doc-000\", \"family\": \"enough_position\", \"id\": \"cp103-000\", \"pool\": [\"The room is warm enough.\", \"The room is very warm enough.\", \"The room is very warm.\"], \"pool_checked\": \"The room is enough warm.\", \"references\": [\"The room is warm enough.\"], \"source\": \"The room is enough warm.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"The room is warm enough.\", \"syntax_corroborated_reason\": \"enough-postmodifier\", \"syntax_independent\": \"The room is warm enough.\", \"syntax_independent_reason\": \"enough-postmodifier\", \"syntax_proposals\": [{\"rule\": \"enough-postmodifier\", \"source\": \"https://dictionary.cambridge.org/grammar/british-grammar/enough\", \"text\": \"The room is warm enough.\"}], \"t5\": \"The room is warm enough.\"}",
+    "2026-12-04T21:35:19.8321483Z CP103B_ROW {\"beam_checked\": \"He is enough old to drive.\", \"cp102\": \"He is enough old to drive.\", \"document_id\": \"cp103-doc-001\", \"family\": \"enough_position\", \"id\": \"cp103-001\", \"pool\": [\"He is enough old to drive.\", \"He is old enough to drive.\", \"He is enough to drive.\"], \"pool_checked\": \"He is enough old to drive.\", \"references\": [\"He is old enough to drive.\"], \"source\": \"He is enough old to drive.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"He is old enough to drive.\", \"syntax_corroborated_reason\": \"enough-postmodifier\", \"syntax_independent\": \"He is old enough to drive.\", \"syntax_independent_reason\": \"enough-postmodifier\", \"syntax_proposals\": [{\"rule\": \"enough-postmodifier\", \"source\": \"https://dictionary.cambridge.org/grammar/british-grammar/enough\", \"text\": \"He is old enough to drive.\"}], \"t5\": \"He is enough old to drive.\"}",
+    "2026-12-04T21:35:19.8325181Z CP103B_ROW {\"beam_checked\": \"The box is enough light to carry.\", \"cp102\": \"The box is enough light to carry.\", \"document_id\": \"cp103-doc-002\", \"family\": \"enough_position\", \"id\": \"cp103-002\", \"pool\": [\"The box is enough light to carry.\", \"The box is light enough to carry.\", \"The box is enough light to carry ..\"], \"pool_checked\": \"The box is enough light to carry.\", \"references\": [\"The box is light enough to carry.\"], \"source\": \"The box is enough light to carry.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"The box is light enough to carry.\", \"syntax_corroborated_reason\": \"enough-postmodifier\", \"syntax_independent\": \"The box is light enough to carry.\", \"syntax_independent_reason\": \"enough-postmodifier\", \"syntax_proposals\": [{\"rule\": \"enough-postmodifier\", \"source\": \"https://dictionary.cambridge.org/grammar/british-grammar/enough\", \"text\": \"The box is light enough to carry.\"}], \"t5\": \"The box is enough light to carry.\"}",
+    "2026-12-04T21:35:19.8329029Z CP103B_ROW {\"beam_checked\": \"She spoke enough clearly.\", \"cp102\": \"She spoke enough clearly.\", \"document_id\": \"cp103-doc-003\", \"family\": \"enough_position\", \"id\": \"cp103-003\", \"pool\": [\"She spoke enough clearly.\", \"She spoke enough, clearly.\", \"She spoke enough clearly ..\"], \"pool_checked\": \"She spoke enough clearly.\", \"references\": [\"She spoke clearly enough.\"], \"source\": \"She spoke enough clearly.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"She spoke enough clearly.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"She spoke clearly enough.\", \"syntax_independent_reason\": \"enough-postmodifier\", \"syntax_proposals\": [{\"rule\": \"enough-postmodifier\", \"source\": \"https://dictionary.cambridge.org/grammar/british-grammar/enough\", \"text\": \"She spoke clearly enough.\"}], \"t5\": \"She spoke enough clearly.\"}",
+    "2026-12-04T21:35:19.8332297Z CP103B_ROW {\"beam_checked\": \"The water is warm enough.\", \"cp102\": \"The water is warm enough.\", \"document_id\": \"cp103-doc-004\", \"family\": \"enough_position\", \"id\": \"cp103-004\", \"pool\": [\"The water is warm enough.\", \"The water is very warm enough.\", \"The water is warm enough ..\"], \"pool_checked\": \"The water is warm enough.\", \"references\": [\"The water is warm enough.\"], \"source\": \"The water is warm enough.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"The water is warm enough.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The water is warm enough.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The water is warm enough.\"}",
+    "2026-12-04T21:35:19.8335274Z CP103B_ROW {\"beam_checked\": \"We have enough time.\", \"cp102\": \"We have enough time.\", \"document_id\": \"cp103-doc-005\", \"family\": \"enough_position\", \"id\": \"cp103-005\", \"pool\": [\"We have enough time.\", \"We had enough time.\", \"We have a lot of time.\"], \"pool_checked\": \"We have enough time.\", \"references\": [\"We have enough time.\"], \"source\": \"We have enough time.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"We have enough time.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"We have enough time.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"We have enough time.\"}",
+    "2026-12-04T21:35:19.8338238Z CP103B_ROW {\"beam_checked\": \"There are three chairs in the room.\", \"cp102\": \"There are three chairs in the room.\", \"document_id\": \"cp103-doc-006\", \"family\": \"existential\", \"id\": \"cp103-006\", \"pool\": [\"There are three chairs in the room.\", \"There were three chairs in the room.\", \"There is three chairs in the room.\"], \"pool_checked\": \"There are three chairs in the room.\", \"references\": [\"There are three chairs in the room.\"], \"source\": \"There is three chairs in the room.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"There are three chairs in the room.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"There are three chairs in the room.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"There are three chairs in the room.\"}",
+    "2026-12-04T21:35:19.8341415Z CP103B_ROW {\"beam_checked\": \"There is a book on the table.\", \"cp102\": \"There is a book on the table.\", \"document_id\": \"cp103-doc-007\", \"family\": \"existential\", \"id\": \"cp103-007\", \"pool\": [\"There is a book on the table.\", \"There are a book on the table.\", \"There are a lot of books on the table.\"], \"pool_checked\": \"There is a book on the table.\", \"references\": [\"There is a book on the table.\"], \"source\": \"There are a book on the table.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"There is a book on the table.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"There is a book on the table.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"There is a book on the table.\"}",
+    "2026-12-04T21:35:19.8344655Z CP103B_ROW {\"beam_checked\": \"There were two letters in the box.\", \"cp102\": \"There were two letters in the box.\", \"document_id\": \"cp103-doc-008\", \"family\": \"existential\", \"id\": \"cp103-008\", \"pool\": [\"There were two letters in the box.\", \"There was two letters in the box.\", \"There were two letters in a box.\"], \"pool_checked\": \"There were two letters in the box.\", \"references\": [\"There were two letters in the box.\"], \"source\": \"There was two letters in the box.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"There were two letters in the box.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"There were two letters in the box.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"There were two letters in the box.\"}",
+    "2026-12-04T21:35:19.8347940Z CP103B_ROW {\"beam_checked\": \"There were a mistake in the report.\", \"cp102\": \"There were a mistake in the report.\", \"document_id\": \"cp103-doc-009\", \"family\": \"existential\", \"id\": \"cp103-009\", \"pool\": [\"There was a mistake in the report.\", \"There were a mistake in the report.\", \"There were some mistakes in the report.\"], \"pool_checked\": \"There were a mistake in the report.\", \"references\": [\"There was a mistake in the report.\"], \"source\": \"There were a mistake in the report.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"There were a mistake in the report.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"There were a mistake in the report.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"There was a mistake in the report.\"}",
+    "2026-12-04T21:35:19.8351279Z CP103B_ROW {\"beam_checked\": \"There are two windows in the room.\", \"cp102\": \"There are two windows in the room.\", \"document_id\": \"cp103-doc-010\", \"family\": \"existential\", \"id\": \"cp103-010\", \"pool\": [\"There are two windows in the room.\", \"There were two windows in the room.\", \"There are two windows in the bathroom.\"], \"pool_checked\": \"There are two windows in the room.\", \"references\": [\"There are two windows in the room.\"], \"source\": \"There are two windows in the room.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"There are two windows in the room.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"There are two windows in the room.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"There are two windows in the room.\"}",
+    "2026-12-04T21:35:19.8354530Z CP103B_ROW {\"beam_checked\": \"There is a lamp on the desk.\", \"cp102\": \"There is a lamp on the desk.\", \"document_id\": \"cp103-doc-011\", \"family\": \"existential\", \"id\": \"cp103-011\", \"pool\": [\"There is a lamp on the desk.\", \"There was a lamp on the desk.\", \"There is a lamp in the desk.\"], \"pool_checked\": \"There is a lamp on the desk.\", \"references\": [\"There is a lamp on the desk.\"], \"source\": \"There is a lamp on the desk.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"There is a lamp on the desk.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"There is a lamp on the desk.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"There is a lamp on the desk.\"}",
+    "2026-12-04T21:35:19.8357873Z CP103B_ROW {\"beam_checked\": \"The letter was written yesterday.\", \"cp102\": \"The letter was written yesterday.\", \"document_id\": \"cp103-doc-012\", \"family\": \"passive_participle\", \"id\": \"cp103-012\", \"pool\": [\"The letter was written yesterday.\", \"The letter was written yesterday ..\", \"The letter was written in the diary yesterday.\", \"The letter was writing yesterday.\"], \"pool_checked\": \"The letter was written yesterday.\", \"references\": [\"The letter was written yesterday.\"], \"source\": \"The letter was write yesterday.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"The letter was written yesterday.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The letter was written yesterday.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The letter was written yesterday.\"}",
+    "2026-12-04T21:35:19.8361276Z CP103B_ROW {\"beam_checked\": \"The cake was make by my sister.\", \"cp102\": \"The cake was make by my sister.\", \"document_id\": \"cp103-doc-013\", \"family\": \"passive_participle\", \"id\": \"cp103-013\", \"pool\": [\"The cake was made by my sister.\", \"The cake was made with my sister.\", \"The cake was made from my sister.\"], \"pool_checked\": \"The cake was make by my sister.\", \"references\": [\"The cake was made by my sister.\"], \"source\": \"The cake was make by my sister.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"The cake was make by my sister.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The cake was make by my sister.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The cake was made by my sister.\"}",
+    "2026-12-04T21:35:19.8364489Z CP103B_ROW {\"beam_checked\": \"The door was paint last week.\", \"cp102\": \"The door was paint last week.\", \"document_id\": \"cp103-doc-014\", \"family\": \"passive_participle\", \"id\": \"cp103-014\", \"pool\": [\"The door was painted last week.\", \"The door was a paint last week.\", \"The door was paint last week.\"], \"pool_checked\": \"The door was paint last week.\", \"references\": [\"The door was painted last week.\"], \"source\": \"The door was paint last week.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"The door was paint last week.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The door was paint last week.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The door was painted last week.\"}",
+    "2026-12-04T21:35:19.8367814Z CP103B_ROW {\"beam_checked\": \"The keys were found in the garden.\", \"cp102\": \"The keys were found in the garden.\", \"document_id\": \"cp103-doc-015\", \"family\": \"passive_participle\", \"id\": \"cp103-015\", \"pool\": [\"The keys were found in the garden.\", \"The keys were found in a garden.\", \"The keys were found on the garden.\", \"The keys were finding in the garden.\"], \"pool_checked\": \"The keys were found in the garden.\", \"references\": [\"The keys were found in the garden.\"], \"source\": \"The keys were find in the garden.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"The keys were found in the garden.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The keys were found in the garden.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The keys were found in the garden.\"}",
+    "2026-12-04T21:35:19.8371386Z CP103B_ROW {\"beam_checked\": \"The report was written yesterday.\", \"cp102\": \"The report was written yesterday.\", \"document_id\": \"cp103-doc-016\", \"family\": \"passive_participle\", \"id\": \"cp103-016\", \"pool\": [\"The report was written yesterday.\", \"The report was written yesterday ..\", \"The report was written in the newspaper yesterday.\"], \"pool_checked\": \"The report was written yesterday.\", \"references\": [\"The report was written yesterday.\"], \"source\": \"The report was written yesterday.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"The report was written yesterday.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The report was written yesterday.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The report was written yesterday.\"}",
+    "2026-12-04T21:35:19.8375061Z CP103B_ROW {\"beam_checked\": \"The parcel was delivered this morning.\", \"cp102\": \"The parcel was delivered this morning.\", \"document_id\": \"cp103-doc-017\", \"family\": \"passive_participle\", \"id\": \"cp103-017\", \"pool\": [\"The parcel was delivered this morning.\", \"The parcel was delivered this morning ..\", \"The parcel was delivered this morning .\"], \"pool_checked\": \"The parcel was delivered this morning.\", \"references\": [\"The parcel was delivered this morning.\"], \"source\": \"The parcel was delivered this morning.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"The parcel was delivered this morning.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The parcel was delivered this morning.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The parcel was delivered this morning.\"}",
+    "2026-12-04T21:35:19.8378484Z CP103B_ROW {\"beam_checked\": \"She bought a wooden small table.\", \"cp102\": \"She bought a wooden small table.\", \"document_id\": \"cp103-doc-018\", \"family\": \"adjective_order\", \"id\": \"cp103-018\", \"pool\": [\"She bought a small wooden table.\", \"She bought a wooden small table.\", \"She bought a smaller wooden table.\"], \"pool_checked\": \"She bought a wooden small table.\", \"references\": [\"She bought a small wooden table.\"], \"source\": \"She bought a wooden small table.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"She bought a wooden small table.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"She bought a wooden small table.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"She bought a small wooden table.\"}",
+    "2026-12-04T21:35:19.8381688Z CP103B_ROW {\"beam_checked\": \"He wore a leather black jacket.\", \"cp102\": \"He wore a leather black jacket.\", \"document_id\": \"cp103-doc-019\", \"family\": \"adjective_order\", \"id\": \"cp103-019\", \"pool\": [\"He wore a leather black jacket.\", \"He wore a black leather jacket.\", \"He was wearing a leather black jacket.\"], \"pool_checked\": \"He wore a leather black jacket.\", \"references\": [\"He wore a black leather jacket.\"], \"source\": \"He wore a leather black jacket.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"He wore a leather black jacket.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"He wore a leather black jacket.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"He wore a leather black jacket.\"}",
+    "2026-12-04T21:35:19.8385013Z CP103B_ROW {\"beam_checked\": \"They live in a brick old house.\", \"cp102\": \"They live in a brick old house.\", \"document_id\": \"cp103-doc-020\", \"family\": \"adjective_order\", \"id\": \"cp103-020\", \"pool\": [\"They live in a brick old house.\", \"They live in a old brick house.\", \"They live in a brick, old house.\"], \"pool_checked\": \"They live in a brick old house.\", \"references\": [\"They live in an old brick house.\"], \"source\": \"They live in a brick old house.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"They live in a brick old house.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"They live in a brick old house.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"They live in a brick old house.\"}",
+    "2026-12-04T21:35:19.8388066Z CP103B_ROW {\"beam_checked\": \"I found a metal round box.\", \"cp102\": \"I found a metal round box.\", \"document_id\": \"cp103-doc-021\", \"family\": \"adjective_order\", \"id\": \"cp103-021\", \"pool\": [\"I found a metal round box.\", \"I found a metallic round box.\", \"So I found a metal round box.\"], \"pool_checked\": \"I found a metal round box.\", \"references\": [\"I found a round metal box.\"], \"source\": \"I found a metal round box.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"I found a metal round box.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"I found a metal round box.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"I found a metal round box.\"}",
+    "2026-12-04T21:35:19.8391076Z CP103B_ROW {\"beam_checked\": \"She has a small wooden chair.\", \"cp102\": \"She has a small wooden chair.\", \"document_id\": \"cp103-doc-022\", \"family\": \"adjective_order\", \"id\": \"cp103-022\", \"pool\": [\"She has a small wooden chair.\", \"She had a small wooden chair.\", \"She is a small wooden chair.\"], \"pool_checked\": \"She has a small wooden chair.\", \"references\": [\"She has a small wooden chair.\"], \"source\": \"She has a small wooden chair.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"She has a small wooden chair.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"She has a small wooden chair.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"She has a small wooden chair.\"}",
+    "2026-12-04T21:35:19.8394300Z CP103B_ROW {\"beam_checked\": \"He bought a black leather bag.\", \"cp102\": \"He bought a black leather bag.\", \"document_id\": \"cp103-doc-023\", \"family\": \"adjective_order\", \"id\": \"cp103-023\", \"pool\": [\"He bought a black leather bag.\", \"But he bought a black leather bag.\", \"He bought a leather black bag.\"], \"pool_checked\": \"He bought a black leather bag.\", \"references\": [\"He bought a black leather bag.\"], \"source\": \"He bought a black leather bag.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"He bought a black leather bag.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"He bought a black leather bag.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"He bought a black leather bag.\"}",
+    "2026-12-04T21:35:19.8398012Z CP103B_ROW {\"beam_checked\": \"F11 must remain open if the current is greater than 5 A.\", \"cp102\": \"F11 must remain open if the current is greater than 5 A.\", \"document_id\": \"cp103-doc-024\", \"family\": \"rza_threshold_relation\", \"id\": \"cp103-024\", \"pool\": [\"I must remain open if the current is greater than 5 A.\", \"F 11 must remain open if the current is greater than 5 A.\", \"The full must remain open if the current is greater than 5 A.\"], \"pool_checked\": \"F11 must remain open if the current is greater than 5 A.\", \"references\": [\"F11 must remain open if the current is greater than 5 A.\"], \"source\": \"F11 must remain open if the current is greater than 5 A.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"F11 must remain open if the current is greater than 5 A.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"F11 must remain open if the current is greater than 5 A.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"I must remain open if the current is greater than 5 A.\"}",
+    "2026-12-04T21:35:19.8402230Z CP103B_ROW {\"beam_checked\": \"K11 must not close until the delay reaches 20 ms.\", \"cp102\": \"K11 must not close until the delay reaches 20 ms.\", \"document_id\": \"cp103-doc-025\", \"family\": \"rza_threshold_relation\", \"id\": \"cp103-025\", \"pool\": [\"K 11 must not be close until the delay reaches 20 ms.\", \"K 11 must not close until the delay reaches 20 ms.\", \"K 11 must not be closed until the delay reaches 20 ms.\"], \"pool_checked\": \"K11 must not close until the delay reaches 20 ms.\", \"references\": [\"K11 must not close until the delay reaches 20 ms.\"], \"source\": \"K11 must not close until the delay reaches 20 ms.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"K11 must not close until the delay reaches 20 ms.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"K11 must not close until the delay reaches 20 ms.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"K 11 must not be close until the delay reaches 20 ms.\"}",
+    "2026-12-04T21:35:19.8406016Z CP103B_ROW {\"beam_checked\": \"The relay shall trip at -5 A, not +5 A.\", \"cp102\": \"The relay shall trip at -5 A, not +5 A.\", \"document_id\": \"cp103-doc-026\", \"family\": \"rza_threshold_relation\", \"id\": \"cp103-026\", \"pool\": [\"The relay shall travel at -5 A, not +5 A.\", \"The relay shall travel at -5 A, not 5 A.\", \"The relay shall travel at 5 A, not 5 A.\"], \"pool_checked\": \"The relay shall trip at -5 A, not +5 A.\", \"references\": [\"The relay shall trip at -5 A, not +5 A.\"], \"source\": \"The relay shall trip at -5 A, not +5 A.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"The relay shall trip at -5 A, not +5 A.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The relay shall trip at -5 A, not +5 A.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The relay shall travel at -5 A, not +5 A.\"}",
+    "2026-12-04T21:35:19.8409438Z CP103B_ROW {\"beam_checked\": \"The relay is ready at 230 V.\", \"cp102\": \"The relay is ready at 230 V.\", \"document_id\": \"cp103-doc-027\", \"family\": \"rza_threshold_relation\", \"id\": \"cp103-027\", \"pool\": [\"The relay is ready at 230 V.\", \"The relay is ready for 230 V.\", \"The relay is ready at 230 v.\"], \"pool_checked\": \"The relay is ready at 230 V.\", \"references\": [\"The relay is ready at 230 V.\"], \"source\": \"The relay are ready at 230 V.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"The relay is ready at 230 V.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The relay is ready at 230 V.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The relay is ready at 230 V.\"}",
+    "2026-12-04T21:35:19.8412998Z CP103B_ROW {\"beam_checked\": \"F11 must stays open before K11 closes.\", \"cp102\": \"F11 must stays open before K11 closes.\", \"document_id\": \"cp103-doc-028\", \"family\": \"rza_threshold_relation\", \"id\": \"cp103-028\", \"pool\": [\"F 11 must stay open before the K 11 closes.\", \"F 11 must stay open before K 11 closes.\", \"The F 11 must stay open before K 11 closes.\"], \"pool_checked\": \"F11 must stays open before K11 closes.\", \"references\": [\"F11 must stay open before K11 closes.\"], \"source\": \"F11 must stays open before K11 closes.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"F11 must stays open before K11 closes.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"F11 must stays open before K11 closes.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"F 11 must stay open before the K 11 closes.\"}",
+    "2026-12-04T21:35:19.8416589Z CP103B_ROW {\"beam_checked\": \"The relay was test at 10 kV.\", \"cp102\": \"The relay was test at 10 kV.\", \"document_id\": \"cp103-doc-029\", \"family\": \"rza_threshold_relation\", \"id\": \"cp103-029\", \"pool\": [\"The relay test was at 10 kV.\", \"The relay test was at 10 km.\", \"The relay was the test at 10 kV.\", \"The relay was tested at 10 kV.\", \"The relay was testing at 10 kV.\"], \"pool_checked\": \"The relay was test at 10 kV.\", \"references\": [\"The relay was tested at 10 kV.\"], \"source\": \"The relay was test at 10 kV.\", \"split\": \"cp103-frozen-development\", \"syntax_corroborated\": \"The relay was test at 10 kV.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The relay was test at 10 kV.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The relay test was at 10 kV.\"}"
+  ],
+  "raw_fresh_log_lines": []
+}

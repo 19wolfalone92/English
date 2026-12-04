@@ -1,0 +1,29 @@
+{
+  "file": "file_00000000a0d882108189836e9a1b333c",
+  "full_sha256": "6a8d723fa11161aa69f6ad6e8ab2bab2765a8b53f13b31a3e4319c824dc868cb",
+  "ranges": [
+    [
+      17,
+      28,
+      706297
+    ],
+    [
+      45,
+      49,
+      577645
+    ],
+    [
+      94,
+      20,
+      304761
+    ]
+  ],
+  "bytes": 1588703,
+  "sha256": "56956b6f89bf63409a5b6c98ccdd79d91634b67e608bed0a5aa4d6dd5fba7fc5",
+  "tree": "51138f71d87ebcf94abdc03cad50bb3bf91b6f8d",
+  "chunks": 11,
+  "test_tree": "7ad0224e50b27595bd2ede8a8f630f7c7e707c17",
+  "test_bytes": 3928,
+  "test_sha256": "418370e58649ed552d130b1e0056b036786d44322bfafd379d6e2321293b54c8",
+  "scope": "recover exact prior test-loaded JS by reverse of original incremental 0.10.8 patch; not full historical tree"
+}

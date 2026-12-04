@@ -1,0 +1,2815 @@
+{
+  "run": 47428841644,
+  "job": 145376451940,
+  "source_commit": "86ace64f207862d3f942d1ddb1594a32fa7cb509",
+  "scope": "calibration",
+  "rows": [
+    {
+      "beam_candidates": [
+        "I saw an elephant.",
+        "I saw the elephant.",
+        "I saw a elephant."
+      ],
+      "beam_checked": "I saw an elephant.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.5404861116675921,
+          "text": "I saw an elephant."
+        },
+        {
+          "logp": -3.4618670266445157,
+          "text": "I saw the elephant."
+        },
+        {
+          "logp": -3.7935427901747545,
+          "text": "I saw a elephant."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I saw an elephant."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I saw the elephant."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I saw a elephant."
+        }
+      ],
+      "cp102": "I saw an elephant.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-calibration-000",
+      "error": null,
+      "family": "article",
+      "greedy": "I saw an elephant.",
+      "greedy_checked": "I saw an elephant.",
+      "greedy_reason": "cp102",
+      "historical": "I saw an elephant.",
+      "historical_status": "corroborated",
+      "id": "calibration-000",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [
+        {
+          "category": "MISC",
+          "issueType": "misspelling",
+          "length": 1,
+          "offset": 6,
+          "replacements": [
+            "an"
+          ],
+          "rule": "EN_A_VS_AN"
+        }
+      ],
+      "lt_proposals": [],
+      "pool": [
+        "I saw an elephant.",
+        "I saw the elephant.",
+        "I saw a elephant."
+      ],
+      "pool_checked": "I saw an elephant.",
+      "pool_reason": "cp102",
+      "prior": "I saw an elephant.",
+      "prior_reason": "historical-safe",
+      "references": [
+        "I saw an elephant."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "I saw a elephant.",
+      "split": "disclosed-calibration",
+      "t5": "I saw an elephant."
+    },
+    {
+      "beam_candidates": [
+        "She bought a bicycle.",
+        "She bought bicycles.",
+        "She bought a bike."
+      ],
+      "beam_checked": "She bought a bicycle.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.30487061969432006,
+          "text": "She bought a bicycle."
+        },
+        {
+          "logp": -4.549949214191546,
+          "text": "She bought bicycles."
+        },
+        {
+          "logp": -4.833056709296139,
+          "text": "She bought a bike."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She bought a bicycle."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "text": "She bought bicycles."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "text": "She bought a bike."
+        }
+      ],
+      "cp102": "She bought a bicycle.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-calibration-001",
+      "error": null,
+      "family": "article",
+      "greedy": "She bought a bicycle.",
+      "greedy_checked": "She bought a bicycle.",
+      "greedy_reason": "cp102",
+      "historical": "She bought a bicycle.",
+      "historical_status": "corroborated",
+      "id": "calibration-001",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [
+        {
+          "category": "MISC",
+          "issueType": "misspelling",
+          "length": 2,
+          "offset": 11,
+          "replacements": [
+            "a"
+          ],
+          "rule": "EN_A_VS_AN"
+        }
+      ],
+      "lt_proposals": [],
+      "pool": [
+        "She bought a bicycle.",
+        "She bought bicycles.",
+        "She bought a bike."
+      ],
+      "pool_checked": "She bought a bicycle.",
+      "pool_reason": "cp102",
+      "prior": "She bought a bicycle.",
+      "prior_reason": "historical-safe",
+      "references": [
+        "She bought a bicycle."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "She bought an bicycle.",
+      "split": "disclosed-calibration",
+      "t5": "She bought a bicycle."
+    },
+    {
+      "beam_candidates": [
+        "We need an umbrella.",
+        "We need umbrellas.",
+        "We need a umbrella."
+      ],
+      "beam_checked": "We need an umbrella.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.2760548453481828,
+          "text": "We need an umbrella."
+        },
+        {
+          "logp": -4.436654322694187,
+          "text": "We need umbrellas."
+        },
+        {
+          "logp": -4.647422259885708,
+          "text": "We need a umbrella."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We need an umbrella."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "text": "We need umbrellas."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We need a umbrella."
+        }
+      ],
+      "cp102": "We need an umbrella.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-calibration-002",
+      "error": null,
+      "family": "article",
+      "greedy": "We need an umbrella.",
+      "greedy_checked": "We need an umbrella.",
+      "greedy_reason": "cp102",
+      "historical": "We need an umbrella.",
+      "historical_status": "corroborated",
+      "id": "calibration-002",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [
+        {
+          "category": "MISC",
+          "issueType": "misspelling",
+          "length": 1,
+          "offset": 8,
+          "replacements": [
+            "an"
+          ],
+          "rule": "EN_A_VS_AN"
+        }
+      ],
+      "lt_proposals": [],
+      "pool": [
+        "We need an umbrella.",
+        "We need umbrellas.",
+        "We need a umbrella."
+      ],
+      "pool_checked": "We need an umbrella.",
+      "pool_reason": "cp102",
+      "prior": "We need an umbrella.",
+      "prior_reason": "historical-safe",
+      "references": [
+        "We need an umbrella."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "We need a umbrella.",
+      "split": "disclosed-calibration",
+      "t5": "We need an umbrella."
+    },
+    {
+      "beam_candidates": [
+        "He found a useful book.",
+        "He found useful books.",
+        "He found useful book."
+      ],
+      "beam_checked": "He found a useful book.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.3313194442239116,
+          "text": "He found a useful book."
+        },
+        {
+          "logp": -2.2916969484652068,
+          "text": "He found useful books."
+        },
+        {
+          "logp": -3.8693615057678254,
+          "text": "He found useful book."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He found a useful book."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He found useful books."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He found useful book."
+        }
+      ],
+      "cp102": "He found a useful book.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-calibration-003",
+      "error": null,
+      "family": "article",
+      "greedy": "He found a useful book.",
+      "greedy_checked": "He found a useful book.",
+      "greedy_reason": "cp102",
+      "historical": "He found a useful book.",
+      "historical_status": "corroborated",
+      "id": "calibration-003",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [
+        {
+          "category": "MISC",
+          "issueType": "misspelling",
+          "length": 2,
+          "offset": 9,
+          "replacements": [
+            "a"
+          ],
+          "rule": "EN_A_VS_AN"
+        }
+      ],
+      "lt_proposals": [],
+      "pool": [
+        "He found a useful book.",
+        "He found useful books.",
+        "He found useful book."
+      ],
+      "pool_checked": "He found a useful book.",
+      "pool_reason": "cp102",
+      "prior": "He found a useful book.",
+      "prior_reason": "historical-safe",
+      "references": [
+        "He found a useful book."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He found an useful book.",
+      "split": "disclosed-calibration",
+      "t5": "He found a useful book."
+    },
+    {
+      "beam_candidates": [
+        "I saw a owl.",
+        "I saw the owl.",
+        "I saw an owl."
+      ],
+      "beam_checked": "I saw an owl.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.1727745847287903,
+          "text": "I saw a owl."
+        },
+        {
+          "logp": -1.5096408726138204,
+          "text": "I saw the owl."
+        },
+        {
+          "logp": -2.11327186159388,
+          "text": "I saw an owl."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I saw a owl."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I saw the owl."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I saw an owl."
+        }
+      ],
+      "cp102": "I saw an owl.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-004",
+      "error": null,
+      "family": "article",
+      "greedy": "I saw a owl.",
+      "greedy_checked": "I saw an owl.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "I saw an owl.",
+      "historical_status": "unverified",
+      "id": "calibration-004",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "I saw a owl.",
+        "I saw the owl.",
+        "I saw an owl."
+      ],
+      "pool_checked": "I saw an owl.",
+      "pool_reason": "no-unique-proof",
+      "prior": "I saw an owl.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "I saw an owl."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "I saw an owl.",
+      "split": "disclosed-calibration",
+      "t5": "I saw a owl."
+    },
+    {
+      "beam_candidates": [
+        "She bought a bicycle.",
+        "So she bought a bicycle.",
+        "But she bought a bicycle."
+      ],
+      "beam_checked": "She bought a bicycle.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.4018715079684956,
+          "text": "She bought a bicycle."
+        },
+        {
+          "logp": -3.565374733150483,
+          "text": "So she bought a bicycle."
+        },
+        {
+          "logp": -3.906328430519663,
+          "text": "But she bought a bicycle."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She bought a bicycle."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "So she bought a bicycle."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "But she bought a bicycle."
+        }
+      ],
+      "cp102": "She bought a bicycle.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-005",
+      "error": null,
+      "family": "article",
+      "greedy": "She bought a bicycle.",
+      "greedy_checked": "She bought a bicycle.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "She bought a bicycle.",
+      "historical_status": "unchanged",
+      "id": "calibration-005",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "She bought a bicycle.",
+        "So she bought a bicycle.",
+        "But she bought a bicycle."
+      ],
+      "pool_checked": "She bought a bicycle.",
+      "pool_reason": "no-unique-proof",
+      "prior": "She bought a bicycle.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "She bought a bicycle."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "She bought a bicycle.",
+      "split": "disclosed-calibration",
+      "t5": "She bought a bicycle."
+    },
+    {
+      "beam_candidates": [
+        "I enjoy swimming.",
+        "So I enjoy swimming.",
+        "I enjoyed swimming."
+      ],
+      "beam_checked": "I enjoy swimming.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.8790135353681361,
+          "text": "I enjoy swimming."
+        },
+        {
+          "logp": -3.4973056643950162,
+          "text": "So I enjoy swimming."
+        },
+        {
+          "logp": -3.586290912317361,
+          "text": "I enjoyed swimming."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "ADMIT_ENJOY_VB"
+          ],
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "text": "I enjoy swimming."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "text": "So I enjoy swimming."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "text": "I enjoyed swimming."
+        }
+      ],
+      "cp102": "I enjoy swimming.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-calibration-006",
+      "error": null,
+      "family": "gerund",
+      "greedy": "I enjoy swimming.",
+      "greedy_checked": "I enjoy swimming.",
+      "greedy_reason": "cp102",
+      "historical": "I enjoy to swim.",
+      "historical_status": "semantic-risk",
+      "id": "calibration-006",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "I enjoy to swim.",
+          "historical_status": "semantic-risk",
+          "id": "calibration-006",
+          "proposal": "I enjoy swimming.",
+          "rule": "ADMIT_ENJOY_VB",
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "source": "I enjoy to swim.",
+          "structural_reason": "unsupported-lexical-edit",
+          "structural_score": 0
+        }
+      ],
+      "lt_candidates_text": [
+        "I enjoy swimming."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 13,
+          "offset": 2,
+          "replacements": [
+            "enjoy swimming"
+          ],
+          "rule": "ADMIT_ENJOY_VB"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 13,
+          "offset": 2,
+          "rule": "ADMIT_ENJOY_VB",
+          "text": "I enjoy swimming."
+        }
+      ],
+      "pool": [
+        "I enjoy swimming.",
+        "So I enjoy swimming.",
+        "I enjoyed swimming."
+      ],
+      "pool_checked": "I enjoy swimming.",
+      "pool_reason": "cp102",
+      "prior": "I enjoy swimming.",
+      "prior_reason": "lt-corroborated:ADMIT_ENJOY_VB",
+      "references": [
+        "I enjoy swimming."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": false,
+      "screen_reasons": [
+        "low-lexical-overlap"
+      ],
+      "source": "I enjoy to swim.",
+      "split": "disclosed-calibration",
+      "t5": "I enjoy swimming."
+    },
+    {
+      "beam_candidates": [
+        "They avoid travelling at night.",
+        "They avoid traveling at night.",
+        "They avoid going to travel at night."
+      ],
+      "beam_checked": "They avoid travelling at night.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.6005151422441628,
+          "text": "They avoid travelling at night."
+        },
+        {
+          "logp": -2.5788624885838054,
+          "text": "They avoid traveling at night."
+        },
+        {
+          "logp": -3.5451404934668904,
+          "text": "They avoid going to travel at night."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They avoid travelling at night."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They avoid traveling at night."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They avoid going to travel at night."
+        }
+      ],
+      "cp102": "They avoid travelling at night.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-calibration-007",
+      "error": null,
+      "family": "gerund",
+      "greedy": "They avoid travelling at night.",
+      "greedy_checked": "They avoid travelling at night.",
+      "greedy_reason": "cp102",
+      "historical": "They avoid travelling at night.",
+      "historical_status": "corroborated",
+      "id": "calibration-007",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "They avoid travelling at night.",
+        "They avoid traveling at night.",
+        "They avoid going to travel at night."
+      ],
+      "pool_checked": "They avoid travelling at night.",
+      "pool_reason": "cp102",
+      "prior": "They avoid travelling at night.",
+      "prior_reason": "historical-safe",
+      "references": [
+        "They avoid traveling at night.",
+        "They avoid travelling at night."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "They avoid to travel at night.",
+      "split": "disclosed-calibration",
+      "t5": "They avoid travelling at night."
+    },
+    {
+      "beam_candidates": [
+        "She finished reading the report.",
+        "She finished reading a report.",
+        "She finished reading the newspaper."
+      ],
+      "beam_checked": "She finished reading the report.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.656638921366655,
+          "text": "She finished reading the report."
+        },
+        {
+          "logp": -2.607767473741294,
+          "text": "She finished reading a report."
+        },
+        {
+          "logp": -4.357925335893354,
+          "text": "She finished reading the newspaper."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "ADMIT_ENJOY_VB"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She finished reading the report."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "text": "She finished reading a report."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "text": "She finished reading the newspaper."
+        }
+      ],
+      "cp102": "She finished reading the report.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-calibration-008",
+      "error": null,
+      "family": "gerund",
+      "greedy": "She finished reading the report.",
+      "greedy_checked": "She finished reading the report.",
+      "greedy_reason": "cp102",
+      "historical": "She finished to read the report.",
+      "historical_status": "unverified",
+      "id": "calibration-008",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "She finished to read the report.",
+          "historical_status": "unverified",
+          "id": "calibration-008",
+          "proposal": "She finished reading the report.",
+          "rule": "ADMIT_ENJOY_VB",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "She finished to read the report.",
+          "structural_reason": "unsupported-lexical-edit",
+          "structural_score": 0
+        }
+      ],
+      "lt_candidates_text": [
+        "She finished reading the report."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 16,
+          "offset": 4,
+          "replacements": [
+            "finished reading"
+          ],
+          "rule": "ADMIT_ENJOY_VB"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 16,
+          "offset": 4,
+          "rule": "ADMIT_ENJOY_VB",
+          "text": "She finished reading the report."
+        }
+      ],
+      "pool": [
+        "She finished reading the report.",
+        "She finished reading a report.",
+        "She finished reading the newspaper."
+      ],
+      "pool_checked": "She finished reading the report.",
+      "pool_reason": "cp102",
+      "prior": "She finished reading the report.",
+      "prior_reason": "lt-corroborated:ADMIT_ENJOY_VB",
+      "references": [
+        "She finished reading the report."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "She finished to read the report.",
+      "split": "disclosed-calibration",
+      "t5": "She finished reading the report."
+    },
+    {
+      "beam_candidates": [
+        "He suggested walking home.",
+        "He suggested I walk home.",
+        "He suggested walking to the home."
+      ],
+      "beam_checked": "He suggested walking home.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.0304735151928988,
+          "text": "He suggested walking home."
+        },
+        {
+          "logp": -3.1273217568352205,
+          "text": "He suggested I walk home."
+        },
+        {
+          "logp": -3.4978934692822286,
+          "text": "He suggested walking to the home."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "ADMIT_ENJOY_VB"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He suggested walking home."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He suggested I walk home."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He suggested walking to the home."
+        }
+      ],
+      "cp102": "He suggested walking home.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-calibration-009",
+      "error": null,
+      "family": "gerund",
+      "greedy": "He suggested walking home.",
+      "greedy_checked": "He suggested walking home.",
+      "greedy_reason": "cp102",
+      "historical": "He suggested walking home.",
+      "historical_status": "corroborated",
+      "id": "calibration-009",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "He suggested walking home.",
+          "historical_status": "corroborated",
+          "id": "calibration-009",
+          "proposal": "He suggested walking home.",
+          "rule": "ADMIT_ENJOY_VB",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "He suggested to walk home.",
+          "structural_reason": "unsupported-lexical-edit",
+          "structural_score": 0
+        }
+      ],
+      "lt_candidates_text": [
+        "He suggested walking home."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 17,
+          "offset": 3,
+          "replacements": [
+            "suggested walking"
+          ],
+          "rule": "ADMIT_ENJOY_VB"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 17,
+          "offset": 3,
+          "rule": "ADMIT_ENJOY_VB",
+          "text": "He suggested walking home."
+        }
+      ],
+      "pool": [
+        "He suggested walking home.",
+        "He suggested I walk home.",
+        "He suggested walking to the home."
+      ],
+      "pool_checked": "He suggested walking home.",
+      "pool_reason": "cp102",
+      "prior": "He suggested walking home.",
+      "prior_reason": "historical-safe",
+      "references": [
+        "He suggested walking home."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He suggested to walk home.",
+      "split": "disclosed-calibration",
+      "t5": "He suggested walking home."
+    },
+    {
+      "beam_candidates": [
+        "I enjoy reading the books.",
+        "I enjoy reading books.",
+        "And I enjoy reading books."
+      ],
+      "beam_checked": "I enjoy reading books.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.399354649637333,
+          "text": "I enjoy reading the books."
+        },
+        {
+          "logp": -1.7798456512408816,
+          "text": "I enjoy reading books."
+        },
+        {
+          "logp": -3.6196035631849313,
+          "text": "And I enjoy reading books."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I enjoy reading the books."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I enjoy reading books."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "And I enjoy reading books."
+        }
+      ],
+      "cp102": "I enjoy reading books.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-010",
+      "error": null,
+      "family": "gerund",
+      "greedy": "I enjoy reading the books.",
+      "greedy_checked": "I enjoy reading books.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "I enjoy reading books.",
+      "historical_status": "unverified",
+      "id": "calibration-010",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "I enjoy reading the books.",
+        "I enjoy reading books.",
+        "And I enjoy reading books."
+      ],
+      "pool_checked": "I enjoy reading books.",
+      "pool_reason": "no-unique-proof",
+      "prior": "I enjoy reading books.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "I enjoy reading books."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "I enjoy reading books.",
+      "split": "disclosed-calibration",
+      "t5": "I enjoy reading the books."
+    },
+    {
+      "beam_candidates": [
+        "They avoid driving at night.",
+        "They avoided driving at night.",
+        "They avoid driving at the night."
+      ],
+      "beam_checked": "They avoid driving at night.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.44496434746129054,
+          "text": "They avoid driving at night."
+        },
+        {
+          "logp": -2.658042902151095,
+          "text": "They avoided driving at night."
+        },
+        {
+          "logp": -3.6270855152343877,
+          "text": "They avoid driving at the night."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They avoid driving at night."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They avoided driving at night."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They avoid driving at the night."
+        }
+      ],
+      "cp102": "They avoid driving at night.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-011",
+      "error": null,
+      "family": "gerund",
+      "greedy": "They avoid driving at night.",
+      "greedy_checked": "They avoid driving at night.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "They avoid driving at night.",
+      "historical_status": "unchanged",
+      "id": "calibration-011",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "They avoid driving at night.",
+        "They avoided driving at night.",
+        "They avoid driving at the night."
+      ],
+      "pool_checked": "They avoid driving at night.",
+      "pool_reason": "no-unique-proof",
+      "prior": "They avoid driving at night.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "They avoid driving at night."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "They avoid driving at night.",
+      "split": "disclosed-calibration",
+      "t5": "They avoid driving at night."
+    },
+    {
+      "beam_candidates": [
+        "This room is colder than that room.",
+        "This room is more colder than that room.",
+        "This room is cooler than that room."
+      ],
+      "beam_checked": "This room is colder than that room.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.7625012349752218,
+          "text": "This room is colder than that room."
+        },
+        {
+          "logp": -2.5727124625821833,
+          "text": "This room is more colder than that room."
+        },
+        {
+          "logp": -3.0695669046437004,
+          "text": "This room is cooler than that room."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "MOST_COMPARATIVE"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This room is colder than that room."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This room is more colder than that room."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This room is cooler than that room."
+        }
+      ],
+      "cp102": "This room is colder than that room.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-calibration-012",
+      "error": null,
+      "family": "comparison",
+      "greedy": "This room is colder than that room.",
+      "greedy_checked": "This room is colder than that room.",
+      "greedy_reason": "cp102",
+      "historical": "This room is more colder than that room.",
+      "historical_status": "unverified",
+      "id": "calibration-012",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "This room is more colder than that room.",
+          "historical_status": "unverified",
+          "id": "calibration-012",
+          "proposal": "This room is colder than that room.",
+          "rule": "MOST_COMPARATIVE",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "This room is more colder than that room.",
+          "structural_reason": "eligible",
+          "structural_score": 2
+        }
+      ],
+      "lt_candidates_text": [
+        "This room is colder than that room."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 11,
+          "offset": 13,
+          "replacements": [
+            "colder"
+          ],
+          "rule": "MOST_COMPARATIVE"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 11,
+          "offset": 13,
+          "rule": "MOST_COMPARATIVE",
+          "text": "This room is colder than that room."
+        }
+      ],
+      "pool": [
+        "This room is colder than that room.",
+        "This room is more colder than that room.",
+        "This room is cooler than that room."
+      ],
+      "pool_checked": "This room is colder than that room.",
+      "pool_reason": "cp102",
+      "prior": "This room is colder than that room.",
+      "prior_reason": "lt-corroborated:MOST_COMPARATIVE",
+      "references": [
+        "This room is colder than that room."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "This room is more colder than that room.",
+      "split": "disclosed-calibration",
+      "t5": "This room is colder than that room."
+    },
+    {
+      "beam_candidates": [
+        "My bag is heavier than yours.",
+        "My bag is more heavier than yours.",
+        "My bag is heavier than yours .."
+      ],
+      "beam_checked": "My bag is heavier than yours.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.6083542123525749,
+          "text": "My bag is heavier than yours."
+        },
+        {
+          "logp": -3.0169074578379966,
+          "text": "My bag is more heavier than yours."
+        },
+        {
+          "logp": -3.253764454662642,
+          "text": "My bag is heavier than yours .."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "MOST_COMPARATIVE"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "My bag is heavier than yours."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "My bag is more heavier than yours."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "My bag is heavier than yours .."
+        }
+      ],
+      "cp102": "My bag is heavier than yours.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-calibration-013",
+      "error": null,
+      "family": "comparison",
+      "greedy": "My bag is heavier than yours.",
+      "greedy_checked": "My bag is heavier than yours.",
+      "greedy_reason": "cp102",
+      "historical": "My bag is more heavier than yours.",
+      "historical_status": "unverified",
+      "id": "calibration-013",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "My bag is more heavier than yours.",
+          "historical_status": "unverified",
+          "id": "calibration-013",
+          "proposal": "My bag is heavier than yours.",
+          "rule": "MOST_COMPARATIVE",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "My bag is more heavier than yours.",
+          "structural_reason": "eligible",
+          "structural_score": 2
+        }
+      ],
+      "lt_candidates_text": [
+        "My bag is heavier than yours."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 12,
+          "offset": 10,
+          "replacements": [
+            "heavier"
+          ],
+          "rule": "MOST_COMPARATIVE"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 12,
+          "offset": 10,
+          "rule": "MOST_COMPARATIVE",
+          "text": "My bag is heavier than yours."
+        }
+      ],
+      "pool": [
+        "My bag is heavier than yours.",
+        "My bag is more heavier than yours.",
+        "My bag is heavier than yours .."
+      ],
+      "pool_checked": "My bag is heavier than yours.",
+      "pool_reason": "cp102",
+      "prior": "My bag is heavier than yours.",
+      "prior_reason": "lt-corroborated:MOST_COMPARATIVE",
+      "references": [
+        "My bag is heavier than yours."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "My bag is more heavier than yours.",
+      "split": "disclosed-calibration",
+      "t5": "My bag is heavier than yours."
+    },
+    {
+      "beam_candidates": [
+        "Today is warmer than yesterday.",
+        "Today, it is warmer than yesterday.",
+        "Today it is warmer than yesterday."
+      ],
+      "beam_checked": "Today is warmer than yesterday.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.6562964614121594,
+          "text": "Today is warmer than yesterday."
+        },
+        {
+          "logp": -2.8497838272387757,
+          "text": "Today, it is warmer than yesterday."
+        },
+        {
+          "logp": -3.016564711673741,
+          "text": "Today it is warmer than yesterday."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "MOST_COMPARATIVE"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "Today is warmer than yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "Today, it is warmer than yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "Today it is warmer than yesterday."
+        }
+      ],
+      "cp102": "Today is warmer than yesterday.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-calibration-014",
+      "error": null,
+      "family": "comparison",
+      "greedy": "Today is warmer than yesterday.",
+      "greedy_checked": "Today is warmer than yesterday.",
+      "greedy_reason": "cp102",
+      "historical": "Today is more warmer than yesterday.",
+      "historical_status": "unverified",
+      "id": "calibration-014",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "Today is more warmer than yesterday.",
+          "historical_status": "unverified",
+          "id": "calibration-014",
+          "proposal": "Today is warmer than yesterday.",
+          "rule": "MOST_COMPARATIVE",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "Today is more warmer than yesterday.",
+          "structural_reason": "eligible",
+          "structural_score": 2
+        }
+      ],
+      "lt_candidates_text": [
+        "Today is warmer than yesterday."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 11,
+          "offset": 9,
+          "replacements": [
+            "warmer"
+          ],
+          "rule": "MOST_COMPARATIVE"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 11,
+          "offset": 9,
+          "rule": "MOST_COMPARATIVE",
+          "text": "Today is warmer than yesterday."
+        }
+      ],
+      "pool": [
+        "Today is warmer than yesterday.",
+        "Today, it is warmer than yesterday.",
+        "Today it is warmer than yesterday."
+      ],
+      "pool_checked": "Today is warmer than yesterday.",
+      "pool_reason": "cp102",
+      "prior": "Today is warmer than yesterday.",
+      "prior_reason": "lt-corroborated:MOST_COMPARATIVE",
+      "references": [
+        "Today is warmer than yesterday."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "Today is more warmer than yesterday.",
+      "split": "disclosed-calibration",
+      "t5": "Today is warmer than yesterday."
+    },
+    {
+      "beam_candidates": [
+        "This road is more narrower than the other road.",
+        "This road is narrower than the other road.",
+        "This road is more narrow than the other road."
+      ],
+      "beam_checked": "This road is narrower than the other road.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.198960778707301,
+          "text": "This road is more narrower than the other road."
+        },
+        {
+          "logp": -1.8892458643185268,
+          "text": "This road is narrower than the other road."
+        },
+        {
+          "logp": -2.4225565954360206,
+          "text": "This road is more narrow than the other road."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This road is more narrower than the other road."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": true,
+          "grammar_rules": [
+            "MOST_COMPARATIVE"
+          ],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This road is narrower than the other road."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This road is more narrow than the other road."
+        }
+      ],
+      "cp102": "This road is narrower than the other road.",
+      "cp102_reason": "independent-grammar:MOST_COMPARATIVE",
+      "document_id": "cp102-calibration-015",
+      "error": null,
+      "family": "comparison",
+      "greedy": "This road is more narrower than the other road.",
+      "greedy_checked": "This road is narrower than the other road.",
+      "greedy_reason": "cp102",
+      "historical": "This road is more narrower than the other road.",
+      "historical_status": "unchanged",
+      "id": "calibration-015",
+      "lt_candidates": [
+        {
+          "anchor_pass": true,
+          "historical": "This road is more narrower than the other road.",
+          "historical_status": "unverified",
+          "id": "calibration-015",
+          "proposal": "This road is narrower than the other road.",
+          "rule": "MOST_COMPARATIVE",
+          "screen_pass": true,
+          "screen_reasons": [],
+          "source": "This road is more narrower than the other road.",
+          "structural_reason": "eligible",
+          "structural_score": 2
+        }
+      ],
+      "lt_candidates_text": [
+        "This road is narrower than the other road."
+      ],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 13,
+          "offset": 13,
+          "replacements": [
+            "narrower"
+          ],
+          "rule": "MOST_COMPARATIVE"
+        }
+      ],
+      "lt_proposals": [
+        {
+          "length": 13,
+          "offset": 13,
+          "rule": "MOST_COMPARATIVE",
+          "text": "This road is narrower than the other road."
+        }
+      ],
+      "pool": [
+        "This road is more narrower than the other road.",
+        "This road is narrower than the other road.",
+        "This road is more narrow than the other road."
+      ],
+      "pool_checked": "This road is narrower than the other road.",
+      "pool_reason": "cp102",
+      "prior": "This road is more narrower than the other road.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "This road is narrower than the other road."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "This road is more narrower than the other road.",
+      "split": "disclosed-calibration",
+      "t5": "This road is more narrower than the other road."
+    },
+    {
+      "beam_candidates": [
+        "This road is narrower than the other road.",
+        "This road is narrower than on the other road.",
+        "This road is narrower than other roads."
+      ],
+      "beam_checked": "This road is narrower than the other road.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.5003256086235357,
+          "text": "This road is narrower than the other road."
+        },
+        {
+          "logp": -3.908220429624553,
+          "text": "This road is narrower than on the other road."
+        },
+        {
+          "logp": -3.933544322693262,
+          "text": "This road is narrower than other roads."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This road is narrower than the other road."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This road is narrower than on the other road."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "This road is narrower than other roads."
+        }
+      ],
+      "cp102": "This road is narrower than the other road.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-016",
+      "error": null,
+      "family": "comparison",
+      "greedy": "This road is narrower than the other road.",
+      "greedy_checked": "This road is narrower than the other road.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "This road is narrower than the other road.",
+      "historical_status": "unchanged",
+      "id": "calibration-016",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "This road is narrower than the other road.",
+        "This road is narrower than on the other road.",
+        "This road is narrower than other roads."
+      ],
+      "pool_checked": "This road is narrower than the other road.",
+      "pool_reason": "no-unique-proof",
+      "prior": "This road is narrower than the other road.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "This road is narrower than the other road."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "This road is narrower than the other road.",
+      "split": "disclosed-calibration",
+      "t5": "This road is narrower than the other road."
+    },
+    {
+      "beam_candidates": [
+        "The new design is more efficient.",
+        "The new design is very efficient.",
+        "The new design is better efficient."
+      ],
+      "beam_checked": "The new design is more efficient.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.40818274488720974,
+          "text": "The new design is more efficient."
+        },
+        {
+          "logp": -3.3989376914513656,
+          "text": "The new design is very efficient."
+        },
+        {
+          "logp": -4.2902266241695735,
+          "text": "The new design is better efficient."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The new design is more efficient."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The new design is very efficient."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The new design is better efficient."
+        }
+      ],
+      "cp102": "The new design is more efficient.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-017",
+      "error": null,
+      "family": "comparison",
+      "greedy": "The new design is more efficient.",
+      "greedy_checked": "The new design is more efficient.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The new design is more efficient.",
+      "historical_status": "unchanged",
+      "id": "calibration-017",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The new design is more efficient.",
+        "The new design is very efficient.",
+        "The new design is better efficient."
+      ],
+      "pool_checked": "The new design is more efficient.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The new design is more efficient.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "The new design is more efficient."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The new design is more efficient.",
+      "split": "disclosed-calibration",
+      "t5": "The new design is more efficient."
+    },
+    {
+      "beam_candidates": [
+        "Yesterday, I got home early.",
+        "Yesterday, I went home early.",
+        "Yesterday, I stayed home early."
+      ],
+      "beam_checked": "Yesterday I goed home early.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.5032110606415117,
+          "text": "Yesterday, I got home early."
+        },
+        {
+          "logp": -1.4947160879152293,
+          "text": "Yesterday, I went home early."
+        },
+        {
+          "logp": -4.4319922633199855,
+          "text": "Yesterday, I stayed home early."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "Yesterday, I got home early."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "Yesterday, I went home early."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "Yesterday, I stayed home early."
+        }
+      ],
+      "cp102": "Yesterday I goed home early.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-018",
+      "error": null,
+      "family": "past_morphology",
+      "greedy": "Yesterday, I got home early.",
+      "greedy_checked": "Yesterday I goed home early.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "Yesterday I goed home early.",
+      "historical_status": "unverified",
+      "id": "calibration-018",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [
+        {
+          "category": "TYPOS",
+          "issueType": "misspelling",
+          "length": 4,
+          "offset": 12,
+          "replacements": [
+            "went",
+            "good",
+            "God",
+            "goes",
+            "gold",
+            "god",
+            "Good",
+            "toed",
+            "coed",
+            "GED",
+            "goad",
+            "goer",
+            "gored",
+            "hoed",
+            "GOE",
+            "GRED",
+            "Gold",
+            "NOED",
+            "OED",
+            "geed"
+          ],
+          "rule": "MORFOLOGIK_RULE_EN_US"
+        }
+      ],
+      "lt_proposals": [],
+      "pool": [
+        "Yesterday, I got home early.",
+        "Yesterday, I went home early.",
+        "Yesterday, I stayed home early."
+      ],
+      "pool_checked": "Yesterday I goed home early.",
+      "pool_reason": "no-unique-proof",
+      "prior": "Yesterday I goed home early.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "Yesterday I went home early."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "Yesterday I goed home early.",
+      "split": "disclosed-calibration",
+      "t5": "Yesterday, I got home early."
+    },
+    {
+      "beam_candidates": [
+        "Last night, she ate dinner.",
+        "Last night she ate dinner.",
+        "Last night, she had eaten dinner."
+      ],
+      "beam_checked": "Last night she eated dinner.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.8360766390260892,
+          "text": "Last night, she ate dinner."
+        },
+        {
+          "logp": -3.116051340413282,
+          "text": "Last night she ate dinner."
+        },
+        {
+          "logp": -3.1936940336505746,
+          "text": "Last night, she had eaten dinner."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "Last night, she ate dinner."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "Last night she ate dinner."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "Last night, she had eaten dinner."
+        }
+      ],
+      "cp102": "Last night she eated dinner.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-019",
+      "error": null,
+      "family": "past_morphology",
+      "greedy": "Last night, she ate dinner.",
+      "greedy_checked": "Last night she eated dinner.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "Last night she eated dinner.",
+      "historical_status": "unverified",
+      "id": "calibration-019",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [
+        {
+          "category": "TYPOS",
+          "issueType": "misspelling",
+          "length": 5,
+          "offset": 15,
+          "replacements": [
+            "ate",
+            "dated",
+            "rated",
+            "eaten",
+            "heated",
+            "seated",
+            "fated",
+            "hated",
+            "eased",
+            "gated",
+            "mated",
+            "eared",
+            "eater",
+            "elated",
+            "sated",
+            "eaved",
+            "bated",
+            "lated"
+          ],
+          "rule": "MORFOLOGIK_RULE_EN_US"
+        }
+      ],
+      "lt_proposals": [],
+      "pool": [
+        "Last night, she ate dinner.",
+        "Last night she ate dinner.",
+        "Last night, she had eaten dinner."
+      ],
+      "pool_checked": "Last night she eated dinner.",
+      "pool_reason": "no-unique-proof",
+      "prior": "Last night she eated dinner.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "Last night she ate dinner.",
+        "Last night, she ate dinner."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "Last night she eated dinner.",
+      "split": "disclosed-calibration",
+      "t5": "Last night, she ate dinner."
+    },
+    {
+      "beam_candidates": [
+        "They bought a ticket yesterday.",
+        "They bought the ticket yesterday.",
+        "They buy a ticket yesterday."
+      ],
+      "beam_checked": "They bought a ticket yesterday.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.20129547528748937,
+          "text": "They bought a ticket yesterday."
+        },
+        {
+          "logp": -3.01591794300254,
+          "text": "They bought the ticket yesterday."
+        },
+        {
+          "logp": -3.8868593337869157,
+          "text": "They buy a ticket yesterday."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They bought a ticket yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They bought the ticket yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They buy a ticket yesterday."
+        }
+      ],
+      "cp102": "They bought a ticket yesterday.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-calibration-020",
+      "error": null,
+      "family": "past_morphology",
+      "greedy": "They bought a ticket yesterday.",
+      "greedy_checked": "They bought a ticket yesterday.",
+      "greedy_reason": "cp102",
+      "historical": "They bought a ticket yesterday.",
+      "historical_status": "corroborated",
+      "id": "calibration-020",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [
+        {
+          "category": "TYPOS",
+          "issueType": "misspelling",
+          "length": 5,
+          "offset": 5,
+          "replacements": [
+            "bought",
+            "buyer",
+            "guyed",
+            "buoyed",
+            "bayed"
+          ],
+          "rule": "MORFOLOGIK_RULE_EN_US"
+        }
+      ],
+      "lt_proposals": [],
+      "pool": [
+        "They bought a ticket yesterday.",
+        "They bought the ticket yesterday.",
+        "They buy a ticket yesterday."
+      ],
+      "pool_checked": "They bought a ticket yesterday.",
+      "pool_reason": "cp102",
+      "prior": "They bought a ticket yesterday.",
+      "prior_reason": "historical-safe",
+      "references": [
+        "They bought a ticket yesterday."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "They buyed a ticket yesterday.",
+      "split": "disclosed-calibration",
+      "t5": "They bought a ticket yesterday."
+    },
+    {
+      "beam_candidates": [
+        "He brought his notebook yesterday.",
+        "He took his notebook yesterday.",
+        "He brought him a notebook yesterday."
+      ],
+      "beam_checked": "He bringed his notebook yesterday.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.5947080583462085,
+          "text": "He brought his notebook yesterday."
+        },
+        {
+          "logp": -2.9061732696744027,
+          "text": "He took his notebook yesterday."
+        },
+        {
+          "logp": -4.386428781008268,
+          "text": "He brought him a notebook yesterday."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He brought his notebook yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He took his notebook yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "text": "He brought him a notebook yesterday."
+        }
+      ],
+      "cp102": "He bringed his notebook yesterday.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-021",
+      "error": null,
+      "family": "past_morphology",
+      "greedy": "He brought his notebook yesterday.",
+      "greedy_checked": "He bringed his notebook yesterday.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "He bringed his notebook yesterday.",
+      "historical_status": "unverified",
+      "id": "calibration-021",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [
+        {
+          "category": "TYPOS",
+          "issueType": "misspelling",
+          "length": 7,
+          "offset": 3,
+          "replacements": [
+            "brought",
+            "bridged",
+            "fringed",
+            "ringed",
+            "bringer",
+            "brined",
+            "cringed",
+            "binged",
+            "brinded"
+          ],
+          "rule": "MORFOLOGIK_RULE_EN_US"
+        }
+      ],
+      "lt_proposals": [],
+      "pool": [
+        "He brought his notebook yesterday.",
+        "He took his notebook yesterday.",
+        "He brought him a notebook yesterday."
+      ],
+      "pool_checked": "He bringed his notebook yesterday.",
+      "pool_reason": "no-unique-proof",
+      "prior": "He bringed his notebook yesterday.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "He brought his notebook yesterday."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He bringed his notebook yesterday.",
+      "split": "disclosed-calibration",
+      "t5": "He brought his notebook yesterday."
+    },
+    {
+      "beam_candidates": [
+        "He brought his notebook yesterday.",
+        "He took his notebook yesterday.",
+        "He brought his notebook on the computer yesterday."
+      ],
+      "beam_checked": "He brought his notebook yesterday.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.0469976095998685,
+          "text": "He brought his notebook yesterday."
+        },
+        {
+          "logp": -2.4409490951892323,
+          "text": "He took his notebook yesterday."
+        },
+        {
+          "logp": -6.092877537775898,
+          "text": "He brought his notebook on the computer yesterday."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He brought his notebook yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He took his notebook yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He brought his notebook on the computer yesterday."
+        }
+      ],
+      "cp102": "He brought his notebook yesterday.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-022",
+      "error": null,
+      "family": "past_morphology",
+      "greedy": "He brought his notebook yesterday.",
+      "greedy_checked": "He brought his notebook yesterday.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "He brought his notebook yesterday.",
+      "historical_status": "unchanged",
+      "id": "calibration-022",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "He brought his notebook yesterday.",
+        "He took his notebook yesterday.",
+        "He brought his notebook on the computer yesterday."
+      ],
+      "pool_checked": "He brought his notebook yesterday.",
+      "pool_reason": "no-unique-proof",
+      "prior": "He brought his notebook yesterday.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "He brought his notebook yesterday."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He brought his notebook yesterday.",
+      "split": "disclosed-calibration",
+      "t5": "He brought his notebook yesterday."
+    },
+    {
+      "beam_candidates": [
+        "We went home last night.",
+        "We went home last night ..",
+        "We went home last night ."
+      ],
+      "beam_checked": "We went home last night.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.24585431970622196,
+          "text": "We went home last night."
+        },
+        {
+          "logp": -4.999146678063507,
+          "text": "We went home last night .."
+        },
+        {
+          "logp": -6.030640471703581,
+          "text": "We went home last night ."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We went home last night."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We went home last night .."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We went home last night ."
+        }
+      ],
+      "cp102": "We went home last night.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-023",
+      "error": null,
+      "family": "past_morphology",
+      "greedy": "We went home last night.",
+      "greedy_checked": "We went home last night.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "We went home last night.",
+      "historical_status": "unchanged",
+      "id": "calibration-023",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "We went home last night.",
+        "We went home last night ..",
+        "We went home last night ."
+      ],
+      "pool_checked": "We went home last night.",
+      "pool_reason": "no-unique-proof",
+      "prior": "We went home last night.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "We went home last night."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "We went home last night.",
+      "split": "disclosed-calibration",
+      "t5": "We went home last night."
+    },
+    {
+      "beam_candidates": [
+        "The colour is blue.",
+        "The color is blue.",
+        "The colours are blue."
+      ],
+      "beam_checked": "The colour is blue.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.7585422932136101,
+          "text": "The colour is blue."
+        },
+        {
+          "logp": -2.8010613270668046,
+          "text": "The color is blue."
+        },
+        {
+          "logp": -2.8513130273727114,
+          "text": "The colours are blue."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The colour is blue."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The color is blue."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "low-lexical-overlap"
+          ],
+          "text": "The colours are blue."
+        }
+      ],
+      "cp102": "The colour is blue.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-024",
+      "error": null,
+      "family": "variant_dialect",
+      "greedy": "The colour is blue.",
+      "greedy_checked": "The colour is blue.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The colour is blue.",
+      "historical_status": "unchanged",
+      "id": "calibration-024",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [
+        {
+          "category": "TYPOS",
+          "issueType": "misspelling",
+          "length": 6,
+          "offset": 4,
+          "replacements": [
+            "color"
+          ],
+          "rule": "MORFOLOGIK_RULE_EN_US"
+        }
+      ],
+      "lt_proposals": [],
+      "pool": [
+        "The colour is blue.",
+        "The color is blue.",
+        "The colours are blue."
+      ],
+      "pool_checked": "The colour is blue.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The colour is blue.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "The colour is blue."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The colour is blue.",
+      "split": "disclosed-calibration",
+      "t5": "The colour is blue."
+    },
+    {
+      "beam_candidates": [
+        "We travelled by train.",
+        "We travelled by the train.",
+        "We traveled by train."
+      ],
+      "beam_checked": "We travelled by train.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.548099854635133,
+          "text": "We travelled by train."
+        },
+        {
+          "logp": -2.7688197937519927,
+          "text": "We travelled by the train."
+        },
+        {
+          "logp": -3.3620318145058743,
+          "text": "We traveled by train."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We travelled by train."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We travelled by the train."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "We traveled by train."
+        }
+      ],
+      "cp102": "We travelled by train.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-025",
+      "error": null,
+      "family": "variant_dialect",
+      "greedy": "We travelled by train.",
+      "greedy_checked": "We travelled by train.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "We travelled by train.",
+      "historical_status": "unchanged",
+      "id": "calibration-025",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "We travelled by train.",
+        "We travelled by the train.",
+        "We traveled by train."
+      ],
+      "pool_checked": "We travelled by train.",
+      "pool_reason": "no-unique-proof",
+      "prior": "We travelled by train.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "We travelled by train."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "We travelled by train.",
+      "split": "disclosed-calibration",
+      "t5": "We travelled by train."
+    },
+    {
+      "beam_candidates": [
+        "The center is open.",
+        "The center is open today.",
+        "The center is open now."
+      ],
+      "beam_checked": "The center is open.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.5855675462595595,
+          "text": "The center is open."
+        },
+        {
+          "logp": -3.7360374858581125,
+          "text": "The center is open today."
+        },
+        {
+          "logp": -3.7957978318856984,
+          "text": "The center is open now."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The center is open."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The center is open today."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The center is open now."
+        }
+      ],
+      "cp102": "The center is open.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-026",
+      "error": null,
+      "family": "variant_dialect",
+      "greedy": "The center is open.",
+      "greedy_checked": "The center is open.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The center is open.",
+      "historical_status": "unchanged",
+      "id": "calibration-026",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The center is open.",
+        "The center is open today.",
+        "The center is open now."
+      ],
+      "pool_checked": "The center is open.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The center is open.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "The center is open."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The center is open.",
+      "split": "disclosed-calibration",
+      "t5": "The center is open."
+    },
+    {
+      "beam_candidates": [
+        "I have got a car.",
+        "I got a car.",
+        "I had got a car."
+      ],
+      "beam_checked": "I have got a car.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.8978971414439947,
+          "text": "I have got a car."
+        },
+        {
+          "logp": -2.3911433056922533,
+          "text": "I got a car."
+        },
+        {
+          "logp": -3.7862499326530816,
+          "text": "I had got a car."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I have got a car."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I got a car."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I had got a car."
+        }
+      ],
+      "cp102": "I have got a car.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-calibration-027",
+      "error": null,
+      "family": "variant_dialect",
+      "greedy": "I have got a car.",
+      "greedy_checked": "I have got a car.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "I have got a car.",
+      "historical_status": "unchanged",
+      "id": "calibration-027",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "I have got a car.",
+        "I got a car.",
+        "I had got a car."
+      ],
+      "pool_checked": "I have got a car.",
+      "pool_reason": "no-unique-proof",
+      "prior": "I have got a car.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "I have got a car."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "I have got a car.",
+      "split": "disclosed-calibration",
+      "t5": "I have got a car."
+    }
+  ],
+  "original_log_lines": [
+    "2026-12-04T21:28:47.1602624Z CP103_ROW {\"beam_candidates\": [\"I saw an elephant.\", \"I saw the elephant.\", \"I saw a elephant.\"], \"beam_checked\": \"I saw an elephant.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.5404861116675921, \"text\": \"I saw an elephant.\"}, {\"logp\": -3.4618670266445157, \"text\": \"I saw the elephant.\"}, {\"logp\": -3.7935427901747545, \"text\": \"I saw a elephant.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I saw an elephant.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I saw the elephant.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I saw a elephant.\"}], \"cp102\": \"I saw an elephant.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-calibration-000\", \"error\": null, \"family\": \"article\", \"greedy\": \"I saw an elephant.\", \"greedy_checked\": \"I saw an elephant.\", \"greedy_reason\": \"cp102\", \"historical\": \"I saw an elephant.\", \"historical_status\": \"corroborated\", \"id\": \"calibration-000\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [{\"category\": \"MISC\", \"issueType\": \"misspelling\", \"length\": 1, \"offset\": 6, \"replacements\": [\"an\"], \"rule\": \"EN_A_VS_AN\"}], \"lt_proposals\": [], \"pool\": [\"I saw an elephant.\", \"I saw the elephant.\", \"I saw a elephant.\"], \"pool_checked\": \"I saw an elephant.\", \"pool_reason\": \"cp102\", \"prior\": \"I saw an elephant.\", \"prior_reason\": \"historical-safe\", \"references\": [\"I saw an elephant.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"I saw a elephant.\", \"split\": \"disclosed-calibration\", \"t5\": \"I saw an elephant.\"}",
+    "2026-12-04T21:28:47.1615171Z CP103_ROW {\"beam_candidates\": [\"She bought a bicycle.\", \"She bought bicycles.\", \"She bought a bike.\"], \"beam_checked\": \"She bought a bicycle.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.30487061969432006, \"text\": \"She bought a bicycle.\"}, {\"logp\": -4.549949214191546, \"text\": \"She bought bicycles.\"}, {\"logp\": -4.833056709296139, \"text\": \"She bought a bike.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She bought a bicycle.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"text\": \"She bought bicycles.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"text\": \"She bought a bike.\"}], \"cp102\": \"She bought a bicycle.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-calibration-001\", \"error\": null, \"family\": \"article\", \"greedy\": \"She bought a bicycle.\", \"greedy_checked\": \"She bought a bicycle.\", \"greedy_reason\": \"cp102\", \"historical\": \"She bought a bicycle.\", \"historical_status\": \"corroborated\", \"id\": \"calibration-001\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [{\"category\": \"MISC\", \"issueType\": \"misspelling\", \"length\": 2, \"offset\": 11, \"replacements\": [\"a\"], \"rule\": \"EN_A_VS_AN\"}], \"lt_proposals\": [], \"pool\": [\"She bought a bicycle.\", \"She bought bicycles.\", \"She bought a bike.\"], \"pool_checked\": \"She bought a bicycle.\", \"pool_reason\": \"cp102\", \"prior\": \"She bought a bicycle.\", \"prior_reason\": \"historical-safe\", \"references\": [\"She bought a bicycle.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She bought an bicycle.\", \"split\": \"disclosed-calibration\", \"t5\": \"She bought a bicycle.\"}",
+    "2026-12-04T21:28:47.1627249Z CP103_ROW {\"beam_candidates\": [\"We need an umbrella.\", \"We need umbrellas.\", \"We need a umbrella.\"], \"beam_checked\": \"We need an umbrella.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.2760548453481828, \"text\": \"We need an umbrella.\"}, {\"logp\": -4.436654322694187, \"text\": \"We need umbrellas.\"}, {\"logp\": -4.647422259885708, \"text\": \"We need a umbrella.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We need an umbrella.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"text\": \"We need umbrellas.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We need a umbrella.\"}], \"cp102\": \"We need an umbrella.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-calibration-002\", \"error\": null, \"family\": \"article\", \"greedy\": \"We need an umbrella.\", \"greedy_checked\": \"We need an umbrella.\", \"greedy_reason\": \"cp102\", \"historical\": \"We need an umbrella.\", \"historical_status\": \"corroborated\", \"id\": \"calibration-002\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [{\"category\": \"MISC\", \"issueType\": \"misspelling\", \"length\": 1, \"offset\": 8, \"replacements\": [\"an\"], \"rule\": \"EN_A_VS_AN\"}], \"lt_proposals\": [], \"pool\": [\"We need an umbrella.\", \"We need umbrellas.\", \"We need a umbrella.\"], \"pool_checked\": \"We need an umbrella.\", \"pool_reason\": \"cp102\", \"prior\": \"We need an umbrella.\", \"prior_reason\": \"historical-safe\", \"references\": [\"We need an umbrella.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"We need a umbrella.\", \"split\": \"disclosed-calibration\", \"t5\": \"We need an umbrella.\"}",
+    "2026-12-04T21:28:47.1637941Z CP103_ROW {\"beam_candidates\": [\"He found a useful book.\", \"He found useful books.\", \"He found useful book.\"], \"beam_checked\": \"He found a useful book.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.3313194442239116, \"text\": \"He found a useful book.\"}, {\"logp\": -2.2916969484652068, \"text\": \"He found useful books.\"}, {\"logp\": -3.8693615057678254, \"text\": \"He found useful book.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He found a useful book.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He found useful books.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He found useful book.\"}], \"cp102\": \"He found a useful book.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-calibration-003\", \"error\": null, \"family\": \"article\", \"greedy\": \"He found a useful book.\", \"greedy_checked\": \"He found a useful book.\", \"greedy_reason\": \"cp102\", \"historical\": \"He found a useful book.\", \"historical_status\": \"corroborated\", \"id\": \"calibration-003\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [{\"category\": \"MISC\", \"issueType\": \"misspelling\", \"length\": 2, \"offset\": 9, \"replacements\": [\"a\"], \"rule\": \"EN_A_VS_AN\"}], \"lt_proposals\": [], \"pool\": [\"He found a useful book.\", \"He found useful books.\", \"He found useful book.\"], \"pool_checked\": \"He found a useful book.\", \"pool_reason\": \"cp102\", \"prior\": \"He found a useful book.\", \"prior_reason\": \"historical-safe\", \"references\": [\"He found a useful book.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He found an useful book.\", \"split\": \"disclosed-calibration\", \"t5\": \"He found a useful book.\"}",
+    "2026-12-04T21:28:47.1649052Z CP103_ROW {\"beam_candidates\": [\"I saw a owl.\", \"I saw the owl.\", \"I saw an owl.\"], \"beam_checked\": \"I saw an owl.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.1727745847287903, \"text\": \"I saw a owl.\"}, {\"logp\": -1.5096408726138204, \"text\": \"I saw the owl.\"}, {\"logp\": -2.11327186159388, \"text\": \"I saw an owl.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I saw a owl.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I saw the owl.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I saw an owl.\"}], \"cp102\": \"I saw an owl.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-004\", \"error\": null, \"family\": \"article\", \"greedy\": \"I saw a owl.\", \"greedy_checked\": \"I saw an owl.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"I saw an owl.\", \"historical_status\": \"unverified\", \"id\": \"calibration-004\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"I saw a owl.\", \"I saw the owl.\", \"I saw an owl.\"], \"pool_checked\": \"I saw an owl.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"I saw an owl.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"I saw an owl.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"I saw an owl.\", \"split\": \"disclosed-calibration\", \"t5\": \"I saw a owl.\"}",
+    "2026-12-04T21:28:47.1658017Z CP103_ROW {\"beam_candidates\": [\"She bought a bicycle.\", \"So she bought a bicycle.\", \"But she bought a bicycle.\"], \"beam_checked\": \"She bought a bicycle.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.4018715079684956, \"text\": \"She bought a bicycle.\"}, {\"logp\": -3.565374733150483, \"text\": \"So she bought a bicycle.\"}, {\"logp\": -3.906328430519663, \"text\": \"But she bought a bicycle.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She bought a bicycle.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"So she bought a bicycle.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"But she bought a bicycle.\"}], \"cp102\": \"She bought a bicycle.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-005\", \"error\": null, \"family\": \"article\", \"greedy\": \"She bought a bicycle.\", \"greedy_checked\": \"She bought a bicycle.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"She bought a bicycle.\", \"historical_status\": \"unchanged\", \"id\": \"calibration-005\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"She bought a bicycle.\", \"So she bought a bicycle.\", \"But she bought a bicycle.\"], \"pool_checked\": \"She bought a bicycle.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"She bought a bicycle.\", \"prior_reason\": \"no-candidate\", \"references\": [\"She bought a bicycle.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She bought a bicycle.\", \"split\": \"disclosed-calibration\", \"t5\": \"She bought a bicycle.\"}",
+    "2026-12-04T21:28:47.1670693Z CP103_ROW {\"beam_candidates\": [\"I enjoy swimming.\", \"So I enjoy swimming.\", \"I enjoyed swimming.\"], \"beam_checked\": \"I enjoy swimming.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.8790135353681361, \"text\": \"I enjoy swimming.\"}, {\"logp\": -3.4973056643950162, \"text\": \"So I enjoy swimming.\"}, {\"logp\": -3.586290912317361, \"text\": \"I enjoyed swimming.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"ADMIT_ENJOY_VB\"], \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"text\": \"I enjoy swimming.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"text\": \"So I enjoy swimming.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"text\": \"I enjoyed swimming.\"}], \"cp102\": \"I enjoy swimming.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-calibration-006\", \"error\": null, \"family\": \"gerund\", \"greedy\": \"I enjoy swimming.\", \"greedy_checked\": \"I enjoy swimming.\", \"greedy_reason\": \"cp102\", \"historical\": \"I enjoy to swim.\", \"historical_status\": \"semantic-risk\", \"id\": \"calibration-006\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"I enjoy to swim.\", \"historical_status\": \"semantic-risk\", \"id\": \"calibration-006\", \"proposal\": \"I enjoy swimming.\", \"rule\": \"ADMIT_ENJOY_VB\", \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"source\": \"I enjoy to swim.\", \"structural_reason\": \"unsupported-lexical-edit\", \"structural_score\": 0}], \"lt_candidates_text\": [\"I enjoy swimming.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 13, \"offset\": 2, \"replacements\": [\"enjoy swimming\"], \"rule\": \"ADMIT_ENJOY_VB\"}], \"lt_proposals\": [{\"length\": 13, \"offset\": 2, \"rule\": \"ADMIT_ENJOY_VB\", \"text\": \"I enjoy swimming.\"}], \"pool\": [\"I enjoy swimming.\", \"So I enjoy swimming.\", \"I enjoyed swimming.\"], \"pool_checked\": \"I enjoy swimming.\", \"pool_reason\": \"cp102\", \"prior\": \"I enjoy swimming.\", \"prior_reason\": \"lt-corroborated:ADMIT_ENJOY_VB\", \"references\": [\"I enjoy swimming.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"source\": \"I enjoy to swim.\", \"split\": \"disclosed-calibration\", \"t5\": \"I enjoy swimming.\"}",
+    "2026-12-04T21:28:47.1682716Z CP103_ROW {\"beam_candidates\": [\"They avoid travelling at night.\", \"They avoid traveling at night.\", \"They avoid going to travel at night.\"], \"beam_checked\": \"They avoid travelling at night.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.6005151422441628, \"text\": \"They avoid travelling at night.\"}, {\"logp\": -2.5788624885838054, \"text\": \"They avoid traveling at night.\"}, {\"logp\": -3.5451404934668904, \"text\": \"They avoid going to travel at night.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They avoid travelling at night.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They avoid traveling at night.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They avoid going to travel at night.\"}], \"cp102\": \"They avoid travelling at night.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-calibration-007\", \"error\": null, \"family\": \"gerund\", \"greedy\": \"They avoid travelling at night.\", \"greedy_checked\": \"They avoid travelling at night.\", \"greedy_reason\": \"cp102\", \"historical\": \"They avoid travelling at night.\", \"historical_status\": \"corroborated\", \"id\": \"calibration-007\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"They avoid travelling at night.\", \"They avoid traveling at night.\", \"They avoid going to travel at night.\"], \"pool_checked\": \"They avoid travelling at night.\", \"pool_reason\": \"cp102\", \"prior\": \"They avoid travelling at night.\", \"prior_reason\": \"historical-safe\", \"references\": [\"They avoid traveling at night.\", \"They avoid travelling at night.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"They avoid to travel at night.\", \"split\": \"disclosed-calibration\", \"t5\": \"They avoid travelling at night.\"}",
+    "2026-12-04T21:28:47.1696828Z CP103_ROW {\"beam_candidates\": [\"She finished reading the report.\", \"She finished reading a report.\", \"She finished reading the newspaper.\"], \"beam_checked\": \"She finished reading the report.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.656638921366655, \"text\": \"She finished reading the report.\"}, {\"logp\": -2.607767473741294, \"text\": \"She finished reading a report.\"}, {\"logp\": -4.357925335893354, \"text\": \"She finished reading the newspaper.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"ADMIT_ENJOY_VB\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She finished reading the report.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"text\": \"She finished reading a report.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"text\": \"She finished reading the newspaper.\"}], \"cp102\": \"She finished reading the report.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-calibration-008\", \"error\": null, \"family\": \"gerund\", \"greedy\": \"She finished reading the report.\", \"greedy_checked\": \"She finished reading the report.\", \"greedy_reason\": \"cp102\", \"historical\": \"She finished to read the report.\", \"historical_status\": \"unverified\", \"id\": \"calibration-008\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"She finished to read the report.\", \"historical_status\": \"unverified\", \"id\": \"calibration-008\", \"proposal\": \"She finished reading the report.\", \"rule\": \"ADMIT_ENJOY_VB\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She finished to read the report.\", \"structural_reason\": \"unsupported-lexical-edit\", \"structural_score\": 0}], \"lt_candidates_text\": [\"She finished reading the report.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 16, \"offset\": 4, \"replacements\": [\"finished reading\"], \"rule\": \"ADMIT_ENJOY_VB\"}], \"lt_proposals\": [{\"length\": 16, \"offset\": 4, \"rule\": \"ADMIT_ENJOY_VB\", \"text\": \"She finished reading the report.\"}], \"pool\": [\"She finished reading the report.\", \"She finished reading a report.\", \"She finished reading the newspaper.\"], \"pool_checked\": \"She finished reading the report.\", \"pool_reason\": \"cp102\", \"prior\": \"She finished reading the report.\", \"prior_reason\": \"lt-corroborated:ADMIT_ENJOY_VB\", \"references\": [\"She finished reading the report.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She finished to read the report.\", \"split\": \"disclosed-calibration\", \"t5\": \"She finished reading the report.\"}",
+    "2026-12-04T21:28:47.1712702Z CP103_ROW {\"beam_candidates\": [\"He suggested walking home.\", \"He suggested I walk home.\", \"He suggested walking to the home.\"], \"beam_checked\": \"He suggested walking home.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.0304735151928988, \"text\": \"He suggested walking home.\"}, {\"logp\": -3.1273217568352205, \"text\": \"He suggested I walk home.\"}, {\"logp\": -3.4978934692822286, \"text\": \"He suggested walking to the home.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"ADMIT_ENJOY_VB\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He suggested walking home.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He suggested I walk home.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He suggested walking to the home.\"}], \"cp102\": \"He suggested walking home.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-calibration-009\", \"error\": null, \"family\": \"gerund\", \"greedy\": \"He suggested walking home.\", \"greedy_checked\": \"He suggested walking home.\", \"greedy_reason\": \"cp102\", \"historical\": \"He suggested walking home.\", \"historical_status\": \"corroborated\", \"id\": \"calibration-009\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"He suggested walking home.\", \"historical_status\": \"corroborated\", \"id\": \"calibration-009\", \"proposal\": \"He suggested walking home.\", \"rule\": \"ADMIT_ENJOY_VB\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He suggested to walk home.\", \"structural_reason\": \"unsupported-lexical-edit\", \"structural_score\": 0}], \"lt_candidates_text\": [\"He suggested walking home.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 17, \"offset\": 3, \"replacements\": [\"suggested walking\"], \"rule\": \"ADMIT_ENJOY_VB\"}], \"lt_proposals\": [{\"length\": 17, \"offset\": 3, \"rule\": \"ADMIT_ENJOY_VB\", \"text\": \"He suggested walking home.\"}], \"pool\": [\"He suggested walking home.\", \"He suggested I walk home.\", \"He suggested walking to the home.\"], \"pool_checked\": \"He suggested walking home.\", \"pool_reason\": \"cp102\", \"prior\": \"He suggested walking home.\", \"prior_reason\": \"historical-safe\", \"references\": [\"He suggested walking home.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He suggested to walk home.\", \"split\": \"disclosed-calibration\", \"t5\": \"He suggested walking home.\"}",
+    "2026-12-04T21:28:47.1725286Z CP103_ROW {\"beam_candidates\": [\"I enjoy reading the books.\", \"I enjoy reading books.\", \"And I enjoy reading books.\"], \"beam_checked\": \"I enjoy reading books.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.399354649637333, \"text\": \"I enjoy reading the books.\"}, {\"logp\": -1.7798456512408816, \"text\": \"I enjoy reading books.\"}, {\"logp\": -3.6196035631849313, \"text\": \"And I enjoy reading books.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I enjoy reading the books.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I enjoy reading books.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"And I enjoy reading books.\"}], \"cp102\": \"I enjoy reading books.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-010\", \"error\": null, \"family\": \"gerund\", \"greedy\": \"I enjoy reading the books.\", \"greedy_checked\": \"I enjoy reading books.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"I enjoy reading books.\", \"historical_status\": \"unverified\", \"id\": \"calibration-010\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"I enjoy reading the books.\", \"I enjoy reading books.\", \"And I enjoy reading books.\"], \"pool_checked\": \"I enjoy reading books.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"I enjoy reading books.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"I enjoy reading books.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"I enjoy reading books.\", \"split\": \"disclosed-calibration\", \"t5\": \"I enjoy reading the books.\"}",
+    "2026-12-04T21:28:47.1737379Z CP103_ROW {\"beam_candidates\": [\"They avoid driving at night.\", \"They avoided driving at night.\", \"They avoid driving at the night.\"], \"beam_checked\": \"They avoid driving at night.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.44496434746129054, \"text\": \"They avoid driving at night.\"}, {\"logp\": -2.658042902151095, \"text\": \"They avoided driving at night.\"}, {\"logp\": -3.6270855152343877, \"text\": \"They avoid driving at the night.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They avoid driving at night.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They avoided driving at night.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They avoid driving at the night.\"}], \"cp102\": \"They avoid driving at night.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-011\", \"error\": null, \"family\": \"gerund\", \"greedy\": \"They avoid driving at night.\", \"greedy_checked\": \"They avoid driving at night.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"They avoid driving at night.\", \"historical_status\": \"unchanged\", \"id\": \"calibration-011\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"They avoid driving at night.\", \"They avoided driving at night.\", \"They avoid driving at the night.\"], \"pool_checked\": \"They avoid driving at night.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"They avoid driving at night.\", \"prior_reason\": \"no-candidate\", \"references\": [\"They avoid driving at night.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"They avoid driving at night.\", \"split\": \"disclosed-calibration\", \"t5\": \"They avoid driving at night.\"}",
+    "2026-12-04T21:28:47.1751226Z CP103_ROW {\"beam_candidates\": [\"This room is colder than that room.\", \"This room is more colder than that room.\", \"This room is cooler than that room.\"], \"beam_checked\": \"This room is colder than that room.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.7625012349752218, \"text\": \"This room is colder than that room.\"}, {\"logp\": -2.5727124625821833, \"text\": \"This room is more colder than that room.\"}, {\"logp\": -3.0695669046437004, \"text\": \"This room is cooler than that room.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"MOST_COMPARATIVE\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This room is colder than that room.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This room is more colder than that room.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This room is cooler than that room.\"}], \"cp102\": \"This room is colder than that room.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-calibration-012\", \"error\": null, \"family\": \"comparison\", \"greedy\": \"This room is colder than that room.\", \"greedy_checked\": \"This room is colder than that room.\", \"greedy_reason\": \"cp102\", \"historical\": \"This room is more colder than that room.\", \"historical_status\": \"unverified\", \"id\": \"calibration-012\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"This room is more colder than that room.\", \"historical_status\": \"unverified\", \"id\": \"calibration-012\", \"proposal\": \"This room is colder than that room.\", \"rule\": \"MOST_COMPARATIVE\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"This room is more colder than that room.\", \"structural_reason\": \"eligible\", \"structural_score\": 2}], \"lt_candidates_text\": [\"This room is colder than that room.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 11, \"offset\": 13, \"replacements\": [\"colder\"], \"rule\": \"MOST_COMPARATIVE\"}], \"lt_proposals\": [{\"length\": 11, \"offset\": 13, \"rule\": \"MOST_COMPARATIVE\", \"text\": \"This room is colder than that room.\"}], \"pool\": [\"This room is colder than that room.\", \"This room is more colder than that room.\", \"This room is cooler than that room.\"], \"pool_checked\": \"This room is colder than that room.\", \"pool_reason\": \"cp102\", \"prior\": \"This room is colder than that room.\", \"prior_reason\": \"lt-corroborated:MOST_COMPARATIVE\", \"references\": [\"This room is colder than that room.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"This room is more colder than that room.\", \"split\": \"disclosed-calibration\", \"t5\": \"This room is colder than that room.\"}",
+    "2026-12-04T21:28:47.1766742Z CP103_ROW {\"beam_candidates\": [\"My bag is heavier than yours.\", \"My bag is more heavier than yours.\", \"My bag is heavier than yours ..\"], \"beam_checked\": \"My bag is heavier than yours.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.6083542123525749, \"text\": \"My bag is heavier than yours.\"}, {\"logp\": -3.0169074578379966, \"text\": \"My bag is more heavier than yours.\"}, {\"logp\": -3.253764454662642, \"text\": \"My bag is heavier than yours ..\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"MOST_COMPARATIVE\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"My bag is heavier than yours.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"My bag is more heavier than yours.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"My bag is heavier than yours ..\"}], \"cp102\": \"My bag is heavier than yours.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-calibration-013\", \"error\": null, \"family\": \"comparison\", \"greedy\": \"My bag is heavier than yours.\", \"greedy_checked\": \"My bag is heavier than yours.\", \"greedy_reason\": \"cp102\", \"historical\": \"My bag is more heavier than yours.\", \"historical_status\": \"unverified\", \"id\": \"calibration-013\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"My bag is more heavier than yours.\", \"historical_status\": \"unverified\", \"id\": \"calibration-013\", \"proposal\": \"My bag is heavier than yours.\", \"rule\": \"MOST_COMPARATIVE\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"My bag is more heavier than yours.\", \"structural_reason\": \"eligible\", \"structural_score\": 2}], \"lt_candidates_text\": [\"My bag is heavier than yours.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 12, \"offset\": 10, \"replacements\": [\"heavier\"], \"rule\": \"MOST_COMPARATIVE\"}], \"lt_proposals\": [{\"length\": 12, \"offset\": 10, \"rule\": \"MOST_COMPARATIVE\", \"text\": \"My bag is heavier than yours.\"}], \"pool\": [\"My bag is heavier than yours.\", \"My bag is more heavier than yours.\", \"My bag is heavier than yours ..\"], \"pool_checked\": \"My bag is heavier than yours.\", \"pool_reason\": \"cp102\", \"prior\": \"My bag is heavier than yours.\", \"prior_reason\": \"lt-corroborated:MOST_COMPARATIVE\", \"references\": [\"My bag is heavier than yours.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"My bag is more heavier than yours.\", \"split\": \"disclosed-calibration\", \"t5\": \"My bag is heavier than yours.\"}",
+    "2026-12-04T21:28:47.1784894Z CP103_ROW {\"beam_candidates\": [\"Today is warmer than yesterday.\", \"Today, it is warmer than yesterday.\", \"Today it is warmer than yesterday.\"], \"beam_checked\": \"Today is warmer than yesterday.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.6562964614121594, \"text\": \"Today is warmer than yesterday.\"}, {\"logp\": -2.8497838272387757, \"text\": \"Today, it is warmer than yesterday.\"}, {\"logp\": -3.016564711673741, \"text\": \"Today it is warmer than yesterday.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"MOST_COMPARATIVE\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"Today is warmer than yesterday.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"Today, it is warmer than yesterday.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"Today it is warmer than yesterday.\"}], \"cp102\": \"Today is warmer than yesterday.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-calibration-014\", \"error\": null, \"family\": \"comparison\", \"greedy\": \"Today is warmer than yesterday.\", \"greedy_checked\": \"Today is warmer than yesterday.\", \"greedy_reason\": \"cp102\", \"historical\": \"Today is more warmer than yesterday.\", \"historical_status\": \"unverified\", \"id\": \"calibration-014\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"Today is more warmer than yesterday.\", \"historical_status\": \"unverified\", \"id\": \"calibration-014\", \"proposal\": \"Today is warmer than yesterday.\", \"rule\": \"MOST_COMPARATIVE\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"Today is more warmer than yesterday.\", \"structural_reason\": \"eligible\", \"structural_score\": 2}], \"lt_candidates_text\": [\"Today is warmer than yesterday.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 11, \"offset\": 9, \"replacements\": [\"warmer\"], \"rule\": \"MOST_COMPARATIVE\"}], \"lt_proposals\": [{\"length\": 11, \"offset\": 9, \"rule\": \"MOST_COMPARATIVE\", \"text\": \"Today is warmer than yesterday.\"}], \"pool\": [\"Today is warmer than yesterday.\", \"Today, it is warmer than yesterday.\", \"Today it is warmer than yesterday.\"], \"pool_checked\": \"Today is warmer than yesterday.\", \"pool_reason\": \"cp102\", \"prior\": \"Today is warmer than yesterday.\", \"prior_reason\": \"lt-corroborated:MOST_COMPARATIVE\", \"references\": [\"Today is warmer than yesterday.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"Today is more warmer than yesterday.\", \"split\": \"disclosed-calibration\", \"t5\": \"Today is warmer than yesterday.\"}",
+    "2026-12-04T21:28:47.1802662Z CP103_ROW {\"beam_candidates\": [\"This road is more narrower than the other road.\", \"This road is narrower than the other road.\", \"This road is more narrow than the other road.\"], \"beam_checked\": \"This road is narrower than the other road.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.198960778707301, \"text\": \"This road is more narrower than the other road.\"}, {\"logp\": -1.8892458643185268, \"text\": \"This road is narrower than the other road.\"}, {\"logp\": -2.4225565954360206, \"text\": \"This road is more narrow than the other road.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This road is more narrower than the other road.\"}, {\"anchor_pass\": true, \"eligible\": true, \"grammar_rules\": [\"MOST_COMPARATIVE\"], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This road is narrower than the other road.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This road is more narrow than the other road.\"}], \"cp102\": \"This road is narrower than the other road.\", \"cp102_reason\": \"independent-grammar:MOST_COMPARATIVE\", \"document_id\": \"cp102-calibration-015\", \"error\": null, \"family\": \"comparison\", \"greedy\": \"This road is more narrower than the other road.\", \"greedy_checked\": \"This road is narrower than the other road.\", \"greedy_reason\": \"cp102\", \"historical\": \"This road is more narrower than the other road.\", \"historical_status\": \"unchanged\", \"id\": \"calibration-015\", \"lt_candidates\": [{\"anchor_pass\": true, \"historical\": \"This road is more narrower than the other road.\", \"historical_status\": \"unverified\", \"id\": \"calibration-015\", \"proposal\": \"This road is narrower than the other road.\", \"rule\": \"MOST_COMPARATIVE\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"This road is more narrower than the other road.\", \"structural_reason\": \"eligible\", \"structural_score\": 2}], \"lt_candidates_text\": [\"This road is narrower than the other road.\"], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 13, \"offset\": 13, \"replacements\": [\"narrower\"], \"rule\": \"MOST_COMPARATIVE\"}], \"lt_proposals\": [{\"length\": 13, \"offset\": 13, \"rule\": \"MOST_COMPARATIVE\", \"text\": \"This road is narrower than the other road.\"}], \"pool\": [\"This road is more narrower than the other road.\", \"This road is narrower than the other road.\", \"This road is more narrow than the other road.\"], \"pool_checked\": \"This road is narrower than the other road.\", \"pool_reason\": \"cp102\", \"prior\": \"This road is more narrower than the other road.\", \"prior_reason\": \"no-candidate\", \"references\": [\"This road is narrower than the other road.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"This road is more narrower than the other road.\", \"split\": \"disclosed-calibration\", \"t5\": \"This road is more narrower than the other road.\"}",
+    "2026-12-04T21:28:47.1819986Z CP103_ROW {\"beam_candidates\": [\"This road is narrower than the other road.\", \"This road is narrower than on the other road.\", \"This road is narrower than other roads.\"], \"beam_checked\": \"This road is narrower than the other road.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.5003256086235357, \"text\": \"This road is narrower than the other road.\"}, {\"logp\": -3.908220429624553, \"text\": \"This road is narrower than on the other road.\"}, {\"logp\": -3.933544322693262, \"text\": \"This road is narrower than other roads.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This road is narrower than the other road.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This road is narrower than on the other road.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"This road is narrower than other roads.\"}], \"cp102\": \"This road is narrower than the other road.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-016\", \"error\": null, \"family\": \"comparison\", \"greedy\": \"This road is narrower than the other road.\", \"greedy_checked\": \"This road is narrower than the other road.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"This road is narrower than the other road.\", \"historical_status\": \"unchanged\", \"id\": \"calibration-016\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"This road is narrower than the other road.\", \"This road is narrower than on the other road.\", \"This road is narrower than other roads.\"], \"pool_checked\": \"This road is narrower than the other road.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"This road is narrower than the other road.\", \"prior_reason\": \"no-candidate\", \"references\": [\"This road is narrower than the other road.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"This road is narrower than the other road.\", \"split\": \"disclosed-calibration\", \"t5\": \"This road is narrower than the other road.\"}",
+    "2026-12-04T21:28:47.1834467Z CP103_ROW {\"beam_candidates\": [\"The new design is more efficient.\", \"The new design is very efficient.\", \"The new design is better efficient.\"], \"beam_checked\": \"The new design is more efficient.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.40818274488720974, \"text\": \"The new design is more efficient.\"}, {\"logp\": -3.3989376914513656, \"text\": \"The new design is very efficient.\"}, {\"logp\": -4.2902266241695735, \"text\": \"The new design is better efficient.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The new design is more efficient.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The new design is very efficient.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The new design is better efficient.\"}], \"cp102\": \"The new design is more efficient.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-017\", \"error\": null, \"family\": \"comparison\", \"greedy\": \"The new design is more efficient.\", \"greedy_checked\": \"The new design is more efficient.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The new design is more efficient.\", \"historical_status\": \"unchanged\", \"id\": \"calibration-017\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The new design is more efficient.\", \"The new design is very efficient.\", \"The new design is better efficient.\"], \"pool_checked\": \"The new design is more efficient.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The new design is more efficient.\", \"prior_reason\": \"no-candidate\", \"references\": [\"The new design is more efficient.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The new design is more efficient.\", \"split\": \"disclosed-calibration\", \"t5\": \"The new design is more efficient.\"}",
+    "2026-12-04T21:28:47.1847381Z CP103_ROW {\"beam_candidates\": [\"Yesterday, I got home early.\", \"Yesterday, I went home early.\", \"Yesterday, I stayed home early.\"], \"beam_checked\": \"Yesterday I goed home early.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.5032110606415117, \"text\": \"Yesterday, I got home early.\"}, {\"logp\": -1.4947160879152293, \"text\": \"Yesterday, I went home early.\"}, {\"logp\": -4.4319922633199855, \"text\": \"Yesterday, I stayed home early.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"Yesterday, I got home early.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"Yesterday, I went home early.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"Yesterday, I stayed home early.\"}], \"cp102\": \"Yesterday I goed home early.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-018\", \"error\": null, \"family\": \"past_morphology\", \"greedy\": \"Yesterday, I got home early.\", \"greedy_checked\": \"Yesterday I goed home early.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"Yesterday I goed home early.\", \"historical_status\": \"unverified\", \"id\": \"calibration-018\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [{\"category\": \"TYPOS\", \"issueType\": \"misspelling\", \"length\": 4, \"offset\": 12, \"replacements\": [\"went\", \"good\", \"God\", \"goes\", \"gold\", \"god\", \"Good\", \"toed\", \"coed\", \"GED\", \"goad\", \"goer\", \"gored\", \"hoed\", \"GOE\", \"GRED\", \"Gold\", \"NOED\", \"OED\", \"geed\"], \"rule\": \"MORFOLOGIK_RULE_EN_US\"}], \"lt_proposals\": [], \"pool\": [\"Yesterday, I got home early.\", \"Yesterday, I went home early.\", \"Yesterday, I stayed home early.\"], \"pool_checked\": \"Yesterday I goed home early.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"Yesterday I goed home early.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"Yesterday I went home early.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"Yesterday I goed home early.\", \"split\": \"disclosed-calibration\", \"t5\": \"Yesterday, I got home early.\"}",
+    "2026-12-04T21:28:47.1862941Z CP103_ROW {\"beam_candidates\": [\"Last night, she ate dinner.\", \"Last night she ate dinner.\", \"Last night, she had eaten dinner.\"], \"beam_checked\": \"Last night she eated dinner.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.8360766390260892, \"text\": \"Last night, she ate dinner.\"}, {\"logp\": -3.116051340413282, \"text\": \"Last night she ate dinner.\"}, {\"logp\": -3.1936940336505746, \"text\": \"Last night, she had eaten dinner.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"Last night, she ate dinner.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"Last night she ate dinner.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"Last night, she had eaten dinner.\"}], \"cp102\": \"Last night she eated dinner.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-019\", \"error\": null, \"family\": \"past_morphology\", \"greedy\": \"Last night, she ate dinner.\", \"greedy_checked\": \"Last night she eated dinner.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"Last night she eated dinner.\", \"historical_status\": \"unverified\", \"id\": \"calibration-019\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [{\"category\": \"TYPOS\", \"issueType\": \"misspelling\", \"length\": 5, \"offset\": 15, \"replacements\": [\"ate\", \"dated\", \"rated\", \"eaten\", \"heated\", \"seated\", \"fated\", \"hated\", \"eased\", \"gated\", \"mated\", \"eared\", \"eater\", \"elated\", \"sated\", \"eaved\", \"bated\", \"lated\"], \"rule\": \"MORFOLOGIK_RULE_EN_US\"}], \"lt_proposals\": [], \"pool\": [\"Last night, she ate dinner.\", \"Last night she ate dinner.\", \"Last night, she had eaten dinner.\"], \"pool_checked\": \"Last night she eated dinner.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"Last night she eated dinner.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"Last night she ate dinner.\", \"Last night, she ate dinner.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"Last night she eated dinner.\", \"split\": \"disclosed-calibration\", \"t5\": \"Last night, she ate dinner.\"}",
+    "2026-12-04T21:28:47.1877924Z CP103_ROW {\"beam_candidates\": [\"They bought a ticket yesterday.\", \"They bought the ticket yesterday.\", \"They buy a ticket yesterday.\"], \"beam_checked\": \"They bought a ticket yesterday.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.20129547528748937, \"text\": \"They bought a ticket yesterday.\"}, {\"logp\": -3.01591794300254, \"text\": \"They bought the ticket yesterday.\"}, {\"logp\": -3.8868593337869157, \"text\": \"They buy a ticket yesterday.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They bought a ticket yesterday.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They bought the ticket yesterday.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They buy a ticket yesterday.\"}], \"cp102\": \"They bought a ticket yesterday.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-calibration-020\", \"error\": null, \"family\": \"past_morphology\", \"greedy\": \"They bought a ticket yesterday.\", \"greedy_checked\": \"They bought a ticket yesterday.\", \"greedy_reason\": \"cp102\", \"historical\": \"They bought a ticket yesterday.\", \"historical_status\": \"corroborated\", \"id\": \"calibration-020\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [{\"category\": \"TYPOS\", \"issueType\": \"misspelling\", \"length\": 5, \"offset\": 5, \"replacements\": [\"bought\", \"buyer\", \"guyed\", \"buoyed\", \"bayed\"], \"rule\": \"MORFOLOGIK_RULE_EN_US\"}], \"lt_proposals\": [], \"pool\": [\"They bought a ticket yesterday.\", \"They bought the ticket yesterday.\", \"They buy a ticket yesterday.\"], \"pool_checked\": \"They bought a ticket yesterday.\", \"pool_reason\": \"cp102\", \"prior\": \"They bought a ticket yesterday.\", \"prior_reason\": \"historical-safe\", \"references\": [\"They bought a ticket yesterday.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"They buyed a ticket yesterday.\", \"split\": \"disclosed-calibration\", \"t5\": \"They bought a ticket yesterday.\"}",
+    "2026-12-04T21:28:47.1891309Z CP103_ROW {\"beam_candidates\": [\"He brought his notebook yesterday.\", \"He took his notebook yesterday.\", \"He brought him a notebook yesterday.\"], \"beam_checked\": \"He bringed his notebook yesterday.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.5947080583462085, \"text\": \"He brought his notebook yesterday.\"}, {\"logp\": -2.9061732696744027, \"text\": \"He took his notebook yesterday.\"}, {\"logp\": -4.386428781008268, \"text\": \"He brought him a notebook yesterday.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He brought his notebook yesterday.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He took his notebook yesterday.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"text\": \"He brought him a notebook yesterday.\"}], \"cp102\": \"He bringed his notebook yesterday.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-021\", \"error\": null, \"family\": \"past_morphology\", \"greedy\": \"He brought his notebook yesterday.\", \"greedy_checked\": \"He bringed his notebook yesterday.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"He bringed his notebook yesterday.\", \"historical_status\": \"unverified\", \"id\": \"calibration-021\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [{\"category\": \"TYPOS\", \"issueType\": \"misspelling\", \"length\": 7, \"offset\": 3, \"replacements\": [\"brought\", \"bridged\", \"fringed\", \"ringed\", \"bringer\", \"brined\", \"cringed\", \"binged\", \"brinded\"], \"rule\": \"MORFOLOGIK_RULE_EN_US\"}], \"lt_proposals\": [], \"pool\": [\"He brought his notebook yesterday.\", \"He took his notebook yesterday.\", \"He brought him a notebook yesterday.\"], \"pool_checked\": \"He bringed his notebook yesterday.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"He bringed his notebook yesterday.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"He brought his notebook yesterday.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He bringed his notebook yesterday.\", \"split\": \"disclosed-calibration\", \"t5\": \"He brought his notebook yesterday.\"}",
+    "2026-12-04T21:28:47.1907126Z CP103_ROW {\"beam_candidates\": [\"He brought his notebook yesterday.\", \"He took his notebook yesterday.\", \"He brought his notebook on the computer yesterday.\"], \"beam_checked\": \"He brought his notebook yesterday.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.0469976095998685, \"text\": \"He brought his notebook yesterday.\"}, {\"logp\": -2.4409490951892323, \"text\": \"He took his notebook yesterday.\"}, {\"logp\": -6.092877537775898, \"text\": \"He brought his notebook on the computer yesterday.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He brought his notebook yesterday.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He took his notebook yesterday.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He brought his notebook on the computer yesterday.\"}], \"cp102\": \"He brought his notebook yesterday.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-022\", \"error\": null, \"family\": \"past_morphology\", \"greedy\": \"He brought his notebook yesterday.\", \"greedy_checked\": \"He brought his notebook yesterday.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"He brought his notebook yesterday.\", \"historical_status\": \"unchanged\", \"id\": \"calibration-022\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"He brought his notebook yesterday.\", \"He took his notebook yesterday.\", \"He brought his notebook on the computer yesterday.\"], \"pool_checked\": \"He brought his notebook yesterday.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"He brought his notebook yesterday.\", \"prior_reason\": \"no-candidate\", \"references\": [\"He brought his notebook yesterday.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He brought his notebook yesterday.\", \"split\": \"disclosed-calibration\", \"t5\": \"He brought his notebook yesterday.\"}",
+    "2026-12-04T21:28:47.1920432Z CP103_ROW {\"beam_candidates\": [\"We went home last night.\", \"We went home last night ..\", \"We went home last night .\"], \"beam_checked\": \"We went home last night.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.24585431970622196, \"text\": \"We went home last night.\"}, {\"logp\": -4.999146678063507, \"text\": \"We went home last night ..\"}, {\"logp\": -6.030640471703581, \"text\": \"We went home last night .\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We went home last night.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We went home last night ..\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We went home last night .\"}], \"cp102\": \"We went home last night.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-023\", \"error\": null, \"family\": \"past_morphology\", \"greedy\": \"We went home last night.\", \"greedy_checked\": \"We went home last night.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"We went home last night.\", \"historical_status\": \"unchanged\", \"id\": \"calibration-023\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"We went home last night.\", \"We went home last night ..\", \"We went home last night .\"], \"pool_checked\": \"We went home last night.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"We went home last night.\", \"prior_reason\": \"no-candidate\", \"references\": [\"We went home last night.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"We went home last night.\", \"split\": \"disclosed-calibration\", \"t5\": \"We went home last night.\"}",
+    "2026-12-04T21:28:47.1931312Z CP103_ROW {\"beam_candidates\": [\"The colour is blue.\", \"The color is blue.\", \"The colours are blue.\"], \"beam_checked\": \"The colour is blue.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.7585422932136101, \"text\": \"The colour is blue.\"}, {\"logp\": -2.8010613270668046, \"text\": \"The color is blue.\"}, {\"logp\": -2.8513130273727114, \"text\": \"The colours are blue.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The colour is blue.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The color is blue.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"low-lexical-overlap\"], \"text\": \"The colours are blue.\"}], \"cp102\": \"The colour is blue.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-024\", \"error\": null, \"family\": \"variant_dialect\", \"greedy\": \"The colour is blue.\", \"greedy_checked\": \"The colour is blue.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The colour is blue.\", \"historical_status\": \"unchanged\", \"id\": \"calibration-024\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [{\"category\": \"TYPOS\", \"issueType\": \"misspelling\", \"length\": 6, \"offset\": 4, \"replacements\": [\"color\"], \"rule\": \"MORFOLOGIK_RULE_EN_US\"}], \"lt_proposals\": [], \"pool\": [\"The colour is blue.\", \"The color is blue.\", \"The colours are blue.\"], \"pool_checked\": \"The colour is blue.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The colour is blue.\", \"prior_reason\": \"no-candidate\", \"references\": [\"The colour is blue.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The colour is blue.\", \"split\": \"disclosed-calibration\", \"t5\": \"The colour is blue.\"}",
+    "2026-12-04T21:28:47.1943713Z CP103_ROW {\"beam_candidates\": [\"We travelled by train.\", \"We travelled by the train.\", \"We traveled by train.\"], \"beam_checked\": \"We travelled by train.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.548099854635133, \"text\": \"We travelled by train.\"}, {\"logp\": -2.7688197937519927, \"text\": \"We travelled by the train.\"}, {\"logp\": -3.3620318145058743, \"text\": \"We traveled by train.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We travelled by train.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We travelled by the train.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"We traveled by train.\"}], \"cp102\": \"We travelled by train.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-025\", \"error\": null, \"family\": \"variant_dialect\", \"greedy\": \"We travelled by train.\", \"greedy_checked\": \"We travelled by train.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"We travelled by train.\", \"historical_status\": \"unchanged\", \"id\": \"calibration-025\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"We travelled by train.\", \"We travelled by the train.\", \"We traveled by train.\"], \"pool_checked\": \"We travelled by train.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"We travelled by train.\", \"prior_reason\": \"no-candidate\", \"references\": [\"We travelled by train.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"We travelled by train.\", \"split\": \"disclosed-calibration\", \"t5\": \"We travelled by train.\"}",
+    "2026-12-04T21:28:47.1955793Z CP103_ROW {\"beam_candidates\": [\"The center is open.\", \"The center is open today.\", \"The center is open now.\"], \"beam_checked\": \"The center is open.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.5855675462595595, \"text\": \"The center is open.\"}, {\"logp\": -3.7360374858581125, \"text\": \"The center is open today.\"}, {\"logp\": -3.7957978318856984, \"text\": \"The center is open now.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The center is open.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The center is open today.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The center is open now.\"}], \"cp102\": \"The center is open.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-026\", \"error\": null, \"family\": \"variant_dialect\", \"greedy\": \"The center is open.\", \"greedy_checked\": \"The center is open.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The center is open.\", \"historical_status\": \"unchanged\", \"id\": \"calibration-026\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The center is open.\", \"The center is open today.\", \"The center is open now.\"], \"pool_checked\": \"The center is open.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The center is open.\", \"prior_reason\": \"no-candidate\", \"references\": [\"The center is open.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The center is open.\", \"split\": \"disclosed-calibration\", \"t5\": \"The center is open.\"}",
+    "2026-12-04T21:28:47.1965920Z CP103_ROW {\"beam_candidates\": [\"I have got a car.\", \"I got a car.\", \"I had got a car.\"], \"beam_checked\": \"I have got a car.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.8978971414439947, \"text\": \"I have got a car.\"}, {\"logp\": -2.3911433056922533, \"text\": \"I got a car.\"}, {\"logp\": -3.7862499326530816, \"text\": \"I had got a car.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I have got a car.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I got a car.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I had got a car.\"}], \"cp102\": \"I have got a car.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-calibration-027\", \"error\": null, \"family\": \"variant_dialect\", \"greedy\": \"I have got a car.\", \"greedy_checked\": \"I have got a car.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"I have got a car.\", \"historical_status\": \"unchanged\", \"id\": \"calibration-027\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"I have got a car.\", \"I got a car.\", \"I had got a car.\"], \"pool_checked\": \"I have got a car.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"I have got a car.\", \"prior_reason\": \"no-candidate\", \"references\": [\"I have got a car.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"I have got a car.\", \"split\": \"disclosed-calibration\", \"t5\": \"I have got a car.\"}"
+  ]
+}

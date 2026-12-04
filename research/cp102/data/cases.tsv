@@ -1,0 +1,58 @@
+calibration	article	I saw a elephant.	I saw an elephant.
+calibration	article	She bought an bicycle.	She bought a bicycle.
+calibration	article	We need a umbrella.	We need an umbrella.
+calibration	article	He found an useful book.	He found a useful book.
+calibration	article	I saw an owl.	I saw an owl.
+calibration	article	She bought a bicycle.	She bought a bicycle.
+calibration	gerund	I enjoy to swim.	I enjoy swimming.
+calibration	gerund	They avoid to travel at night.	They avoid traveling at night.
+calibration	gerund	She finished to read the report.	She finished reading the report.
+calibration	gerund	He suggested to walk home.	He suggested walking home.
+calibration	gerund	I enjoy reading books.	I enjoy reading books.
+calibration	gerund	They avoid driving at night.	They avoid driving at night.
+calibration	comparison	This room is more colder than that room.	This room is colder than that room.
+calibration	comparison	My bag is more heavier than yours.	My bag is heavier than yours.
+calibration	comparison	Today is more warmer than yesterday.	Today is warmer than yesterday.
+calibration	comparison	This road is more narrower than the other road.	This road is narrower than the other road.
+calibration	comparison	This road is narrower than the other road.	This road is narrower than the other road.
+calibration	comparison	The new design is more efficient.	The new design is more efficient.
+calibration	past_morphology	Yesterday I goed home early.	Yesterday I went home early.
+calibration	past_morphology	Last night she eated dinner.	Last night she ate dinner.
+calibration	past_morphology	They buyed a ticket yesterday.	They bought a ticket yesterday.
+calibration	past_morphology	He bringed his notebook yesterday.	He brought his notebook yesterday.
+calibration	past_morphology	He brought his notebook yesterday.	He brought his notebook yesterday.
+calibration	past_morphology	We went home last night.	We went home last night.
+calibration	variant_dialect	The colour is blue.	The colour is blue.
+calibration	variant_dialect	We travelled by train.	We travelled by train.
+calibration	variant_dialect	The center is open.	The center is open.
+calibration	variant_dialect	I have got a car.	I have got a car.
+development	possessive	This is my brother bicycle.	This is my brother's bicycle.
+development	possessive	That is the teacher desk.	That is the teacher's desk.
+development	possessive	We visited our friend house.	We visited our friend's house.
+development	possessive	This is my sister's coat.	This is my sister's coat.
+development	possessive	That is the nurse's bag.	That is the nurse's bag.
+development	countability	I need some informations.	I need some information.
+development	countability	She gave me two advices.	She gave me two pieces of advice.
+development	countability	We bought new furnitures.	We bought new furniture.
+development	countability	He gave me some advice.	He gave me some advice.
+development	countability	We need more equipment.	We need more equipment.
+development	adverb	She sings beautiful.	She sings beautifully.
+development	adverb	He answered polite.	He answered politely.
+development	adverb	They worked careful.	They worked carefully.
+development	adverb	The child spoke quietly.	The child spoke quietly.
+development	adverb	He drives slowly.	He drives slowly.
+development	preposition	We arrived in the station.	We arrived at the station.
+development	preposition	She is interested on music.	She is interested in music.
+development	preposition	He depends of his team.	He depends on his team.
+development	preposition	We arrived at the station.	We arrived at the station.
+development	preposition	She is interested in art.	She is interested in art.
+development	rza_sequence	The technician must to open F11 before closing K11.	The technician must open F11 before closing K11.
+development	rza_sequence	At 230 V the relay must to trip after 20 ms.	At 230 V the relay must trip after 20 ms.
+development	rza_sequence	With -5 A present, do not to close K11.	With -5 A present, do not close K11.
+development	rza_sequence	The relay must not close K11 until F11 is open.	The relay must not close K11 until F11 is open.
+development	rza_sequence	At +5 A, open F11 before closing K11.	At +5 A, open F11 before closing K11.
+development	rza_sequence	Do not reset the relay if voltage exceeds 10 kV.	Do not reset the relay if voltage exceeds 10 kV.
+development	variant_contraction	I cannot attend the meeting.	I cannot attend the meeting.
+development	variant_contraction	She doesn't work here.	She doesn't work here.
+development	variant_contraction	We are going to start soon.	We are going to start soon.
+development	variant_contraction	I am not ready yet.	I am not ready yet.

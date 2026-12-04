@@ -1,0 +1,41 @@
+{
+  "job": 145396091217,
+  "run": 47434502968,
+  "groups": {
+    "G": {
+      "eligible": 3968,
+      "excluded": {
+        "duplicate-external-source": 13
+      },
+      "sample_excluded": 3872,
+      "selected": 96,
+      "total": 3981
+    },
+    "S": {
+      "eligible": 2828,
+      "excluded": {
+        "duplicate-external-source": 36
+      },
+      "sample_excluded": 2732,
+      "selected": 96,
+      "total": 2864
+    }
+  },
+  "known_original_1633": 1633,
+  "known_exact": 17413,
+  "known_normalized": 17205,
+  "manifest_chunks": [
+    "research/cp104/evidence/cweb/manifest_000.part",
+    "research/cp104/evidence/cweb/manifest_001.part",
+    "research/cp104/evidence/cweb/manifest_002.part",
+    "research/cp104/evidence/cweb/manifest_003.part",
+    "research/cp104/evidence/cweb/manifest_004.part",
+    "research/cp104/evidence/cweb/manifest_005.part",
+    "research/cp104/evidence/cweb/manifest_006.part",
+    "research/cp104/evidence/cweb/manifest_007.part",
+    "research/cp104/evidence/cweb/manifest_008.part",
+    "research/cp104/evidence/cweb/manifest_009.part",
+    "research/cp104/evidence/cweb/manifest_010.part"
+  ],
+  "row_count": 192
+}

@@ -133,6 +133,8 @@ def run():
   controls=['She looked at him.','He ran into her.','The teacher heard he was ill.','We bought enough big envelopes.','So a new plan began.','I know she is busy.','She is so patient.','If F11 is open, K11 must not close.']
   assert all(not proofs(s) for s in controls)
   result['safety']={'anchor_mutations':len(neg),'syntax_technical_abstentions':len(neg),'ambiguity_controls':len(controls)}
+  for r in fresh:print('CP103B_FRESH_RAW '+json.dumps(r,ensure_ascii=False,sort_keys=True),flush=True)
+  for r in neg:print('CP103B_SAFETY '+json.dumps(r,ensure_ascii=False,sort_keys=True),flush=True)
   print('CP103B_SUMMARY '+json.dumps(result,sort_keys=True),flush=True)
  finally:proc.terminate();proc.wait(timeout=20)
 if __name__=='__main__':run()

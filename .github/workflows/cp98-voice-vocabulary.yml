@@ -1,0 +1,28 @@
+name: CP98 voice vocabulary failure isolation red green
+on:
+  push:
+    branches: ['qualification/wolfie-cp96-neural-host-20261203']
+    paths: ['.github/workflows/cp98-voice-vocabulary.yml']
+permissions:
+  contents: read
+jobs:
+  red-green:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - name: Confirm failure on exact pre-fix product code
+        run: |
+          set -euo pipefail
+          git show 6ad15adf36cf6cab1bbe8e288304b7ddda4b08bd:app/src/main/assets/teacher_voice.js > /tmp/voice-original.js
+          if node scripts/test_cp98_voice_vocabulary.mjs /tmp/voice-original.js > /tmp/red.log 2>&1; then cat /tmp/red.log; exit 1; fi
+          cat /tmp/red.log
+          grep -F 'must not abort explicit-topic teaching' /tmp/red.log
+      - name: Run real product JS state machine with mocked Android bridge
+        run: node scripts/test_cp98_voice_vocabulary.mjs

@@ -44,7 +44,15 @@ function event(type,value){if(!root)return false;if(type==='voice-abort'){if(tur
  if(type==='voice-asr-done:'+t.id){if(typeof value!=='string'||!value.trim()||value.length>500){finish('Распознанный текст пуст или превышает лимит.');return true;}q('voice-transcript').value=value;finish('Проверь распознанный текст и подтверди его.','recognized');return true;}
  if(type==='voice-asr-fail:'+t.id||type==='voice-tts-fail:'+t.id){finish(value==='No speech'?'Речь не обнаружена. Проверь микрофон и повтори запись.':'Речевая операция не завершена.');return true;}
  if(type==='gec-done:'+t.gec&&t.stage==='gec'){if(typeof value!=='string'||!value.trim()||value.length>1500){finish('Недопустимый результат T5.');return true;}const review=window.WOLFIE_HYBRID.reviewVoiceGec(t.original,value);if(review.status==='invalid'){finish('Недопустимый результат T5.');return true;}t.proposal=review.proposal;const out=q('voice-answer');if(review.rule){out.append(txt('p','Проверяемое правило: '+review.proposal),txt('p',review.rule.explanation));if(review.status==='rule-supported')out.append(txt('p','Вариант T5 не подтверждён правилом.'));}else{out.append(txt('p',review.status==='semantic-risk'?'Предложение T5 отклонено: возможно изменение смысла.':review.status==='unchanged'?'T5 не предложила изменения. Это не гарантия правильности.':'Предложение T5 не подтверждено; для отдельной проверки используй текстовый разбор.'));out.append(txt('p','Исходная фраза сохранится без автоматического исправления.'));}t.stage='gec-idle';state('gec-idle','Грамматический результат получен.');return true;}
- if(type==='gec-fail:'+t.gec&&t.stage==='gec'){finish(value==='UnrepresentableInput'||value==='UnrepresentableOutput'?'Словарь T5 не поддерживает часть фразы или результата. Исходный текст сохранён; уточни его вручную. Оценка не выставлена.':'T5 не завершила коррекцию.');return true;}
+ if(type==='gec-fail:'+t.gec&&t.stage==='gec'){
+  if(value!=='UnrepresentableInput'&&value!=='UnrepresentableOutput'){finish('T5 не завершила коррекцию.');return true;}
+  // Vocabulary failure is not evidence that the sentence is correct or incorrect.
+  // An explicit lesson question can still receive source-backed, ungraded assistance.
+  t.proposal=t.original;
+  q('voice-answer').append(txt('p','Словарь T5 не поддерживает часть фразы или результата. Грамматическая проверка не завершена; исходная фраза не изменена, оценка не выставлена.'));
+  if(!t.topic){finish('Уточни фразу или отдельно укажи грамматическую тему.','abstain');return true;}
+  t.stage='gec-idle';state('gec-idle','Грамматическая проверка недоступна. Продолжаем только разбор указанной темы.');return true;
+ }
  if(type==='knowledge-start:'+t.llm&&t.stage==='llm'){t.started=true;return true;}
  if(type==='knowledge-token:'+t.llm&&t.stage==='llm'){if(t.started&&t.raw.length+value.length<=500)t.raw+=value;else{t.started=false;t.raw='';}return true;}
  if(type==='knowledge-fail:'+t.llm&&t.stage==='llm'){finish('Qwen не завершила выбор.');return true;}

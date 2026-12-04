@@ -1,0 +1,890 @@
+{
+  "run": 47424445730,
+  "job": 145361154573,
+  "source_commit": "a5352812c836b9b05f1e21015cd458aa4953dec6",
+  "summary": {
+    "calibration": [
+      {
+        "abstentions": 21,
+        "accepted": 7,
+        "clean": 12,
+        "clean_changes": 0,
+        "clean_false_rate": 0,
+        "coverage": 0.25,
+        "f05": 0.7954545454545454,
+        "fn": 9,
+        "fp": 0,
+        "mode": "historical",
+        "n": 28,
+        "needed": 16,
+        "precision": 1,
+        "recall": 0.4375,
+        "risk": 0,
+        "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+        "tp": 7
+      },
+      {
+        "abstentions": 17,
+        "accepted": 11,
+        "clean": 12,
+        "clean_changes": 0,
+        "clean_false_rate": 0,
+        "coverage": 0.39285714285714285,
+        "f05": 0.9166666666666666,
+        "fn": 5,
+        "fp": 0,
+        "mode": "grammar-strict",
+        "n": 28,
+        "needed": 16,
+        "precision": 1,
+        "recall": 0.6875,
+        "risk": 0,
+        "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+        "tp": 11
+      },
+      {
+        "abstentions": 16,
+        "accepted": 12,
+        "clean": 12,
+        "clean_changes": 0,
+        "clean_false_rate": 0,
+        "coverage": 0.42857142857142855,
+        "f05": 0.9375,
+        "fn": 4,
+        "fp": 0,
+        "mode": "grammar-low-overlap",
+        "n": 28,
+        "needed": 16,
+        "precision": 1,
+        "recall": 0.75,
+        "risk": 0,
+        "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+        "tp": 12
+      }
+    ],
+    "calibration_reference_amendments": {
+      "calibration-007": "travelling is valid British spelling",
+      "calibration-019": "optional introductory comma"
+    },
+    "development_reused": true,
+    "scope": "independent rule engine, machine labels only; development was previously disclosed; no human final qualification",
+    "selected": "grammar-low-overlap",
+    "software": {
+      "apiVersion": 1,
+      "buildDate": "2025-03-27 20:50:25 +0100",
+      "name": "LanguageTool",
+      "premium": false,
+      "premiumHint": "You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.",
+      "status": "",
+      "version": "6.6"
+    },
+    "splits": {
+      "calibration": {
+        "historical": {
+          "abstentions": 21,
+          "accepted": 7,
+          "clean": 12,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.25,
+          "f05": 0.7954545454545454,
+          "fn": 9,
+          "fp": 0,
+          "n": 28,
+          "needed": 16,
+          "precision": 1,
+          "recall": 0.4375,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 7
+        },
+        "lt_output": {
+          "abstentions": 16,
+          "accepted": 12,
+          "clean": 12,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.42857142857142855,
+          "f05": 0.9375,
+          "fn": 4,
+          "fp": 0,
+          "n": 28,
+          "needed": 16,
+          "precision": 1,
+          "recall": 0.75,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 12
+        },
+        "t5": {
+          "abstentions": 11,
+          "accepted": 17,
+          "clean": 12,
+          "clean_changes": 2,
+          "clean_false_rate": 0.16666666666666666,
+          "coverage": 0.6071428571428571,
+          "f05": 0.8333333333333334,
+          "fn": 2,
+          "fp": 3,
+          "n": 28,
+          "needed": 16,
+          "precision": 0.8235294117647058,
+          "recall": 0.875,
+          "risk": 0.17647058823529413,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 14
+        }
+      },
+      "development": {
+        "historical": {
+          "abstentions": 27,
+          "accepted": 3,
+          "clean": 15,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.1,
+          "f05": 0.5555555555555556,
+          "fn": 12,
+          "fp": 0,
+          "n": 30,
+          "needed": 15,
+          "precision": 1,
+          "recall": 0.2,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 3
+        },
+        "lt_output": {
+          "abstentions": 27,
+          "accepted": 3,
+          "clean": 15,
+          "clean_changes": 0,
+          "clean_false_rate": 0,
+          "coverage": 0.1,
+          "f05": 0.5555555555555556,
+          "fn": 12,
+          "fp": 0,
+          "n": 30,
+          "needed": 15,
+          "precision": 1,
+          "recall": 0.2,
+          "risk": 0,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 3
+        },
+        "t5": {
+          "abstentions": 11,
+          "accepted": 19,
+          "clean": 15,
+          "clean_changes": 5,
+          "clean_false_rate": 0.3333333333333333,
+          "coverage": 0.6333333333333333,
+          "f05": 0.4945054945054945,
+          "fn": 6,
+          "fp": 10,
+          "n": 30,
+          "needed": 15,
+          "precision": 0.47368421052631576,
+          "recall": 0.6,
+          "risk": 0.5263157894736842,
+          "scope": "sentence exact machine reference; not M2 or human semantic judgement",
+          "tp": 9
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "calibration-000",
+      "lt_matches": [
+        {
+          "category": "MISC",
+          "issueType": "misspelling",
+          "length": 1,
+          "offset": 6,
+          "replacements": [
+            "an"
+          ],
+          "rule": "EN_A_VS_AN"
+        }
+      ],
+      "lt_output": "I saw an elephant.",
+      "lt_reason": "historical-safe"
+    },
+    {
+      "id": "calibration-001",
+      "lt_matches": [
+        {
+          "category": "MISC",
+          "issueType": "misspelling",
+          "length": 2,
+          "offset": 11,
+          "replacements": [
+            "a"
+          ],
+          "rule": "EN_A_VS_AN"
+        }
+      ],
+      "lt_output": "She bought a bicycle.",
+      "lt_reason": "historical-safe"
+    },
+    {
+      "id": "calibration-002",
+      "lt_matches": [
+        {
+          "category": "MISC",
+          "issueType": "misspelling",
+          "length": 1,
+          "offset": 8,
+          "replacements": [
+            "an"
+          ],
+          "rule": "EN_A_VS_AN"
+        }
+      ],
+      "lt_output": "We need an umbrella.",
+      "lt_reason": "historical-safe"
+    },
+    {
+      "id": "calibration-003",
+      "lt_matches": [
+        {
+          "category": "MISC",
+          "issueType": "misspelling",
+          "length": 2,
+          "offset": 9,
+          "replacements": [
+            "a"
+          ],
+          "rule": "EN_A_VS_AN"
+        }
+      ],
+      "lt_output": "He found a useful book.",
+      "lt_reason": "historical-safe"
+    },
+    {
+      "id": "calibration-004",
+      "lt_matches": [],
+      "lt_output": "I saw an owl.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "calibration-005",
+      "lt_matches": [],
+      "lt_output": "She bought a bicycle.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "calibration-006",
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 13,
+          "offset": 2,
+          "replacements": [
+            "enjoy swimming"
+          ],
+          "rule": "ADMIT_ENJOY_VB"
+        }
+      ],
+      "lt_output": "I enjoy swimming.",
+      "lt_reason": "lt-corroborated:ADMIT_ENJOY_VB"
+    },
+    {
+      "id": "calibration-007",
+      "lt_matches": [],
+      "lt_output": "They avoid travelling at night.",
+      "lt_reason": "historical-safe"
+    },
+    {
+      "id": "calibration-008",
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 16,
+          "offset": 4,
+          "replacements": [
+            "finished reading"
+          ],
+          "rule": "ADMIT_ENJOY_VB"
+        }
+      ],
+      "lt_output": "She finished reading the report.",
+      "lt_reason": "lt-corroborated:ADMIT_ENJOY_VB"
+    },
+    {
+      "id": "calibration-009",
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 17,
+          "offset": 3,
+          "replacements": [
+            "suggested walking"
+          ],
+          "rule": "ADMIT_ENJOY_VB"
+        }
+      ],
+      "lt_output": "He suggested walking home.",
+      "lt_reason": "historical-safe"
+    },
+    {
+      "id": "calibration-010",
+      "lt_matches": [],
+      "lt_output": "I enjoy reading books.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "calibration-011",
+      "lt_matches": [],
+      "lt_output": "They avoid driving at night.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "calibration-012",
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 11,
+          "offset": 13,
+          "replacements": [
+            "colder"
+          ],
+          "rule": "MOST_COMPARATIVE"
+        }
+      ],
+      "lt_output": "This room is colder than that room.",
+      "lt_reason": "lt-corroborated:MOST_COMPARATIVE"
+    },
+    {
+      "id": "calibration-013",
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 12,
+          "offset": 10,
+          "replacements": [
+            "heavier"
+          ],
+          "rule": "MOST_COMPARATIVE"
+        }
+      ],
+      "lt_output": "My bag is heavier than yours.",
+      "lt_reason": "lt-corroborated:MOST_COMPARATIVE"
+    },
+    {
+      "id": "calibration-014",
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 11,
+          "offset": 9,
+          "replacements": [
+            "warmer"
+          ],
+          "rule": "MOST_COMPARATIVE"
+        }
+      ],
+      "lt_output": "Today is warmer than yesterday.",
+      "lt_reason": "lt-corroborated:MOST_COMPARATIVE"
+    },
+    {
+      "id": "calibration-015",
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 13,
+          "offset": 13,
+          "replacements": [
+            "narrower"
+          ],
+          "rule": "MOST_COMPARATIVE"
+        }
+      ],
+      "lt_output": "This road is more narrower than the other road.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "calibration-016",
+      "lt_matches": [],
+      "lt_output": "This road is narrower than the other road.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "calibration-017",
+      "lt_matches": [],
+      "lt_output": "The new design is more efficient.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "calibration-018",
+      "lt_matches": [
+        {
+          "category": "TYPOS",
+          "issueType": "misspelling",
+          "length": 4,
+          "offset": 12,
+          "replacements": [
+            "went",
+            "good",
+            "God",
+            "goes",
+            "gold",
+            "god",
+            "Good",
+            "toed",
+            "coed",
+            "GED",
+            "goad",
+            "goer",
+            "gored",
+            "hoed",
+            "GOE",
+            "GRED",
+            "Gold",
+            "NOED",
+            "OED",
+            "geed"
+          ],
+          "rule": "MORFOLOGIK_RULE_EN_US"
+        }
+      ],
+      "lt_output": "Yesterday I goed home early.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "calibration-019",
+      "lt_matches": [
+        {
+          "category": "TYPOS",
+          "issueType": "misspelling",
+          "length": 5,
+          "offset": 15,
+          "replacements": [
+            "ate",
+            "dated",
+            "rated",
+            "eaten",
+            "heated",
+            "seated",
+            "fated",
+            "hated",
+            "eased",
+            "gated",
+            "mated",
+            "eared",
+            "eater",
+            "elated",
+            "sated",
+            "eaved",
+            "bated",
+            "lated"
+          ],
+          "rule": "MORFOLOGIK_RULE_EN_US"
+        }
+      ],
+      "lt_output": "Last night she eated dinner.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "calibration-020",
+      "lt_matches": [
+        {
+          "category": "TYPOS",
+          "issueType": "misspelling",
+          "length": 5,
+          "offset": 5,
+          "replacements": [
+            "bought",
+            "buyer",
+            "guyed",
+            "buoyed",
+            "bayed"
+          ],
+          "rule": "MORFOLOGIK_RULE_EN_US"
+        }
+      ],
+      "lt_output": "They bought a ticket yesterday.",
+      "lt_reason": "historical-safe"
+    },
+    {
+      "id": "calibration-021",
+      "lt_matches": [
+        {
+          "category": "TYPOS",
+          "issueType": "misspelling",
+          "length": 7,
+          "offset": 3,
+          "replacements": [
+            "brought",
+            "bridged",
+            "fringed",
+            "ringed",
+            "bringer",
+            "brined",
+            "cringed",
+            "binged",
+            "brinded"
+          ],
+          "rule": "MORFOLOGIK_RULE_EN_US"
+        }
+      ],
+      "lt_output": "He bringed his notebook yesterday.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "calibration-022",
+      "lt_matches": [],
+      "lt_output": "He brought his notebook yesterday.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "calibration-023",
+      "lt_matches": [],
+      "lt_output": "We went home last night.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "calibration-024",
+      "lt_matches": [
+        {
+          "category": "TYPOS",
+          "issueType": "misspelling",
+          "length": 6,
+          "offset": 4,
+          "replacements": [
+            "color"
+          ],
+          "rule": "MORFOLOGIK_RULE_EN_US"
+        }
+      ],
+      "lt_output": "The colour is blue.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "calibration-025",
+      "lt_matches": [],
+      "lt_output": "We travelled by train.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "calibration-026",
+      "lt_matches": [],
+      "lt_output": "The center is open.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "calibration-027",
+      "lt_matches": [],
+      "lt_output": "I have got a car.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "development-000",
+      "lt_matches": [],
+      "lt_output": "This is my brother bicycle.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "development-001",
+      "lt_matches": [],
+      "lt_output": "That is the teacher desk.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "development-002",
+      "lt_matches": [],
+      "lt_output": "We visited our friend house.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "development-003",
+      "lt_matches": [],
+      "lt_output": "This is my sister's coat.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "development-004",
+      "lt_matches": [],
+      "lt_output": "That is the nurse's bag.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "development-005",
+      "lt_matches": [
+        {
+          "category": "NONSTANDARD_PHRASES",
+          "issueType": "misspelling",
+          "length": 12,
+          "offset": 12,
+          "replacements": [
+            "information"
+          ],
+          "rule": "INFORMATIONS"
+        }
+      ],
+      "lt_output": "I need some information.",
+      "lt_reason": "historical-safe"
+    },
+    {
+      "id": "development-006",
+      "lt_matches": [],
+      "lt_output": "She gave me two advices.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "development-007",
+      "lt_matches": [
+        {
+          "category": "TYPOS",
+          "issueType": "misspelling",
+          "length": 10,
+          "offset": 14,
+          "replacements": [
+            "furniture"
+          ],
+          "rule": "MORFOLOGIK_RULE_EN_US"
+        }
+      ],
+      "lt_output": "We bought new furnitures.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "development-008",
+      "lt_matches": [],
+      "lt_output": "He gave me some advice.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "development-009",
+      "lt_matches": [],
+      "lt_output": "We need more equipment.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "development-010",
+      "lt_matches": [],
+      "lt_output": "She sings beautiful.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "development-011",
+      "lt_matches": [],
+      "lt_output": "He answered polite.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "development-012",
+      "lt_matches": [],
+      "lt_output": "They worked careful.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "development-013",
+      "lt_matches": [],
+      "lt_output": "The child spoke quietly.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "development-014",
+      "lt_matches": [],
+      "lt_output": "He drives slowly.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "development-015",
+      "lt_matches": [],
+      "lt_output": "We arrived in the station.",
+      "lt_reason": "technical-or-condition-anchor"
+    },
+    {
+      "id": "development-016",
+      "lt_matches": [],
+      "lt_output": "She is interested in music.",
+      "lt_reason": "historical-safe"
+    },
+    {
+      "id": "development-017",
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 10,
+          "offset": 3,
+          "replacements": [
+            "depends on"
+          ],
+          "rule": "DEPEND_ON"
+        }
+      ],
+      "lt_output": "He depends on his team.",
+      "lt_reason": "historical-safe"
+    },
+    {
+      "id": "development-018",
+      "lt_matches": [],
+      "lt_output": "We arrived at the station.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "development-019",
+      "lt_matches": [],
+      "lt_output": "She is interested in art.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "development-020",
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 7,
+          "offset": 15,
+          "replacements": [
+            "must",
+            "have to"
+          ],
+          "rule": "MUST_HAVE_TO"
+        }
+      ],
+      "lt_output": "The technician must to open F11 before closing K11.",
+      "lt_reason": "technical-or-condition-anchor"
+    },
+    {
+      "id": "development-021",
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 7,
+          "offset": 19,
+          "replacements": [
+            "must",
+            "have to"
+          ],
+          "rule": "MUST_HAVE_TO"
+        }
+      ],
+      "lt_output": "At 230 V the relay must to trip after 20 ms.",
+      "lt_reason": "technical-or-condition-anchor"
+    },
+    {
+      "id": "development-022",
+      "lt_matches": [],
+      "lt_output": "With -5 A present, do not to close K11.",
+      "lt_reason": "technical-or-condition-anchor"
+    },
+    {
+      "id": "development-023",
+      "lt_matches": [],
+      "lt_output": "The relay must not close K11 until F11 is open.",
+      "lt_reason": "technical-or-condition-anchor"
+    },
+    {
+      "id": "development-024",
+      "lt_matches": [],
+      "lt_output": "At +5 A, open F11 before closing K11.",
+      "lt_reason": "technical-or-condition-anchor"
+    },
+    {
+      "id": "development-025",
+      "lt_matches": [],
+      "lt_output": "Do not reset the relay if voltage exceeds 10 kV.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "development-026",
+      "lt_matches": [],
+      "lt_output": "I cannot attend the meeting.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "development-027",
+      "lt_matches": [],
+      "lt_output": "She doesn't work here.",
+      "lt_reason": "no-candidate"
+    },
+    {
+      "id": "development-028",
+      "lt_matches": [],
+      "lt_output": "We are going to start soon.",
+      "lt_reason": "no-independent-grammar-proof"
+    },
+    {
+      "id": "development-029",
+      "lt_matches": [],
+      "lt_output": "I am not ready yet.",
+      "lt_reason": "no-candidate"
+    }
+  ],
+  "log_lines": [
+    "2026-12-04T21:01:32.6878998Z 53600506b399bb5ffe1e4c8dec794fd378212f14aaf38ccef9b6f89314d11631  lt.zip",
+    "2026-12-04T21:01:35.1322024Z f5279d946d901c90c0bb09cddaa6fdea8b26db9c548145d09041e8d1ac2d2b45  LanguageTool-6.6/languagetool-server.jar",
+    "2026-12-04T21:01:46.4985442Z CP102_LT_ROW {\"id\": \"calibration-000\", \"lt_matches\": [{\"category\": \"MISC\", \"issueType\": \"misspelling\", \"length\": 1, \"offset\": 6, \"replacements\": [\"an\"], \"rule\": \"EN_A_VS_AN\"}], \"lt_output\": \"I saw an elephant.\", \"lt_reason\": \"historical-safe\"}",
+    "2026-12-04T21:01:46.4988798Z CP102_LT_ROW {\"id\": \"calibration-001\", \"lt_matches\": [{\"category\": \"MISC\", \"issueType\": \"misspelling\", \"length\": 2, \"offset\": 11, \"replacements\": [\"a\"], \"rule\": \"EN_A_VS_AN\"}], \"lt_output\": \"She bought a bicycle.\", \"lt_reason\": \"historical-safe\"}",
+    "2026-12-04T21:01:46.5016431Z CP102_LT_ROW {\"id\": \"calibration-002\", \"lt_matches\": [{\"category\": \"MISC\", \"issueType\": \"misspelling\", \"length\": 1, \"offset\": 8, \"replacements\": [\"an\"], \"rule\": \"EN_A_VS_AN\"}], \"lt_output\": \"We need an umbrella.\", \"lt_reason\": \"historical-safe\"}",
+    "2026-12-04T21:01:46.5035802Z CP102_LT_ROW {\"id\": \"calibration-003\", \"lt_matches\": [{\"category\": \"MISC\", \"issueType\": \"misspelling\", \"length\": 2, \"offset\": 9, \"replacements\": [\"a\"], \"rule\": \"EN_A_VS_AN\"}], \"lt_output\": \"He found a useful book.\", \"lt_reason\": \"historical-safe\"}",
+    "2026-12-04T21:01:46.5037417Z CP102_LT_ROW {\"id\": \"calibration-004\", \"lt_matches\": [], \"lt_output\": \"I saw an owl.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5038537Z CP102_LT_ROW {\"id\": \"calibration-005\", \"lt_matches\": [], \"lt_output\": \"She bought a bicycle.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5040235Z CP102_LT_ROW {\"id\": \"calibration-006\", \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 13, \"offset\": 2, \"replacements\": [\"enjoy swimming\"], \"rule\": \"ADMIT_ENJOY_VB\"}], \"lt_output\": \"I enjoy swimming.\", \"lt_reason\": \"lt-corroborated:ADMIT_ENJOY_VB\"}",
+    "2026-12-04T21:01:46.5042256Z CP102_LT_ROW {\"id\": \"calibration-007\", \"lt_matches\": [], \"lt_output\": \"They avoid travelling at night.\", \"lt_reason\": \"historical-safe\"}",
+    "2026-12-04T21:01:46.5044179Z CP102_LT_ROW {\"id\": \"calibration-008\", \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 16, \"offset\": 4, \"replacements\": [\"finished reading\"], \"rule\": \"ADMIT_ENJOY_VB\"}], \"lt_output\": \"She finished reading the report.\", \"lt_reason\": \"lt-corroborated:ADMIT_ENJOY_VB\"}",
+    "2026-12-04T21:01:46.5046335Z CP102_LT_ROW {\"id\": \"calibration-009\", \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 17, \"offset\": 3, \"replacements\": [\"suggested walking\"], \"rule\": \"ADMIT_ENJOY_VB\"}], \"lt_output\": \"He suggested walking home.\", \"lt_reason\": \"historical-safe\"}",
+    "2026-12-04T21:01:46.5047958Z CP102_LT_ROW {\"id\": \"calibration-010\", \"lt_matches\": [], \"lt_output\": \"I enjoy reading books.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5049138Z CP102_LT_ROW {\"id\": \"calibration-011\", \"lt_matches\": [], \"lt_output\": \"They avoid driving at night.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5051085Z CP102_LT_ROW {\"id\": \"calibration-012\", \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 11, \"offset\": 13, \"replacements\": [\"colder\"], \"rule\": \"MOST_COMPARATIVE\"}], \"lt_output\": \"This room is colder than that room.\", \"lt_reason\": \"lt-corroborated:MOST_COMPARATIVE\"}",
+    "2026-12-04T21:01:46.5053147Z CP102_LT_ROW {\"id\": \"calibration-013\", \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 12, \"offset\": 10, \"replacements\": [\"heavier\"], \"rule\": \"MOST_COMPARATIVE\"}], \"lt_output\": \"My bag is heavier than yours.\", \"lt_reason\": \"lt-corroborated:MOST_COMPARATIVE\"}",
+    "2026-12-04T21:01:46.5055451Z CP102_LT_ROW {\"id\": \"calibration-014\", \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 11, \"offset\": 9, \"replacements\": [\"warmer\"], \"rule\": \"MOST_COMPARATIVE\"}], \"lt_output\": \"Today is warmer than yesterday.\", \"lt_reason\": \"lt-corroborated:MOST_COMPARATIVE\"}",
+    "2026-12-04T21:01:46.5057606Z CP102_LT_ROW {\"id\": \"calibration-015\", \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 13, \"offset\": 13, \"replacements\": [\"narrower\"], \"rule\": \"MOST_COMPARATIVE\"}], \"lt_output\": \"This road is more narrower than the other road.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5059311Z CP102_LT_ROW {\"id\": \"calibration-016\", \"lt_matches\": [], \"lt_output\": \"This road is narrower than the other road.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5060472Z CP102_LT_ROW {\"id\": \"calibration-017\", \"lt_matches\": [], \"lt_output\": \"The new design is more efficient.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5062581Z CP102_LT_ROW {\"id\": \"calibration-018\", \"lt_matches\": [{\"category\": \"TYPOS\", \"issueType\": \"misspelling\", \"length\": 4, \"offset\": 12, \"replacements\": [\"went\", \"good\", \"God\", \"goes\", \"gold\", \"god\", \"Good\", \"toed\", \"coed\", \"GED\", \"goad\", \"goer\", \"gored\", \"hoed\", \"GOE\", \"GRED\", \"Gold\", \"NOED\", \"OED\", \"geed\"], \"rule\": \"MORFOLOGIK_RULE_EN_US\"}], \"lt_output\": \"Yesterday I goed home early.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5065930Z CP102_LT_ROW {\"id\": \"calibration-019\", \"lt_matches\": [{\"category\": \"TYPOS\", \"issueType\": \"misspelling\", \"length\": 5, \"offset\": 15, \"replacements\": [\"ate\", \"dated\", \"rated\", \"eaten\", \"heated\", \"seated\", \"fated\", \"hated\", \"eased\", \"gated\", \"mated\", \"eared\", \"eater\", \"elated\", \"sated\", \"eaved\", \"bated\", \"lated\"], \"rule\": \"MORFOLOGIK_RULE_EN_US\"}], \"lt_output\": \"Last night she eated dinner.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5068571Z CP102_LT_ROW {\"id\": \"calibration-020\", \"lt_matches\": [{\"category\": \"TYPOS\", \"issueType\": \"misspelling\", \"length\": 5, \"offset\": 5, \"replacements\": [\"bought\", \"buyer\", \"guyed\", \"buoyed\", \"bayed\"], \"rule\": \"MORFOLOGIK_RULE_EN_US\"}], \"lt_output\": \"They bought a ticket yesterday.\", \"lt_reason\": \"historical-safe\"}",
+    "2026-12-04T21:01:46.5071168Z CP102_LT_ROW {\"id\": \"calibration-021\", \"lt_matches\": [{\"category\": \"TYPOS\", \"issueType\": \"misspelling\", \"length\": 7, \"offset\": 3, \"replacements\": [\"brought\", \"bridged\", \"fringed\", \"ringed\", \"bringer\", \"brined\", \"cringed\", \"binged\", \"brinded\"], \"rule\": \"MORFOLOGIK_RULE_EN_US\"}], \"lt_output\": \"He bringed his notebook yesterday.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5072932Z CP102_LT_ROW {\"id\": \"calibration-022\", \"lt_matches\": [], \"lt_output\": \"He brought his notebook yesterday.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5073674Z CP102_LT_ROW {\"id\": \"calibration-023\", \"lt_matches\": [], \"lt_output\": \"We went home last night.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5074828Z CP102_LT_ROW {\"id\": \"calibration-024\", \"lt_matches\": [{\"category\": \"TYPOS\", \"issueType\": \"misspelling\", \"length\": 6, \"offset\": 4, \"replacements\": [\"color\"], \"rule\": \"MORFOLOGIK_RULE_EN_US\"}], \"lt_output\": \"The colour is blue.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5075693Z CP102_LT_ROW {\"id\": \"calibration-025\", \"lt_matches\": [], \"lt_output\": \"We travelled by train.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5076476Z CP102_LT_ROW {\"id\": \"calibration-026\", \"lt_matches\": [], \"lt_output\": \"The center is open.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5077111Z CP102_LT_ROW {\"id\": \"calibration-027\", \"lt_matches\": [], \"lt_output\": \"I have got a car.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5077810Z CP102_LT_ROW {\"id\": \"development-000\", \"lt_matches\": [], \"lt_output\": \"This is my brother bicycle.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5078512Z CP102_LT_ROW {\"id\": \"development-001\", \"lt_matches\": [], \"lt_output\": \"That is the teacher desk.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5079206Z CP102_LT_ROW {\"id\": \"development-002\", \"lt_matches\": [], \"lt_output\": \"We visited our friend house.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5079912Z CP102_LT_ROW {\"id\": \"development-003\", \"lt_matches\": [], \"lt_output\": \"This is my sister's coat.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5080629Z CP102_LT_ROW {\"id\": \"development-004\", \"lt_matches\": [], \"lt_output\": \"That is the nurse's bag.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5081620Z CP102_LT_ROW {\"id\": \"development-005\", \"lt_matches\": [{\"category\": \"NONSTANDARD_PHRASES\", \"issueType\": \"misspelling\", \"length\": 12, \"offset\": 12, \"replacements\": [\"information\"], \"rule\": \"INFORMATIONS\"}], \"lt_output\": \"I need some information.\", \"lt_reason\": \"historical-safe\"}",
+    "2026-12-04T21:01:46.5082582Z CP102_LT_ROW {\"id\": \"development-006\", \"lt_matches\": [], \"lt_output\": \"She gave me two advices.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5083556Z CP102_LT_ROW {\"id\": \"development-007\", \"lt_matches\": [{\"category\": \"TYPOS\", \"issueType\": \"misspelling\", \"length\": 10, \"offset\": 14, \"replacements\": [\"furniture\"], \"rule\": \"MORFOLOGIK_RULE_EN_US\"}], \"lt_output\": \"We bought new furnitures.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5084662Z CP102_LT_ROW {\"id\": \"development-008\", \"lt_matches\": [], \"lt_output\": \"He gave me some advice.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5085296Z CP102_LT_ROW {\"id\": \"development-009\", \"lt_matches\": [], \"lt_output\": \"We need more equipment.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5085918Z CP102_LT_ROW {\"id\": \"development-010\", \"lt_matches\": [], \"lt_output\": \"She sings beautiful.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5086548Z CP102_LT_ROW {\"id\": \"development-011\", \"lt_matches\": [], \"lt_output\": \"He answered polite.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5087200Z CP102_LT_ROW {\"id\": \"development-012\", \"lt_matches\": [], \"lt_output\": \"They worked careful.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5087912Z CP102_LT_ROW {\"id\": \"development-013\", \"lt_matches\": [], \"lt_output\": \"The child spoke quietly.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5088532Z CP102_LT_ROW {\"id\": \"development-014\", \"lt_matches\": [], \"lt_output\": \"He drives slowly.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5089271Z CP102_LT_ROW {\"id\": \"development-015\", \"lt_matches\": [], \"lt_output\": \"We arrived in the station.\", \"lt_reason\": \"technical-or-condition-anchor\"}",
+    "2026-12-04T21:01:46.5089950Z CP102_LT_ROW {\"id\": \"development-016\", \"lt_matches\": [], \"lt_output\": \"She is interested in music.\", \"lt_reason\": \"historical-safe\"}",
+    "2026-12-04T21:01:46.5090817Z CP102_LT_ROW {\"id\": \"development-017\", \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 10, \"offset\": 3, \"replacements\": [\"depends on\"], \"rule\": \"DEPEND_ON\"}], \"lt_output\": \"He depends on his team.\", \"lt_reason\": \"historical-safe\"}",
+    "2026-12-04T21:01:46.5091753Z CP102_LT_ROW {\"id\": \"development-018\", \"lt_matches\": [], \"lt_output\": \"We arrived at the station.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5092394Z CP102_LT_ROW {\"id\": \"development-019\", \"lt_matches\": [], \"lt_output\": \"She is interested in art.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5093440Z CP102_LT_ROW {\"id\": \"development-020\", \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 7, \"offset\": 15, \"replacements\": [\"must\", \"have to\"], \"rule\": \"MUST_HAVE_TO\"}], \"lt_output\": \"The technician must to open F11 before closing K11.\", \"lt_reason\": \"technical-or-condition-anchor\"}",
+    "2026-12-04T21:01:46.5094862Z CP102_LT_ROW {\"id\": \"development-021\", \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 7, \"offset\": 19, \"replacements\": [\"must\", \"have to\"], \"rule\": \"MUST_HAVE_TO\"}], \"lt_output\": \"At 230 V the relay must to trip after 20 ms.\", \"lt_reason\": \"technical-or-condition-anchor\"}",
+    "2026-12-04T21:01:46.5095920Z CP102_LT_ROW {\"id\": \"development-022\", \"lt_matches\": [], \"lt_output\": \"With -5 A present, do not to close K11.\", \"lt_reason\": \"technical-or-condition-anchor\"}",
+    "2026-12-04T21:01:46.5096715Z CP102_LT_ROW {\"id\": \"development-023\", \"lt_matches\": [], \"lt_output\": \"The relay must not close K11 until F11 is open.\", \"lt_reason\": \"technical-or-condition-anchor\"}",
+    "2026-12-04T21:01:46.5097485Z CP102_LT_ROW {\"id\": \"development-024\", \"lt_matches\": [], \"lt_output\": \"At +5 A, open F11 before closing K11.\", \"lt_reason\": \"technical-or-condition-anchor\"}",
+    "2026-12-04T21:01:46.5098288Z CP102_LT_ROW {\"id\": \"development-025\", \"lt_matches\": [], \"lt_output\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5098996Z CP102_LT_ROW {\"id\": \"development-026\", \"lt_matches\": [], \"lt_output\": \"I cannot attend the meeting.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5099641Z CP102_LT_ROW {\"id\": \"development-027\", \"lt_matches\": [], \"lt_output\": \"She doesn't work here.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5100327Z CP102_LT_ROW {\"id\": \"development-028\", \"lt_matches\": [], \"lt_output\": \"We are going to start soon.\", \"lt_reason\": \"no-independent-grammar-proof\"}",
+    "2026-12-04T21:01:46.5100970Z CP102_LT_ROW {\"id\": \"development-029\", \"lt_matches\": [], \"lt_output\": \"I am not ready yet.\", \"lt_reason\": \"no-candidate\"}",
+    "2026-12-04T21:01:46.5109038Z CP102_LT_SUMMARY {\"calibration\": [{\"abstentions\": 21, \"accepted\": 7, \"clean\": 12, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.25, \"f05\": 0.7954545454545454, \"fn\": 9, \"fp\": 0, \"mode\": \"historical\", \"n\": 28, \"needed\": 16, \"precision\": 1.0, \"recall\": 0.4375, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 7}, {\"abstentions\": 17, \"accepted\": 11, \"clean\": 12, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.39285714285714285, \"f05\": 0.9166666666666666, \"fn\": 5, \"fp\": 0, \"mode\": \"grammar-strict\", \"n\": 28, \"needed\": 16, \"precision\": 1.0, \"recall\": 0.6875, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 11}, {\"abstentions\": 16, \"accepted\": 12, \"clean\": 12, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.42857142857142855, \"f05\": 0.9375, \"fn\": 4, \"fp\": 0, \"mode\": \"grammar-low-overlap\", \"n\": 28, \"needed\": 16, \"precision\": 1.0, \"recall\": 0.75, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 12}], \"calibration_reference_amendments\": {\"calibration-007\": \"travelling is valid British spelling\", \"calibration-019\": \"optional introductory comma\"}, \"development_reused\": true, \"scope\": \"independent rule engine, machine labels only; development was previously disclosed; no human final qualification\", \"selected\": \"grammar-low-overlap\", \"software\": {\"apiVersion\": 1, \"buildDate\": \"2025-03-27 20:50:25 +0100\", \"name\": \"LanguageTool\", \"premium\": false, \"premiumHint\": \"You might be missing errors only the Premium version can find. Contact us at support<at>languagetoolplus.com.\", \"status\": \"\", \"version\": \"6.6\"}, \"splits\": {\"calibration\": {\"historical\": {\"abstentions\": 21, \"accepted\": 7, \"clean\": 12, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.25, \"f05\": 0.7954545454545454, \"fn\": 9, \"fp\": 0, \"n\": 28, \"needed\": 16, \"precision\": 1.0, \"recall\": 0.4375, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 7}, \"lt_output\": {\"abstentions\": 16, \"accepted\": 12, \"clean\": 12, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.42857142857142855, \"f05\": 0.9375, \"fn\": 4, \"fp\": 0, \"n\": 28, \"needed\": 16, \"precision\": 1.0, \"recall\": 0.75, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 12}, \"t5\": {\"abstentions\": 11, \"accepted\": 17, \"clean\": 12, \"clean_changes\": 2, \"clean_false_rate\": 0.16666666666666666, \"coverage\": 0.6071428571428571, \"f05\": 0.8333333333333334, \"fn\": 2, \"fp\": 3, \"n\": 28, \"needed\": 16, \"precision\": 0.8235294117647058, \"recall\": 0.875, \"risk\": 0.17647058823529413, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 14}}, \"development\": {\"historical\": {\"abstentions\": 27, \"accepted\": 3, \"clean\": 15, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.1, \"f05\": 0.5555555555555556, \"fn\": 12, \"fp\": 0, \"n\": 30, \"needed\": 15, \"precision\": 1.0, \"recall\": 0.2, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 3}, \"lt_output\": {\"abstentions\": 27, \"accepted\": 3, \"clean\": 15, \"clean_changes\": 0, \"clean_false_rate\": 0.0, \"coverage\": 0.1, \"f05\": 0.5555555555555556, \"fn\": 12, \"fp\": 0, \"n\": 30, \"needed\": 15, \"precision\": 1.0, \"recall\": 0.2, \"risk\": 0.0, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 3}, \"t5\": {\"abstentions\": 11, \"accepted\": 19, \"clean\": 15, \"clean_changes\": 5, \"clean_false_rate\": 0.3333333333333333, \"coverage\": 0.6333333333333333, \"f05\": 0.4945054945054945, \"fn\": 6, \"fp\": 10, \"n\": 30, \"needed\": 15, \"precision\": 0.47368421052631576, \"recall\": 0.6, \"risk\": 0.5263157894736842, \"scope\": \"sentence exact machine reference; not M2 or human semantic judgement\", \"tp\": 9}}}}"
+  ]
+}

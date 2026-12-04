@@ -1,0 +1,2296 @@
+{
+  "run": 47429962417,
+  "job": 145380335016,
+  "source_commit": "c91dc216d2b7bd8b9e2ac6fe0942731135568f70",
+  "rows": [
+    {
+      "beam_checked": "I saw an elephant.",
+      "cp102": "I saw an elephant.",
+      "document_id": "cp102-calibration-000",
+      "family": "article",
+      "id": "calibration-000",
+      "pool": [
+        "I saw an elephant.",
+        "I saw the elephant.",
+        "I saw a elephant."
+      ],
+      "pool_checked": "I saw an elephant.",
+      "references": [
+        "I saw an elephant."
+      ],
+      "source": "I saw a elephant.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "I saw an elephant.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "I saw an elephant.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "I saw an elephant."
+    },
+    {
+      "beam_checked": "She bought a bicycle.",
+      "cp102": "She bought a bicycle.",
+      "document_id": "cp102-calibration-001",
+      "family": "article",
+      "id": "calibration-001",
+      "pool": [
+        "She bought a bicycle.",
+        "She bought bicycles.",
+        "She bought a bike."
+      ],
+      "pool_checked": "She bought a bicycle.",
+      "references": [
+        "She bought a bicycle."
+      ],
+      "source": "She bought an bicycle.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "She bought a bicycle.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "She bought a bicycle.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "She bought a bicycle."
+    },
+    {
+      "beam_checked": "We need an umbrella.",
+      "cp102": "We need an umbrella.",
+      "document_id": "cp102-calibration-002",
+      "family": "article",
+      "id": "calibration-002",
+      "pool": [
+        "We need an umbrella.",
+        "We need umbrellas.",
+        "We need a umbrella."
+      ],
+      "pool_checked": "We need an umbrella.",
+      "references": [
+        "We need an umbrella."
+      ],
+      "source": "We need a umbrella.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "We need an umbrella.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "We need an umbrella.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "We need an umbrella."
+    },
+    {
+      "beam_checked": "He found a useful book.",
+      "cp102": "He found a useful book.",
+      "document_id": "cp102-calibration-003",
+      "family": "article",
+      "id": "calibration-003",
+      "pool": [
+        "He found a useful book.",
+        "He found useful books.",
+        "He found useful book."
+      ],
+      "pool_checked": "He found a useful book.",
+      "references": [
+        "He found a useful book."
+      ],
+      "source": "He found an useful book.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "He found a useful book.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "He found a useful book.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "He found a useful book."
+    },
+    {
+      "beam_checked": "I saw an owl.",
+      "cp102": "I saw an owl.",
+      "document_id": "cp102-calibration-004",
+      "family": "article",
+      "id": "calibration-004",
+      "pool": [
+        "I saw a owl.",
+        "I saw the owl.",
+        "I saw an owl."
+      ],
+      "pool_checked": "I saw an owl.",
+      "references": [
+        "I saw an owl."
+      ],
+      "source": "I saw an owl.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "I saw an owl.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "I saw an owl.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "I saw a owl."
+    },
+    {
+      "beam_checked": "She bought a bicycle.",
+      "cp102": "She bought a bicycle.",
+      "document_id": "cp102-calibration-005",
+      "family": "article",
+      "id": "calibration-005",
+      "pool": [
+        "She bought a bicycle.",
+        "So she bought a bicycle.",
+        "But she bought a bicycle."
+      ],
+      "pool_checked": "She bought a bicycle.",
+      "references": [
+        "She bought a bicycle."
+      ],
+      "source": "She bought a bicycle.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "She bought a bicycle.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "She bought a bicycle.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "She bought a bicycle."
+    },
+    {
+      "beam_checked": "I enjoy swimming.",
+      "cp102": "I enjoy swimming.",
+      "document_id": "cp102-calibration-006",
+      "family": "gerund",
+      "id": "calibration-006",
+      "pool": [
+        "I enjoy swimming.",
+        "So I enjoy swimming.",
+        "I enjoyed swimming."
+      ],
+      "pool_checked": "I enjoy swimming.",
+      "references": [
+        "I enjoy swimming."
+      ],
+      "source": "I enjoy to swim.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "I enjoy swimming.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "I enjoy swimming.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "I enjoy swimming."
+    },
+    {
+      "beam_checked": "They avoid travelling at night.",
+      "cp102": "They avoid travelling at night.",
+      "document_id": "cp102-calibration-007",
+      "family": "gerund",
+      "id": "calibration-007",
+      "pool": [
+        "They avoid travelling at night.",
+        "They avoid traveling at night.",
+        "They avoid going to travel at night."
+      ],
+      "pool_checked": "They avoid travelling at night.",
+      "references": [
+        "They avoid traveling at night.",
+        "They avoid travelling at night."
+      ],
+      "source": "They avoid to travel at night.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "They avoid travelling at night.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "They avoid travelling at night.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "They avoid travelling at night."
+    },
+    {
+      "beam_checked": "She finished reading the report.",
+      "cp102": "She finished reading the report.",
+      "document_id": "cp102-calibration-008",
+      "family": "gerund",
+      "id": "calibration-008",
+      "pool": [
+        "She finished reading the report.",
+        "She finished reading a report.",
+        "She finished reading the newspaper."
+      ],
+      "pool_checked": "She finished reading the report.",
+      "references": [
+        "She finished reading the report."
+      ],
+      "source": "She finished to read the report.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "She finished reading the report.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "She finished reading the report.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "She finished reading the report."
+    },
+    {
+      "beam_checked": "He suggested walking home.",
+      "cp102": "He suggested walking home.",
+      "document_id": "cp102-calibration-009",
+      "family": "gerund",
+      "id": "calibration-009",
+      "pool": [
+        "He suggested walking home.",
+        "He suggested I walk home.",
+        "He suggested walking to the home."
+      ],
+      "pool_checked": "He suggested walking home.",
+      "references": [
+        "He suggested walking home."
+      ],
+      "source": "He suggested to walk home.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "He suggested walking home.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "He suggested walking home.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "He suggested walking home."
+    },
+    {
+      "beam_checked": "I enjoy reading books.",
+      "cp102": "I enjoy reading books.",
+      "document_id": "cp102-calibration-010",
+      "family": "gerund",
+      "id": "calibration-010",
+      "pool": [
+        "I enjoy reading the books.",
+        "I enjoy reading books.",
+        "And I enjoy reading books."
+      ],
+      "pool_checked": "I enjoy reading books.",
+      "references": [
+        "I enjoy reading books."
+      ],
+      "source": "I enjoy reading books.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "I enjoy reading books.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "I enjoy reading books.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "I enjoy reading the books."
+    },
+    {
+      "beam_checked": "They avoid driving at night.",
+      "cp102": "They avoid driving at night.",
+      "document_id": "cp102-calibration-011",
+      "family": "gerund",
+      "id": "calibration-011",
+      "pool": [
+        "They avoid driving at night.",
+        "They avoided driving at night.",
+        "They avoid driving at the night."
+      ],
+      "pool_checked": "They avoid driving at night.",
+      "references": [
+        "They avoid driving at night."
+      ],
+      "source": "They avoid driving at night.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "They avoid driving at night.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "They avoid driving at night.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "They avoid driving at night."
+    },
+    {
+      "beam_checked": "This room is colder than that room.",
+      "cp102": "This room is colder than that room.",
+      "document_id": "cp102-calibration-012",
+      "family": "comparison",
+      "id": "calibration-012",
+      "pool": [
+        "This room is colder than that room.",
+        "This room is more colder than that room.",
+        "This room is cooler than that room."
+      ],
+      "pool_checked": "This room is colder than that room.",
+      "references": [
+        "This room is colder than that room."
+      ],
+      "source": "This room is more colder than that room.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "This room is colder than that room.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "This room is colder than that room.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "This room is colder than that room."
+    },
+    {
+      "beam_checked": "My bag is heavier than yours.",
+      "cp102": "My bag is heavier than yours.",
+      "document_id": "cp102-calibration-013",
+      "family": "comparison",
+      "id": "calibration-013",
+      "pool": [
+        "My bag is heavier than yours.",
+        "My bag is more heavier than yours.",
+        "My bag is heavier than yours .."
+      ],
+      "pool_checked": "My bag is heavier than yours.",
+      "references": [
+        "My bag is heavier than yours."
+      ],
+      "source": "My bag is more heavier than yours.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "My bag is heavier than yours.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "My bag is heavier than yours.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "My bag is heavier than yours."
+    },
+    {
+      "beam_checked": "Today is warmer than yesterday.",
+      "cp102": "Today is warmer than yesterday.",
+      "document_id": "cp102-calibration-014",
+      "family": "comparison",
+      "id": "calibration-014",
+      "pool": [
+        "Today is warmer than yesterday.",
+        "Today, it is warmer than yesterday.",
+        "Today it is warmer than yesterday."
+      ],
+      "pool_checked": "Today is warmer than yesterday.",
+      "references": [
+        "Today is warmer than yesterday."
+      ],
+      "source": "Today is more warmer than yesterday.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "Today is warmer than yesterday.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "Today is warmer than yesterday.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "Today is warmer than yesterday."
+    },
+    {
+      "beam_checked": "This road is narrower than the other road.",
+      "cp102": "This road is narrower than the other road.",
+      "document_id": "cp102-calibration-015",
+      "family": "comparison",
+      "id": "calibration-015",
+      "pool": [
+        "This road is more narrower than the other road.",
+        "This road is narrower than the other road.",
+        "This road is more narrow than the other road."
+      ],
+      "pool_checked": "This road is narrower than the other road.",
+      "references": [
+        "This road is narrower than the other road."
+      ],
+      "source": "This road is more narrower than the other road.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "This road is narrower than the other road.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "This road is narrower than the other road.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "This road is more narrower than the other road."
+    },
+    {
+      "beam_checked": "This road is narrower than the other road.",
+      "cp102": "This road is narrower than the other road.",
+      "document_id": "cp102-calibration-016",
+      "family": "comparison",
+      "id": "calibration-016",
+      "pool": [
+        "This road is narrower than the other road.",
+        "This road is narrower than on the other road.",
+        "This road is narrower than other roads."
+      ],
+      "pool_checked": "This road is narrower than the other road.",
+      "references": [
+        "This road is narrower than the other road."
+      ],
+      "source": "This road is narrower than the other road.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "This road is narrower than the other road.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "This road is narrower than the other road.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "This road is narrower than the other road."
+    },
+    {
+      "beam_checked": "The new design is more efficient.",
+      "cp102": "The new design is more efficient.",
+      "document_id": "cp102-calibration-017",
+      "family": "comparison",
+      "id": "calibration-017",
+      "pool": [
+        "The new design is more efficient.",
+        "The new design is very efficient.",
+        "The new design is better efficient."
+      ],
+      "pool_checked": "The new design is more efficient.",
+      "references": [
+        "The new design is more efficient."
+      ],
+      "source": "The new design is more efficient.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "The new design is more efficient.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The new design is more efficient.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The new design is more efficient."
+    },
+    {
+      "beam_checked": "Yesterday I goed home early.",
+      "cp102": "Yesterday I goed home early.",
+      "document_id": "cp102-calibration-018",
+      "family": "past_morphology",
+      "id": "calibration-018",
+      "pool": [
+        "Yesterday, I got home early.",
+        "Yesterday, I went home early.",
+        "Yesterday, I stayed home early."
+      ],
+      "pool_checked": "Yesterday I goed home early.",
+      "references": [
+        "Yesterday I went home early."
+      ],
+      "source": "Yesterday I goed home early.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "Yesterday I goed home early.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "Yesterday I goed home early.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "Yesterday, I got home early."
+    },
+    {
+      "beam_checked": "Last night she eated dinner.",
+      "cp102": "Last night she eated dinner.",
+      "document_id": "cp102-calibration-019",
+      "family": "past_morphology",
+      "id": "calibration-019",
+      "pool": [
+        "Last night, she ate dinner.",
+        "Last night she ate dinner.",
+        "Last night, she had eaten dinner."
+      ],
+      "pool_checked": "Last night she eated dinner.",
+      "references": [
+        "Last night she ate dinner.",
+        "Last night, she ate dinner."
+      ],
+      "source": "Last night she eated dinner.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "Last night she eated dinner.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "Last night she eated dinner.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "Last night, she ate dinner."
+    },
+    {
+      "beam_checked": "They bought a ticket yesterday.",
+      "cp102": "They bought a ticket yesterday.",
+      "document_id": "cp102-calibration-020",
+      "family": "past_morphology",
+      "id": "calibration-020",
+      "pool": [
+        "They bought a ticket yesterday.",
+        "They bought the ticket yesterday.",
+        "They buy a ticket yesterday."
+      ],
+      "pool_checked": "They bought a ticket yesterday.",
+      "references": [
+        "They bought a ticket yesterday."
+      ],
+      "source": "They buyed a ticket yesterday.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "They bought a ticket yesterday.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "They bought a ticket yesterday.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "They bought a ticket yesterday."
+    },
+    {
+      "beam_checked": "He bringed his notebook yesterday.",
+      "cp102": "He bringed his notebook yesterday.",
+      "document_id": "cp102-calibration-021",
+      "family": "past_morphology",
+      "id": "calibration-021",
+      "pool": [
+        "He brought his notebook yesterday.",
+        "He took his notebook yesterday.",
+        "He brought him a notebook yesterday."
+      ],
+      "pool_checked": "He bringed his notebook yesterday.",
+      "references": [
+        "He brought his notebook yesterday."
+      ],
+      "source": "He bringed his notebook yesterday.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "He bringed his notebook yesterday.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "He bringed his notebook yesterday.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "He brought his notebook yesterday."
+    },
+    {
+      "beam_checked": "He brought his notebook yesterday.",
+      "cp102": "He brought his notebook yesterday.",
+      "document_id": "cp102-calibration-022",
+      "family": "past_morphology",
+      "id": "calibration-022",
+      "pool": [
+        "He brought his notebook yesterday.",
+        "He took his notebook yesterday.",
+        "He brought his notebook on the computer yesterday."
+      ],
+      "pool_checked": "He brought his notebook yesterday.",
+      "references": [
+        "He brought his notebook yesterday."
+      ],
+      "source": "He brought his notebook yesterday.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "He brought his notebook yesterday.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "He brought his notebook yesterday.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "He brought his notebook yesterday."
+    },
+    {
+      "beam_checked": "We went home last night.",
+      "cp102": "We went home last night.",
+      "document_id": "cp102-calibration-023",
+      "family": "past_morphology",
+      "id": "calibration-023",
+      "pool": [
+        "We went home last night.",
+        "We went home last night ..",
+        "We went home last night ."
+      ],
+      "pool_checked": "We went home last night.",
+      "references": [
+        "We went home last night."
+      ],
+      "source": "We went home last night.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "We went home last night.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "We went home last night.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "We went home last night."
+    },
+    {
+      "beam_checked": "The colour is blue.",
+      "cp102": "The colour is blue.",
+      "document_id": "cp102-calibration-024",
+      "family": "variant_dialect",
+      "id": "calibration-024",
+      "pool": [
+        "The colour is blue.",
+        "The color is blue.",
+        "The colours are blue."
+      ],
+      "pool_checked": "The colour is blue.",
+      "references": [
+        "The colour is blue."
+      ],
+      "source": "The colour is blue.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "The colour is blue.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The colour is blue.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The colour is blue."
+    },
+    {
+      "beam_checked": "We travelled by train.",
+      "cp102": "We travelled by train.",
+      "document_id": "cp102-calibration-025",
+      "family": "variant_dialect",
+      "id": "calibration-025",
+      "pool": [
+        "We travelled by train.",
+        "We travelled by the train.",
+        "We traveled by train."
+      ],
+      "pool_checked": "We travelled by train.",
+      "references": [
+        "We travelled by train."
+      ],
+      "source": "We travelled by train.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "We travelled by train.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "We travelled by train.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "We travelled by train."
+    },
+    {
+      "beam_checked": "The center is open.",
+      "cp102": "The center is open.",
+      "document_id": "cp102-calibration-026",
+      "family": "variant_dialect",
+      "id": "calibration-026",
+      "pool": [
+        "The center is open.",
+        "The center is open today.",
+        "The center is open now."
+      ],
+      "pool_checked": "The center is open.",
+      "references": [
+        "The center is open."
+      ],
+      "source": "The center is open.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "The center is open.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The center is open.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The center is open."
+    },
+    {
+      "beam_checked": "I have got a car.",
+      "cp102": "I have got a car.",
+      "document_id": "cp102-calibration-027",
+      "family": "variant_dialect",
+      "id": "calibration-027",
+      "pool": [
+        "I have got a car.",
+        "I got a car.",
+        "I had got a car."
+      ],
+      "pool_checked": "I have got a car.",
+      "references": [
+        "I have got a car."
+      ],
+      "source": "I have got a car.",
+      "split": "disclosed-calibration",
+      "syntax_corroborated": "I have got a car.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "I have got a car.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "I have got a car."
+    },
+    {
+      "beam_checked": "This is my brother bicycle.",
+      "cp102": "This is my brother bicycle.",
+      "document_id": "cp102-development-000",
+      "family": "possessive",
+      "id": "development-000",
+      "pool": [
+        "This is my brother's bicycle.",
+        "This is my brother, a bicycle.",
+        "This is my brother, bicycle."
+      ],
+      "pool_checked": "This is my brother bicycle.",
+      "references": [
+        "This is my brother's bicycle."
+      ],
+      "source": "This is my brother bicycle.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "This is my brother bicycle.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "This is my brother bicycle.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "This is my brother's bicycle."
+    },
+    {
+      "beam_checked": "That is the teacher desk.",
+      "cp102": "That is the teacher desk.",
+      "document_id": "cp102-development-001",
+      "family": "possessive",
+      "id": "development-001",
+      "pool": [
+        "That is the teacher's desk.",
+        "That is a teacher's desk.",
+        "That is the teacher desk."
+      ],
+      "pool_checked": "That is the teacher desk.",
+      "references": [
+        "That is the teacher's desk."
+      ],
+      "source": "That is the teacher desk.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "That is the teacher desk.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "That is the teacher desk.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "That is the teacher's desk."
+    },
+    {
+      "beam_checked": "We visited our friend house.",
+      "cp102": "We visited our friend house.",
+      "document_id": "cp102-development-002",
+      "family": "possessive",
+      "id": "development-002",
+      "pool": [
+        "We visited our friend's house.",
+        "We visited our friends' house.",
+        "We visited our friendly house."
+      ],
+      "pool_checked": "We visited our friend house.",
+      "references": [
+        "We visited our friend's house."
+      ],
+      "source": "We visited our friend house.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "We visited our friend house.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "We visited our friend house.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "We visited our friend's house."
+    },
+    {
+      "beam_checked": "This is my sister's coat.",
+      "cp102": "This is my sister's coat.",
+      "document_id": "cp102-development-003",
+      "family": "possessive",
+      "id": "development-003",
+      "pool": [
+        "This is my sister's coat.",
+        "This is my sister's coat ..",
+        "This is my sister’s coat."
+      ],
+      "pool_checked": "This is my sister's coat.",
+      "references": [
+        "This is my sister's coat."
+      ],
+      "source": "This is my sister's coat.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "This is my sister's coat.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "This is my sister's coat.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "This is my sister's coat."
+    },
+    {
+      "beam_checked": "That is the nurse's bag.",
+      "cp102": "That is the nurse's bag.",
+      "document_id": "cp102-development-004",
+      "family": "possessive",
+      "id": "development-004",
+      "pool": [
+        "That is a nurse's bag.",
+        "That is the nurse's bag.",
+        "That is the nurse bag."
+      ],
+      "pool_checked": "That is the nurse's bag.",
+      "references": [
+        "That is the nurse's bag."
+      ],
+      "source": "That is the nurse's bag.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "That is the nurse's bag.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "That is the nurse's bag.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "That is a nurse's bag."
+    },
+    {
+      "beam_checked": "I need some information.",
+      "cp102": "I need some information.",
+      "document_id": "cp102-development-005",
+      "family": "countability",
+      "id": "development-005",
+      "pool": [
+        "I need some information.",
+        "But I need some information.",
+        "But, I need some information."
+      ],
+      "pool_checked": "I need some information.",
+      "references": [
+        "I need some information."
+      ],
+      "source": "I need some informations.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "I need some information.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "I need some information.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "I need some information."
+    },
+    {
+      "beam_checked": "She gave me two advices.",
+      "cp102": "She gave me two advices.",
+      "document_id": "cp102-development-006",
+      "family": "countability",
+      "id": "development-006",
+      "pool": [
+        "She gave me two advice.",
+        "She gave me two advices.",
+        "She gave me some advice."
+      ],
+      "pool_checked": "She gave me two advices.",
+      "references": [
+        "She gave me two pieces of advice."
+      ],
+      "source": "She gave me two advices.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "She gave me two advices.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "She gave me two advices.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "She gave me two advice."
+    },
+    {
+      "beam_checked": "We bought new furnitures.",
+      "cp102": "We bought new furnitures.",
+      "document_id": "cp102-development-007",
+      "family": "countability",
+      "id": "development-007",
+      "pool": [
+        "We bought new furniture.",
+        "We bought some new furniture.",
+        "We bought a new furniture."
+      ],
+      "pool_checked": "We bought new furnitures.",
+      "references": [
+        "We bought new furniture."
+      ],
+      "source": "We bought new furnitures.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "We bought new furnitures.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "We bought new furnitures.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "We bought new furniture."
+    },
+    {
+      "beam_checked": "He gave me some advice.",
+      "cp102": "He gave me some advice.",
+      "document_id": "cp102-development-008",
+      "family": "countability",
+      "id": "development-008",
+      "pool": [
+        "He gave me some advice.",
+        "But he gave me some advice.",
+        "And he gave me some advice."
+      ],
+      "pool_checked": "He gave me some advice.",
+      "references": [
+        "He gave me some advice."
+      ],
+      "source": "He gave me some advice.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "He gave me some advice.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "He gave me some advice.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "He gave me some advice."
+    },
+    {
+      "beam_checked": "We need more equipment.",
+      "cp102": "We need more equipment.",
+      "document_id": "cp102-development-009",
+      "family": "countability",
+      "id": "development-009",
+      "pool": [
+        "We need more equipment.",
+        "We needed more equipment.",
+        "We need a lot more equipment."
+      ],
+      "pool_checked": "We need more equipment.",
+      "references": [
+        "We need more equipment."
+      ],
+      "source": "We need more equipment.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "We need more equipment.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "We need more equipment.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "We need more equipment."
+    },
+    {
+      "beam_checked": "She sings beautiful.",
+      "cp102": "She sings beautiful.",
+      "document_id": "cp102-development-010",
+      "family": "adverb",
+      "id": "development-010",
+      "pool": [
+        "She sings beautiful.",
+        "She sings a beautiful song.",
+        "She sings a beautiful melody."
+      ],
+      "pool_checked": "She sings beautiful.",
+      "references": [
+        "She sings beautifully."
+      ],
+      "source": "She sings beautiful.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "She sings beautiful.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "She sings beautiful.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "She sings beautiful."
+    },
+    {
+      "beam_checked": "He answered polite.",
+      "cp102": "He answered polite.",
+      "document_id": "cp102-development-011",
+      "family": "adverb",
+      "id": "development-011",
+      "pool": [
+        "He answered the polite.",
+        "He answered the politely.",
+        "He answered a polite."
+      ],
+      "pool_checked": "He answered polite.",
+      "references": [
+        "He answered politely."
+      ],
+      "source": "He answered polite.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "He answered polite.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "He answered polite.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "He answered the polite."
+    },
+    {
+      "beam_checked": "They worked careful.",
+      "cp102": "They worked careful.",
+      "document_id": "cp102-development-012",
+      "family": "adverb",
+      "id": "development-012",
+      "pool": [
+        "They worked carefully.",
+        "They worked very carefully.",
+        "They worked a lot of care."
+      ],
+      "pool_checked": "They worked careful.",
+      "references": [
+        "They worked carefully."
+      ],
+      "source": "They worked careful.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "They worked careful.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "They worked careful.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "They worked carefully."
+    },
+    {
+      "beam_checked": "The child spoke quietly.",
+      "cp102": "The child spoke quietly.",
+      "document_id": "cp102-development-013",
+      "family": "adverb",
+      "id": "development-013",
+      "pool": [
+        "The child spoke quietly.",
+        "The children spoke quietly.",
+        "The child said quietly."
+      ],
+      "pool_checked": "The child spoke quietly.",
+      "references": [
+        "The child spoke quietly."
+      ],
+      "source": "The child spoke quietly.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "The child spoke quietly.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The child spoke quietly.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The child spoke quietly."
+    },
+    {
+      "beam_checked": "He drives slowly.",
+      "cp102": "He drives slowly.",
+      "document_id": "cp102-development-014",
+      "family": "adverb",
+      "id": "development-014",
+      "pool": [
+        "He drives slowly.",
+        "He drives slowly ..",
+        "He drives a lot slowly."
+      ],
+      "pool_checked": "He drives slowly.",
+      "references": [
+        "He drives slowly."
+      ],
+      "source": "He drives slowly.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "He drives slowly.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "He drives slowly.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "He drives slowly."
+    },
+    {
+      "beam_checked": "We arrived in the station.",
+      "cp102": "We arrived in the station.",
+      "document_id": "cp102-development-015",
+      "family": "preposition",
+      "id": "development-015",
+      "pool": [
+        "We arrived at the station.",
+        "We arrived in the station.",
+        "We arrived at a station."
+      ],
+      "pool_checked": "We arrived in the station.",
+      "references": [
+        "We arrived at the station."
+      ],
+      "source": "We arrived in the station.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "We arrived in the station.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "We arrived in the station.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "We arrived at the station."
+    },
+    {
+      "beam_checked": "She is interested in music.",
+      "cp102": "She is interested in music.",
+      "document_id": "cp102-development-016",
+      "family": "preposition",
+      "id": "development-016",
+      "pool": [
+        "She is interested in music.",
+        "She is interested in the music.",
+        "She is very interested in music."
+      ],
+      "pool_checked": "She is interested in music.",
+      "references": [
+        "She is interested in music."
+      ],
+      "source": "She is interested on music.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "She is interested in music.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "She is interested in music.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "She is interested in music."
+    },
+    {
+      "beam_checked": "He depends on his team.",
+      "cp102": "He depends on his team.",
+      "document_id": "cp102-development-017",
+      "family": "preposition",
+      "id": "development-017",
+      "pool": [
+        "He depends on his team.",
+        "He depends on his team ..",
+        "He depends on his team ."
+      ],
+      "pool_checked": "He depends on his team.",
+      "references": [
+        "He depends on his team."
+      ],
+      "source": "He depends of his team.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "He depends on his team.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "He depends on his team.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "He depends on his team."
+    },
+    {
+      "beam_checked": "We arrived at the station.",
+      "cp102": "We arrived at the station.",
+      "document_id": "cp102-development-018",
+      "family": "preposition",
+      "id": "development-018",
+      "pool": [
+        "We arrived at the station.",
+        "We arrived at the station yesterday.",
+        "We arrived at the train station."
+      ],
+      "pool_checked": "We arrived at the station.",
+      "references": [
+        "We arrived at the station."
+      ],
+      "source": "We arrived at the station.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "We arrived at the station.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "We arrived at the station.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "We arrived at the station."
+    },
+    {
+      "beam_checked": "She is interested in art.",
+      "cp102": "She is interested in art.",
+      "document_id": "cp102-development-019",
+      "family": "preposition",
+      "id": "development-019",
+      "pool": [
+        "She is interested in art.",
+        "She is interested in the art.",
+        "She is interested in the arts."
+      ],
+      "pool_checked": "She is interested in art.",
+      "references": [
+        "She is interested in art."
+      ],
+      "source": "She is interested in art.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "She is interested in art.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "She is interested in art.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "She is interested in art."
+    },
+    {
+      "beam_checked": "The technician must open F11 before closing K11.",
+      "cp102": "The technician must open F11 before closing K11.",
+      "document_id": "cp102-development-020",
+      "family": "rza_sequence",
+      "id": "development-020",
+      "pool": [
+        "The technician must open to F 11 before closing K 11.",
+        "The technician must open the F 11 before closing K 11.",
+        "The technician must open to F 11 before closing the K 11.",
+        "The technician must open F11 before closing K11.",
+        "The technician have to open F11 before closing K11."
+      ],
+      "pool_checked": "The technician must open F11 before closing K11.",
+      "references": [
+        "The technician must open F11 before closing K11."
+      ],
+      "source": "The technician must to open F11 before closing K11.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "The technician must open F11 before closing K11.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The technician must open F11 before closing K11.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The technician must open to F 11 before closing K 11."
+    },
+    {
+      "beam_checked": "At 230 V the relay must trip after 20 ms.",
+      "cp102": "At 230 V the relay must trip after 20 ms.",
+      "document_id": "cp102-development-021",
+      "family": "rza_sequence",
+      "id": "development-021",
+      "pool": [
+        "At 230 V, the relay must travel after 20 ms.",
+        "At 230 V, the relay must trip after 20 ms.",
+        "At 230 V, the relay must go on a trip after 20 ms.",
+        "At 230 V the relay must trip after 20 ms.",
+        "At 230 V the relay have to trip after 20 ms."
+      ],
+      "pool_checked": "At 230 V the relay must trip after 20 ms.",
+      "references": [
+        "At 230 V the relay must trip after 20 ms."
+      ],
+      "source": "At 230 V the relay must to trip after 20 ms.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "At 230 V the relay must trip after 20 ms.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "At 230 V the relay must trip after 20 ms.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "At 230 V, the relay must travel after 20 ms."
+    },
+    {
+      "beam_checked": "With -5 A present, do not to close K11.",
+      "cp102": "With -5 A present, do not to close K11.",
+      "document_id": "cp102-development-022",
+      "family": "rza_sequence",
+      "id": "development-022",
+      "pool": [
+        "With -5 A present, do not close to K 11.",
+        "With 5 A present, do not close to K 11.",
+        "With -5 A present, I do not close K 11."
+      ],
+      "pool_checked": "With -5 A present, do not to close K11.",
+      "references": [
+        "With -5 A present, do not close K11."
+      ],
+      "source": "With -5 A present, do not to close K11.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "With -5 A present, do not to close K11.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "With -5 A present, do not to close K11.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "With -5 A present, do not close to K 11."
+    },
+    {
+      "beam_checked": "The relay must not close K11 until F11 is open.",
+      "cp102": "The relay must not close K11 until F11 is open.",
+      "document_id": "cp102-development-023",
+      "family": "rza_sequence",
+      "id": "development-023",
+      "pool": [
+        "The relay must not close the K 11 until F 11 is open.",
+        "The relay must not close K 11 until the F 11 is open.",
+        "The relay must not close the K 11 until the F 11 is open."
+      ],
+      "pool_checked": "The relay must not close K11 until F11 is open.",
+      "references": [
+        "The relay must not close K11 until F11 is open."
+      ],
+      "source": "The relay must not close K11 until F11 is open.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "The relay must not close K11 until F11 is open.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The relay must not close K11 until F11 is open.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The relay must not close the K 11 until F 11 is open."
+    },
+    {
+      "beam_checked": "At +5 A, open F11 before closing K11.",
+      "cp102": "At +5 A, open F11 before closing K11.",
+      "document_id": "cp102-development-024",
+      "family": "rza_sequence",
+      "id": "development-024",
+      "pool": [
+        "At 5 A, open F 11 before closing K 11.",
+        "At +5 A, open F 11 before closing K 11.",
+        "At 15 A, open F 11 before closing K 11."
+      ],
+      "pool_checked": "At +5 A, open F11 before closing K11.",
+      "references": [
+        "At +5 A, open F11 before closing K11."
+      ],
+      "source": "At +5 A, open F11 before closing K11.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "At +5 A, open F11 before closing K11.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "At +5 A, open F11 before closing K11.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "At 5 A, open F 11 before closing K 11."
+    },
+    {
+      "beam_checked": "Do not reset the relay if voltage exceeds 10 kV.",
+      "cp102": "Do not reset the relay if voltage exceeds 10 kV.",
+      "document_id": "cp102-development-025",
+      "family": "rza_sequence",
+      "id": "development-025",
+      "pool": [
+        "Do not reset the relay if the voltage exceeds 10 kV.",
+        "Do not reset the relay if the voltage exceeds 10 kg.",
+        "Do not reset the relay if the voltage exceeds 10 km."
+      ],
+      "pool_checked": "Do not reset the relay if voltage exceeds 10 kV.",
+      "references": [
+        "Do not reset the relay if voltage exceeds 10 kV."
+      ],
+      "source": "Do not reset the relay if voltage exceeds 10 kV.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "Do not reset the relay if voltage exceeds 10 kV.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "Do not reset the relay if voltage exceeds 10 kV.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "Do not reset the relay if the voltage exceeds 10 kV."
+    },
+    {
+      "beam_checked": "I cannot attend the meeting.",
+      "cp102": "I cannot attend the meeting.",
+      "document_id": "cp102-development-026",
+      "family": "variant_contraction",
+      "id": "development-026",
+      "pool": [
+        "I cannot attend the meeting.",
+        "I cannot attend a meeting.",
+        "But I cannot attend the meeting."
+      ],
+      "pool_checked": "I cannot attend the meeting.",
+      "references": [
+        "I cannot attend the meeting."
+      ],
+      "source": "I cannot attend the meeting.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "I cannot attend the meeting.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "I cannot attend the meeting.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "I cannot attend the meeting."
+    },
+    {
+      "beam_checked": "She doesn't work here.",
+      "cp102": "She doesn't work here.",
+      "document_id": "cp102-development-027",
+      "family": "variant_contraction",
+      "id": "development-027",
+      "pool": [
+        "She doesn't work here.",
+        "She does not work here.",
+        "She doesn't work here .."
+      ],
+      "pool_checked": "She doesn't work here.",
+      "references": [
+        "She doesn't work here."
+      ],
+      "source": "She doesn't work here.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "She doesn't work here.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "She doesn't work here.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "She doesn't work here."
+    },
+    {
+      "beam_checked": "We are going to start soon.",
+      "cp102": "We are going to start soon.",
+      "document_id": "cp102-development-028",
+      "family": "variant_contraction",
+      "id": "development-028",
+      "pool": [
+        "We are going to start the school soon.",
+        "We are going to start soon.",
+        "We are going to start a meeting soon."
+      ],
+      "pool_checked": "We are going to start soon.",
+      "references": [
+        "We are going to start soon."
+      ],
+      "source": "We are going to start soon.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "We are going to start soon.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "We are going to start soon.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "We are going to start the school soon."
+    },
+    {
+      "beam_checked": "I am not ready yet.",
+      "cp102": "I am not ready yet.",
+      "document_id": "cp102-development-029",
+      "family": "variant_contraction",
+      "id": "development-029",
+      "pool": [
+        "I am not ready yet.",
+        "I am not ready, yet.",
+        "I am not ready for the test yet."
+      ],
+      "pool_checked": "I am not ready yet.",
+      "references": [
+        "I am not ready yet."
+      ],
+      "source": "I am not ready yet.",
+      "split": "disclosed-development",
+      "syntax_corroborated": "I am not ready yet.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "I am not ready yet.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "I am not ready yet."
+    },
+    {
+      "beam_checked": "She invited he to the meeting.",
+      "cp102": "She invited he to the meeting.",
+      "document_id": "cp102-fresh-000",
+      "family": "pronoun_case",
+      "id": "fresh-000",
+      "pool": [
+        "She invited him to the meeting.",
+        "She invited her to the meeting.",
+        "She invited me to the meeting."
+      ],
+      "pool_checked": "She invited he to the meeting.",
+      "references": [
+        "She invited him to the meeting."
+      ],
+      "source": "She invited he to the meeting.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "She invited him to the meeting.",
+      "syntax_corroborated_reason": "object-case",
+      "syntax_independent": "She invited him to the meeting.",
+      "syntax_independent_reason": "object-case",
+      "syntax_proposals": [
+        {
+          "rule": "object-case",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/subject-and-object-pronouns",
+          "text": "She invited him to the meeting."
+        }
+      ],
+      "t5": "She invited him to the meeting."
+    },
+    {
+      "beam_checked": "They saw we outside.",
+      "cp102": "They saw we outside.",
+      "document_id": "cp102-fresh-001",
+      "family": "pronoun_case",
+      "id": "fresh-001",
+      "pool": [
+        "They saw us outside.",
+        "They saw me outside.",
+        "They saw the weather outside."
+      ],
+      "pool_checked": "They saw we outside.",
+      "references": [
+        "They saw us outside."
+      ],
+      "source": "They saw we outside.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "They saw us outside.",
+      "syntax_corroborated_reason": "object-case",
+      "syntax_independent": "They saw us outside.",
+      "syntax_independent_reason": "object-case",
+      "syntax_proposals": [
+        {
+          "rule": "object-case",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/subject-and-object-pronouns",
+          "text": "They saw us outside."
+        }
+      ],
+      "t5": "They saw us outside."
+    },
+    {
+      "beam_checked": "He gave she the keys.",
+      "cp102": "He gave she the keys.",
+      "document_id": "cp102-fresh-002",
+      "family": "pronoun_case",
+      "id": "fresh-002",
+      "pool": [
+        "He gave her keys.",
+        "He gave her the keys.",
+        "She gave her keys."
+      ],
+      "pool_checked": "He gave she the keys.",
+      "references": [
+        "He gave her the keys."
+      ],
+      "source": "He gave she the keys.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "He gave her the keys.",
+      "syntax_corroborated_reason": "object-case",
+      "syntax_independent": "He gave her the keys.",
+      "syntax_independent_reason": "object-case",
+      "syntax_proposals": [
+        {
+          "rule": "object-case",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/subject-and-object-pronouns",
+          "text": "He gave her the keys."
+        }
+      ],
+      "t5": "He gave her keys."
+    },
+    {
+      "beam_checked": "The teacher gave I a book.",
+      "cp102": "The teacher gave I a book.",
+      "document_id": "cp102-fresh-003",
+      "family": "pronoun_case",
+      "id": "fresh-003",
+      "pool": [
+        "The teacher gave me a book.",
+        "The teacher gave a book.",
+        "The teacher gave us a book."
+      ],
+      "pool_checked": "The teacher gave I a book.",
+      "references": [
+        "The teacher gave me a book."
+      ],
+      "source": "The teacher gave I a book.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "The teacher gave me a book.",
+      "syntax_corroborated_reason": "object-case",
+      "syntax_independent": "The teacher gave me a book.",
+      "syntax_independent_reason": "object-case",
+      "syntax_proposals": [
+        {
+          "rule": "object-case",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/subject-and-object-pronouns",
+          "text": "The teacher gave me a book."
+        }
+      ],
+      "t5": "The teacher gave me a book."
+    },
+    {
+      "beam_checked": "They spoke to us yesterday.",
+      "cp102": "They spoke to us yesterday.",
+      "document_id": "cp102-fresh-004",
+      "family": "pronoun_case",
+      "id": "fresh-004",
+      "pool": [
+        "They spoke to us yesterday.",
+        "They spoke to us, yesterday.",
+        "They spoke to us today."
+      ],
+      "pool_checked": "They spoke to us yesterday.",
+      "references": [
+        "They spoke to us yesterday."
+      ],
+      "source": "They spoke to us yesterday.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "They spoke to us yesterday.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "They spoke to us yesterday.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "They spoke to us yesterday."
+    },
+    {
+      "beam_checked": "It was for him.",
+      "cp102": "It was for him.",
+      "document_id": "cp102-fresh-005",
+      "family": "pronoun_case",
+      "id": "fresh-005",
+      "pool": [
+        "It was a good time for him.",
+        "It was good for him.",
+        "It was great for him."
+      ],
+      "pool_checked": "It was for him.",
+      "references": [
+        "It was for him."
+      ],
+      "source": "It was for him.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "It was for him.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "It was for him.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "It was a good time for him."
+    },
+    {
+      "beam_checked": "The woman who lives next door is a nurse.",
+      "cp102": "The woman who lives next door is a nurse.",
+      "document_id": "cp102-fresh-006",
+      "family": "relative_pronoun",
+      "id": "fresh-006",
+      "pool": [
+        "The woman who lives next door is a nurse.",
+        "The woman who lives in the next door is a nurse.",
+        "The woman, who lives next door, is a nurse."
+      ],
+      "pool_checked": "The woman who lives next door is a nurse.",
+      "references": [
+        "The woman who lives next door is a nurse.",
+        "The woman that lives next door is a nurse."
+      ],
+      "source": "The woman which lives next door is a nurse.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "The woman who lives next door is a nurse.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The woman who lives next door is a nurse.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The woman who lives next door is a nurse."
+    },
+    {
+      "beam_checked": "The device who failed is on the shelf.",
+      "cp102": "The device who failed is on the shelf.",
+      "document_id": "cp102-fresh-007",
+      "family": "relative_pronoun",
+      "id": "fresh-007",
+      "pool": [
+        "The device who failed is on the shelf.",
+        "The device who failed was on the shelf.",
+        "The device, who failed, is on the shelf."
+      ],
+      "pool_checked": "The device who failed is on the shelf.",
+      "references": [
+        "The device that failed is on the shelf.",
+        "The device which failed is on the shelf."
+      ],
+      "source": "The device who failed is on the shelf.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "The device who failed is on the shelf.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The device who failed is on the shelf.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The device who failed is on the shelf."
+    },
+    {
+      "beam_checked": "The man who helped me is here.",
+      "cp102": "The man who helped me is here.",
+      "document_id": "cp102-fresh-008",
+      "family": "relative_pronoun",
+      "id": "fresh-008",
+      "pool": [
+        "The man who helped me is here.",
+        "The man which helped me is here.",
+        "The man who helped me was here."
+      ],
+      "pool_checked": "The man who helped me is here.",
+      "references": [
+        "The man who helped me is here.",
+        "The man that helped me is here."
+      ],
+      "source": "The man which helped me is here.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "The man who helped me is here.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The man who helped me is here.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The man who helped me is here."
+    },
+    {
+      "beam_checked": "The report who arrived yesterday is on the desk.",
+      "cp102": "The report who arrived yesterday is on the desk.",
+      "document_id": "cp102-fresh-009",
+      "family": "relative_pronoun",
+      "id": "fresh-009",
+      "pool": [
+        "The report who arrived yesterday is on the desk.",
+        "The report who arrived yesterday was on the desk.",
+        "The report, who arrived yesterday, is on the desk."
+      ],
+      "pool_checked": "The report who arrived yesterday is on the desk.",
+      "references": [
+        "The report which arrived yesterday is on the desk.",
+        "The report that arrived yesterday is on the desk."
+      ],
+      "source": "The report who arrived yesterday is on the desk.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "The report who arrived yesterday is on the desk.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The report who arrived yesterday is on the desk.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The report who arrived yesterday is on the desk."
+    },
+    {
+      "beam_checked": "The friend who called is here.",
+      "cp102": "The friend who called is here.",
+      "document_id": "cp102-fresh-010",
+      "family": "relative_pronoun",
+      "id": "fresh-010",
+      "pool": [
+        "The friend who is called here.",
+        "The friend, who is called here.",
+        "A friend who is called here."
+      ],
+      "pool_checked": "The friend who called is here.",
+      "references": [
+        "The friend who called is here."
+      ],
+      "source": "The friend who called is here.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "The friend who called is here.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The friend who called is here.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The friend who is called here."
+    },
+    {
+      "beam_checked": "The book that I bought is useful.",
+      "cp102": "The book that I bought is useful.",
+      "document_id": "cp102-fresh-011",
+      "family": "relative_pronoun",
+      "id": "fresh-011",
+      "pool": [
+        "The book that I bought is useful.",
+        "The book that I bought was useful.",
+        "The book that I bought is a useful book."
+      ],
+      "pool_checked": "The book that I bought is useful.",
+      "references": [
+        "The book that I bought is useful."
+      ],
+      "source": "The book that I bought is useful.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "The book that I bought is useful.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The book that I bought is useful.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The book that I bought is useful."
+    },
+    {
+      "beam_checked": "She turned off it.",
+      "cp102": "She turned off it.",
+      "document_id": "cp102-fresh-012",
+      "family": "phrasal_order",
+      "id": "fresh-012",
+      "pool": [
+        "She turned it off.",
+        "She turned off it.",
+        "She turned it off .."
+      ],
+      "pool_checked": "She turned off it.",
+      "references": [
+        "She turned it off."
+      ],
+      "source": "She turned off it.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "She turned it off.",
+      "syntax_corroborated_reason": "particle-object",
+      "syntax_independent": "She turned it off.",
+      "syntax_independent_reason": "particle-object",
+      "syntax_proposals": [
+        {
+          "rule": "particle-object",
+          "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs",
+          "text": "She turned it off."
+        }
+      ],
+      "t5": "She turned it off."
+    },
+    {
+      "beam_checked": "He picked up them.",
+      "cp102": "He picked up them.",
+      "document_id": "cp102-fresh-013",
+      "family": "phrasal_order",
+      "id": "fresh-013",
+      "pool": [
+        "He picked up the game.",
+        "He picked them up.",
+        "He picked up them.",
+        "He picked them up .."
+      ],
+      "pool_checked": "He picked up them.",
+      "references": [
+        "He picked them up."
+      ],
+      "source": "He picked up them.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "He picked them up.",
+      "syntax_corroborated_reason": "particle-object",
+      "syntax_independent": "He picked them up.",
+      "syntax_independent_reason": "particle-object",
+      "syntax_proposals": [
+        {
+          "rule": "particle-object",
+          "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs",
+          "text": "He picked them up."
+        }
+      ],
+      "t5": "He picked up the game."
+    },
+    {
+      "beam_checked": "Please put away it.",
+      "cp102": "Please put away it.",
+      "document_id": "cp102-fresh-014",
+      "family": "phrasal_order",
+      "id": "fresh-014",
+      "pool": [
+        "Please put it away.",
+        "Please put it away ..",
+        "Please put it away, please."
+      ],
+      "pool_checked": "Please put away it.",
+      "references": [
+        "Please put it away."
+      ],
+      "source": "Please put away it.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "Please put it away.",
+      "syntax_corroborated_reason": "particle-object",
+      "syntax_independent": "Please put it away.",
+      "syntax_independent_reason": "particle-object",
+      "syntax_proposals": [
+        {
+          "rule": "particle-object",
+          "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs",
+          "text": "Please put it away."
+        }
+      ],
+      "t5": "Please put it away."
+    },
+    {
+      "beam_checked": "They threw away it.",
+      "cp102": "They threw away it.",
+      "document_id": "cp102-fresh-015",
+      "family": "phrasal_order",
+      "id": "fresh-015",
+      "pool": [
+        "They threw it away.",
+        "They threw away it.",
+        "They threw it away .."
+      ],
+      "pool_checked": "They threw away it.",
+      "references": [
+        "They threw it away."
+      ],
+      "source": "They threw away it.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "They threw it away.",
+      "syntax_corroborated_reason": "particle-object",
+      "syntax_independent": "They threw it away.",
+      "syntax_independent_reason": "particle-object",
+      "syntax_proposals": [
+        {
+          "rule": "particle-object",
+          "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs",
+          "text": "They threw it away."
+        }
+      ],
+      "t5": "They threw it away."
+    },
+    {
+      "beam_checked": "She turned it off.",
+      "cp102": "She turned it off.",
+      "document_id": "cp102-fresh-016",
+      "family": "phrasal_order",
+      "id": "fresh-016",
+      "pool": [
+        "She turned it off.",
+        "She turned it off ..",
+        "She turned it off a lot."
+      ],
+      "pool_checked": "She turned it off.",
+      "references": [
+        "She turned it off."
+      ],
+      "source": "She turned it off.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "She turned it off.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "She turned it off.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "She turned it off."
+    },
+    {
+      "beam_checked": "He picked them up.",
+      "cp102": "He picked them up.",
+      "document_id": "cp102-fresh-017",
+      "family": "phrasal_order",
+      "id": "fresh-017",
+      "pool": [
+        "He picked them up.",
+        "He picked them up ..",
+        "He picked them up a lot."
+      ],
+      "pool_checked": "He picked them up.",
+      "references": [
+        "He picked them up."
+      ],
+      "source": "He picked them up.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "He picked them up.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "He picked them up.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "He picked them up."
+    },
+    {
+      "beam_checked": "It was so a difficult task.",
+      "cp102": "It was so a difficult task.",
+      "document_id": "cp102-fresh-018",
+      "family": "so_such",
+      "id": "fresh-018",
+      "pool": [
+        "It was such a difficult task.",
+        "It was a very difficult task.",
+        "It was such a very difficult task."
+      ],
+      "pool_checked": "It was so a difficult task.",
+      "references": [
+        "It was such a difficult task.",
+        "It was so difficult a task."
+      ],
+      "source": "It was so a difficult task.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "It was such a difficult task.",
+      "syntax_corroborated_reason": "so-such",
+      "syntax_independent": "It was such a difficult task.",
+      "syntax_independent_reason": "so-such",
+      "syntax_proposals": [
+        {
+          "rule": "so-such",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/such-or-so",
+          "text": "It was such a difficult task."
+        }
+      ],
+      "t5": "It was such a difficult task."
+    },
+    {
+      "beam_checked": "It is such cold outside.",
+      "cp102": "It is such cold outside.",
+      "document_id": "cp102-fresh-019",
+      "family": "so_such",
+      "id": "fresh-019",
+      "pool": [
+        "It is such a cold outside.",
+        "It was such a cold outside.",
+        "It is such cold outside."
+      ],
+      "pool_checked": "It is such cold outside.",
+      "references": [
+        "It is so cold outside."
+      ],
+      "source": "It is such cold outside.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "It is such cold outside.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "It is so cold outside.",
+      "syntax_independent_reason": "so-such",
+      "syntax_proposals": [
+        {
+          "rule": "so-such",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/such-or-so",
+          "text": "It is so cold outside."
+        }
+      ],
+      "t5": "It is such a cold outside."
+    },
+    {
+      "beam_checked": "She is so a good teacher.",
+      "cp102": "She is so a good teacher.",
+      "document_id": "cp102-fresh-020",
+      "family": "so_such",
+      "id": "fresh-020",
+      "pool": [
+        "She is such a good teacher.",
+        "She is so a good teacher.",
+        "She is a good teacher."
+      ],
+      "pool_checked": "She is so a good teacher.",
+      "references": [
+        "She is such a good teacher.",
+        "She is so good a teacher."
+      ],
+      "source": "She is so a good teacher.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "She is such a good teacher.",
+      "syntax_corroborated_reason": "so-such",
+      "syntax_independent": "She is such a good teacher.",
+      "syntax_independent_reason": "so-such",
+      "syntax_proposals": [
+        {
+          "rule": "so-such",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/such-or-so",
+          "text": "She is such a good teacher."
+        }
+      ],
+      "t5": "She is such a good teacher."
+    },
+    {
+      "beam_checked": "That was such expensive.",
+      "cp102": "That was such expensive.",
+      "document_id": "cp102-fresh-021",
+      "family": "so_such",
+      "id": "fresh-021",
+      "pool": [
+        "That was such an expensive day.",
+        "That was so expensive.",
+        "That was such an expensive thing."
+      ],
+      "pool_checked": "That was such expensive.",
+      "references": [
+        "That was so expensive."
+      ],
+      "source": "That was such expensive.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "That was so expensive.",
+      "syntax_corroborated_reason": "so-such",
+      "syntax_independent": "That was so expensive.",
+      "syntax_independent_reason": "so-such",
+      "syntax_proposals": [
+        {
+          "rule": "so-such",
+          "source": "https://dictionary.cambridge.org/grammar/british-grammar/such-or-so",
+          "text": "That was so expensive."
+        }
+      ],
+      "t5": "That was such an expensive day."
+    },
+    {
+      "beam_checked": "It was such a good day.",
+      "cp102": "It was such a good day.",
+      "document_id": "cp102-fresh-022",
+      "family": "so_such",
+      "id": "fresh-022",
+      "pool": [
+        "It was such a good day.",
+        "It was such a good day!",
+        "That was such a good day."
+      ],
+      "pool_checked": "It was such a good day.",
+      "references": [
+        "It was such a good day."
+      ],
+      "source": "It was such a good day.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "It was such a good day.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "It was such a good day.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "It was such a good day."
+    },
+    {
+      "beam_checked": "I was so tired.",
+      "cp102": "I was so tired.",
+      "document_id": "cp102-fresh-023",
+      "family": "so_such",
+      "id": "fresh-023",
+      "pool": [
+        "I was so tired.",
+        "But I was so tired.",
+        "But, I was so tired."
+      ],
+      "pool_checked": "I was so tired.",
+      "references": [
+        "I was so tired."
+      ],
+      "source": "I was so tired.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "I was so tired.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "I was so tired.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "I was so tired."
+    },
+    {
+      "beam_checked": "If the current is >= 5 A, K11 must remain open.",
+      "cp102": "If the current is >= 5 A, K11 must remain open.",
+      "document_id": "cp102-fresh-024",
+      "family": "rza_comparator",
+      "id": "fresh-024",
+      "pool": [
+        "If the current is >=5 A, K 11 must remain open.",
+        "If the current is >=5 A, the K 11 must remain open.",
+        "If the current is >=5 A, the K11 must remain open."
+      ],
+      "pool_checked": "If the current is >= 5 A, K11 must remain open.",
+      "references": [
+        "If the current is >= 5 A, K11 must remain open."
+      ],
+      "source": "If the current is >= 5 A, K11 must remain open.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "If the current is >= 5 A, K11 must remain open.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "If the current is >= 5 A, K11 must remain open.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "If the current is >=5 A, K 11 must remain open."
+    },
+    {
+      "beam_checked": "K11 remains open unless the current is > 5 A.",
+      "cp102": "K11 remains open unless the current is > 5 A.",
+      "document_id": "cp102-fresh-025",
+      "family": "rza_comparator",
+      "id": "fresh-025",
+      "pool": [
+        "K 11 remains open unless the current is >5 A.",
+        "The K 11 remains open unless the current is >5 A.",
+        "K 11 remains open unless the current is >5. A."
+      ],
+      "pool_checked": "K11 remains open unless the current is > 5 A.",
+      "references": [
+        "K11 remains open unless the current is > 5 A."
+      ],
+      "source": "K11 remains open unless the current is > 5 A.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "K11 remains open unless the current is > 5 A.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "K11 remains open unless the current is > 5 A.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "K 11 remains open unless the current is >5 A."
+    },
+    {
+      "beam_checked": "The threshold is -5 A, not +5 A.",
+      "cp102": "The threshold is -5 A, not +5 A.",
+      "document_id": "cp102-fresh-026",
+      "family": "rza_comparator",
+      "id": "fresh-026",
+      "pool": [
+        "The threshold is -5 A, not +5 A.",
+        "The threshold is 5 A, not 5 A.",
+        "The threshold is -5 A, not 5 A."
+      ],
+      "pool_checked": "The threshold is -5 A, not +5 A.",
+      "references": [
+        "The threshold is -5 A, not +5 A."
+      ],
+      "source": "The threshold is -5 A, not +5 A.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "The threshold is -5 A, not +5 A.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The threshold is -5 A, not +5 A.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The threshold is -5 A, not +5 A."
+    },
+    {
+      "beam_checked": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "cp102": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "document_id": "cp102-fresh-027",
+      "family": "rza_comparator",
+      "id": "fresh-027",
+      "pool": [
+        "At 230 V, F 11 remains open until 20 ms have elapsed.",
+        "At 230 V, the F 11 remains open until 20 ms have elapsed.",
+        "At 230 V, F 11 remains open until the 20 ms have elapsed."
+      ],
+      "pool_checked": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "references": [
+        "At 230 V, F11 remains open until 20 ms have elapsed."
+      ],
+      "source": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "At 230 V, F 11 remains open until 20 ms have elapsed."
+    },
+    {
+      "beam_checked": "The setting is 10 kV, and the current is 5 A.",
+      "cp102": "The setting is 10 kV, and the current is 5 A.",
+      "document_id": "cp102-fresh-028",
+      "family": "rza_comparator",
+      "id": "fresh-028",
+      "pool": [
+        "The setting is 10 kV, and the current is 5 A.",
+        "The setting is 10 km, and the current is 5 A.",
+        "The setting is 10 KV, and the current is 5 A."
+      ],
+      "pool_checked": "The setting is 10 kV, and the current is 5 A.",
+      "references": [
+        "The setting is 10 kV, and the current is 5 A."
+      ],
+      "source": "The setting is 10 kV, and the current is 5 A.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "The setting is 10 kV, and the current is 5 A.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "The setting is 10 kV, and the current is 5 A.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "The setting is 10 kV, and the current is 5 A."
+    },
+    {
+      "beam_checked": "If F11 is open, K11 must not close.",
+      "cp102": "If F11 is open, K11 must not close.",
+      "document_id": "cp102-fresh-029",
+      "family": "rza_comparator",
+      "id": "fresh-029",
+      "pool": [
+        "If the F 11 is open, K 11 must not be closed.",
+        "If the F 11 is open, K 11 must not be close.",
+        "If the F 11 is open, the K 11 must not be closed."
+      ],
+      "pool_checked": "If F11 is open, K11 must not close.",
+      "references": [
+        "If F11 is open, K11 must not close."
+      ],
+      "source": "If F11 is open, K11 must not close.",
+      "split": "disclosed-fresh_development",
+      "syntax_corroborated": "If F11 is open, K11 must not close.",
+      "syntax_corroborated_reason": "baseline-or-no-unique-proof",
+      "syntax_independent": "If F11 is open, K11 must not close.",
+      "syntax_independent_reason": "baseline-or-no-unique-proof",
+      "syntax_proposals": [],
+      "t5": "If the F 11 is open, K 11 must not be closed."
+    }
+  ],
+  "raw_fresh": [],
+  "original_log_lines": [
+    "2026-12-04T21:35:19.8024115Z CP103B_ROW {\"beam_checked\": \"I saw an elephant.\", \"cp102\": \"I saw an elephant.\", \"document_id\": \"cp102-calibration-000\", \"family\": \"article\", \"id\": \"calibration-000\", \"pool\": [\"I saw an elephant.\", \"I saw the elephant.\", \"I saw a elephant.\"], \"pool_checked\": \"I saw an elephant.\", \"references\": [\"I saw an elephant.\"], \"source\": \"I saw a elephant.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"I saw an elephant.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"I saw an elephant.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"I saw an elephant.\"}",
+    "2026-12-04T21:35:19.8027133Z CP103B_ROW {\"beam_checked\": \"She bought a bicycle.\", \"cp102\": \"She bought a bicycle.\", \"document_id\": \"cp102-calibration-001\", \"family\": \"article\", \"id\": \"calibration-001\", \"pool\": [\"She bought a bicycle.\", \"She bought bicycles.\", \"She bought a bike.\"], \"pool_checked\": \"She bought a bicycle.\", \"references\": [\"She bought a bicycle.\"], \"source\": \"She bought an bicycle.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"She bought a bicycle.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"She bought a bicycle.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"She bought a bicycle.\"}",
+    "2026-12-04T21:35:19.8029979Z CP103B_ROW {\"beam_checked\": \"We need an umbrella.\", \"cp102\": \"We need an umbrella.\", \"document_id\": \"cp102-calibration-002\", \"family\": \"article\", \"id\": \"calibration-002\", \"pool\": [\"We need an umbrella.\", \"We need umbrellas.\", \"We need a umbrella.\"], \"pool_checked\": \"We need an umbrella.\", \"references\": [\"We need an umbrella.\"], \"source\": \"We need a umbrella.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"We need an umbrella.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"We need an umbrella.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"We need an umbrella.\"}",
+    "2026-12-04T21:35:19.8032917Z CP103B_ROW {\"beam_checked\": \"He found a useful book.\", \"cp102\": \"He found a useful book.\", \"document_id\": \"cp102-calibration-003\", \"family\": \"article\", \"id\": \"calibration-003\", \"pool\": [\"He found a useful book.\", \"He found useful books.\", \"He found useful book.\"], \"pool_checked\": \"He found a useful book.\", \"references\": [\"He found a useful book.\"], \"source\": \"He found an useful book.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"He found a useful book.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"He found a useful book.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"He found a useful book.\"}",
+    "2026-12-04T21:35:19.8036585Z CP103B_ROW {\"beam_checked\": \"I saw an owl.\", \"cp102\": \"I saw an owl.\", \"document_id\": \"cp102-calibration-004\", \"family\": \"article\", \"id\": \"calibration-004\", \"pool\": [\"I saw a owl.\", \"I saw the owl.\", \"I saw an owl.\"], \"pool_checked\": \"I saw an owl.\", \"references\": [\"I saw an owl.\"], \"source\": \"I saw an owl.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"I saw an owl.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"I saw an owl.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"I saw a owl.\"}",
+    "2026-12-04T21:35:19.8039647Z CP103B_ROW {\"beam_checked\": \"She bought a bicycle.\", \"cp102\": \"She bought a bicycle.\", \"document_id\": \"cp102-calibration-005\", \"family\": \"article\", \"id\": \"calibration-005\", \"pool\": [\"She bought a bicycle.\", \"So she bought a bicycle.\", \"But she bought a bicycle.\"], \"pool_checked\": \"She bought a bicycle.\", \"references\": [\"She bought a bicycle.\"], \"source\": \"She bought a bicycle.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"She bought a bicycle.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"She bought a bicycle.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"She bought a bicycle.\"}",
+    "2026-12-04T21:35:19.8043104Z CP103B_ROW {\"beam_checked\": \"I enjoy swimming.\", \"cp102\": \"I enjoy swimming.\", \"document_id\": \"cp102-calibration-006\", \"family\": \"gerund\", \"id\": \"calibration-006\", \"pool\": [\"I enjoy swimming.\", \"So I enjoy swimming.\", \"I enjoyed swimming.\"], \"pool_checked\": \"I enjoy swimming.\", \"references\": [\"I enjoy swimming.\"], \"source\": \"I enjoy to swim.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"I enjoy swimming.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"I enjoy swimming.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"I enjoy swimming.\"}",
+    "2026-12-04T21:35:19.8046064Z CP103B_ROW {\"beam_checked\": \"They avoid travelling at night.\", \"cp102\": \"They avoid travelling at night.\", \"document_id\": \"cp102-calibration-007\", \"family\": \"gerund\", \"id\": \"calibration-007\", \"pool\": [\"They avoid travelling at night.\", \"They avoid traveling at night.\", \"They avoid going to travel at night.\"], \"pool_checked\": \"They avoid travelling at night.\", \"references\": [\"They avoid traveling at night.\", \"They avoid travelling at night.\"], \"source\": \"They avoid to travel at night.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"They avoid travelling at night.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"They avoid travelling at night.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"They avoid travelling at night.\"}",
+    "2026-12-04T21:35:19.8049630Z CP103B_ROW {\"beam_checked\": \"She finished reading the report.\", \"cp102\": \"She finished reading the report.\", \"document_id\": \"cp102-calibration-008\", \"family\": \"gerund\", \"id\": \"calibration-008\", \"pool\": [\"She finished reading the report.\", \"She finished reading a report.\", \"She finished reading the newspaper.\"], \"pool_checked\": \"She finished reading the report.\", \"references\": [\"She finished reading the report.\"], \"source\": \"She finished to read the report.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"She finished reading the report.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"She finished reading the report.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"She finished reading the report.\"}",
+    "2026-12-04T21:35:19.8053066Z CP103B_ROW {\"beam_checked\": \"He suggested walking home.\", \"cp102\": \"He suggested walking home.\", \"document_id\": \"cp102-calibration-009\", \"family\": \"gerund\", \"id\": \"calibration-009\", \"pool\": [\"He suggested walking home.\", \"He suggested I walk home.\", \"He suggested walking to the home.\"], \"pool_checked\": \"He suggested walking home.\", \"references\": [\"He suggested walking home.\"], \"source\": \"He suggested to walk home.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"He suggested walking home.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"He suggested walking home.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"He suggested walking home.\"}",
+    "2026-12-04T21:35:19.8056507Z CP103B_ROW {\"beam_checked\": \"I enjoy reading books.\", \"cp102\": \"I enjoy reading books.\", \"document_id\": \"cp102-calibration-010\", \"family\": \"gerund\", \"id\": \"calibration-010\", \"pool\": [\"I enjoy reading the books.\", \"I enjoy reading books.\", \"And I enjoy reading books.\"], \"pool_checked\": \"I enjoy reading books.\", \"references\": [\"I enjoy reading books.\"], \"source\": \"I enjoy reading books.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"I enjoy reading books.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"I enjoy reading books.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"I enjoy reading the books.\"}",
+    "2026-12-04T21:35:19.8059740Z CP103B_ROW {\"beam_checked\": \"They avoid driving at night.\", \"cp102\": \"They avoid driving at night.\", \"document_id\": \"cp102-calibration-011\", \"family\": \"gerund\", \"id\": \"calibration-011\", \"pool\": [\"They avoid driving at night.\", \"They avoided driving at night.\", \"They avoid driving at the night.\"], \"pool_checked\": \"They avoid driving at night.\", \"references\": [\"They avoid driving at night.\"], \"source\": \"They avoid driving at night.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"They avoid driving at night.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"They avoid driving at night.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"They avoid driving at night.\"}",
+    "2026-12-04T21:35:19.8063190Z CP103B_ROW {\"beam_checked\": \"This room is colder than that room.\", \"cp102\": \"This room is colder than that room.\", \"document_id\": \"cp102-calibration-012\", \"family\": \"comparison\", \"id\": \"calibration-012\", \"pool\": [\"This room is colder than that room.\", \"This room is more colder than that room.\", \"This room is cooler than that room.\"], \"pool_checked\": \"This room is colder than that room.\", \"references\": [\"This room is colder than that room.\"], \"source\": \"This room is more colder than that room.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"This room is colder than that room.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"This room is colder than that room.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"This room is colder than that room.\"}",
+    "2026-12-04T21:35:19.8066618Z CP103B_ROW {\"beam_checked\": \"My bag is heavier than yours.\", \"cp102\": \"My bag is heavier than yours.\", \"document_id\": \"cp102-calibration-013\", \"family\": \"comparison\", \"id\": \"calibration-013\", \"pool\": [\"My bag is heavier than yours.\", \"My bag is more heavier than yours.\", \"My bag is heavier than yours ..\"], \"pool_checked\": \"My bag is heavier than yours.\", \"references\": [\"My bag is heavier than yours.\"], \"source\": \"My bag is more heavier than yours.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"My bag is heavier than yours.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"My bag is heavier than yours.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"My bag is heavier than yours.\"}",
+    "2026-12-04T21:35:19.8069857Z CP103B_ROW {\"beam_checked\": \"Today is warmer than yesterday.\", \"cp102\": \"Today is warmer than yesterday.\", \"document_id\": \"cp102-calibration-014\", \"family\": \"comparison\", \"id\": \"calibration-014\", \"pool\": [\"Today is warmer than yesterday.\", \"Today, it is warmer than yesterday.\", \"Today it is warmer than yesterday.\"], \"pool_checked\": \"Today is warmer than yesterday.\", \"references\": [\"Today is warmer than yesterday.\"], \"source\": \"Today is more warmer than yesterday.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"Today is warmer than yesterday.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"Today is warmer than yesterday.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"Today is warmer than yesterday.\"}",
+    "2026-12-04T21:35:19.8073760Z CP103B_ROW {\"beam_checked\": \"This road is narrower than the other road.\", \"cp102\": \"This road is narrower than the other road.\", \"document_id\": \"cp102-calibration-015\", \"family\": \"comparison\", \"id\": \"calibration-015\", \"pool\": [\"This road is more narrower than the other road.\", \"This road is narrower than the other road.\", \"This road is more narrow than the other road.\"], \"pool_checked\": \"This road is narrower than the other road.\", \"references\": [\"This road is narrower than the other road.\"], \"source\": \"This road is more narrower than the other road.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"This road is narrower than the other road.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"This road is narrower than the other road.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"This road is more narrower than the other road.\"}",
+    "2026-12-04T21:35:19.8077771Z CP103B_ROW {\"beam_checked\": \"This road is narrower than the other road.\", \"cp102\": \"This road is narrower than the other road.\", \"document_id\": \"cp102-calibration-016\", \"family\": \"comparison\", \"id\": \"calibration-016\", \"pool\": [\"This road is narrower than the other road.\", \"This road is narrower than on the other road.\", \"This road is narrower than other roads.\"], \"pool_checked\": \"This road is narrower than the other road.\", \"references\": [\"This road is narrower than the other road.\"], \"source\": \"This road is narrower than the other road.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"This road is narrower than the other road.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"This road is narrower than the other road.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"This road is narrower than the other road.\"}",
+    "2026-12-04T21:35:19.8081270Z CP103B_ROW {\"beam_checked\": \"The new design is more efficient.\", \"cp102\": \"The new design is more efficient.\", \"document_id\": \"cp102-calibration-017\", \"family\": \"comparison\", \"id\": \"calibration-017\", \"pool\": [\"The new design is more efficient.\", \"The new design is very efficient.\", \"The new design is better efficient.\"], \"pool_checked\": \"The new design is more efficient.\", \"references\": [\"The new design is more efficient.\"], \"source\": \"The new design is more efficient.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"The new design is more efficient.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The new design is more efficient.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The new design is more efficient.\"}",
+    "2026-12-04T21:35:19.8085028Z CP103B_ROW {\"beam_checked\": \"Yesterday I goed home early.\", \"cp102\": \"Yesterday I goed home early.\", \"document_id\": \"cp102-calibration-018\", \"family\": \"past_morphology\", \"id\": \"calibration-018\", \"pool\": [\"Yesterday, I got home early.\", \"Yesterday, I went home early.\", \"Yesterday, I stayed home early.\"], \"pool_checked\": \"Yesterday I goed home early.\", \"references\": [\"Yesterday I went home early.\"], \"source\": \"Yesterday I goed home early.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"Yesterday I goed home early.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"Yesterday I goed home early.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"Yesterday, I got home early.\"}",
+    "2026-12-04T21:35:19.8088400Z CP103B_ROW {\"beam_checked\": \"Last night she eated dinner.\", \"cp102\": \"Last night she eated dinner.\", \"document_id\": \"cp102-calibration-019\", \"family\": \"past_morphology\", \"id\": \"calibration-019\", \"pool\": [\"Last night, she ate dinner.\", \"Last night she ate dinner.\", \"Last night, she had eaten dinner.\"], \"pool_checked\": \"Last night she eated dinner.\", \"references\": [\"Last night she ate dinner.\", \"Last night, she ate dinner.\"], \"source\": \"Last night she eated dinner.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"Last night she eated dinner.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"Last night she eated dinner.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"Last night, she ate dinner.\"}",
+    "2026-12-04T21:35:19.8091728Z CP103B_ROW {\"beam_checked\": \"They bought a ticket yesterday.\", \"cp102\": \"They bought a ticket yesterday.\", \"document_id\": \"cp102-calibration-020\", \"family\": \"past_morphology\", \"id\": \"calibration-020\", \"pool\": [\"They bought a ticket yesterday.\", \"They bought the ticket yesterday.\", \"They buy a ticket yesterday.\"], \"pool_checked\": \"They bought a ticket yesterday.\", \"references\": [\"They bought a ticket yesterday.\"], \"source\": \"They buyed a ticket yesterday.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"They bought a ticket yesterday.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"They bought a ticket yesterday.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"They bought a ticket yesterday.\"}",
+    "2026-12-04T21:35:19.8095830Z CP103B_ROW {\"beam_checked\": \"He bringed his notebook yesterday.\", \"cp102\": \"He bringed his notebook yesterday.\", \"document_id\": \"cp102-calibration-021\", \"family\": \"past_morphology\", \"id\": \"calibration-021\", \"pool\": [\"He brought his notebook yesterday.\", \"He took his notebook yesterday.\", \"He brought him a notebook yesterday.\"], \"pool_checked\": \"He bringed his notebook yesterday.\", \"references\": [\"He brought his notebook yesterday.\"], \"source\": \"He bringed his notebook yesterday.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"He bringed his notebook yesterday.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"He bringed his notebook yesterday.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"He brought his notebook yesterday.\"}",
+    "2026-12-04T21:35:19.8099385Z CP103B_ROW {\"beam_checked\": \"He brought his notebook yesterday.\", \"cp102\": \"He brought his notebook yesterday.\", \"document_id\": \"cp102-calibration-022\", \"family\": \"past_morphology\", \"id\": \"calibration-022\", \"pool\": [\"He brought his notebook yesterday.\", \"He took his notebook yesterday.\", \"He brought his notebook on the computer yesterday.\"], \"pool_checked\": \"He brought his notebook yesterday.\", \"references\": [\"He brought his notebook yesterday.\"], \"source\": \"He brought his notebook yesterday.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"He brought his notebook yesterday.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"He brought his notebook yesterday.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"He brought his notebook yesterday.\"}",
+    "2026-12-04T21:35:19.8102915Z CP103B_ROW {\"beam_checked\": \"We went home last night.\", \"cp102\": \"We went home last night.\", \"document_id\": \"cp102-calibration-023\", \"family\": \"past_morphology\", \"id\": \"calibration-023\", \"pool\": [\"We went home last night.\", \"We went home last night ..\", \"We went home last night .\"], \"pool_checked\": \"We went home last night.\", \"references\": [\"We went home last night.\"], \"source\": \"We went home last night.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"We went home last night.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"We went home last night.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"We went home last night.\"}",
+    "2026-12-04T21:35:19.8106149Z CP103B_ROW {\"beam_checked\": \"The colour is blue.\", \"cp102\": \"The colour is blue.\", \"document_id\": \"cp102-calibration-024\", \"family\": \"variant_dialect\", \"id\": \"calibration-024\", \"pool\": [\"The colour is blue.\", \"The color is blue.\", \"The colours are blue.\"], \"pool_checked\": \"The colour is blue.\", \"references\": [\"The colour is blue.\"], \"source\": \"The colour is blue.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"The colour is blue.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The colour is blue.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The colour is blue.\"}",
+    "2026-12-04T21:35:19.8109398Z CP103B_ROW {\"beam_checked\": \"We travelled by train.\", \"cp102\": \"We travelled by train.\", \"document_id\": \"cp102-calibration-025\", \"family\": \"variant_dialect\", \"id\": \"calibration-025\", \"pool\": [\"We travelled by train.\", \"We travelled by the train.\", \"We traveled by train.\"], \"pool_checked\": \"We travelled by train.\", \"references\": [\"We travelled by train.\"], \"source\": \"We travelled by train.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"We travelled by train.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"We travelled by train.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"We travelled by train.\"}",
+    "2026-12-04T21:35:19.8112282Z CP103B_ROW {\"beam_checked\": \"The center is open.\", \"cp102\": \"The center is open.\", \"document_id\": \"cp102-calibration-026\", \"family\": \"variant_dialect\", \"id\": \"calibration-026\", \"pool\": [\"The center is open.\", \"The center is open today.\", \"The center is open now.\"], \"pool_checked\": \"The center is open.\", \"references\": [\"The center is open.\"], \"source\": \"The center is open.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"The center is open.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The center is open.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The center is open.\"}",
+    "2026-12-04T21:35:19.8115302Z CP103B_ROW {\"beam_checked\": \"I have got a car.\", \"cp102\": \"I have got a car.\", \"document_id\": \"cp102-calibration-027\", \"family\": \"variant_dialect\", \"id\": \"calibration-027\", \"pool\": [\"I have got a car.\", \"I got a car.\", \"I had got a car.\"], \"pool_checked\": \"I have got a car.\", \"references\": [\"I have got a car.\"], \"source\": \"I have got a car.\", \"split\": \"disclosed-calibration\", \"syntax_corroborated\": \"I have got a car.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"I have got a car.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"I have got a car.\"}",
+    "2026-12-04T21:35:19.8118467Z CP103B_ROW {\"beam_checked\": \"This is my brother bicycle.\", \"cp102\": \"This is my brother bicycle.\", \"document_id\": \"cp102-development-000\", \"family\": \"possessive\", \"id\": \"development-000\", \"pool\": [\"This is my brother's bicycle.\", \"This is my brother, a bicycle.\", \"This is my brother, bicycle.\"], \"pool_checked\": \"This is my brother bicycle.\", \"references\": [\"This is my brother's bicycle.\"], \"source\": \"This is my brother bicycle.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"This is my brother bicycle.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"This is my brother bicycle.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"This is my brother's bicycle.\"}",
+    "2026-12-04T21:35:19.8121893Z CP103B_ROW {\"beam_checked\": \"That is the teacher desk.\", \"cp102\": \"That is the teacher desk.\", \"document_id\": \"cp102-development-001\", \"family\": \"possessive\", \"id\": \"development-001\", \"pool\": [\"That is the teacher's desk.\", \"That is a teacher's desk.\", \"That is the teacher desk.\"], \"pool_checked\": \"That is the teacher desk.\", \"references\": [\"That is the teacher's desk.\"], \"source\": \"That is the teacher desk.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"That is the teacher desk.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"That is the teacher desk.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"That is the teacher's desk.\"}",
+    "2026-12-04T21:35:19.8125504Z CP103B_ROW {\"beam_checked\": \"We visited our friend house.\", \"cp102\": \"We visited our friend house.\", \"document_id\": \"cp102-development-002\", \"family\": \"possessive\", \"id\": \"development-002\", \"pool\": [\"We visited our friend's house.\", \"We visited our friends' house.\", \"We visited our friendly house.\"], \"pool_checked\": \"We visited our friend house.\", \"references\": [\"We visited our friend's house.\"], \"source\": \"We visited our friend house.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"We visited our friend house.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"We visited our friend house.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"We visited our friend's house.\"}",
+    "2026-12-04T21:35:19.8129449Z CP103B_ROW {\"beam_checked\": \"This is my sister's coat.\", \"cp102\": \"This is my sister's coat.\", \"document_id\": \"cp102-development-003\", \"family\": \"possessive\", \"id\": \"development-003\", \"pool\": [\"This is my sister's coat.\", \"This is my sister's coat ..\", \"This is my sister’s coat.\"], \"pool_checked\": \"This is my sister's coat.\", \"references\": [\"This is my sister's coat.\"], \"source\": \"This is my sister's coat.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"This is my sister's coat.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"This is my sister's coat.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"This is my sister's coat.\"}",
+    "2026-12-04T21:35:19.8132441Z CP103B_ROW {\"beam_checked\": \"That is the nurse's bag.\", \"cp102\": \"That is the nurse's bag.\", \"document_id\": \"cp102-development-004\", \"family\": \"possessive\", \"id\": \"development-004\", \"pool\": [\"That is a nurse's bag.\", \"That is the nurse's bag.\", \"That is the nurse bag.\"], \"pool_checked\": \"That is the nurse's bag.\", \"references\": [\"That is the nurse's bag.\"], \"source\": \"That is the nurse's bag.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"That is the nurse's bag.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"That is the nurse's bag.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"That is a nurse's bag.\"}",
+    "2026-12-04T21:35:19.8135555Z CP103B_ROW {\"beam_checked\": \"I need some information.\", \"cp102\": \"I need some information.\", \"document_id\": \"cp102-development-005\", \"family\": \"countability\", \"id\": \"development-005\", \"pool\": [\"I need some information.\", \"But I need some information.\", \"But, I need some information.\"], \"pool_checked\": \"I need some information.\", \"references\": [\"I need some information.\"], \"source\": \"I need some informations.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"I need some information.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"I need some information.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"I need some information.\"}",
+    "2026-12-04T21:35:19.8138567Z CP103B_ROW {\"beam_checked\": \"She gave me two advices.\", \"cp102\": \"She gave me two advices.\", \"document_id\": \"cp102-development-006\", \"family\": \"countability\", \"id\": \"development-006\", \"pool\": [\"She gave me two advice.\", \"She gave me two advices.\", \"She gave me some advice.\"], \"pool_checked\": \"She gave me two advices.\", \"references\": [\"She gave me two pieces of advice.\"], \"source\": \"She gave me two advices.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"She gave me two advices.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"She gave me two advices.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"She gave me two advice.\"}",
+    "2026-12-04T21:35:19.8141650Z CP103B_ROW {\"beam_checked\": \"We bought new furnitures.\", \"cp102\": \"We bought new furnitures.\", \"document_id\": \"cp102-development-007\", \"family\": \"countability\", \"id\": \"development-007\", \"pool\": [\"We bought new furniture.\", \"We bought some new furniture.\", \"We bought a new furniture.\"], \"pool_checked\": \"We bought new furnitures.\", \"references\": [\"We bought new furniture.\"], \"source\": \"We bought new furnitures.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"We bought new furnitures.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"We bought new furnitures.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"We bought new furniture.\"}",
+    "2026-12-04T21:35:19.8144862Z CP103B_ROW {\"beam_checked\": \"He gave me some advice.\", \"cp102\": \"He gave me some advice.\", \"document_id\": \"cp102-development-008\", \"family\": \"countability\", \"id\": \"development-008\", \"pool\": [\"He gave me some advice.\", \"But he gave me some advice.\", \"And he gave me some advice.\"], \"pool_checked\": \"He gave me some advice.\", \"references\": [\"He gave me some advice.\"], \"source\": \"He gave me some advice.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"He gave me some advice.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"He gave me some advice.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"He gave me some advice.\"}",
+    "2026-12-04T21:35:19.8147862Z CP103B_ROW {\"beam_checked\": \"We need more equipment.\", \"cp102\": \"We need more equipment.\", \"document_id\": \"cp102-development-009\", \"family\": \"countability\", \"id\": \"development-009\", \"pool\": [\"We need more equipment.\", \"We needed more equipment.\", \"We need a lot more equipment.\"], \"pool_checked\": \"We need more equipment.\", \"references\": [\"We need more equipment.\"], \"source\": \"We need more equipment.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"We need more equipment.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"We need more equipment.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"We need more equipment.\"}",
+    "2026-12-04T21:35:19.8150716Z CP103B_ROW {\"beam_checked\": \"She sings beautiful.\", \"cp102\": \"She sings beautiful.\", \"document_id\": \"cp102-development-010\", \"family\": \"adverb\", \"id\": \"development-010\", \"pool\": [\"She sings beautiful.\", \"She sings a beautiful song.\", \"She sings a beautiful melody.\"], \"pool_checked\": \"She sings beautiful.\", \"references\": [\"She sings beautifully.\"], \"source\": \"She sings beautiful.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"She sings beautiful.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"She sings beautiful.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"She sings beautiful.\"}",
+    "2026-12-04T21:35:19.8153618Z CP103B_ROW {\"beam_checked\": \"He answered polite.\", \"cp102\": \"He answered polite.\", \"document_id\": \"cp102-development-011\", \"family\": \"adverb\", \"id\": \"development-011\", \"pool\": [\"He answered the polite.\", \"He answered the politely.\", \"He answered a polite.\"], \"pool_checked\": \"He answered polite.\", \"references\": [\"He answered politely.\"], \"source\": \"He answered polite.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"He answered polite.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"He answered polite.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"He answered the polite.\"}",
+    "2026-12-04T21:35:19.8156455Z CP103B_ROW {\"beam_checked\": \"They worked careful.\", \"cp102\": \"They worked careful.\", \"document_id\": \"cp102-development-012\", \"family\": \"adverb\", \"id\": \"development-012\", \"pool\": [\"They worked carefully.\", \"They worked very carefully.\", \"They worked a lot of care.\"], \"pool_checked\": \"They worked careful.\", \"references\": [\"They worked carefully.\"], \"source\": \"They worked careful.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"They worked careful.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"They worked careful.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"They worked carefully.\"}",
+    "2026-12-04T21:35:19.8159408Z CP103B_ROW {\"beam_checked\": \"The child spoke quietly.\", \"cp102\": \"The child spoke quietly.\", \"document_id\": \"cp102-development-013\", \"family\": \"adverb\", \"id\": \"development-013\", \"pool\": [\"The child spoke quietly.\", \"The children spoke quietly.\", \"The child said quietly.\"], \"pool_checked\": \"The child spoke quietly.\", \"references\": [\"The child spoke quietly.\"], \"source\": \"The child spoke quietly.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"The child spoke quietly.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The child spoke quietly.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The child spoke quietly.\"}",
+    "2026-12-04T21:35:19.8162171Z CP103B_ROW {\"beam_checked\": \"He drives slowly.\", \"cp102\": \"He drives slowly.\", \"document_id\": \"cp102-development-014\", \"family\": \"adverb\", \"id\": \"development-014\", \"pool\": [\"He drives slowly.\", \"He drives slowly ..\", \"He drives a lot slowly.\"], \"pool_checked\": \"He drives slowly.\", \"references\": [\"He drives slowly.\"], \"source\": \"He drives slowly.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"He drives slowly.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"He drives slowly.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"He drives slowly.\"}",
+    "2026-12-04T21:35:19.8165118Z CP103B_ROW {\"beam_checked\": \"We arrived in the station.\", \"cp102\": \"We arrived in the station.\", \"document_id\": \"cp102-development-015\", \"family\": \"preposition\", \"id\": \"development-015\", \"pool\": [\"We arrived at the station.\", \"We arrived in the station.\", \"We arrived at a station.\"], \"pool_checked\": \"We arrived in the station.\", \"references\": [\"We arrived at the station.\"], \"source\": \"We arrived in the station.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"We arrived in the station.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"We arrived in the station.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"We arrived at the station.\"}",
+    "2026-12-04T21:35:19.8168237Z CP103B_ROW {\"beam_checked\": \"She is interested in music.\", \"cp102\": \"She is interested in music.\", \"document_id\": \"cp102-development-016\", \"family\": \"preposition\", \"id\": \"development-016\", \"pool\": [\"She is interested in music.\", \"She is interested in the music.\", \"She is very interested in music.\"], \"pool_checked\": \"She is interested in music.\", \"references\": [\"She is interested in music.\"], \"source\": \"She is interested on music.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"She is interested in music.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"She is interested in music.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"She is interested in music.\"}",
+    "2026-12-04T21:35:19.8171271Z CP103B_ROW {\"beam_checked\": \"He depends on his team.\", \"cp102\": \"He depends on his team.\", \"document_id\": \"cp102-development-017\", \"family\": \"preposition\", \"id\": \"development-017\", \"pool\": [\"He depends on his team.\", \"He depends on his team ..\", \"He depends on his team .\"], \"pool_checked\": \"He depends on his team.\", \"references\": [\"He depends on his team.\"], \"source\": \"He depends of his team.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"He depends on his team.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"He depends on his team.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"He depends on his team.\"}",
+    "2026-12-04T21:35:19.8174381Z CP103B_ROW {\"beam_checked\": \"We arrived at the station.\", \"cp102\": \"We arrived at the station.\", \"document_id\": \"cp102-development-018\", \"family\": \"preposition\", \"id\": \"development-018\", \"pool\": [\"We arrived at the station.\", \"We arrived at the station yesterday.\", \"We arrived at the train station.\"], \"pool_checked\": \"We arrived at the station.\", \"references\": [\"We arrived at the station.\"], \"source\": \"We arrived at the station.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"We arrived at the station.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"We arrived at the station.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"We arrived at the station.\"}",
+    "2026-12-04T21:35:19.8177412Z CP103B_ROW {\"beam_checked\": \"She is interested in art.\", \"cp102\": \"She is interested in art.\", \"document_id\": \"cp102-development-019\", \"family\": \"preposition\", \"id\": \"development-019\", \"pool\": [\"She is interested in art.\", \"She is interested in the art.\", \"She is interested in the arts.\"], \"pool_checked\": \"She is interested in art.\", \"references\": [\"She is interested in art.\"], \"source\": \"She is interested in art.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"She is interested in art.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"She is interested in art.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"She is interested in art.\"}",
+    "2026-12-04T21:35:19.8181187Z CP103B_ROW {\"beam_checked\": \"The technician must open F11 before closing K11.\", \"cp102\": \"The technician must open F11 before closing K11.\", \"document_id\": \"cp102-development-020\", \"family\": \"rza_sequence\", \"id\": \"development-020\", \"pool\": [\"The technician must open to F 11 before closing K 11.\", \"The technician must open the F 11 before closing K 11.\", \"The technician must open to F 11 before closing the K 11.\", \"The technician must open F11 before closing K11.\", \"The technician have to open F11 before closing K11.\"], \"pool_checked\": \"The technician must open F11 before closing K11.\", \"references\": [\"The technician must open F11 before closing K11.\"], \"source\": \"The technician must to open F11 before closing K11.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"The technician must open F11 before closing K11.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The technician must open F11 before closing K11.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The technician must open to F 11 before closing K 11.\"}",
+    "2026-12-04T21:35:19.8185757Z CP103B_ROW {\"beam_checked\": \"At 230 V the relay must trip after 20 ms.\", \"cp102\": \"At 230 V the relay must trip after 20 ms.\", \"document_id\": \"cp102-development-021\", \"family\": \"rza_sequence\", \"id\": \"development-021\", \"pool\": [\"At 230 V, the relay must travel after 20 ms.\", \"At 230 V, the relay must trip after 20 ms.\", \"At 230 V, the relay must go on a trip after 20 ms.\", \"At 230 V the relay must trip after 20 ms.\", \"At 230 V the relay have to trip after 20 ms.\"], \"pool_checked\": \"At 230 V the relay must trip after 20 ms.\", \"references\": [\"At 230 V the relay must trip after 20 ms.\"], \"source\": \"At 230 V the relay must to trip after 20 ms.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"At 230 V the relay must trip after 20 ms.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"At 230 V the relay must trip after 20 ms.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"At 230 V, the relay must travel after 20 ms.\"}",
+    "2026-12-04T21:35:19.8189415Z CP103B_ROW {\"beam_checked\": \"With -5 A present, do not to close K11.\", \"cp102\": \"With -5 A present, do not to close K11.\", \"document_id\": \"cp102-development-022\", \"family\": \"rza_sequence\", \"id\": \"development-022\", \"pool\": [\"With -5 A present, do not close to K 11.\", \"With 5 A present, do not close to K 11.\", \"With -5 A present, I do not close K 11.\"], \"pool_checked\": \"With -5 A present, do not to close K11.\", \"references\": [\"With -5 A present, do not close K11.\"], \"source\": \"With -5 A present, do not to close K11.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"With -5 A present, do not to close K11.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"With -5 A present, do not to close K11.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"With -5 A present, do not close to K 11.\"}",
+    "2026-12-04T21:35:19.8193283Z CP103B_ROW {\"beam_checked\": \"The relay must not close K11 until F11 is open.\", \"cp102\": \"The relay must not close K11 until F11 is open.\", \"document_id\": \"cp102-development-023\", \"family\": \"rza_sequence\", \"id\": \"development-023\", \"pool\": [\"The relay must not close the K 11 until F 11 is open.\", \"The relay must not close K 11 until the F 11 is open.\", \"The relay must not close the K 11 until the F 11 is open.\"], \"pool_checked\": \"The relay must not close K11 until F11 is open.\", \"references\": [\"The relay must not close K11 until F11 is open.\"], \"source\": \"The relay must not close K11 until F11 is open.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"The relay must not close K11 until F11 is open.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The relay must not close K11 until F11 is open.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The relay must not close the K 11 until F 11 is open.\"}",
+    "2026-12-04T21:35:19.8196965Z CP103B_ROW {\"beam_checked\": \"At +5 A, open F11 before closing K11.\", \"cp102\": \"At +5 A, open F11 before closing K11.\", \"document_id\": \"cp102-development-024\", \"family\": \"rza_sequence\", \"id\": \"development-024\", \"pool\": [\"At 5 A, open F 11 before closing K 11.\", \"At +5 A, open F 11 before closing K 11.\", \"At 15 A, open F 11 before closing K 11.\"], \"pool_checked\": \"At +5 A, open F11 before closing K11.\", \"references\": [\"At +5 A, open F11 before closing K11.\"], \"source\": \"At +5 A, open F11 before closing K11.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"At +5 A, open F11 before closing K11.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"At +5 A, open F11 before closing K11.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"At 5 A, open F 11 before closing K 11.\"}",
+    "2026-12-04T21:35:19.8200629Z CP103B_ROW {\"beam_checked\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"cp102\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"document_id\": \"cp102-development-025\", \"family\": \"rza_sequence\", \"id\": \"development-025\", \"pool\": [\"Do not reset the relay if the voltage exceeds 10 kV.\", \"Do not reset the relay if the voltage exceeds 10 kg.\", \"Do not reset the relay if the voltage exceeds 10 km.\"], \"pool_checked\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"references\": [\"Do not reset the relay if voltage exceeds 10 kV.\"], \"source\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"Do not reset the relay if voltage exceeds 10 kV.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"Do not reset the relay if the voltage exceeds 10 kV.\"}",
+    "2026-12-04T21:35:19.8204224Z CP103B_ROW {\"beam_checked\": \"I cannot attend the meeting.\", \"cp102\": \"I cannot attend the meeting.\", \"document_id\": \"cp102-development-026\", \"family\": \"variant_contraction\", \"id\": \"development-026\", \"pool\": [\"I cannot attend the meeting.\", \"I cannot attend a meeting.\", \"But I cannot attend the meeting.\"], \"pool_checked\": \"I cannot attend the meeting.\", \"references\": [\"I cannot attend the meeting.\"], \"source\": \"I cannot attend the meeting.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"I cannot attend the meeting.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"I cannot attend the meeting.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"I cannot attend the meeting.\"}",
+    "2026-12-04T21:35:19.8207462Z CP103B_ROW {\"beam_checked\": \"She doesn't work here.\", \"cp102\": \"She doesn't work here.\", \"document_id\": \"cp102-development-027\", \"family\": \"variant_contraction\", \"id\": \"development-027\", \"pool\": [\"She doesn't work here.\", \"She does not work here.\", \"She doesn't work here ..\"], \"pool_checked\": \"She doesn't work here.\", \"references\": [\"She doesn't work here.\"], \"source\": \"She doesn't work here.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"She doesn't work here.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"She doesn't work here.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"She doesn't work here.\"}",
+    "2026-12-04T21:35:19.8210536Z CP103B_ROW {\"beam_checked\": \"We are going to start soon.\", \"cp102\": \"We are going to start soon.\", \"document_id\": \"cp102-development-028\", \"family\": \"variant_contraction\", \"id\": \"development-028\", \"pool\": [\"We are going to start the school soon.\", \"We are going to start soon.\", \"We are going to start a meeting soon.\"], \"pool_checked\": \"We are going to start soon.\", \"references\": [\"We are going to start soon.\"], \"source\": \"We are going to start soon.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"We are going to start soon.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"We are going to start soon.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"We are going to start the school soon.\"}",
+    "2026-12-04T21:35:19.8213593Z CP103B_ROW {\"beam_checked\": \"I am not ready yet.\", \"cp102\": \"I am not ready yet.\", \"document_id\": \"cp102-development-029\", \"family\": \"variant_contraction\", \"id\": \"development-029\", \"pool\": [\"I am not ready yet.\", \"I am not ready, yet.\", \"I am not ready for the test yet.\"], \"pool_checked\": \"I am not ready yet.\", \"references\": [\"I am not ready yet.\"], \"source\": \"I am not ready yet.\", \"split\": \"disclosed-development\", \"syntax_corroborated\": \"I am not ready yet.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"I am not ready yet.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"I am not ready yet.\"}",
+    "2026-12-04T21:35:19.8216888Z CP103B_ROW {\"beam_checked\": \"She invited he to the meeting.\", \"cp102\": \"She invited he to the meeting.\", \"document_id\": \"cp102-fresh-000\", \"family\": \"pronoun_case\", \"id\": \"fresh-000\", \"pool\": [\"She invited him to the meeting.\", \"She invited her to the meeting.\", \"She invited me to the meeting.\"], \"pool_checked\": \"She invited he to the meeting.\", \"references\": [\"She invited him to the meeting.\"], \"source\": \"She invited he to the meeting.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"She invited him to the meeting.\", \"syntax_corroborated_reason\": \"object-case\", \"syntax_independent\": \"She invited him to the meeting.\", \"syntax_independent_reason\": \"object-case\", \"syntax_proposals\": [{\"rule\": \"object-case\", \"source\": \"https://dictionary.cambridge.org/grammar/british-grammar/subject-and-object-pronouns\", \"text\": \"She invited him to the meeting.\"}], \"t5\": \"She invited him to the meeting.\"}",
+    "2026-12-04T21:35:19.8220317Z CP103B_ROW {\"beam_checked\": \"They saw we outside.\", \"cp102\": \"They saw we outside.\", \"document_id\": \"cp102-fresh-001\", \"family\": \"pronoun_case\", \"id\": \"fresh-001\", \"pool\": [\"They saw us outside.\", \"They saw me outside.\", \"They saw the weather outside.\"], \"pool_checked\": \"They saw we outside.\", \"references\": [\"They saw us outside.\"], \"source\": \"They saw we outside.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"They saw us outside.\", \"syntax_corroborated_reason\": \"object-case\", \"syntax_independent\": \"They saw us outside.\", \"syntax_independent_reason\": \"object-case\", \"syntax_proposals\": [{\"rule\": \"object-case\", \"source\": \"https://dictionary.cambridge.org/grammar/british-grammar/subject-and-object-pronouns\", \"text\": \"They saw us outside.\"}], \"t5\": \"They saw us outside.\"}",
+    "2026-12-04T21:35:19.8223728Z CP103B_ROW {\"beam_checked\": \"He gave she the keys.\", \"cp102\": \"He gave she the keys.\", \"document_id\": \"cp102-fresh-002\", \"family\": \"pronoun_case\", \"id\": \"fresh-002\", \"pool\": [\"He gave her keys.\", \"He gave her the keys.\", \"She gave her keys.\"], \"pool_checked\": \"He gave she the keys.\", \"references\": [\"He gave her the keys.\"], \"source\": \"He gave she the keys.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"He gave her the keys.\", \"syntax_corroborated_reason\": \"object-case\", \"syntax_independent\": \"He gave her the keys.\", \"syntax_independent_reason\": \"object-case\", \"syntax_proposals\": [{\"rule\": \"object-case\", \"source\": \"https://dictionary.cambridge.org/grammar/british-grammar/subject-and-object-pronouns\", \"text\": \"He gave her the keys.\"}], \"t5\": \"He gave her keys.\"}",
+    "2026-12-04T21:35:19.8227096Z CP103B_ROW {\"beam_checked\": \"The teacher gave I a book.\", \"cp102\": \"The teacher gave I a book.\", \"document_id\": \"cp102-fresh-003\", \"family\": \"pronoun_case\", \"id\": \"fresh-003\", \"pool\": [\"The teacher gave me a book.\", \"The teacher gave a book.\", \"The teacher gave us a book.\"], \"pool_checked\": \"The teacher gave I a book.\", \"references\": [\"The teacher gave me a book.\"], \"source\": \"The teacher gave I a book.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"The teacher gave me a book.\", \"syntax_corroborated_reason\": \"object-case\", \"syntax_independent\": \"The teacher gave me a book.\", \"syntax_independent_reason\": \"object-case\", \"syntax_proposals\": [{\"rule\": \"object-case\", \"source\": \"https://dictionary.cambridge.org/grammar/british-grammar/subject-and-object-pronouns\", \"text\": \"The teacher gave me a book.\"}], \"t5\": \"The teacher gave me a book.\"}",
+    "2026-12-04T21:35:19.8230347Z CP103B_ROW {\"beam_checked\": \"They spoke to us yesterday.\", \"cp102\": \"They spoke to us yesterday.\", \"document_id\": \"cp102-fresh-004\", \"family\": \"pronoun_case\", \"id\": \"fresh-004\", \"pool\": [\"They spoke to us yesterday.\", \"They spoke to us, yesterday.\", \"They spoke to us today.\"], \"pool_checked\": \"They spoke to us yesterday.\", \"references\": [\"They spoke to us yesterday.\"], \"source\": \"They spoke to us yesterday.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"They spoke to us yesterday.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"They spoke to us yesterday.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"They spoke to us yesterday.\"}",
+    "2026-12-04T21:35:19.8233184Z CP103B_ROW {\"beam_checked\": \"It was for him.\", \"cp102\": \"It was for him.\", \"document_id\": \"cp102-fresh-005\", \"family\": \"pronoun_case\", \"id\": \"fresh-005\", \"pool\": [\"It was a good time for him.\", \"It was good for him.\", \"It was great for him.\"], \"pool_checked\": \"It was for him.\", \"references\": [\"It was for him.\"], \"source\": \"It was for him.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"It was for him.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"It was for him.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"It was a good time for him.\"}",
+    "2026-12-04T21:35:19.8236378Z CP103B_ROW {\"beam_checked\": \"The woman who lives next door is a nurse.\", \"cp102\": \"The woman who lives next door is a nurse.\", \"document_id\": \"cp102-fresh-006\", \"family\": \"relative_pronoun\", \"id\": \"fresh-006\", \"pool\": [\"The woman who lives next door is a nurse.\", \"The woman who lives in the next door is a nurse.\", \"The woman, who lives next door, is a nurse.\"], \"pool_checked\": \"The woman who lives next door is a nurse.\", \"references\": [\"The woman who lives next door is a nurse.\", \"The woman that lives next door is a nurse.\"], \"source\": \"The woman which lives next door is a nurse.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"The woman who lives next door is a nurse.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The woman who lives next door is a nurse.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The woman who lives next door is a nurse.\"}",
+    "2026-12-04T21:35:19.8240091Z CP103B_ROW {\"beam_checked\": \"The device who failed is on the shelf.\", \"cp102\": \"The device who failed is on the shelf.\", \"document_id\": \"cp102-fresh-007\", \"family\": \"relative_pronoun\", \"id\": \"fresh-007\", \"pool\": [\"The device who failed is on the shelf.\", \"The device who failed was on the shelf.\", \"The device, who failed, is on the shelf.\"], \"pool_checked\": \"The device who failed is on the shelf.\", \"references\": [\"The device that failed is on the shelf.\", \"The device which failed is on the shelf.\"], \"source\": \"The device who failed is on the shelf.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"The device who failed is on the shelf.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The device who failed is on the shelf.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The device who failed is on the shelf.\"}",
+    "2026-12-04T21:35:19.8243705Z CP103B_ROW {\"beam_checked\": \"The man who helped me is here.\", \"cp102\": \"The man who helped me is here.\", \"document_id\": \"cp102-fresh-008\", \"family\": \"relative_pronoun\", \"id\": \"fresh-008\", \"pool\": [\"The man who helped me is here.\", \"The man which helped me is here.\", \"The man who helped me was here.\"], \"pool_checked\": \"The man who helped me is here.\", \"references\": [\"The man who helped me is here.\", \"The man that helped me is here.\"], \"source\": \"The man which helped me is here.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"The man who helped me is here.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The man who helped me is here.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The man who helped me is here.\"}",
+    "2026-12-04T21:35:19.8247488Z CP103B_ROW {\"beam_checked\": \"The report who arrived yesterday is on the desk.\", \"cp102\": \"The report who arrived yesterday is on the desk.\", \"document_id\": \"cp102-fresh-009\", \"family\": \"relative_pronoun\", \"id\": \"fresh-009\", \"pool\": [\"The report who arrived yesterday is on the desk.\", \"The report who arrived yesterday was on the desk.\", \"The report, who arrived yesterday, is on the desk.\"], \"pool_checked\": \"The report who arrived yesterday is on the desk.\", \"references\": [\"The report which arrived yesterday is on the desk.\", \"The report that arrived yesterday is on the desk.\"], \"source\": \"The report who arrived yesterday is on the desk.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"The report who arrived yesterday is on the desk.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The report who arrived yesterday is on the desk.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The report who arrived yesterday is on the desk.\"}",
+    "2026-12-04T21:35:19.8251384Z CP103B_ROW {\"beam_checked\": \"The friend who called is here.\", \"cp102\": \"The friend who called is here.\", \"document_id\": \"cp102-fresh-010\", \"family\": \"relative_pronoun\", \"id\": \"fresh-010\", \"pool\": [\"The friend who is called here.\", \"The friend, who is called here.\", \"A friend who is called here.\"], \"pool_checked\": \"The friend who called is here.\", \"references\": [\"The friend who called is here.\"], \"source\": \"The friend who called is here.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"The friend who called is here.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The friend who called is here.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The friend who is called here.\"}",
+    "2026-12-04T21:35:19.8254776Z CP103B_ROW {\"beam_checked\": \"The book that I bought is useful.\", \"cp102\": \"The book that I bought is useful.\", \"document_id\": \"cp102-fresh-011\", \"family\": \"relative_pronoun\", \"id\": \"fresh-011\", \"pool\": [\"The book that I bought is useful.\", \"The book that I bought was useful.\", \"The book that I bought is a useful book.\"], \"pool_checked\": \"The book that I bought is useful.\", \"references\": [\"The book that I bought is useful.\"], \"source\": \"The book that I bought is useful.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"The book that I bought is useful.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The book that I bought is useful.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The book that I bought is useful.\"}",
+    "2026-12-04T21:35:19.8257989Z CP103B_ROW {\"beam_checked\": \"She turned off it.\", \"cp102\": \"She turned off it.\", \"document_id\": \"cp102-fresh-012\", \"family\": \"phrasal_order\", \"id\": \"fresh-012\", \"pool\": [\"She turned it off.\", \"She turned off it.\", \"She turned it off ..\"], \"pool_checked\": \"She turned off it.\", \"references\": [\"She turned it off.\"], \"source\": \"She turned off it.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"She turned it off.\", \"syntax_corroborated_reason\": \"particle-object\", \"syntax_independent\": \"She turned it off.\", \"syntax_independent_reason\": \"particle-object\", \"syntax_proposals\": [{\"rule\": \"particle-object\", \"source\": \"https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs\", \"text\": \"She turned it off.\"}], \"t5\": \"She turned it off.\"}",
+    "2026-12-04T21:35:19.8261262Z CP103B_ROW {\"beam_checked\": \"He picked up them.\", \"cp102\": \"He picked up them.\", \"document_id\": \"cp102-fresh-013\", \"family\": \"phrasal_order\", \"id\": \"fresh-013\", \"pool\": [\"He picked up the game.\", \"He picked them up.\", \"He picked up them.\", \"He picked them up ..\"], \"pool_checked\": \"He picked up them.\", \"references\": [\"He picked them up.\"], \"source\": \"He picked up them.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"He picked them up.\", \"syntax_corroborated_reason\": \"particle-object\", \"syntax_independent\": \"He picked them up.\", \"syntax_independent_reason\": \"particle-object\", \"syntax_proposals\": [{\"rule\": \"particle-object\", \"source\": \"https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs\", \"text\": \"He picked them up.\"}], \"t5\": \"He picked up the game.\"}",
+    "2026-12-04T21:35:19.8264654Z CP103B_ROW {\"beam_checked\": \"Please put away it.\", \"cp102\": \"Please put away it.\", \"document_id\": \"cp102-fresh-014\", \"family\": \"phrasal_order\", \"id\": \"fresh-014\", \"pool\": [\"Please put it away.\", \"Please put it away ..\", \"Please put it away, please.\"], \"pool_checked\": \"Please put away it.\", \"references\": [\"Please put it away.\"], \"source\": \"Please put away it.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"Please put it away.\", \"syntax_corroborated_reason\": \"particle-object\", \"syntax_independent\": \"Please put it away.\", \"syntax_independent_reason\": \"particle-object\", \"syntax_proposals\": [{\"rule\": \"particle-object\", \"source\": \"https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs\", \"text\": \"Please put it away.\"}], \"t5\": \"Please put it away.\"}",
+    "2026-12-04T21:35:19.8267974Z CP103B_ROW {\"beam_checked\": \"They threw away it.\", \"cp102\": \"They threw away it.\", \"document_id\": \"cp102-fresh-015\", \"family\": \"phrasal_order\", \"id\": \"fresh-015\", \"pool\": [\"They threw it away.\", \"They threw away it.\", \"They threw it away ..\"], \"pool_checked\": \"They threw away it.\", \"references\": [\"They threw it away.\"], \"source\": \"They threw away it.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"They threw it away.\", \"syntax_corroborated_reason\": \"particle-object\", \"syntax_independent\": \"They threw it away.\", \"syntax_independent_reason\": \"particle-object\", \"syntax_proposals\": [{\"rule\": \"particle-object\", \"source\": \"https://learnenglish.britishcouncil.org/free-resources/grammar/c1/word-order-phrasal-verbs\", \"text\": \"They threw it away.\"}], \"t5\": \"They threw it away.\"}",
+    "2026-12-04T21:35:19.8270984Z CP103B_ROW {\"beam_checked\": \"She turned it off.\", \"cp102\": \"She turned it off.\", \"document_id\": \"cp102-fresh-016\", \"family\": \"phrasal_order\", \"id\": \"fresh-016\", \"pool\": [\"She turned it off.\", \"She turned it off ..\", \"She turned it off a lot.\"], \"pool_checked\": \"She turned it off.\", \"references\": [\"She turned it off.\"], \"source\": \"She turned it off.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"She turned it off.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"She turned it off.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"She turned it off.\"}",
+    "2026-12-04T21:35:19.8273702Z CP103B_ROW {\"beam_checked\": \"He picked them up.\", \"cp102\": \"He picked them up.\", \"document_id\": \"cp102-fresh-017\", \"family\": \"phrasal_order\", \"id\": \"fresh-017\", \"pool\": [\"He picked them up.\", \"He picked them up ..\", \"He picked them up a lot.\"], \"pool_checked\": \"He picked them up.\", \"references\": [\"He picked them up.\"], \"source\": \"He picked them up.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"He picked them up.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"He picked them up.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"He picked them up.\"}",
+    "2026-12-04T21:35:19.8276767Z CP103B_ROW {\"beam_checked\": \"It was so a difficult task.\", \"cp102\": \"It was so a difficult task.\", \"document_id\": \"cp102-fresh-018\", \"family\": \"so_such\", \"id\": \"fresh-018\", \"pool\": [\"It was such a difficult task.\", \"It was a very difficult task.\", \"It was such a very difficult task.\"], \"pool_checked\": \"It was so a difficult task.\", \"references\": [\"It was such a difficult task.\", \"It was so difficult a task.\"], \"source\": \"It was so a difficult task.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"It was such a difficult task.\", \"syntax_corroborated_reason\": \"so-such\", \"syntax_independent\": \"It was such a difficult task.\", \"syntax_independent_reason\": \"so-such\", \"syntax_proposals\": [{\"rule\": \"so-such\", \"source\": \"https://dictionary.cambridge.org/grammar/british-grammar/such-or-so\", \"text\": \"It was such a difficult task.\"}], \"t5\": \"It was such a difficult task.\"}",
+    "2026-12-04T21:35:19.8280164Z CP103B_ROW {\"beam_checked\": \"It is such cold outside.\", \"cp102\": \"It is such cold outside.\", \"document_id\": \"cp102-fresh-019\", \"family\": \"so_such\", \"id\": \"fresh-019\", \"pool\": [\"It is such a cold outside.\", \"It was such a cold outside.\", \"It is such cold outside.\"], \"pool_checked\": \"It is such cold outside.\", \"references\": [\"It is so cold outside.\"], \"source\": \"It is such cold outside.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"It is such cold outside.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"It is so cold outside.\", \"syntax_independent_reason\": \"so-such\", \"syntax_proposals\": [{\"rule\": \"so-such\", \"source\": \"https://dictionary.cambridge.org/grammar/british-grammar/such-or-so\", \"text\": \"It is so cold outside.\"}], \"t5\": \"It is such a cold outside.\"}",
+    "2026-12-04T21:35:19.8283556Z CP103B_ROW {\"beam_checked\": \"She is so a good teacher.\", \"cp102\": \"She is so a good teacher.\", \"document_id\": \"cp102-fresh-020\", \"family\": \"so_such\", \"id\": \"fresh-020\", \"pool\": [\"She is such a good teacher.\", \"She is so a good teacher.\", \"She is a good teacher.\"], \"pool_checked\": \"She is so a good teacher.\", \"references\": [\"She is such a good teacher.\", \"She is so good a teacher.\"], \"source\": \"She is so a good teacher.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"She is such a good teacher.\", \"syntax_corroborated_reason\": \"so-such\", \"syntax_independent\": \"She is such a good teacher.\", \"syntax_independent_reason\": \"so-such\", \"syntax_proposals\": [{\"rule\": \"so-such\", \"source\": \"https://dictionary.cambridge.org/grammar/british-grammar/such-or-so\", \"text\": \"She is such a good teacher.\"}], \"t5\": \"She is such a good teacher.\"}",
+    "2026-12-04T21:35:19.8286841Z CP103B_ROW {\"beam_checked\": \"That was such expensive.\", \"cp102\": \"That was such expensive.\", \"document_id\": \"cp102-fresh-021\", \"family\": \"so_such\", \"id\": \"fresh-021\", \"pool\": [\"That was such an expensive day.\", \"That was so expensive.\", \"That was such an expensive thing.\"], \"pool_checked\": \"That was such expensive.\", \"references\": [\"That was so expensive.\"], \"source\": \"That was such expensive.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"That was so expensive.\", \"syntax_corroborated_reason\": \"so-such\", \"syntax_independent\": \"That was so expensive.\", \"syntax_independent_reason\": \"so-such\", \"syntax_proposals\": [{\"rule\": \"so-such\", \"source\": \"https://dictionary.cambridge.org/grammar/british-grammar/such-or-so\", \"text\": \"That was so expensive.\"}], \"t5\": \"That was such an expensive day.\"}",
+    "2026-12-04T21:35:19.8289969Z CP103B_ROW {\"beam_checked\": \"It was such a good day.\", \"cp102\": \"It was such a good day.\", \"document_id\": \"cp102-fresh-022\", \"family\": \"so_such\", \"id\": \"fresh-022\", \"pool\": [\"It was such a good day.\", \"It was such a good day!\", \"That was such a good day.\"], \"pool_checked\": \"It was such a good day.\", \"references\": [\"It was such a good day.\"], \"source\": \"It was such a good day.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"It was such a good day.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"It was such a good day.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"It was such a good day.\"}",
+    "2026-12-04T21:35:19.8292603Z CP103B_ROW {\"beam_checked\": \"I was so tired.\", \"cp102\": \"I was so tired.\", \"document_id\": \"cp102-fresh-023\", \"family\": \"so_such\", \"id\": \"fresh-023\", \"pool\": [\"I was so tired.\", \"But I was so tired.\", \"But, I was so tired.\"], \"pool_checked\": \"I was so tired.\", \"references\": [\"I was so tired.\"], \"source\": \"I was so tired.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"I was so tired.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"I was so tired.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"I was so tired.\"}",
+    "2026-12-04T21:35:19.8295812Z CP103B_ROW {\"beam_checked\": \"If the current is >= 5 A, K11 must remain open.\", \"cp102\": \"If the current is >= 5 A, K11 must remain open.\", \"document_id\": \"cp102-fresh-024\", \"family\": \"rza_comparator\", \"id\": \"fresh-024\", \"pool\": [\"If the current is >=5 A, K 11 must remain open.\", \"If the current is >=5 A, the K 11 must remain open.\", \"If the current is >=5 A, the K11 must remain open.\"], \"pool_checked\": \"If the current is >= 5 A, K11 must remain open.\", \"references\": [\"If the current is >= 5 A, K11 must remain open.\"], \"source\": \"If the current is >= 5 A, K11 must remain open.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"If the current is >= 5 A, K11 must remain open.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"If the current is >= 5 A, K11 must remain open.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"If the current is >=5 A, K 11 must remain open.\"}",
+    "2026-12-04T21:35:19.8299610Z CP103B_ROW {\"beam_checked\": \"K11 remains open unless the current is > 5 A.\", \"cp102\": \"K11 remains open unless the current is > 5 A.\", \"document_id\": \"cp102-fresh-025\", \"family\": \"rza_comparator\", \"id\": \"fresh-025\", \"pool\": [\"K 11 remains open unless the current is >5 A.\", \"The K 11 remains open unless the current is >5 A.\", \"K 11 remains open unless the current is >5. A.\"], \"pool_checked\": \"K11 remains open unless the current is > 5 A.\", \"references\": [\"K11 remains open unless the current is > 5 A.\"], \"source\": \"K11 remains open unless the current is > 5 A.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"K11 remains open unless the current is > 5 A.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"K11 remains open unless the current is > 5 A.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"K 11 remains open unless the current is >5 A.\"}",
+    "2026-12-04T21:35:19.8303158Z CP103B_ROW {\"beam_checked\": \"The threshold is -5 A, not +5 A.\", \"cp102\": \"The threshold is -5 A, not +5 A.\", \"document_id\": \"cp102-fresh-026\", \"family\": \"rza_comparator\", \"id\": \"fresh-026\", \"pool\": [\"The threshold is -5 A, not +5 A.\", \"The threshold is 5 A, not 5 A.\", \"The threshold is -5 A, not 5 A.\"], \"pool_checked\": \"The threshold is -5 A, not +5 A.\", \"references\": [\"The threshold is -5 A, not +5 A.\"], \"source\": \"The threshold is -5 A, not +5 A.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"The threshold is -5 A, not +5 A.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The threshold is -5 A, not +5 A.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The threshold is -5 A, not +5 A.\"}",
+    "2026-12-04T21:35:19.8306858Z CP103B_ROW {\"beam_checked\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"cp102\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"document_id\": \"cp102-fresh-027\", \"family\": \"rza_comparator\", \"id\": \"fresh-027\", \"pool\": [\"At 230 V, F 11 remains open until 20 ms have elapsed.\", \"At 230 V, the F 11 remains open until 20 ms have elapsed.\", \"At 230 V, F 11 remains open until the 20 ms have elapsed.\"], \"pool_checked\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"references\": [\"At 230 V, F11 remains open until 20 ms have elapsed.\"], \"source\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"At 230 V, F 11 remains open until 20 ms have elapsed.\"}",
+    "2026-12-04T21:35:19.8310904Z CP103B_ROW {\"beam_checked\": \"The setting is 10 kV, and the current is 5 A.\", \"cp102\": \"The setting is 10 kV, and the current is 5 A.\", \"document_id\": \"cp102-fresh-028\", \"family\": \"rza_comparator\", \"id\": \"fresh-028\", \"pool\": [\"The setting is 10 kV, and the current is 5 A.\", \"The setting is 10 km, and the current is 5 A.\", \"The setting is 10 KV, and the current is 5 A.\"], \"pool_checked\": \"The setting is 10 kV, and the current is 5 A.\", \"references\": [\"The setting is 10 kV, and the current is 5 A.\"], \"source\": \"The setting is 10 kV, and the current is 5 A.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"The setting is 10 kV, and the current is 5 A.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"The setting is 10 kV, and the current is 5 A.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"The setting is 10 kV, and the current is 5 A.\"}",
+    "2026-12-04T21:35:19.8314511Z CP103B_ROW {\"beam_checked\": \"If F11 is open, K11 must not close.\", \"cp102\": \"If F11 is open, K11 must not close.\", \"document_id\": \"cp102-fresh-029\", \"family\": \"rza_comparator\", \"id\": \"fresh-029\", \"pool\": [\"If the F 11 is open, K 11 must not be closed.\", \"If the F 11 is open, K 11 must not be close.\", \"If the F 11 is open, the K 11 must not be closed.\"], \"pool_checked\": \"If F11 is open, K11 must not close.\", \"references\": [\"If F11 is open, K11 must not close.\"], \"source\": \"If F11 is open, K11 must not close.\", \"split\": \"disclosed-fresh_development\", \"syntax_corroborated\": \"If F11 is open, K11 must not close.\", \"syntax_corroborated_reason\": \"baseline-or-no-unique-proof\", \"syntax_independent\": \"If F11 is open, K11 must not close.\", \"syntax_independent_reason\": \"baseline-or-no-unique-proof\", \"syntax_proposals\": [], \"t5\": \"If the F 11 is open, K 11 must not be closed.\"}"
+  ],
+  "raw_fresh_log_lines": []
+}

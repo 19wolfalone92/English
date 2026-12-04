@@ -1,0 +1,50 @@
+name: CP101 real CPU checkpoint recovery
+on:
+  push:
+    branches: ['qualification/wolfie-cp101-cpu-resume-20261204']
+    paths: ['.github/workflows/cp101-cpu-resume.yml']
+permissions:
+  contents: read
+jobs:
+  resume:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        track: [t5, verifier, qwen]
+    env:
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+      CUDA_VISIBLE_DEVICES: ''
+      PYTHONPATH: research/cp101
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify source hashes and real CPU resources
+        run: |
+          echo '52d82e2a6cd54d733d53081f1eb3895c878475c0347caa5bc113e407f92474b2  research/cp101/cp101_common.py' | sha256sum -c
+          echo 'aa11612b7b6593052333b0b47d2a122657d861b6b4bf38c82c8c05b8b2c11567  research/cp101/parallel_checks.py' | sha256sum -c
+          sha256sum research/cp101/cpu_resume_probe.py
+          lscpu
+          free -b
+          df -B1 .
+      - name: Install pinned CPU dependencies
+        run: |
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
+          python -m pip install transformers==4.51.3 datasets==3.5.0 accelerate==1.6.0 peft==0.15.2 sentencepiece==0.2.0 onnx==1.17.0 onnxruntime==1.22.1 nltk==3.9.1 huggingface_hub==0.30.2
+          python -m compileall -q research/cp101
+      - name: Uninterrupted real model two-step reference
+        run: python research/cp101/cpu_resume_probe.py ${{ matrix.track }} baseline
+      - name: Train one step and seal checkpoint
+        run: python research/cp101/cpu_resume_probe.py ${{ matrix.track }} interrupt
+      - name: Fresh process restores checkpoint and next optimizer step
+        run: python research/cp101/cpu_resume_probe.py ${{ matrix.track }} resume
+      - name: Compare exact tensors and optimizer scheduler state
+        run: python research/cp101/cpu_resume_probe.py ${{ matrix.track }} compare

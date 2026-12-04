@@ -1,0 +1,57 @@
+{
+  "scope": "Post-run cross-check against all CP102 split files including quarantine; retain original CI frozen 32, report novelty view with 31. This is diagnostic, not final test.",
+  "parent_archive_sha256": "52d5816feaced11a009c9641fd0f6e2ef2b12777e1b5687e40e3fb6555a22d86",
+  "checked_fields": [
+    "source",
+    "target",
+    "proposal",
+    "learner",
+    "correction",
+    "accepted_references"
+  ],
+  "fresh30": {
+    "family_id_overlap": 0,
+    "source_reference_overlap": 0,
+    "n": 30
+  },
+  "targeted32": {
+    "family_id_overlap": 0,
+    "overlap_rows": 1,
+    "excluded_from_novelty_view": [
+      "cp103b-029"
+    ],
+    "text": "It was so difficult a task.",
+    "parent_matches": [
+      {
+        "path": "splits/T5/development.jsonl",
+        "id": "fresh-018",
+        "field": "accepted_references"
+      },
+      {
+        "path": "splits/BERT/development.jsonl",
+        "id": "fresh-018:positive:1",
+        "field": "proposal"
+      }
+    ],
+    "original_n": 32,
+    "novel_n": 31,
+    "syntax": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "clean": 15,
+      "clean_false": 0,
+      "abstentions": 15
+    },
+    "baseline": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 14,
+      "clean": 15,
+      "clean_false": 0,
+      "abstentions": 29
+    }
+  },
+  "independent_final_n": 0,
+  "semantic_family_and_real_document_overlap": "UNVERIFIED"
+}

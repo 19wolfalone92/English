@@ -1,0 +1,36 @@
+{
+  "run": 47436283068,
+  "job": 145402144463,
+  "archives": [
+    {
+      "path": "research/cp104/archives/Wolfie_English_CP104_External_Evidence.zip",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a01adf0e4d01d2d6a0f4fbe16abbe036fd7333fc",
+      "receipt": {
+        "base64_chunks": 119,
+        "bytes": 1068617,
+        "manifest_entries": 83,
+        "members": 84,
+        "name": "Wolfie_English_CP104_External_Evidence.zip",
+        "sha256": "52a1e309c08ec60d72c2c5522945a83b524a6ade1b404cc1f35e91ce67a32126",
+        "zip_crc": "PASS"
+      }
+    },
+    {
+      "path": "research/cp104/archives/Wolfie_English_CP104_Blind_External.zip",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0df4b41ede7e2c23f9ecf6e3d67b52c10399f27",
+      "receipt": {
+        "base64_chunks": 11,
+        "bytes": 93006,
+        "manifest_entries": 3,
+        "members": 4,
+        "name": "Wolfie_English_CP104_Blind_External.zip",
+        "sha256": "f4213ac0a099d26806be2e24e208320c977529168070f7b9e1b2c1441b1d0e1d",
+        "zip_crc": "PASS"
+      }
+    }
+  ]
+}

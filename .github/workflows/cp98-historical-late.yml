@@ -1,0 +1,20 @@
+name: CP98 exact 0.10.8 to 0.10.9 historical regression
+on:
+  push:
+    branches: ['qualification/wolfie-cp96-neural-host-20261203']
+    paths: ['.github/workflows/cp98-historical-late.yml']
+permissions:
+  contents: read
+jobs:
+  historical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - name: Rebuild exact historical test-loaded JS from original patches
+        run: python3 scripts/cp98_historical_late.py

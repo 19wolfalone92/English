@@ -1,0 +1,119 @@
+{
+  "baseTree": "0a5ef87248c2d2a7e43a15ded9b48735afda6ae4",
+  "patches": [
+    {
+      "version": "0.10.8",
+      "file": "file_00000000708c8210ac575cc751f81da3",
+      "full_sha256": "bc0f691d7d3656a1ba26a54fd88702e41a4de73a7a7b16445af3c8185a0f2759",
+      "ranges": [
+        [
+          383,
+          59,
+          4741
+        ],
+        [
+          510,
+          186,
+          746449
+        ],
+        [
+          696,
+          42,
+          776557
+        ],
+        [
+          738,
+          42,
+          737286
+        ],
+        [
+          780,
+          226,
+          716985
+        ],
+        [
+          1030,
+          91,
+          167264
+        ],
+        [
+          1141,
+          59,
+          6567
+        ],
+        [
+          1255,
+          178,
+          40413
+        ]
+      ],
+      "bytes": 3196262,
+      "sha256": "d639201737b5ee3f79103dd42d83f45d345cf5d67223e8c8b0cb580d311923cf",
+      "tree": "f78f688f0444c4213610174900a0c4fe6ac221d4",
+      "chunks": 57,
+      "scope": "original test-loaded JS only; no current course substitution; native verification pending"
+    },
+    {
+      "version": "0.10.9",
+      "file": "file_00000000faf082109a4a1cbe830ea662",
+      "full_sha256": "ebc3385d7e0936f8a427fdc1f1317fdf891b90e035c71b949912f7faa71fb556",
+      "ranges": [
+        [
+          383,
+          59,
+          4741
+        ],
+        [
+          513,
+          186,
+          798554
+        ],
+        [
+          699,
+          28,
+          686137
+        ],
+        [
+          727,
+          35,
+          735557
+        ],
+        [
+          762,
+          172,
+          797825
+        ],
+        [
+          934,
+          167,
+          315348
+        ],
+        [
+          1125,
+          105,
+          170213
+        ],
+        [
+          1250,
+          59,
+          6567
+        ],
+        [
+          1364,
+          178,
+          40413
+        ],
+        [
+          53843,
+          16,
+          3947
+        ]
+      ],
+      "bytes": 3559302,
+      "sha256": "a22b2c3bb464c065064f2a1e209d08a501aa0d4bd033b4422ce95eb0ff4d75aa",
+      "tree": "6e76fde96f8717c9ed5ac4c5a88c23c2c36b4ee4",
+      "chunks": 60,
+      "scope": "original test-loaded JS only; native verification pending"
+    }
+  ]
+}

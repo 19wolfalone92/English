@@ -1,0 +1,15 @@
+{
+  "input_rows": 922,
+  "disputed_sources": 860,
+  "variants": 1784,
+  "selection": "changed unmatched OR system disagreement OR unchanged when all references differ",
+  "reason_counts": {
+    "changed-unmatched": 854,
+    "system-disagreement": 856,
+    "unchanged-despite-all-references-different": 506
+  },
+  "human_labels": 0,
+  "context": "missing in source corpora",
+  "model_key_separate": true,
+  "scope": "procedural blind review; not independent final"
+}

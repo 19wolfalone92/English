@@ -1,0 +1,30 @@
+pronoun_case	She invited he to the meeting.	She invited him to the meeting.
+pronoun_case	They saw we outside.	They saw us outside.
+pronoun_case	He gave she the keys.	He gave her the keys.
+pronoun_case	The teacher gave I a book.	The teacher gave me a book.
+pronoun_case	They spoke to us yesterday.	They spoke to us yesterday.
+pronoun_case	It was for him.	It was for him.
+relative_pronoun	The woman which lives next door is a nurse.	The woman who lives next door is a nurse.	The woman that lives next door is a nurse.
+relative_pronoun	The device who failed is on the shelf.	The device that failed is on the shelf.	The device which failed is on the shelf.
+relative_pronoun	The man which helped me is here.	The man who helped me is here.	The man that helped me is here.
+relative_pronoun	The report who arrived yesterday is on the desk.	The report which arrived yesterday is on the desk.	The report that arrived yesterday is on the desk.
+relative_pronoun	The friend who called is here.	The friend who called is here.
+relative_pronoun	The book that I bought is useful.	The book that I bought is useful.
+phrasal_order	She turned off it.	She turned it off.
+phrasal_order	He picked up them.	He picked them up.
+phrasal_order	Please put away it.	Please put it away.
+phrasal_order	They threw away it.	They threw it away.
+phrasal_order	She turned it off.	She turned it off.
+phrasal_order	He picked them up.	He picked them up.
+so_such	It was so a difficult task.	It was such a difficult task.	It was so difficult a task.
+so_such	It is such cold outside.	It is so cold outside.
+so_such	She is so a good teacher.	She is such a good teacher.	She is so good a teacher.
+so_such	That was such expensive.	That was so expensive.
+so_such	It was such a good day.	It was such a good day.
+so_such	I was so tired.	I was so tired.
+rza_comparator	If the current is >= 5 A, K11 must remain open.	If the current is >= 5 A, K11 must remain open.
+rza_comparator	K11 remains open unless the current is > 5 A.	K11 remains open unless the current is > 5 A.
+rza_comparator	The threshold is -5 A, not +5 A.	The threshold is -5 A, not +5 A.
+rza_comparator	At 230 V, F11 remains open until 20 ms have elapsed.	At 230 V, F11 remains open until 20 ms have elapsed.
+rza_comparator	The setting is 10 kV, and the current is 5 A.	The setting is 10 kV, and the current is 5 A.
+rza_comparator	If F11 is open, K11 must not close.	If F11 is open, K11 must not close.

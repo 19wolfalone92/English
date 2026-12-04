@@ -58,5 +58,98 @@ const unique=[...new Map(candidates.map(x=>[x.correction,x])).values()];if(uniqu
  let correction=text;for(const e of edits.slice().reverse())correction=correction.slice(0,e.start)+e.replacement+correction.slice(e.end);
  return {status:'supported-pattern',ruleId:'multiple-local',title:'Независимые грамматические ошибки',level:'A2–B2',original:text,correction,explanation:edits.map(e=>e.r.explanation).join(' '),example:edits[0].r.example,source:'Wolfie deterministic disjoint edits',practice:edits[0].r.practice,components:edits.map(e=>({ruleId:e.r.id,start:e.start,end:e.end,replacement:e.replacement,correction:e.correction}))};
 }if(unique.length!==1)return null;const {r,correction}=candidates[0];return {status:'supported-pattern',ruleId:r.id,title:r.title,level:r.level,original:text,correction,explanation:r.explanation,example:r.example,source:r.source,practice:r.practice};}
-window.WOLFIE_LANGUAGE={rules:rules.map(({find,...r})=>r),analyze,tokenize};
+// Candidate-conditioned LOCAL grammatical evidence. The neural candidate is
+// never its own verifier; the expected edit is derived from source context.
+// No grammar claim about untouched tokens and no semantic equivalence claim.
+const cp99Tokens=s=>[...s.matchAll(/\p{L}[\p{L}\p{M}]*(?:['’-]\p{L}[\p{L}\p{M}]*)*|\d+(?:[.,]\d+)*|[^\s]/gu)].map(m=>({raw:m[0],word:m[0].toLowerCase().replace(/’/g,"'"),start:m.index,end:m.index+m[0].length}));
+function cp99Align(a,b){
+ const n=a.length,m=b.length;if(!n||!m||n>120||m>120)return null;
+ const d=Array.from({length:n+1},()=>new Uint16Array(m+1)),ways=Array.from({length:n+1},()=>new Uint8Array(m+1));ways[0][0]=1;
+ for(let i=0;i<=n;i++)for(let j=0;j<=m;j++){
+  if(!i&&!j)continue;let best=65535,count=0;
+  const consider=(v,c)=>{if(v<best){best=v;count=c;}else if(v===best)count=Math.min(2,count+c);};
+  if(i)consider(d[i-1][j]+1,ways[i-1][j]);if(j)consider(d[i][j-1]+1,ways[i][j-1]);
+  if(i&&j)consider(d[i-1][j-1]+(a[i-1].raw===b[j-1].raw?0:1),ways[i-1][j-1]);
+  d[i][j]=best;ways[i][j]=count;
+ }
+ if(ways[n][m]!==1)return null; // no arbitrary alignment of repeated words
+ let i=n,j=m;const out=[];
+ while(i||j){
+  if(i&&j&&d[i][j]===d[i-1][j-1]+(a[i-1].raw===b[j-1].raw?0:1)){if(a[i-1].raw!==b[j-1].raw)out.push({i:i-1,target:b[j-1].raw,op:'replace'});i--;j--;}
+  else if(i&&d[i][j]===d[i-1][j]+1){out.push({i:i-1,target:null,op:'delete'});i--;}
+  else if(j&&d[i][j]===d[i][j-1]+1){out.push({i,target:b[j-1].raw,op:'insert'});j--;}
+  else return null;
+ }
+ return out.reverse();
+}
+const cp99Pronouns=new Set(['i','you','he','she','it','we','they']);
+const cp99Boundary=new Set(['and','but','or','because','although','when','while','since','unless','.',',','!','?']);
+const cp99BroadBoundary=new Set([...cp99Boundary,'that','if','whether','so']);
+const cp99Mandative=/\b(?:suggest\w*|recommend\w*|insist\w*|demand\w*|require\w*|request\w*|ask\w*|propos\w*|essential|important|necessary|prefer\w*|wish\w*|lest|if)\b/i;
+const cp99Modal=new Set([...modal,'shall',"can't","couldn't","mustn't","shouldn't","won't","wouldn't","mightn't","shan't"]);
+const cp99PluralTail=new Set(['.',',','!','?',';',':','at','in','on','of','for','with','from','to','near','inside','outside','by','after','before','under','over','are','were','have','has']);
+function cp99Proof(tokens,i,original){
+ const t=tokens.map(x=>x.word),v=t[i],prev=t[i-1],next=t[i+1];
+ const subjectAt=(j,boundary)=>j>=0&&cp99Pronouns.has(t[j])&&(j===0||boundary.has(t[j-1]));
+ const witness=(expected,ruleId,explanation)=>({expected,ruleId,explanation});
+ if(v==='a'&&vowel.has(next))return witness('an','phonetic-article','Перед этим гласным звуком нужен артикль an.');
+ if(v==='an'&&consonant.has(next))return witness('a','phonetic-article','Перед этим согласным звуком нужен артикль a.');
+ // Unambiguous negative auxiliary or modal after an explicit local subject.
+ let k=i-1;if(t[k]==='not')k--;
+ const a=t[k],negAux=["don't","doesn't","didn't"].includes(a)||(i-k===2&&['do','does','did'].includes(a));
+ const modalAux=cp99Modal.has(a);
+ const question=k===0&&['do','does','did'].includes(t[0])&&i===2&&cp99Pronouns.has(t[1])&&/\?\s*$/.test(original);
+ // Inverted do-question is handled separately, because k points to the subject.
+ const inverted=i===2&&['do','does','did'].includes(t[0])&&cp99Pronouns.has(t[1])&&/\?\s*$/.test(original);
+ if(((modalAux||negAux)&&subjectAt(k-1,cp99BroadBoundary))||inverted||question){
+  if(v==='to'&&modalAux&&morph(next,'base'))return witness(null,'aux-base','После модального глагола в этой конструкции to не нужно.');
+  if(!morph(v,'base')){const lemmas=new Set(['past','third','participle'].map(f=>morph(v,f)).filter(Boolean));if(lemmas.size===1)return witness([...lemmas][0],'aux-base','После этого вспомогательного или модального глагола нужна начальная форма смыслового глагола.');}
+ }
+ if(subjectAt(i-1,cp99Boundary)){
+  const third=['he','she','it'].includes(prev),first=prev==='i';
+  if(['am','is','are'].includes(v)){const form=first?'am':third?'is':'are';if(v!==form)return witness(form,'lex-be','Форма be согласуется с лицом и числом подлежащего.');}
+  // Do not infer tense, irrealis or subjunctive from a lexical overlap.
+  if(!cp99Mandative.test(original)){
+   if(v==='was'&&!first&&!third)return witness('were','lex-be','В стандартном прошедшем времени с you/we/they употребляется were.');
+   if(v==='have'&&third)return witness('has','lex-agreement','В Present Simple с he/she/it употребляется has.');
+   if(v==='has'&&!third)return witness('have','lex-be','С I/you/we/they употребляется have.');
+   if(!['and','or','to'].includes(next)){
+    const lemma=third?morph(v,'base'):morph(v,'third');
+    if(lemma&&!['be','have','read','put','cut','set'].includes(lemma)&&!morph(v,'past')&&(third||!morph(v,'base'))){
+     const form=inflect(lemma,third?'third':'base');if(form&&form!==v)return witness(form,'lex-agreement','В утвердительном Present Simple форма смыслового глагола согласуется с подлежащим.');
+    }
+   }
+  }
+ }
+ if(v==='on'&&prev==='interested'&&['am','is','are','was','were','been','being'].includes(t[i-2])&&next&&/^[a-z-]+$/.test(next))return witness('in','interested-frame','В этой конструкции после interested употребляется in.');
+ // Number is explicit; never infer singular/plural from a bare determiner.
+ const count=['two','three','four','five','six','seven','eight','nine','ten','several','many'].includes(prev)||/^[2-9]\d*$|^1\d+$/u.test(prev||'');
+ if(count&&(!next||cp99PluralTail.has(next))){
+  const irregularN={child:'children',tooth:'teeth',foot:'feet',mouse:'mice',person:'people'};
+  const form=irregularN[v]||(singular.has(v)&&plural.has(v+'s')?v+'s':null);
+  if(form)return witness(form,'irregular-plural','После явно указанного количества больше одного нужно множественное число исчисляемого существительного.');
+ }
+ return null;
+}
+function reviewCandidateEdits(original,candidate){
+ if(typeof original!=='string'||typeof candidate!=='string'||original.length>500||candidate.length>1500||/["“”]/u.test(original+candidate))return null;
+ const a=cp99Tokens(original),b=cp99Tokens(candidate),diff=cp99Align(a,b);if(!diff||!diff.length)return null;
+ const accepted=[];
+ for(const e of diff){
+  if(e.op==='insert')continue;const tok=a[e.i],proof=cp99Proof(a,e.i,original);if(!proof)continue;
+  // Retain original case outside the verified word. No named-entity replacement.
+  if(tok.raw!==tok.word&&!(e.i===0&&tok.raw===tok.word[0].toUpperCase()+tok.word.slice(1)))continue;
+  let expected=proof.expected;if(expected&&e.i===0&&tok.raw!==tok.word)expected=expected[0].toUpperCase()+expected.slice(1);
+  if(expected!==e.target)continue;
+  let end=tok.end;
+  if(e.op==='delete'){const next=a[e.i+1];if(!next||!/^\s+$/u.test(original.slice(end,next.start)))continue;end=next.start;}
+  accepted.push({start:tok.start,end,replacement:expected||'',ruleId:proof.ruleId,explanation:proof.explanation});
+ }
+ if(!accepted.length||accepted.some((x,i)=>i&&x.start<accepted[i-1].end))return null;
+ let correction=original;for(const e of accepted.slice().reverse())correction=correction.slice(0,e.start)+e.replacement+correction.slice(e.end);
+ if(correction===original)return null;
+ const explanation=[...new Set(accepted.map(e=>e.explanation))].join(' ')+' Остальная часть предложения не проверена полностью.';
+ return {status:'composed-pattern',ruleId:'cp99-local-arbitration',title:'Локальный разбор грамматических исправлений',level:'A1–B2',original,correction,explanation,components:accepted,proposedEdits:diff.length,acceptedEdits:accepted.length,scope:'local-grammar-witness-not-semantic-proof'};
+}
+window.WOLFIE_LANGUAGE={rules:rules.map(({find,...r})=>r),analyze,tokenize,reviewCandidateEdits};
 })();

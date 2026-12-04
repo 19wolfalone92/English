@@ -55,6 +55,9 @@ function reviewVoiceGec(original,candidate){
  const supported=known(rule)&&validText(rule.correction,500)&&semanticScreen(original,rule.correction).passes;
  const screen=semanticScreen(original,candidate);
  if(supported)return {status:norm(candidate)===norm(rule.correction)?'corroborated':'rule-supported',proposal:rule.correction,rule,gradeAllowed:false};
+ // A risky full neural rewrite does not invalidate independently verified local edits.
+ const local=window.WOLFIE_LANGUAGE?.reviewCandidateEdits(original,candidate);
+ if(local&&semanticScreen(original,local.correction).passes)return {status:norm(candidate)===norm(local.correction)?'corroborated':'partial-rule-supported',proposal:local.correction,rule:local,gradeAllowed:false};
  const unchanged=norm(candidate)===norm(original);
  return {status:unchanged?'unchanged':screen.passes?'unverified':'semantic-risk',proposal:original,gradeAllowed:false};
 }

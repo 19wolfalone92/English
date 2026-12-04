@@ -1,0 +1,151 @@
+id	t5	cp102	beam_checked	pool_checked	syntax_corroborated	syntax_independent	syntax_reason
+calibration-000	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+calibration-001	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+calibration-002	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+calibration-003	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+calibration-004	LI saw a owl.	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-005	S	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-006	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+calibration-007	R1	R1	R1	R1	R1	R1	baseline-or-no-unique-proof
+calibration-008	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+calibration-009	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+calibration-010	LI enjoy reading the books.	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-011	S	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-012	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+calibration-013	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+calibration-014	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+calibration-015	S	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+calibration-016	S	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-017	S	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-018	LYesterday, I got home early.	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-019	R1	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-020	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+calibration-021	R0	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-022	S	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-023	S	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-024	S	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-025	S	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-026	S	S	S	S	S	S	baseline-or-no-unique-proof
+calibration-027	S	S	S	S	S	S	baseline-or-no-unique-proof
+development-000	R0	S	S	S	S	S	baseline-or-no-unique-proof
+development-001	R0	S	S	S	S	S	baseline-or-no-unique-proof
+development-002	R0	S	S	S	S	S	baseline-or-no-unique-proof
+development-003	S	S	S	S	S	S	baseline-or-no-unique-proof
+development-004	LThat is a nurse's bag.	S	S	S	S	S	baseline-or-no-unique-proof
+development-005	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+development-006	LShe gave me two advice.	S	S	S	S	S	baseline-or-no-unique-proof
+development-007	R0	S	S	S	S	S	baseline-or-no-unique-proof
+development-008	S	S	S	S	S	S	baseline-or-no-unique-proof
+development-009	S	S	S	S	S	S	baseline-or-no-unique-proof
+development-010	S	S	S	S	S	S	baseline-or-no-unique-proof
+development-011	LHe answered the polite.	S	S	S	S	S	baseline-or-no-unique-proof
+development-012	R0	S	S	S	S	S	baseline-or-no-unique-proof
+development-013	S	S	S	S	S	S	baseline-or-no-unique-proof
+development-014	S	S	S	S	S	S	baseline-or-no-unique-proof
+development-015	R0	S	S	S	S	S	baseline-or-no-unique-proof
+development-016	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+development-017	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+development-018	S	S	S	S	S	S	baseline-or-no-unique-proof
+development-019	S	S	S	S	S	S	baseline-or-no-unique-proof
+development-020	LThe technician must open to F 11 before closing K 11.	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+development-021	LAt 230 V, the relay must travel after 20 ms.	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+development-022	LWith -5 A present, do not close to K 11.	S	S	S	S	S	baseline-or-no-unique-proof
+development-023	LThe relay must not close the K 11 until F 11 is open.	S	S	S	S	S	baseline-or-no-unique-proof
+development-024	LAt 5 A, open F 11 before closing K 11.	S	S	S	S	S	baseline-or-no-unique-proof
+development-025	LDo not reset the relay if the voltage exceeds 10 kV.	S	S	S	S	S	baseline-or-no-unique-proof
+development-026	S	S	S	S	S	S	baseline-or-no-unique-proof
+development-027	S	S	S	S	S	S	baseline-or-no-unique-proof
+development-028	LWe are going to start the school soon.	S	S	S	S	S	baseline-or-no-unique-proof
+development-029	S	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-000	R0	S	S	S	R0	R0	object-case
+fresh-001	R0	S	S	S	R0	R0	object-case
+fresh-002	LHe gave her keys.	S	S	S	R0	R0	object-case
+fresh-003	R0	S	S	S	R0	R0	object-case
+fresh-004	S	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-005	LIt was a good time for him.	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-006	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+fresh-007	S	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-008	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+fresh-009	S	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-010	LThe friend who is called here.	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-011	S	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-012	R0	S	S	S	R0	R0	particle-object
+fresh-013	LHe picked up the game.	S	S	S	R0	R0	particle-object
+fresh-014	R0	S	S	S	R0	R0	particle-object
+fresh-015	R0	S	S	S	R0	R0	particle-object
+fresh-016	S	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-017	S	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-018	R0	S	S	S	R0	R0	so-such
+fresh-019	LIt is such a cold outside.	S	S	S	S	R0	so-such
+fresh-020	R0	S	S	S	R0	R0	so-such
+fresh-021	LThat was such an expensive day.	S	S	S	R0	R0	so-such
+fresh-022	S	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-023	S	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-024	LIf the current is >=5 A, K 11 must remain open.	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-025	LK 11 remains open unless the current is >5 A.	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-026	S	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-027	LAt 230 V, F 11 remains open until 20 ms have elapsed.	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-028	S	S	S	S	S	S	baseline-or-no-unique-proof
+fresh-029	LIf the F 11 is open, K 11 must not be closed.	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-000	R0	S	S	S	R0	R0	enough-postmodifier
+cp103-001	S	S	S	S	R0	R0	enough-postmodifier
+cp103-002	S	S	S	S	R0	R0	enough-postmodifier
+cp103-003	S	S	S	S	S	R0	enough-postmodifier
+cp103-004	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-005	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-006	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+cp103-007	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+cp103-008	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+cp103-009	R0	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-010	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-011	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-012	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+cp103-013	R0	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-014	R0	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-015	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+cp103-016	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-017	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-018	R0	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-019	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-020	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-021	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-022	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-023	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-024	LI must remain open if the current is greater than 5 A.	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-025	LK 11 must not be close until the delay reaches 20 ms.	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-026	LThe relay shall travel at -5 A, not +5 A.	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-027	R0	R0	R0	R0	R0	R0	baseline-or-no-unique-proof
+cp103-028	LF 11 must stay open before the K 11 closes.	S	S	S	S	S	baseline-or-no-unique-proof
+cp103-029	LThe relay test was at 10 kV.	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-000	R0	R0	R0	R0	R0	R0	object-case
+cp103b-001	LThis note is for me.	R0	R0	R0	R0	R0	object-case
+cp103b-002	LThe coach thanked them after the practice.	S	S	S	R0	R0	object-case
+cp103b-003	LMy sister sent me a message.	S	S	S	R0	R0	object-case
+cp103b-004	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-005	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-006	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-007	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-008	S	S	S	S	S	R0	particle-object
+cp103b-009	LShe handed them in the end.	S	S	S	S	R0	particle-object
+cp103b-010	R0	S	S	S	R0	R0	particle-object
+cp103b-011	S	S	S	S	R0	R0	particle-object
+cp103b-012	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-013	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-014	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-015	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-016	R0	S	S	S	R0	R0	enough-postmodifier
+cp103b-017	R0	S	S	S	R0	R0	enough-postmodifier
+cp103b-018	S	S	S	S	S	R0	enough-postmodifier
+cp103b-019	S	S	S	S	R0	R0	enough-postmodifier
+cp103b-020	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-021	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-022	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-023	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-024	R0	S	S	S	R0	R0	so-such
+cp103b-025	R0	S	S	S	R0	R0	so-such
+cp103b-026	LThe test was such a difficult test.	S	S	S	R0	R0	so-such
+cp103b-027	LThe soup is such a hot soup.	S	S	S	R0	R0	so-such
+cp103b-028	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-029	LIt was such a difficult task.	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-030	S	S	S	S	S	S	baseline-or-no-unique-proof
+cp103b-031	S	S	S	S	S	S	baseline-or-no-unique-proof

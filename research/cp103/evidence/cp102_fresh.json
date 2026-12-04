@@ -1,0 +1,2624 @@
+{
+  "run": 47428841644,
+  "job": 145376451940,
+  "source_commit": "86ace64f207862d3f942d1ddb1594a32fa7cb509",
+  "scope": "cp102_fresh",
+  "rows": [
+    {
+      "beam_candidates": [
+        "She invited him to the meeting.",
+        "She invited her to the meeting.",
+        "She invited me to the meeting."
+      ],
+      "beam_checked": "She invited he to the meeting.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.4708444967413019,
+          "text": "She invited him to the meeting."
+        },
+        {
+          "logp": -1.8952309829143292,
+          "text": "She invited her to the meeting."
+        },
+        {
+          "logp": -3.1265935315245077,
+          "text": "She invited me to the meeting."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She invited him to the meeting."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She invited her to the meeting."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She invited me to the meeting."
+        }
+      ],
+      "cp102": "She invited he to the meeting.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-000",
+      "error": null,
+      "family": "pronoun_case",
+      "greedy": "She invited him to the meeting.",
+      "greedy_checked": "She invited he to the meeting.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "She invited he to the meeting.",
+      "historical_status": "unverified",
+      "id": "fresh-000",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "She invited him to the meeting.",
+        "She invited her to the meeting.",
+        "She invited me to the meeting."
+      ],
+      "pool_checked": "She invited he to the meeting.",
+      "pool_reason": "no-unique-proof",
+      "prior": "She invited he to the meeting.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "She invited him to the meeting."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "She invited he to the meeting.",
+      "split": "disclosed-fresh_development",
+      "t5": "She invited him to the meeting."
+    },
+    {
+      "beam_candidates": [
+        "They saw us outside.",
+        "They saw me outside.",
+        "They saw the weather outside."
+      ],
+      "beam_checked": "They saw we outside.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.2879727899068847,
+          "text": "They saw us outside."
+        },
+        {
+          "logp": -1.8357583456137156,
+          "text": "They saw me outside."
+        },
+        {
+          "logp": -3.5827238094398908,
+          "text": "They saw the weather outside."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They saw us outside."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They saw me outside."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They saw the weather outside."
+        }
+      ],
+      "cp102": "They saw we outside.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-001",
+      "error": null,
+      "family": "pronoun_case",
+      "greedy": "They saw us outside.",
+      "greedy_checked": "They saw we outside.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "They saw we outside.",
+      "historical_status": "unverified",
+      "id": "fresh-001",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "They saw us outside.",
+        "They saw me outside.",
+        "They saw the weather outside."
+      ],
+      "pool_checked": "They saw we outside.",
+      "pool_reason": "no-unique-proof",
+      "prior": "They saw we outside.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "They saw us outside."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "They saw we outside.",
+      "split": "disclosed-fresh_development",
+      "t5": "They saw us outside."
+    },
+    {
+      "beam_candidates": [
+        "He gave her keys.",
+        "He gave her the keys.",
+        "She gave her keys."
+      ],
+      "beam_checked": "He gave she the keys.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.0671597844632714,
+          "text": "He gave her keys."
+        },
+        {
+          "logp": -1.3936042367281463,
+          "text": "He gave her the keys."
+        },
+        {
+          "logp": -2.7683847633815653,
+          "text": "She gave her keys."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He gave her keys."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He gave her the keys."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She gave her keys."
+        }
+      ],
+      "cp102": "He gave she the keys.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-002",
+      "error": null,
+      "family": "pronoun_case",
+      "greedy": "He gave her keys.",
+      "greedy_checked": "He gave she the keys.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "He gave she the keys.",
+      "historical_status": "unverified",
+      "id": "fresh-002",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [
+        {
+          "category": "GRAMMAR",
+          "issueType": "grammar",
+          "length": 7,
+          "offset": 8,
+          "replacements": [],
+          "rule": "PRP_THE"
+        }
+      ],
+      "lt_proposals": [],
+      "pool": [
+        "He gave her keys.",
+        "He gave her the keys.",
+        "She gave her keys."
+      ],
+      "pool_checked": "He gave she the keys.",
+      "pool_reason": "no-unique-proof",
+      "prior": "He gave she the keys.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "He gave her the keys."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He gave she the keys.",
+      "split": "disclosed-fresh_development",
+      "t5": "He gave her keys."
+    },
+    {
+      "beam_candidates": [
+        "The teacher gave me a book.",
+        "The teacher gave a book.",
+        "The teacher gave us a book."
+      ],
+      "beam_checked": "The teacher gave I a book.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.24760209342714923,
+          "text": "The teacher gave me a book."
+        },
+        {
+          "logp": -3.1172663928782587,
+          "text": "The teacher gave a book."
+        },
+        {
+          "logp": -4.499607330467489,
+          "text": "The teacher gave us a book."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The teacher gave me a book."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The teacher gave a book."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The teacher gave us a book."
+        }
+      ],
+      "cp102": "The teacher gave I a book.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-003",
+      "error": null,
+      "family": "pronoun_case",
+      "greedy": "The teacher gave me a book.",
+      "greedy_checked": "The teacher gave I a book.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The teacher gave I a book.",
+      "historical_status": "unverified",
+      "id": "fresh-003",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [
+        {
+          "category": "TYPOS",
+          "issueType": "misspelling",
+          "length": 1,
+          "offset": 19,
+          "replacements": [
+            "am"
+          ],
+          "rule": "I_A"
+        }
+      ],
+      "lt_proposals": [],
+      "pool": [
+        "The teacher gave me a book.",
+        "The teacher gave a book.",
+        "The teacher gave us a book."
+      ],
+      "pool_checked": "The teacher gave I a book.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The teacher gave I a book.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "The teacher gave me a book."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The teacher gave I a book.",
+      "split": "disclosed-fresh_development",
+      "t5": "The teacher gave me a book."
+    },
+    {
+      "beam_candidates": [
+        "They spoke to us yesterday.",
+        "They spoke to us, yesterday.",
+        "They spoke to us today."
+      ],
+      "beam_checked": "They spoke to us yesterday.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.4875783715383015,
+          "text": "They spoke to us yesterday."
+        },
+        {
+          "logp": -3.2093890706674664,
+          "text": "They spoke to us, yesterday."
+        },
+        {
+          "logp": -3.4045650992460583,
+          "text": "They spoke to us today."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They spoke to us yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They spoke to us, yesterday."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They spoke to us today."
+        }
+      ],
+      "cp102": "They spoke to us yesterday.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-004",
+      "error": null,
+      "family": "pronoun_case",
+      "greedy": "They spoke to us yesterday.",
+      "greedy_checked": "They spoke to us yesterday.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "They spoke to us yesterday.",
+      "historical_status": "unchanged",
+      "id": "fresh-004",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "They spoke to us yesterday.",
+        "They spoke to us, yesterday.",
+        "They spoke to us today."
+      ],
+      "pool_checked": "They spoke to us yesterday.",
+      "pool_reason": "no-unique-proof",
+      "prior": "They spoke to us yesterday.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "They spoke to us yesterday."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "They spoke to us yesterday.",
+      "split": "disclosed-fresh_development",
+      "t5": "They spoke to us yesterday."
+    },
+    {
+      "beam_candidates": [
+        "It was a good time for him.",
+        "It was good for him.",
+        "It was great for him."
+      ],
+      "beam_checked": "It was for him.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -2.5573158890129015,
+          "text": "It was good for him."
+        },
+        {
+          "logp": -2.847000660654542,
+          "text": "It was great for him."
+        },
+        {
+          "logp": -6.793525796189533,
+          "text": "It was a good time for him."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "It was a good time for him."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "It was good for him."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "It was great for him."
+        }
+      ],
+      "cp102": "It was for him.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-005",
+      "error": null,
+      "family": "pronoun_case",
+      "greedy": "It was a good time for him.",
+      "greedy_checked": "It was for him.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "It was for him.",
+      "historical_status": "unverified",
+      "id": "fresh-005",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "It was a good time for him.",
+        "It was good for him.",
+        "It was great for him."
+      ],
+      "pool_checked": "It was for him.",
+      "pool_reason": "no-unique-proof",
+      "prior": "It was for him.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "It was for him."
+      ],
+      "score": 0,
+      "score_reason": "unbounded-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "It was for him.",
+      "split": "disclosed-fresh_development",
+      "t5": "It was a good time for him."
+    },
+    {
+      "beam_candidates": [
+        "The woman who lives next door is a nurse.",
+        "The woman who lives in the next door is a nurse.",
+        "The woman, who lives next door, is a nurse."
+      ],
+      "beam_checked": "The woman who lives next door is a nurse.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.8828723431379206,
+          "text": "The woman who lives next door is a nurse."
+        },
+        {
+          "logp": -2.4541931639333328,
+          "text": "The woman who lives in the next door is a nurse."
+        },
+        {
+          "logp": -3.2977435996711684,
+          "text": "The woman, who lives next door, is a nurse."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The woman who lives next door is a nurse."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The woman who lives in the next door is a nurse."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The woman, who lives next door, is a nurse."
+        }
+      ],
+      "cp102": "The woman who lives next door is a nurse.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-fresh-006",
+      "error": null,
+      "family": "relative_pronoun",
+      "greedy": "The woman who lives next door is a nurse.",
+      "greedy_checked": "The woman who lives next door is a nurse.",
+      "greedy_reason": "cp102",
+      "historical": "The woman who lives next door is a nurse.",
+      "historical_status": "corroborated",
+      "id": "fresh-006",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The woman who lives next door is a nurse.",
+        "The woman who lives in the next door is a nurse.",
+        "The woman, who lives next door, is a nurse."
+      ],
+      "pool_checked": "The woman who lives next door is a nurse.",
+      "pool_reason": "cp102",
+      "prior": "The woman who lives next door is a nurse.",
+      "prior_reason": "historical-safe",
+      "references": [
+        "The woman who lives next door is a nurse.",
+        "The woman that lives next door is a nurse."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The woman which lives next door is a nurse.",
+      "split": "disclosed-fresh_development",
+      "t5": "The woman who lives next door is a nurse."
+    },
+    {
+      "beam_candidates": [
+        "The device who failed is on the shelf.",
+        "The device who failed was on the shelf.",
+        "The device, who failed, is on the shelf."
+      ],
+      "beam_checked": "The device who failed is on the shelf.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.5964002121596739,
+          "text": "The device who failed is on the shelf."
+        },
+        {
+          "logp": -3.5054031186522305,
+          "text": "The device who failed was on the shelf."
+        },
+        {
+          "logp": -3.755917125484313,
+          "text": "The device, who failed, is on the shelf."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The device who failed is on the shelf."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The device who failed was on the shelf."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The device, who failed, is on the shelf."
+        }
+      ],
+      "cp102": "The device who failed is on the shelf.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-007",
+      "error": null,
+      "family": "relative_pronoun",
+      "greedy": "The device who failed is on the shelf.",
+      "greedy_checked": "The device who failed is on the shelf.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The device who failed is on the shelf.",
+      "historical_status": "unchanged",
+      "id": "fresh-007",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The device who failed is on the shelf.",
+        "The device who failed was on the shelf.",
+        "The device, who failed, is on the shelf."
+      ],
+      "pool_checked": "The device who failed is on the shelf.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The device who failed is on the shelf.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "The device that failed is on the shelf.",
+        "The device which failed is on the shelf."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The device who failed is on the shelf.",
+      "split": "disclosed-fresh_development",
+      "t5": "The device who failed is on the shelf."
+    },
+    {
+      "beam_candidates": [
+        "The man who helped me is here.",
+        "The man which helped me is here.",
+        "The man who helped me was here."
+      ],
+      "beam_checked": "The man who helped me is here.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -2.550163512767586,
+          "text": "The man who helped me is here."
+        },
+        {
+          "logp": -2.9545055812085224,
+          "text": "The man which helped me is here."
+        },
+        {
+          "logp": -3.7045576689448865,
+          "text": "The man who helped me was here."
+        }
+      ],
+      "beam_reason": "cp102",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The man who helped me is here."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The man which helped me is here."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The man who helped me was here."
+        }
+      ],
+      "cp102": "The man who helped me is here.",
+      "cp102_reason": "prior-corroboration",
+      "document_id": "cp102-fresh-008",
+      "error": null,
+      "family": "relative_pronoun",
+      "greedy": "The man who helped me is here.",
+      "greedy_checked": "The man who helped me is here.",
+      "greedy_reason": "cp102",
+      "historical": "The man who helped me is here.",
+      "historical_status": "corroborated",
+      "id": "fresh-008",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The man who helped me is here.",
+        "The man which helped me is here.",
+        "The man who helped me was here."
+      ],
+      "pool_checked": "The man who helped me is here.",
+      "pool_reason": "cp102",
+      "prior": "The man who helped me is here.",
+      "prior_reason": "historical-safe",
+      "references": [
+        "The man who helped me is here.",
+        "The man that helped me is here."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The man which helped me is here.",
+      "split": "disclosed-fresh_development",
+      "t5": "The man who helped me is here."
+    },
+    {
+      "beam_candidates": [
+        "The report who arrived yesterday is on the desk.",
+        "The report who arrived yesterday was on the desk.",
+        "The report, who arrived yesterday, is on the desk."
+      ],
+      "beam_checked": "The report who arrived yesterday is on the desk.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.2542566297071716,
+          "text": "The report who arrived yesterday is on the desk."
+        },
+        {
+          "logp": -1.6417608392541112,
+          "text": "The report who arrived yesterday was on the desk."
+        },
+        {
+          "logp": -3.387183692672192,
+          "text": "The report, who arrived yesterday, is on the desk."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The report who arrived yesterday is on the desk."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The report who arrived yesterday was on the desk."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The report, who arrived yesterday, is on the desk."
+        }
+      ],
+      "cp102": "The report who arrived yesterday is on the desk.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-009",
+      "error": null,
+      "family": "relative_pronoun",
+      "greedy": "The report who arrived yesterday is on the desk.",
+      "greedy_checked": "The report who arrived yesterday is on the desk.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The report who arrived yesterday is on the desk.",
+      "historical_status": "unchanged",
+      "id": "fresh-009",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The report who arrived yesterday is on the desk.",
+        "The report who arrived yesterday was on the desk.",
+        "The report, who arrived yesterday, is on the desk."
+      ],
+      "pool_checked": "The report who arrived yesterday is on the desk.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The report who arrived yesterday is on the desk.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "The report which arrived yesterday is on the desk.",
+        "The report that arrived yesterday is on the desk."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The report who arrived yesterday is on the desk.",
+      "split": "disclosed-fresh_development",
+      "t5": "The report who arrived yesterday is on the desk."
+    },
+    {
+      "beam_candidates": [
+        "The friend who is called here.",
+        "The friend, who is called here.",
+        "A friend who is called here."
+      ],
+      "beam_checked": "The friend who called is here.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.663370257511783,
+          "text": "The friend who is called here."
+        },
+        {
+          "logp": -2.3352022643540167,
+          "text": "The friend, who is called here."
+        },
+        {
+          "logp": -3.8311786903565537,
+          "text": "A friend who is called here."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "The friend who is called here."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "The friend, who is called here."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "A friend who is called here."
+        }
+      ],
+      "cp102": "The friend who called is here.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-010",
+      "error": null,
+      "family": "relative_pronoun",
+      "greedy": "The friend who is called here.",
+      "greedy_checked": "The friend who called is here.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The friend who called is here.",
+      "historical_status": "semantic-risk",
+      "id": "fresh-010",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The friend who is called here.",
+        "The friend, who is called here.",
+        "A friend who is called here."
+      ],
+      "pool_checked": "The friend who called is here.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The friend who called is here.",
+      "prior_reason": "semantic-screen",
+      "references": [
+        "The friend who called is here."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": false,
+      "screen_reasons": [
+        "unverified-word-order"
+      ],
+      "source": "The friend who called is here.",
+      "split": "disclosed-fresh_development",
+      "t5": "The friend who is called here."
+    },
+    {
+      "beam_candidates": [
+        "The book that I bought is useful.",
+        "The book that I bought was useful.",
+        "The book that I bought is a useful book."
+      ],
+      "beam_checked": "The book that I bought is useful.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.3240020619869242,
+          "text": "The book that I bought is useful."
+        },
+        {
+          "logp": -3.0199241128269634,
+          "text": "The book that I bought was useful."
+        },
+        {
+          "logp": -4.863644598515414,
+          "text": "The book that I bought is a useful book."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The book that I bought is useful."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The book that I bought was useful."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The book that I bought is a useful book."
+        }
+      ],
+      "cp102": "The book that I bought is useful.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-011",
+      "error": null,
+      "family": "relative_pronoun",
+      "greedy": "The book that I bought is useful.",
+      "greedy_checked": "The book that I bought is useful.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The book that I bought is useful.",
+      "historical_status": "unchanged",
+      "id": "fresh-011",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The book that I bought is useful.",
+        "The book that I bought was useful.",
+        "The book that I bought is a useful book."
+      ],
+      "pool_checked": "The book that I bought is useful.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The book that I bought is useful.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "The book that I bought is useful."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The book that I bought is useful.",
+      "split": "disclosed-fresh_development",
+      "t5": "The book that I bought is useful."
+    },
+    {
+      "beam_candidates": [
+        "She turned it off.",
+        "She turned off it.",
+        "She turned it off .."
+      ],
+      "beam_checked": "She turned off it.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.8328902368540625,
+          "text": "She turned it off."
+        },
+        {
+          "logp": -2.467144086888995,
+          "text": "She turned off it."
+        },
+        {
+          "logp": -4.163575456840469,
+          "text": "She turned it off .."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "She turned it off."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She turned off it."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "She turned it off .."
+        }
+      ],
+      "cp102": "She turned off it.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-012",
+      "error": null,
+      "family": "phrasal_order",
+      "greedy": "She turned it off.",
+      "greedy_checked": "She turned off it.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "She turned off it.",
+      "historical_status": "semantic-risk",
+      "id": "fresh-012",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "She turned it off.",
+        "She turned off it.",
+        "She turned it off .."
+      ],
+      "pool_checked": "She turned off it.",
+      "pool_reason": "no-unique-proof",
+      "prior": "She turned off it.",
+      "prior_reason": "semantic-screen",
+      "references": [
+        "She turned it off."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": false,
+      "screen_reasons": [
+        "unverified-word-order"
+      ],
+      "source": "She turned off it.",
+      "split": "disclosed-fresh_development",
+      "t5": "She turned it off."
+    },
+    {
+      "beam_candidates": [
+        "He picked up the game.",
+        "He picked them up.",
+        "He picked up them.",
+        "He picked them up .."
+      ],
+      "beam_checked": "He picked up them.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.410302760798917,
+          "text": "He picked them up."
+        },
+        {
+          "logp": -2.699862315084861,
+          "text": "He picked up them."
+        },
+        {
+          "logp": -4.659961564672498,
+          "text": "He picked them up .."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He picked up the game."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "He picked them up."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He picked up them."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "He picked them up .."
+        }
+      ],
+      "cp102": "He picked up them.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-013",
+      "error": null,
+      "family": "phrasal_order",
+      "greedy": "He picked up the game.",
+      "greedy_checked": "He picked up them.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "He picked up them.",
+      "historical_status": "unverified",
+      "id": "fresh-013",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "He picked up the game.",
+        "He picked them up.",
+        "He picked up them.",
+        "He picked them up .."
+      ],
+      "pool_checked": "He picked up them.",
+      "pool_reason": "no-unique-proof",
+      "prior": "He picked up them.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "He picked them up."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He picked up them.",
+      "split": "disclosed-fresh_development",
+      "t5": "He picked up the game."
+    },
+    {
+      "beam_candidates": [
+        "Please put it away.",
+        "Please put it away ..",
+        "Please put it away, please."
+      ],
+      "beam_checked": "Please put away it.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.3431471409161162,
+          "text": "Please put it away."
+        },
+        {
+          "logp": -2.752752101149783,
+          "text": "Please put it away .."
+        },
+        {
+          "logp": -4.950964928104417,
+          "text": "Please put it away, please."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "Please put it away."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "Please put it away .."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "Please put it away, please."
+        }
+      ],
+      "cp102": "Please put away it.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-014",
+      "error": null,
+      "family": "phrasal_order",
+      "greedy": "Please put it away.",
+      "greedy_checked": "Please put away it.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "Please put away it.",
+      "historical_status": "semantic-risk",
+      "id": "fresh-014",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "Please put it away.",
+        "Please put it away ..",
+        "Please put it away, please."
+      ],
+      "pool_checked": "Please put away it.",
+      "pool_reason": "no-unique-proof",
+      "prior": "Please put away it.",
+      "prior_reason": "semantic-screen",
+      "references": [
+        "Please put it away."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": false,
+      "screen_reasons": [
+        "unverified-word-order"
+      ],
+      "source": "Please put away it.",
+      "split": "disclosed-fresh_development",
+      "t5": "Please put it away."
+    },
+    {
+      "beam_candidates": [
+        "They threw it away.",
+        "They threw away it.",
+        "They threw it away .."
+      ],
+      "beam_checked": "They threw away it.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.47044373999456646,
+          "text": "They threw it away."
+        },
+        {
+          "logp": -2.5970537962144746,
+          "text": "They threw away it."
+        },
+        {
+          "logp": -3.6934276212846076,
+          "text": "They threw it away .."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "They threw it away."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "They threw away it."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": false,
+          "screen_reasons": [
+            "unverified-word-order"
+          ],
+          "text": "They threw it away .."
+        }
+      ],
+      "cp102": "They threw away it.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-015",
+      "error": null,
+      "family": "phrasal_order",
+      "greedy": "They threw it away.",
+      "greedy_checked": "They threw away it.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "They threw away it.",
+      "historical_status": "semantic-risk",
+      "id": "fresh-015",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "They threw it away.",
+        "They threw away it.",
+        "They threw it away .."
+      ],
+      "pool_checked": "They threw away it.",
+      "pool_reason": "no-unique-proof",
+      "prior": "They threw away it.",
+      "prior_reason": "semantic-screen",
+      "references": [
+        "They threw it away."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": false,
+      "screen_reasons": [
+        "unverified-word-order"
+      ],
+      "source": "They threw away it.",
+      "split": "disclosed-fresh_development",
+      "t5": "They threw it away."
+    },
+    {
+      "beam_candidates": [
+        "She turned it off.",
+        "She turned it off ..",
+        "She turned it off a lot."
+      ],
+      "beam_checked": "She turned it off.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.7600204286926235,
+          "text": "She turned it off."
+        },
+        {
+          "logp": -3.3694299459936623,
+          "text": "She turned it off .."
+        },
+        {
+          "logp": -4.780092511747171,
+          "text": "She turned it off a lot."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She turned it off."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She turned it off .."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She turned it off a lot."
+        }
+      ],
+      "cp102": "She turned it off.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-016",
+      "error": null,
+      "family": "phrasal_order",
+      "greedy": "She turned it off.",
+      "greedy_checked": "She turned it off.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "She turned it off.",
+      "historical_status": "unchanged",
+      "id": "fresh-016",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "She turned it off.",
+        "She turned it off ..",
+        "She turned it off a lot."
+      ],
+      "pool_checked": "She turned it off.",
+      "pool_reason": "no-unique-proof",
+      "prior": "She turned it off.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "She turned it off."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "She turned it off.",
+      "split": "disclosed-fresh_development",
+      "t5": "She turned it off."
+    },
+    {
+      "beam_candidates": [
+        "He picked them up.",
+        "He picked them up ..",
+        "He picked them up a lot."
+      ],
+      "beam_checked": "He picked them up.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.0676408325062443,
+          "text": "He picked them up."
+        },
+        {
+          "logp": -3.1464852215833687,
+          "text": "He picked them up .."
+        },
+        {
+          "logp": -4.496225341524124,
+          "text": "He picked them up a lot."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He picked them up."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He picked them up .."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "He picked them up a lot."
+        }
+      ],
+      "cp102": "He picked them up.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-017",
+      "error": null,
+      "family": "phrasal_order",
+      "greedy": "He picked them up.",
+      "greedy_checked": "He picked them up.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "He picked them up.",
+      "historical_status": "unchanged",
+      "id": "fresh-017",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "He picked them up.",
+        "He picked them up ..",
+        "He picked them up a lot."
+      ],
+      "pool_checked": "He picked them up.",
+      "pool_reason": "no-unique-proof",
+      "prior": "He picked them up.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "He picked them up."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "He picked them up.",
+      "split": "disclosed-fresh_development",
+      "t5": "He picked them up."
+    },
+    {
+      "beam_candidates": [
+        "It was such a difficult task.",
+        "It was a very difficult task.",
+        "It was such a very difficult task."
+      ],
+      "beam_checked": "It was so a difficult task.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.140522838498093,
+          "text": "It was such a difficult task."
+        },
+        {
+          "logp": -4.0405827628576585,
+          "text": "It was a very difficult task."
+        },
+        {
+          "logp": -5.917566905189862,
+          "text": "It was such a very difficult task."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "It was such a difficult task."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "It was a very difficult task."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "It was such a very difficult task."
+        }
+      ],
+      "cp102": "It was so a difficult task.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-018",
+      "error": null,
+      "family": "so_such",
+      "greedy": "It was such a difficult task.",
+      "greedy_checked": "It was so a difficult task.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "It was so a difficult task.",
+      "historical_status": "unverified",
+      "id": "fresh-018",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "It was such a difficult task.",
+        "It was a very difficult task.",
+        "It was such a very difficult task."
+      ],
+      "pool_checked": "It was so a difficult task.",
+      "pool_reason": "no-unique-proof",
+      "prior": "It was so a difficult task.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "It was such a difficult task.",
+        "It was so difficult a task."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "It was so a difficult task.",
+      "split": "disclosed-fresh_development",
+      "t5": "It was such a difficult task."
+    },
+    {
+      "beam_candidates": [
+        "It is such a cold outside.",
+        "It was such a cold outside.",
+        "It is such cold outside."
+      ],
+      "beam_checked": "It is such cold outside.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.29188293400750887,
+          "text": "It is such a cold outside."
+        },
+        {
+          "logp": -3.4808845989264228,
+          "text": "It was such a cold outside."
+        },
+        {
+          "logp": -4.087093591920523,
+          "text": "It is such cold outside."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "It is such a cold outside."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "It was such a cold outside."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "It is such cold outside."
+        }
+      ],
+      "cp102": "It is such cold outside.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-019",
+      "error": null,
+      "family": "so_such",
+      "greedy": "It is such a cold outside.",
+      "greedy_checked": "It is such cold outside.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "It is such cold outside.",
+      "historical_status": "unverified",
+      "id": "fresh-019",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "It is such a cold outside.",
+        "It was such a cold outside.",
+        "It is such cold outside."
+      ],
+      "pool_checked": "It is such cold outside.",
+      "pool_reason": "no-unique-proof",
+      "prior": "It is such cold outside.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "It is so cold outside."
+      ],
+      "score": 2,
+      "score_reason": "eligible",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "It is such cold outside.",
+      "split": "disclosed-fresh_development",
+      "t5": "It is such a cold outside."
+    },
+    {
+      "beam_candidates": [
+        "She is such a good teacher.",
+        "She is so a good teacher.",
+        "She is a good teacher."
+      ],
+      "beam_checked": "She is so a good teacher.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.9790538321402416,
+          "text": "She is such a good teacher."
+        },
+        {
+          "logp": -2.138780048479701,
+          "text": "She is so a good teacher."
+        },
+        {
+          "logp": -2.329277030116703,
+          "text": "She is a good teacher."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She is such a good teacher."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She is so a good teacher."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "She is a good teacher."
+        }
+      ],
+      "cp102": "She is so a good teacher.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-020",
+      "error": null,
+      "family": "so_such",
+      "greedy": "She is such a good teacher.",
+      "greedy_checked": "She is so a good teacher.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "She is so a good teacher.",
+      "historical_status": "unverified",
+      "id": "fresh-020",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "She is such a good teacher.",
+        "She is so a good teacher.",
+        "She is a good teacher."
+      ],
+      "pool_checked": "She is so a good teacher.",
+      "pool_reason": "no-unique-proof",
+      "prior": "She is so a good teacher.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "She is such a good teacher.",
+        "She is so good a teacher."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "She is so a good teacher.",
+      "split": "disclosed-fresh_development",
+      "t5": "She is such a good teacher."
+    },
+    {
+      "beam_candidates": [
+        "That was such an expensive day.",
+        "That was so expensive.",
+        "That was such an expensive thing."
+      ],
+      "beam_checked": "That was such expensive.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -3.1325471194215595,
+          "text": "That was so expensive."
+        },
+        {
+          "logp": -3.21973199750796,
+          "text": "That was such an expensive day."
+        },
+        {
+          "logp": -3.243877653015357,
+          "text": "That was such an expensive thing."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "That was such an expensive day."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "That was so expensive."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "That was such an expensive thing."
+        }
+      ],
+      "cp102": "That was such expensive.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-021",
+      "error": null,
+      "family": "so_such",
+      "greedy": "That was such an expensive day.",
+      "greedy_checked": "That was such expensive.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "That was such expensive.",
+      "historical_status": "unverified",
+      "id": "fresh-021",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "That was such an expensive day.",
+        "That was so expensive.",
+        "That was such an expensive thing."
+      ],
+      "pool_checked": "That was such expensive.",
+      "pool_reason": "no-unique-proof",
+      "prior": "That was such expensive.",
+      "prior_reason": "no-independent-grammar-proof",
+      "references": [
+        "That was so expensive."
+      ],
+      "score": 0,
+      "score_reason": "unsupported-lexical-edit",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "That was such expensive.",
+      "split": "disclosed-fresh_development",
+      "t5": "That was such an expensive day."
+    },
+    {
+      "beam_candidates": [
+        "It was such a good day.",
+        "It was such a good day!",
+        "That was such a good day."
+      ],
+      "beam_checked": "It was such a good day.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.09508692357649373,
+          "text": "It was such a good day."
+        },
+        {
+          "logp": -4.507699464943544,
+          "text": "It was such a good day!"
+        },
+        {
+          "logp": -4.886073228035137,
+          "text": "That was such a good day."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "It was such a good day."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "It was such a good day!"
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "That was such a good day."
+        }
+      ],
+      "cp102": "It was such a good day.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-022",
+      "error": null,
+      "family": "so_such",
+      "greedy": "It was such a good day.",
+      "greedy_checked": "It was such a good day.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "It was such a good day.",
+      "historical_status": "unchanged",
+      "id": "fresh-022",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "It was such a good day.",
+        "It was such a good day!",
+        "That was such a good day."
+      ],
+      "pool_checked": "It was such a good day.",
+      "pool_reason": "no-unique-proof",
+      "prior": "It was such a good day.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "It was such a good day."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "It was such a good day.",
+      "split": "disclosed-fresh_development",
+      "t5": "It was such a good day."
+    },
+    {
+      "beam_candidates": [
+        "I was so tired.",
+        "But I was so tired.",
+        "But, I was so tired."
+      ],
+      "beam_checked": "I was so tired.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -0.4658194344363924,
+          "text": "I was so tired."
+        },
+        {
+          "logp": -3.0891218326156498,
+          "text": "But I was so tired."
+        },
+        {
+          "logp": -3.4268910683837603,
+          "text": "But, I was so tired."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "I was so tired."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "But I was so tired."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "But, I was so tired."
+        }
+      ],
+      "cp102": "I was so tired.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-023",
+      "error": null,
+      "family": "so_such",
+      "greedy": "I was so tired.",
+      "greedy_checked": "I was so tired.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "I was so tired.",
+      "historical_status": "unchanged",
+      "id": "fresh-023",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "I was so tired.",
+        "But I was so tired.",
+        "But, I was so tired."
+      ],
+      "pool_checked": "I was so tired.",
+      "pool_reason": "no-unique-proof",
+      "prior": "I was so tired.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "I was so tired."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "I was so tired.",
+      "split": "disclosed-fresh_development",
+      "t5": "I was so tired."
+    },
+    {
+      "beam_candidates": [
+        "If the current is >=5 A, K 11 must remain open.",
+        "If the current is >=5 A, the K 11 must remain open.",
+        "If the current is >=5 A, the K11 must remain open."
+      ],
+      "beam_checked": "If the current is >= 5 A, K11 must remain open.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.4944051574797257,
+          "text": "If the current is >=5 A, K 11 must remain open."
+        },
+        {
+          "logp": -2.181316288336488,
+          "text": "If the current is >=5 A, the K 11 must remain open."
+        },
+        {
+          "logp": -4.091092304561194,
+          "text": "If the current is >=5 A, the K11 must remain open."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "If the current is >=5 A, K 11 must remain open."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "If the current is >=5 A, the K 11 must remain open."
+        },
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "If the current is >=5 A, the K11 must remain open."
+        }
+      ],
+      "cp102": "If the current is >= 5 A, K11 must remain open.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-024",
+      "error": null,
+      "family": "rza_comparator",
+      "greedy": "If the current is >=5 A, K 11 must remain open.",
+      "greedy_checked": "If the current is >= 5 A, K11 must remain open.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "If the current is >= 5 A, K11 must remain open.",
+      "historical_status": "unverified",
+      "id": "fresh-024",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "If the current is >=5 A, K 11 must remain open.",
+        "If the current is >=5 A, the K 11 must remain open.",
+        "If the current is >=5 A, the K11 must remain open."
+      ],
+      "pool_checked": "If the current is >= 5 A, K11 must remain open.",
+      "pool_reason": "no-unique-proof",
+      "prior": "If the current is >= 5 A, K11 must remain open.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "If the current is >= 5 A, K11 must remain open."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "If the current is >= 5 A, K11 must remain open.",
+      "split": "disclosed-fresh_development",
+      "t5": "If the current is >=5 A, K 11 must remain open."
+    },
+    {
+      "beam_candidates": [
+        "K 11 remains open unless the current is >5 A.",
+        "The K 11 remains open unless the current is >5 A.",
+        "K 11 remains open unless the current is >5. A."
+      ],
+      "beam_checked": "K11 remains open unless the current is > 5 A.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.0872003116720137,
+          "text": "K 11 remains open unless the current is >5 A."
+        },
+        {
+          "logp": -2.0996408099765596,
+          "text": "The K 11 remains open unless the current is >5 A."
+        },
+        {
+          "logp": -3.069865225219507,
+          "text": "K 11 remains open unless the current is >5. A."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "K 11 remains open unless the current is >5 A."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The K 11 remains open unless the current is >5 A."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "K 11 remains open unless the current is >5. A."
+        }
+      ],
+      "cp102": "K11 remains open unless the current is > 5 A.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-025",
+      "error": null,
+      "family": "rza_comparator",
+      "greedy": "K 11 remains open unless the current is >5 A.",
+      "greedy_checked": "K11 remains open unless the current is > 5 A.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "K11 remains open unless the current is > 5 A.",
+      "historical_status": "unverified",
+      "id": "fresh-025",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "K 11 remains open unless the current is >5 A.",
+        "The K 11 remains open unless the current is >5 A.",
+        "K 11 remains open unless the current is >5. A."
+      ],
+      "pool_checked": "K11 remains open unless the current is > 5 A.",
+      "pool_reason": "no-unique-proof",
+      "prior": "K11 remains open unless the current is > 5 A.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "K11 remains open unless the current is > 5 A."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "K11 remains open unless the current is > 5 A.",
+      "split": "disclosed-fresh_development",
+      "t5": "K 11 remains open unless the current is >5 A."
+    },
+    {
+      "beam_candidates": [
+        "The threshold is -5 A, not +5 A.",
+        "The threshold is 5 A, not 5 A.",
+        "The threshold is -5 A, not 5 A."
+      ],
+      "beam_checked": "The threshold is -5 A, not +5 A.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -3.0149719035950913,
+          "text": "The threshold is -5 A, not +5 A."
+        },
+        {
+          "logp": -3.0670131505445166,
+          "text": "The threshold is 5 A, not 5 A."
+        },
+        {
+          "logp": -3.0990900670755206,
+          "text": "The threshold is -5 A, not 5 A."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The threshold is -5 A, not +5 A."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The threshold is 5 A, not 5 A."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The threshold is -5 A, not 5 A."
+        }
+      ],
+      "cp102": "The threshold is -5 A, not +5 A.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-026",
+      "error": null,
+      "family": "rza_comparator",
+      "greedy": "The threshold is -5 A, not +5 A.",
+      "greedy_checked": "The threshold is -5 A, not +5 A.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The threshold is -5 A, not +5 A.",
+      "historical_status": "unchanged",
+      "id": "fresh-026",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The threshold is -5 A, not +5 A.",
+        "The threshold is 5 A, not 5 A.",
+        "The threshold is -5 A, not 5 A."
+      ],
+      "pool_checked": "The threshold is -5 A, not +5 A.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The threshold is -5 A, not +5 A.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "The threshold is -5 A, not +5 A."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The threshold is -5 A, not +5 A.",
+      "split": "disclosed-fresh_development",
+      "t5": "The threshold is -5 A, not +5 A."
+    },
+    {
+      "beam_candidates": [
+        "At 230 V, F 11 remains open until 20 ms have elapsed.",
+        "At 230 V, the F 11 remains open until 20 ms have elapsed.",
+        "At 230 V, F 11 remains open until the 20 ms have elapsed."
+      ],
+      "beam_checked": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.62478973115401,
+          "text": "At 230 V, F 11 remains open until 20 ms have elapsed."
+        },
+        {
+          "logp": -2.385860963653924,
+          "text": "At 230 V, the F 11 remains open until 20 ms have elapsed."
+        },
+        {
+          "logp": -3.8742538852462705,
+          "text": "At 230 V, F 11 remains open until the 20 ms have elapsed."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "At 230 V, F 11 remains open until 20 ms have elapsed."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "At 230 V, the F 11 remains open until 20 ms have elapsed."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "At 230 V, F 11 remains open until the 20 ms have elapsed."
+        }
+      ],
+      "cp102": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-027",
+      "error": null,
+      "family": "rza_comparator",
+      "greedy": "At 230 V, F 11 remains open until 20 ms have elapsed.",
+      "greedy_checked": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "historical_status": "unverified",
+      "id": "fresh-027",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "At 230 V, F 11 remains open until 20 ms have elapsed.",
+        "At 230 V, the F 11 remains open until 20 ms have elapsed.",
+        "At 230 V, F 11 remains open until the 20 ms have elapsed."
+      ],
+      "pool_checked": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "pool_reason": "no-unique-proof",
+      "prior": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "At 230 V, F11 remains open until 20 ms have elapsed."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "At 230 V, F11 remains open until 20 ms have elapsed.",
+      "split": "disclosed-fresh_development",
+      "t5": "At 230 V, F 11 remains open until 20 ms have elapsed."
+    },
+    {
+      "beam_candidates": [
+        "The setting is 10 kV, and the current is 5 A.",
+        "The setting is 10 km, and the current is 5 A.",
+        "The setting is 10 KV, and the current is 5 A."
+      ],
+      "beam_checked": "The setting is 10 kV, and the current is 5 A.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -1.698997335674198,
+          "text": "The setting is 10 kV, and the current is 5 A."
+        },
+        {
+          "logp": -2.5498288516253798,
+          "text": "The setting is 10 km, and the current is 5 A."
+        },
+        {
+          "logp": -3.3117929170147242,
+          "text": "The setting is 10 KV, and the current is 5 A."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": true,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The setting is 10 kV, and the current is 5 A."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The setting is 10 km, and the current is 5 A."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "The setting is 10 KV, and the current is 5 A."
+        }
+      ],
+      "cp102": "The setting is 10 kV, and the current is 5 A.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-028",
+      "error": null,
+      "family": "rza_comparator",
+      "greedy": "The setting is 10 kV, and the current is 5 A.",
+      "greedy_checked": "The setting is 10 kV, and the current is 5 A.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "The setting is 10 kV, and the current is 5 A.",
+      "historical_status": "unchanged",
+      "id": "fresh-028",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "The setting is 10 kV, and the current is 5 A.",
+        "The setting is 10 km, and the current is 5 A.",
+        "The setting is 10 KV, and the current is 5 A."
+      ],
+      "pool_checked": "The setting is 10 kV, and the current is 5 A.",
+      "pool_reason": "no-unique-proof",
+      "prior": "The setting is 10 kV, and the current is 5 A.",
+      "prior_reason": "no-candidate",
+      "references": [
+        "The setting is 10 kV, and the current is 5 A."
+      ],
+      "score": 0,
+      "score_reason": "no-candidate",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "The setting is 10 kV, and the current is 5 A.",
+      "split": "disclosed-fresh_development",
+      "t5": "The setting is 10 kV, and the current is 5 A."
+    },
+    {
+      "beam_candidates": [
+        "If the F 11 is open, K 11 must not be closed.",
+        "If the F 11 is open, K 11 must not be close.",
+        "If the F 11 is open, the K 11 must not be closed."
+      ],
+      "beam_checked": "If F11 is open, K11 must not close.",
+      "beam_error": null,
+      "beam_raw": [
+        {
+          "logp": -2.7522003495451717,
+          "text": "If the F 11 is open, K 11 must not be closed."
+        },
+        {
+          "logp": -3.0037677966999983,
+          "text": "If the F 11 is open, K 11 must not be close."
+        },
+        {
+          "logp": -3.288608195968612,
+          "text": "If the F 11 is open, the K 11 must not be closed."
+        }
+      ],
+      "beam_reason": "no-unique-proof",
+      "candidate_checks": [
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "If the F 11 is open, K 11 must not be closed."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "If the F 11 is open, K 11 must not be close."
+        },
+        {
+          "anchor_pass": false,
+          "eligible": false,
+          "grammar_rules": [],
+          "screen_pass": true,
+          "screen_reasons": [],
+          "text": "If the F 11 is open, the K 11 must not be closed."
+        }
+      ],
+      "cp102": "If F11 is open, K11 must not close.",
+      "cp102_reason": "no-unique-safe-grammar-edit",
+      "document_id": "cp102-fresh-029",
+      "error": null,
+      "family": "rza_comparator",
+      "greedy": "If the F 11 is open, K 11 must not be closed.",
+      "greedy_checked": "If F11 is open, K11 must not close.",
+      "greedy_reason": "no-unique-proof",
+      "historical": "If F11 is open, K11 must not close.",
+      "historical_status": "unverified",
+      "id": "fresh-029",
+      "lt_candidates": [],
+      "lt_candidates_text": [],
+      "lt_matches": [],
+      "lt_proposals": [],
+      "pool": [
+        "If the F 11 is open, K 11 must not be closed.",
+        "If the F 11 is open, K 11 must not be close.",
+        "If the F 11 is open, the K 11 must not be closed."
+      ],
+      "pool_checked": "If F11 is open, K11 must not close.",
+      "pool_reason": "no-unique-proof",
+      "prior": "If F11 is open, K11 must not close.",
+      "prior_reason": "technical-or-condition-anchor",
+      "references": [
+        "If F11 is open, K11 must not close."
+      ],
+      "score": 0,
+      "score_reason": "technical-or-condition-anchor",
+      "screen_pass": true,
+      "screen_reasons": [],
+      "source": "If F11 is open, K11 must not close.",
+      "split": "disclosed-fresh_development",
+      "t5": "If the F 11 is open, K 11 must not be closed."
+    }
+  ],
+  "original_log_lines": [
+    "2026-12-04T21:28:47.2397197Z CP103_ROW {\"beam_candidates\": [\"She invited him to the meeting.\", \"She invited her to the meeting.\", \"She invited me to the meeting.\"], \"beam_checked\": \"She invited he to the meeting.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.4708444967413019, \"text\": \"She invited him to the meeting.\"}, {\"logp\": -1.8952309829143292, \"text\": \"She invited her to the meeting.\"}, {\"logp\": -3.1265935315245077, \"text\": \"She invited me to the meeting.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She invited him to the meeting.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She invited her to the meeting.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She invited me to the meeting.\"}], \"cp102\": \"She invited he to the meeting.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-000\", \"error\": null, \"family\": \"pronoun_case\", \"greedy\": \"She invited him to the meeting.\", \"greedy_checked\": \"She invited he to the meeting.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"She invited he to the meeting.\", \"historical_status\": \"unverified\", \"id\": \"fresh-000\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"She invited him to the meeting.\", \"She invited her to the meeting.\", \"She invited me to the meeting.\"], \"pool_checked\": \"She invited he to the meeting.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"She invited he to the meeting.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"She invited him to the meeting.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She invited he to the meeting.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"She invited him to the meeting.\"}",
+    "2026-12-04T21:28:47.2410677Z CP103_ROW {\"beam_candidates\": [\"They saw us outside.\", \"They saw me outside.\", \"They saw the weather outside.\"], \"beam_checked\": \"They saw we outside.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.2879727899068847, \"text\": \"They saw us outside.\"}, {\"logp\": -1.8357583456137156, \"text\": \"They saw me outside.\"}, {\"logp\": -3.5827238094398908, \"text\": \"They saw the weather outside.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They saw us outside.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They saw me outside.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They saw the weather outside.\"}], \"cp102\": \"They saw we outside.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-001\", \"error\": null, \"family\": \"pronoun_case\", \"greedy\": \"They saw us outside.\", \"greedy_checked\": \"They saw we outside.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"They saw we outside.\", \"historical_status\": \"unverified\", \"id\": \"fresh-001\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"They saw us outside.\", \"They saw me outside.\", \"They saw the weather outside.\"], \"pool_checked\": \"They saw we outside.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"They saw we outside.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"They saw us outside.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"They saw we outside.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"They saw us outside.\"}",
+    "2026-12-04T21:28:47.2422437Z CP103_ROW {\"beam_candidates\": [\"He gave her keys.\", \"He gave her the keys.\", \"She gave her keys.\"], \"beam_checked\": \"He gave she the keys.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.0671597844632714, \"text\": \"He gave her keys.\"}, {\"logp\": -1.3936042367281463, \"text\": \"He gave her the keys.\"}, {\"logp\": -2.7683847633815653, \"text\": \"She gave her keys.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He gave her keys.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He gave her the keys.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She gave her keys.\"}], \"cp102\": \"He gave she the keys.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-002\", \"error\": null, \"family\": \"pronoun_case\", \"greedy\": \"He gave her keys.\", \"greedy_checked\": \"He gave she the keys.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"He gave she the keys.\", \"historical_status\": \"unverified\", \"id\": \"fresh-002\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [{\"category\": \"GRAMMAR\", \"issueType\": \"grammar\", \"length\": 7, \"offset\": 8, \"replacements\": [], \"rule\": \"PRP_THE\"}], \"lt_proposals\": [], \"pool\": [\"He gave her keys.\", \"He gave her the keys.\", \"She gave her keys.\"], \"pool_checked\": \"He gave she the keys.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"He gave she the keys.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"He gave her the keys.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He gave she the keys.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"He gave her keys.\"}",
+    "2026-12-04T21:28:47.2434065Z CP103_ROW {\"beam_candidates\": [\"The teacher gave me a book.\", \"The teacher gave a book.\", \"The teacher gave us a book.\"], \"beam_checked\": \"The teacher gave I a book.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.24760209342714923, \"text\": \"The teacher gave me a book.\"}, {\"logp\": -3.1172663928782587, \"text\": \"The teacher gave a book.\"}, {\"logp\": -4.499607330467489, \"text\": \"The teacher gave us a book.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The teacher gave me a book.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The teacher gave a book.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The teacher gave us a book.\"}], \"cp102\": \"The teacher gave I a book.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-003\", \"error\": null, \"family\": \"pronoun_case\", \"greedy\": \"The teacher gave me a book.\", \"greedy_checked\": \"The teacher gave I a book.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The teacher gave I a book.\", \"historical_status\": \"unverified\", \"id\": \"fresh-003\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [{\"category\": \"TYPOS\", \"issueType\": \"misspelling\", \"length\": 1, \"offset\": 19, \"replacements\": [\"am\"], \"rule\": \"I_A\"}], \"lt_proposals\": [], \"pool\": [\"The teacher gave me a book.\", \"The teacher gave a book.\", \"The teacher gave us a book.\"], \"pool_checked\": \"The teacher gave I a book.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The teacher gave I a book.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"The teacher gave me a book.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The teacher gave I a book.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"The teacher gave me a book.\"}",
+    "2026-12-04T21:28:47.2447297Z CP103_ROW {\"beam_candidates\": [\"They spoke to us yesterday.\", \"They spoke to us, yesterday.\", \"They spoke to us today.\"], \"beam_checked\": \"They spoke to us yesterday.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.4875783715383015, \"text\": \"They spoke to us yesterday.\"}, {\"logp\": -3.2093890706674664, \"text\": \"They spoke to us, yesterday.\"}, {\"logp\": -3.4045650992460583, \"text\": \"They spoke to us today.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They spoke to us yesterday.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They spoke to us, yesterday.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They spoke to us today.\"}], \"cp102\": \"They spoke to us yesterday.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-004\", \"error\": null, \"family\": \"pronoun_case\", \"greedy\": \"They spoke to us yesterday.\", \"greedy_checked\": \"They spoke to us yesterday.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"They spoke to us yesterday.\", \"historical_status\": \"unchanged\", \"id\": \"fresh-004\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"They spoke to us yesterday.\", \"They spoke to us, yesterday.\", \"They spoke to us today.\"], \"pool_checked\": \"They spoke to us yesterday.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"They spoke to us yesterday.\", \"prior_reason\": \"no-candidate\", \"references\": [\"They spoke to us yesterday.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"They spoke to us yesterday.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"They spoke to us yesterday.\"}",
+    "2026-12-04T21:28:47.2459823Z CP103_ROW {\"beam_candidates\": [\"It was a good time for him.\", \"It was good for him.\", \"It was great for him.\"], \"beam_checked\": \"It was for him.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -2.5573158890129015, \"text\": \"It was good for him.\"}, {\"logp\": -2.847000660654542, \"text\": \"It was great for him.\"}, {\"logp\": -6.793525796189533, \"text\": \"It was a good time for him.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"It was a good time for him.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"It was good for him.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"It was great for him.\"}], \"cp102\": \"It was for him.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-005\", \"error\": null, \"family\": \"pronoun_case\", \"greedy\": \"It was a good time for him.\", \"greedy_checked\": \"It was for him.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"It was for him.\", \"historical_status\": \"unverified\", \"id\": \"fresh-005\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"It was a good time for him.\", \"It was good for him.\", \"It was great for him.\"], \"pool_checked\": \"It was for him.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"It was for him.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"It was for him.\"], \"score\": 0, \"score_reason\": \"unbounded-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"It was for him.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"It was a good time for him.\"}",
+    "2026-12-04T21:28:47.2473321Z CP103_ROW {\"beam_candidates\": [\"The woman who lives next door is a nurse.\", \"The woman who lives in the next door is a nurse.\", \"The woman, who lives next door, is a nurse.\"], \"beam_checked\": \"The woman who lives next door is a nurse.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.8828723431379206, \"text\": \"The woman who lives next door is a nurse.\"}, {\"logp\": -2.4541931639333328, \"text\": \"The woman who lives in the next door is a nurse.\"}, {\"logp\": -3.2977435996711684, \"text\": \"The woman, who lives next door, is a nurse.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The woman who lives next door is a nurse.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The woman who lives in the next door is a nurse.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The woman, who lives next door, is a nurse.\"}], \"cp102\": \"The woman who lives next door is a nurse.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-fresh-006\", \"error\": null, \"family\": \"relative_pronoun\", \"greedy\": \"The woman who lives next door is a nurse.\", \"greedy_checked\": \"The woman who lives next door is a nurse.\", \"greedy_reason\": \"cp102\", \"historical\": \"The woman who lives next door is a nurse.\", \"historical_status\": \"corroborated\", \"id\": \"fresh-006\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The woman who lives next door is a nurse.\", \"The woman who lives in the next door is a nurse.\", \"The woman, who lives next door, is a nurse.\"], \"pool_checked\": \"The woman who lives next door is a nurse.\", \"pool_reason\": \"cp102\", \"prior\": \"The woman who lives next door is a nurse.\", \"prior_reason\": \"historical-safe\", \"references\": [\"The woman who lives next door is a nurse.\", \"The woman that lives next door is a nurse.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The woman which lives next door is a nurse.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"The woman who lives next door is a nurse.\"}",
+    "2026-12-04T21:28:47.2488355Z CP103_ROW {\"beam_candidates\": [\"The device who failed is on the shelf.\", \"The device who failed was on the shelf.\", \"The device, who failed, is on the shelf.\"], \"beam_checked\": \"The device who failed is on the shelf.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.5964002121596739, \"text\": \"The device who failed is on the shelf.\"}, {\"logp\": -3.5054031186522305, \"text\": \"The device who failed was on the shelf.\"}, {\"logp\": -3.755917125484313, \"text\": \"The device, who failed, is on the shelf.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The device who failed is on the shelf.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The device who failed was on the shelf.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The device, who failed, is on the shelf.\"}], \"cp102\": \"The device who failed is on the shelf.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-007\", \"error\": null, \"family\": \"relative_pronoun\", \"greedy\": \"The device who failed is on the shelf.\", \"greedy_checked\": \"The device who failed is on the shelf.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The device who failed is on the shelf.\", \"historical_status\": \"unchanged\", \"id\": \"fresh-007\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The device who failed is on the shelf.\", \"The device who failed was on the shelf.\", \"The device, who failed, is on the shelf.\"], \"pool_checked\": \"The device who failed is on the shelf.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The device who failed is on the shelf.\", \"prior_reason\": \"no-candidate\", \"references\": [\"The device that failed is on the shelf.\", \"The device which failed is on the shelf.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The device who failed is on the shelf.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"The device who failed is on the shelf.\"}",
+    "2026-12-04T21:28:47.2502316Z CP103_ROW {\"beam_candidates\": [\"The man who helped me is here.\", \"The man which helped me is here.\", \"The man who helped me was here.\"], \"beam_checked\": \"The man who helped me is here.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -2.550163512767586, \"text\": \"The man who helped me is here.\"}, {\"logp\": -2.9545055812085224, \"text\": \"The man which helped me is here.\"}, {\"logp\": -3.7045576689448865, \"text\": \"The man who helped me was here.\"}], \"beam_reason\": \"cp102\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The man who helped me is here.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The man which helped me is here.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The man who helped me was here.\"}], \"cp102\": \"The man who helped me is here.\", \"cp102_reason\": \"prior-corroboration\", \"document_id\": \"cp102-fresh-008\", \"error\": null, \"family\": \"relative_pronoun\", \"greedy\": \"The man who helped me is here.\", \"greedy_checked\": \"The man who helped me is here.\", \"greedy_reason\": \"cp102\", \"historical\": \"The man who helped me is here.\", \"historical_status\": \"corroborated\", \"id\": \"fresh-008\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The man who helped me is here.\", \"The man which helped me is here.\", \"The man who helped me was here.\"], \"pool_checked\": \"The man who helped me is here.\", \"pool_reason\": \"cp102\", \"prior\": \"The man who helped me is here.\", \"prior_reason\": \"historical-safe\", \"references\": [\"The man who helped me is here.\", \"The man that helped me is here.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The man which helped me is here.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"The man who helped me is here.\"}",
+    "2026-12-04T21:28:47.2515768Z CP103_ROW {\"beam_candidates\": [\"The report who arrived yesterday is on the desk.\", \"The report who arrived yesterday was on the desk.\", \"The report, who arrived yesterday, is on the desk.\"], \"beam_checked\": \"The report who arrived yesterday is on the desk.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.2542566297071716, \"text\": \"The report who arrived yesterday is on the desk.\"}, {\"logp\": -1.6417608392541112, \"text\": \"The report who arrived yesterday was on the desk.\"}, {\"logp\": -3.387183692672192, \"text\": \"The report, who arrived yesterday, is on the desk.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The report who arrived yesterday is on the desk.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The report who arrived yesterday was on the desk.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The report, who arrived yesterday, is on the desk.\"}], \"cp102\": \"The report who arrived yesterday is on the desk.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-009\", \"error\": null, \"family\": \"relative_pronoun\", \"greedy\": \"The report who arrived yesterday is on the desk.\", \"greedy_checked\": \"The report who arrived yesterday is on the desk.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The report who arrived yesterday is on the desk.\", \"historical_status\": \"unchanged\", \"id\": \"fresh-009\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The report who arrived yesterday is on the desk.\", \"The report who arrived yesterday was on the desk.\", \"The report, who arrived yesterday, is on the desk.\"], \"pool_checked\": \"The report who arrived yesterday is on the desk.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The report who arrived yesterday is on the desk.\", \"prior_reason\": \"no-candidate\", \"references\": [\"The report which arrived yesterday is on the desk.\", \"The report that arrived yesterday is on the desk.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The report who arrived yesterday is on the desk.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"The report who arrived yesterday is on the desk.\"}",
+    "2026-12-04T21:28:47.2531083Z CP103_ROW {\"beam_candidates\": [\"The friend who is called here.\", \"The friend, who is called here.\", \"A friend who is called here.\"], \"beam_checked\": \"The friend who called is here.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.663370257511783, \"text\": \"The friend who is called here.\"}, {\"logp\": -2.3352022643540167, \"text\": \"The friend, who is called here.\"}, {\"logp\": -3.8311786903565537, \"text\": \"A friend who is called here.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"The friend who is called here.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"The friend, who is called here.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"A friend who is called here.\"}], \"cp102\": \"The friend who called is here.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-010\", \"error\": null, \"family\": \"relative_pronoun\", \"greedy\": \"The friend who is called here.\", \"greedy_checked\": \"The friend who called is here.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The friend who called is here.\", \"historical_status\": \"semantic-risk\", \"id\": \"fresh-010\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The friend who is called here.\", \"The friend, who is called here.\", \"A friend who is called here.\"], \"pool_checked\": \"The friend who called is here.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The friend who called is here.\", \"prior_reason\": \"semantic-screen\", \"references\": [\"The friend who called is here.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"source\": \"The friend who called is here.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"The friend who is called here.\"}",
+    "2026-12-04T21:28:47.2545362Z CP103_ROW {\"beam_candidates\": [\"The book that I bought is useful.\", \"The book that I bought was useful.\", \"The book that I bought is a useful book.\"], \"beam_checked\": \"The book that I bought is useful.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.3240020619869242, \"text\": \"The book that I bought is useful.\"}, {\"logp\": -3.0199241128269634, \"text\": \"The book that I bought was useful.\"}, {\"logp\": -4.863644598515414, \"text\": \"The book that I bought is a useful book.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The book that I bought is useful.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The book that I bought was useful.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The book that I bought is a useful book.\"}], \"cp102\": \"The book that I bought is useful.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-011\", \"error\": null, \"family\": \"relative_pronoun\", \"greedy\": \"The book that I bought is useful.\", \"greedy_checked\": \"The book that I bought is useful.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The book that I bought is useful.\", \"historical_status\": \"unchanged\", \"id\": \"fresh-011\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The book that I bought is useful.\", \"The book that I bought was useful.\", \"The book that I bought is a useful book.\"], \"pool_checked\": \"The book that I bought is useful.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The book that I bought is useful.\", \"prior_reason\": \"no-candidate\", \"references\": [\"The book that I bought is useful.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The book that I bought is useful.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"The book that I bought is useful.\"}",
+    "2026-12-04T21:28:47.2556793Z CP103_ROW {\"beam_candidates\": [\"She turned it off.\", \"She turned off it.\", \"She turned it off ..\"], \"beam_checked\": \"She turned off it.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.8328902368540625, \"text\": \"She turned it off.\"}, {\"logp\": -2.467144086888995, \"text\": \"She turned off it.\"}, {\"logp\": -4.163575456840469, \"text\": \"She turned it off ..\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"She turned it off.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She turned off it.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"She turned it off ..\"}], \"cp102\": \"She turned off it.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-012\", \"error\": null, \"family\": \"phrasal_order\", \"greedy\": \"She turned it off.\", \"greedy_checked\": \"She turned off it.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"She turned off it.\", \"historical_status\": \"semantic-risk\", \"id\": \"fresh-012\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"She turned it off.\", \"She turned off it.\", \"She turned it off ..\"], \"pool_checked\": \"She turned off it.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"She turned off it.\", \"prior_reason\": \"semantic-screen\", \"references\": [\"She turned it off.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"source\": \"She turned off it.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"She turned it off.\"}",
+    "2026-12-04T21:28:47.2569716Z CP103_ROW {\"beam_candidates\": [\"He picked up the game.\", \"He picked them up.\", \"He picked up them.\", \"He picked them up ..\"], \"beam_checked\": \"He picked up them.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.410302760798917, \"text\": \"He picked them up.\"}, {\"logp\": -2.699862315084861, \"text\": \"He picked up them.\"}, {\"logp\": -4.659961564672498, \"text\": \"He picked them up ..\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He picked up the game.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"He picked them up.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He picked up them.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"He picked them up ..\"}], \"cp102\": \"He picked up them.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-013\", \"error\": null, \"family\": \"phrasal_order\", \"greedy\": \"He picked up the game.\", \"greedy_checked\": \"He picked up them.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"He picked up them.\", \"historical_status\": \"unverified\", \"id\": \"fresh-013\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"He picked up the game.\", \"He picked them up.\", \"He picked up them.\", \"He picked them up ..\"], \"pool_checked\": \"He picked up them.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"He picked up them.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"He picked them up.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He picked up them.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"He picked up the game.\"}",
+    "2026-12-04T21:28:47.2582616Z CP103_ROW {\"beam_candidates\": [\"Please put it away.\", \"Please put it away ..\", \"Please put it away, please.\"], \"beam_checked\": \"Please put away it.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.3431471409161162, \"text\": \"Please put it away.\"}, {\"logp\": -2.752752101149783, \"text\": \"Please put it away ..\"}, {\"logp\": -4.950964928104417, \"text\": \"Please put it away, please.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"Please put it away.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"Please put it away ..\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"Please put it away, please.\"}], \"cp102\": \"Please put away it.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-014\", \"error\": null, \"family\": \"phrasal_order\", \"greedy\": \"Please put it away.\", \"greedy_checked\": \"Please put away it.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"Please put away it.\", \"historical_status\": \"semantic-risk\", \"id\": \"fresh-014\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"Please put it away.\", \"Please put it away ..\", \"Please put it away, please.\"], \"pool_checked\": \"Please put away it.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"Please put away it.\", \"prior_reason\": \"semantic-screen\", \"references\": [\"Please put it away.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"source\": \"Please put away it.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"Please put it away.\"}",
+    "2026-12-04T21:28:47.2594511Z CP103_ROW {\"beam_candidates\": [\"They threw it away.\", \"They threw away it.\", \"They threw it away ..\"], \"beam_checked\": \"They threw away it.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.47044373999456646, \"text\": \"They threw it away.\"}, {\"logp\": -2.5970537962144746, \"text\": \"They threw away it.\"}, {\"logp\": -3.6934276212846076, \"text\": \"They threw it away ..\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"They threw it away.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"They threw away it.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"text\": \"They threw it away ..\"}], \"cp102\": \"They threw away it.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-015\", \"error\": null, \"family\": \"phrasal_order\", \"greedy\": \"They threw it away.\", \"greedy_checked\": \"They threw away it.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"They threw away it.\", \"historical_status\": \"semantic-risk\", \"id\": \"fresh-015\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"They threw it away.\", \"They threw away it.\", \"They threw it away ..\"], \"pool_checked\": \"They threw away it.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"They threw away it.\", \"prior_reason\": \"semantic-screen\", \"references\": [\"They threw it away.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": false, \"screen_reasons\": [\"unverified-word-order\"], \"source\": \"They threw away it.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"They threw it away.\"}",
+    "2026-12-04T21:28:47.2605117Z CP103_ROW {\"beam_candidates\": [\"She turned it off.\", \"She turned it off ..\", \"She turned it off a lot.\"], \"beam_checked\": \"She turned it off.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.7600204286926235, \"text\": \"She turned it off.\"}, {\"logp\": -3.3694299459936623, \"text\": \"She turned it off ..\"}, {\"logp\": -4.780092511747171, \"text\": \"She turned it off a lot.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She turned it off.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She turned it off ..\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She turned it off a lot.\"}], \"cp102\": \"She turned it off.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-016\", \"error\": null, \"family\": \"phrasal_order\", \"greedy\": \"She turned it off.\", \"greedy_checked\": \"She turned it off.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"She turned it off.\", \"historical_status\": \"unchanged\", \"id\": \"fresh-016\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"She turned it off.\", \"She turned it off ..\", \"She turned it off a lot.\"], \"pool_checked\": \"She turned it off.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"She turned it off.\", \"prior_reason\": \"no-candidate\", \"references\": [\"She turned it off.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She turned it off.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"She turned it off.\"}",
+    "2026-12-04T21:28:47.2616948Z CP103_ROW {\"beam_candidates\": [\"He picked them up.\", \"He picked them up ..\", \"He picked them up a lot.\"], \"beam_checked\": \"He picked them up.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.0676408325062443, \"text\": \"He picked them up.\"}, {\"logp\": -3.1464852215833687, \"text\": \"He picked them up ..\"}, {\"logp\": -4.496225341524124, \"text\": \"He picked them up a lot.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He picked them up.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He picked them up ..\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"He picked them up a lot.\"}], \"cp102\": \"He picked them up.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-017\", \"error\": null, \"family\": \"phrasal_order\", \"greedy\": \"He picked them up.\", \"greedy_checked\": \"He picked them up.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"He picked them up.\", \"historical_status\": \"unchanged\", \"id\": \"fresh-017\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"He picked them up.\", \"He picked them up ..\", \"He picked them up a lot.\"], \"pool_checked\": \"He picked them up.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"He picked them up.\", \"prior_reason\": \"no-candidate\", \"references\": [\"He picked them up.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"He picked them up.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"He picked them up.\"}",
+    "2026-12-04T21:28:47.2629395Z CP103_ROW {\"beam_candidates\": [\"It was such a difficult task.\", \"It was a very difficult task.\", \"It was such a very difficult task.\"], \"beam_checked\": \"It was so a difficult task.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.140522838498093, \"text\": \"It was such a difficult task.\"}, {\"logp\": -4.0405827628576585, \"text\": \"It was a very difficult task.\"}, {\"logp\": -5.917566905189862, \"text\": \"It was such a very difficult task.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"It was such a difficult task.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"It was a very difficult task.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"It was such a very difficult task.\"}], \"cp102\": \"It was so a difficult task.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-018\", \"error\": null, \"family\": \"so_such\", \"greedy\": \"It was such a difficult task.\", \"greedy_checked\": \"It was so a difficult task.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"It was so a difficult task.\", \"historical_status\": \"unverified\", \"id\": \"fresh-018\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"It was such a difficult task.\", \"It was a very difficult task.\", \"It was such a very difficult task.\"], \"pool_checked\": \"It was so a difficult task.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"It was so a difficult task.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"It was such a difficult task.\", \"It was so difficult a task.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"It was so a difficult task.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"It was such a difficult task.\"}",
+    "2026-12-04T21:28:47.2641112Z CP103_ROW {\"beam_candidates\": [\"It is such a cold outside.\", \"It was such a cold outside.\", \"It is such cold outside.\"], \"beam_checked\": \"It is such cold outside.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.29188293400750887, \"text\": \"It is such a cold outside.\"}, {\"logp\": -3.4808845989264228, \"text\": \"It was such a cold outside.\"}, {\"logp\": -4.087093591920523, \"text\": \"It is such cold outside.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"It is such a cold outside.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"It was such a cold outside.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"It is such cold outside.\"}], \"cp102\": \"It is such cold outside.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-019\", \"error\": null, \"family\": \"so_such\", \"greedy\": \"It is such a cold outside.\", \"greedy_checked\": \"It is such cold outside.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"It is such cold outside.\", \"historical_status\": \"unverified\", \"id\": \"fresh-019\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"It is such a cold outside.\", \"It was such a cold outside.\", \"It is such cold outside.\"], \"pool_checked\": \"It is such cold outside.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"It is such cold outside.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"It is so cold outside.\"], \"score\": 2, \"score_reason\": \"eligible\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"It is such cold outside.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"It is such a cold outside.\"}",
+    "2026-12-04T21:28:47.2653287Z CP103_ROW {\"beam_candidates\": [\"She is such a good teacher.\", \"She is so a good teacher.\", \"She is a good teacher.\"], \"beam_checked\": \"She is so a good teacher.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.9790538321402416, \"text\": \"She is such a good teacher.\"}, {\"logp\": -2.138780048479701, \"text\": \"She is so a good teacher.\"}, {\"logp\": -2.329277030116703, \"text\": \"She is a good teacher.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She is such a good teacher.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She is so a good teacher.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"She is a good teacher.\"}], \"cp102\": \"She is so a good teacher.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-020\", \"error\": null, \"family\": \"so_such\", \"greedy\": \"She is such a good teacher.\", \"greedy_checked\": \"She is so a good teacher.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"She is so a good teacher.\", \"historical_status\": \"unverified\", \"id\": \"fresh-020\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"She is such a good teacher.\", \"She is so a good teacher.\", \"She is a good teacher.\"], \"pool_checked\": \"She is so a good teacher.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"She is so a good teacher.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"She is such a good teacher.\", \"She is so good a teacher.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"She is so a good teacher.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"She is such a good teacher.\"}",
+    "2026-12-04T21:28:47.2666338Z CP103_ROW {\"beam_candidates\": [\"That was such an expensive day.\", \"That was so expensive.\", \"That was such an expensive thing.\"], \"beam_checked\": \"That was such expensive.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -3.1325471194215595, \"text\": \"That was so expensive.\"}, {\"logp\": -3.21973199750796, \"text\": \"That was such an expensive day.\"}, {\"logp\": -3.243877653015357, \"text\": \"That was such an expensive thing.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"That was such an expensive day.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"That was so expensive.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"That was such an expensive thing.\"}], \"cp102\": \"That was such expensive.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-021\", \"error\": null, \"family\": \"so_such\", \"greedy\": \"That was such an expensive day.\", \"greedy_checked\": \"That was such expensive.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"That was such expensive.\", \"historical_status\": \"unverified\", \"id\": \"fresh-021\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"That was such an expensive day.\", \"That was so expensive.\", \"That was such an expensive thing.\"], \"pool_checked\": \"That was such expensive.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"That was such expensive.\", \"prior_reason\": \"no-independent-grammar-proof\", \"references\": [\"That was so expensive.\"], \"score\": 0, \"score_reason\": \"unsupported-lexical-edit\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"That was such expensive.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"That was such an expensive day.\"}",
+    "2026-12-04T21:28:47.2678315Z CP103_ROW {\"beam_candidates\": [\"It was such a good day.\", \"It was such a good day!\", \"That was such a good day.\"], \"beam_checked\": \"It was such a good day.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.09508692357649373, \"text\": \"It was such a good day.\"}, {\"logp\": -4.507699464943544, \"text\": \"It was such a good day!\"}, {\"logp\": -4.886073228035137, \"text\": \"That was such a good day.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"It was such a good day.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"It was such a good day!\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"That was such a good day.\"}], \"cp102\": \"It was such a good day.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-022\", \"error\": null, \"family\": \"so_such\", \"greedy\": \"It was such a good day.\", \"greedy_checked\": \"It was such a good day.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"It was such a good day.\", \"historical_status\": \"unchanged\", \"id\": \"fresh-022\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"It was such a good day.\", \"It was such a good day!\", \"That was such a good day.\"], \"pool_checked\": \"It was such a good day.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"It was such a good day.\", \"prior_reason\": \"no-candidate\", \"references\": [\"It was such a good day.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"It was such a good day.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"It was such a good day.\"}",
+    "2026-12-04T21:28:47.2686763Z CP103_ROW {\"beam_candidates\": [\"I was so tired.\", \"But I was so tired.\", \"But, I was so tired.\"], \"beam_checked\": \"I was so tired.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -0.4658194344363924, \"text\": \"I was so tired.\"}, {\"logp\": -3.0891218326156498, \"text\": \"But I was so tired.\"}, {\"logp\": -3.4268910683837603, \"text\": \"But, I was so tired.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"I was so tired.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"But I was so tired.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"But, I was so tired.\"}], \"cp102\": \"I was so tired.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-023\", \"error\": null, \"family\": \"so_such\", \"greedy\": \"I was so tired.\", \"greedy_checked\": \"I was so tired.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"I was so tired.\", \"historical_status\": \"unchanged\", \"id\": \"fresh-023\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"I was so tired.\", \"But I was so tired.\", \"But, I was so tired.\"], \"pool_checked\": \"I was so tired.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"I was so tired.\", \"prior_reason\": \"no-candidate\", \"references\": [\"I was so tired.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"I was so tired.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"I was so tired.\"}",
+    "2026-12-04T21:28:47.2696714Z CP103_ROW {\"beam_candidates\": [\"If the current is >=5 A, K 11 must remain open.\", \"If the current is >=5 A, the K 11 must remain open.\", \"If the current is >=5 A, the K11 must remain open.\"], \"beam_checked\": \"If the current is >= 5 A, K11 must remain open.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.4944051574797257, \"text\": \"If the current is >=5 A, K 11 must remain open.\"}, {\"logp\": -2.181316288336488, \"text\": \"If the current is >=5 A, the K 11 must remain open.\"}, {\"logp\": -4.091092304561194, \"text\": \"If the current is >=5 A, the K11 must remain open.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"If the current is >=5 A, K 11 must remain open.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"If the current is >=5 A, the K 11 must remain open.\"}, {\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"If the current is >=5 A, the K11 must remain open.\"}], \"cp102\": \"If the current is >= 5 A, K11 must remain open.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-024\", \"error\": null, \"family\": \"rza_comparator\", \"greedy\": \"If the current is >=5 A, K 11 must remain open.\", \"greedy_checked\": \"If the current is >= 5 A, K11 must remain open.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"If the current is >= 5 A, K11 must remain open.\", \"historical_status\": \"unverified\", \"id\": \"fresh-024\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"If the current is >=5 A, K 11 must remain open.\", \"If the current is >=5 A, the K 11 must remain open.\", \"If the current is >=5 A, the K11 must remain open.\"], \"pool_checked\": \"If the current is >= 5 A, K11 must remain open.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"If the current is >= 5 A, K11 must remain open.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"If the current is >= 5 A, K11 must remain open.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"If the current is >= 5 A, K11 must remain open.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"If the current is >=5 A, K 11 must remain open.\"}",
+    "2026-12-04T21:28:47.2722329Z CP103_ROW {\"beam_candidates\": [\"K 11 remains open unless the current is >5 A.\", \"The K 11 remains open unless the current is >5 A.\", \"K 11 remains open unless the current is >5. A.\"], \"beam_checked\": \"K11 remains open unless the current is > 5 A.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.0872003116720137, \"text\": \"K 11 remains open unless the current is >5 A.\"}, {\"logp\": -2.0996408099765596, \"text\": \"The K 11 remains open unless the current is >5 A.\"}, {\"logp\": -3.069865225219507, \"text\": \"K 11 remains open unless the current is >5. A.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"K 11 remains open unless the current is >5 A.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The K 11 remains open unless the current is >5 A.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"K 11 remains open unless the current is >5. A.\"}], \"cp102\": \"K11 remains open unless the current is > 5 A.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-025\", \"error\": null, \"family\": \"rza_comparator\", \"greedy\": \"K 11 remains open unless the current is >5 A.\", \"greedy_checked\": \"K11 remains open unless the current is > 5 A.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"K11 remains open unless the current is > 5 A.\", \"historical_status\": \"unverified\", \"id\": \"fresh-025\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"K 11 remains open unless the current is >5 A.\", \"The K 11 remains open unless the current is >5 A.\", \"K 11 remains open unless the current is >5. A.\"], \"pool_checked\": \"K11 remains open unless the current is > 5 A.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"K11 remains open unless the current is > 5 A.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"K11 remains open unless the current is > 5 A.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"K11 remains open unless the current is > 5 A.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"K 11 remains open unless the current is >5 A.\"}",
+    "2026-12-04T21:28:47.2737820Z CP103_ROW {\"beam_candidates\": [\"The threshold is -5 A, not +5 A.\", \"The threshold is 5 A, not 5 A.\", \"The threshold is -5 A, not 5 A.\"], \"beam_checked\": \"The threshold is -5 A, not +5 A.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -3.0149719035950913, \"text\": \"The threshold is -5 A, not +5 A.\"}, {\"logp\": -3.0670131505445166, \"text\": \"The threshold is 5 A, not 5 A.\"}, {\"logp\": -3.0990900670755206, \"text\": \"The threshold is -5 A, not 5 A.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The threshold is -5 A, not +5 A.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The threshold is 5 A, not 5 A.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The threshold is -5 A, not 5 A.\"}], \"cp102\": \"The threshold is -5 A, not +5 A.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-026\", \"error\": null, \"family\": \"rza_comparator\", \"greedy\": \"The threshold is -5 A, not +5 A.\", \"greedy_checked\": \"The threshold is -5 A, not +5 A.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The threshold is -5 A, not +5 A.\", \"historical_status\": \"unchanged\", \"id\": \"fresh-026\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The threshold is -5 A, not +5 A.\", \"The threshold is 5 A, not 5 A.\", \"The threshold is -5 A, not 5 A.\"], \"pool_checked\": \"The threshold is -5 A, not +5 A.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The threshold is -5 A, not +5 A.\", \"prior_reason\": \"no-candidate\", \"references\": [\"The threshold is -5 A, not +5 A.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The threshold is -5 A, not +5 A.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"The threshold is -5 A, not +5 A.\"}",
+    "2026-12-04T21:28:47.2754532Z CP103_ROW {\"beam_candidates\": [\"At 230 V, F 11 remains open until 20 ms have elapsed.\", \"At 230 V, the F 11 remains open until 20 ms have elapsed.\", \"At 230 V, F 11 remains open until the 20 ms have elapsed.\"], \"beam_checked\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.62478973115401, \"text\": \"At 230 V, F 11 remains open until 20 ms have elapsed.\"}, {\"logp\": -2.385860963653924, \"text\": \"At 230 V, the F 11 remains open until 20 ms have elapsed.\"}, {\"logp\": -3.8742538852462705, \"text\": \"At 230 V, F 11 remains open until the 20 ms have elapsed.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"At 230 V, F 11 remains open until 20 ms have elapsed.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"At 230 V, the F 11 remains open until 20 ms have elapsed.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"At 230 V, F 11 remains open until the 20 ms have elapsed.\"}], \"cp102\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-027\", \"error\": null, \"family\": \"rza_comparator\", \"greedy\": \"At 230 V, F 11 remains open until 20 ms have elapsed.\", \"greedy_checked\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"historical_status\": \"unverified\", \"id\": \"fresh-027\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"At 230 V, F 11 remains open until 20 ms have elapsed.\", \"At 230 V, the F 11 remains open until 20 ms have elapsed.\", \"At 230 V, F 11 remains open until the 20 ms have elapsed.\"], \"pool_checked\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"At 230 V, F11 remains open until 20 ms have elapsed.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"At 230 V, F11 remains open until 20 ms have elapsed.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"At 230 V, F 11 remains open until 20 ms have elapsed.\"}",
+    "2026-12-04T21:28:47.2767422Z CP103_ROW {\"beam_candidates\": [\"The setting is 10 kV, and the current is 5 A.\", \"The setting is 10 km, and the current is 5 A.\", \"The setting is 10 KV, and the current is 5 A.\"], \"beam_checked\": \"The setting is 10 kV, and the current is 5 A.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -1.698997335674198, \"text\": \"The setting is 10 kV, and the current is 5 A.\"}, {\"logp\": -2.5498288516253798, \"text\": \"The setting is 10 km, and the current is 5 A.\"}, {\"logp\": -3.3117929170147242, \"text\": \"The setting is 10 KV, and the current is 5 A.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": true, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The setting is 10 kV, and the current is 5 A.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The setting is 10 km, and the current is 5 A.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"The setting is 10 KV, and the current is 5 A.\"}], \"cp102\": \"The setting is 10 kV, and the current is 5 A.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-028\", \"error\": null, \"family\": \"rza_comparator\", \"greedy\": \"The setting is 10 kV, and the current is 5 A.\", \"greedy_checked\": \"The setting is 10 kV, and the current is 5 A.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"The setting is 10 kV, and the current is 5 A.\", \"historical_status\": \"unchanged\", \"id\": \"fresh-028\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"The setting is 10 kV, and the current is 5 A.\", \"The setting is 10 km, and the current is 5 A.\", \"The setting is 10 KV, and the current is 5 A.\"], \"pool_checked\": \"The setting is 10 kV, and the current is 5 A.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"The setting is 10 kV, and the current is 5 A.\", \"prior_reason\": \"no-candidate\", \"references\": [\"The setting is 10 kV, and the current is 5 A.\"], \"score\": 0, \"score_reason\": \"no-candidate\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"The setting is 10 kV, and the current is 5 A.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"The setting is 10 kV, and the current is 5 A.\"}",
+    "2026-12-04T21:28:47.2781047Z CP103_ROW {\"beam_candidates\": [\"If the F 11 is open, K 11 must not be closed.\", \"If the F 11 is open, K 11 must not be close.\", \"If the F 11 is open, the K 11 must not be closed.\"], \"beam_checked\": \"If F11 is open, K11 must not close.\", \"beam_error\": null, \"beam_raw\": [{\"logp\": -2.7522003495451717, \"text\": \"If the F 11 is open, K 11 must not be closed.\"}, {\"logp\": -3.0037677966999983, \"text\": \"If the F 11 is open, K 11 must not be close.\"}, {\"logp\": -3.288608195968612, \"text\": \"If the F 11 is open, the K 11 must not be closed.\"}], \"beam_reason\": \"no-unique-proof\", \"candidate_checks\": [{\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"If the F 11 is open, K 11 must not be closed.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"If the F 11 is open, K 11 must not be close.\"}, {\"anchor_pass\": false, \"eligible\": false, \"grammar_rules\": [], \"screen_pass\": true, \"screen_reasons\": [], \"text\": \"If the F 11 is open, the K 11 must not be closed.\"}], \"cp102\": \"If F11 is open, K11 must not close.\", \"cp102_reason\": \"no-unique-safe-grammar-edit\", \"document_id\": \"cp102-fresh-029\", \"error\": null, \"family\": \"rza_comparator\", \"greedy\": \"If the F 11 is open, K 11 must not be closed.\", \"greedy_checked\": \"If F11 is open, K11 must not close.\", \"greedy_reason\": \"no-unique-proof\", \"historical\": \"If F11 is open, K11 must not close.\", \"historical_status\": \"unverified\", \"id\": \"fresh-029\", \"lt_candidates\": [], \"lt_candidates_text\": [], \"lt_matches\": [], \"lt_proposals\": [], \"pool\": [\"If the F 11 is open, K 11 must not be closed.\", \"If the F 11 is open, K 11 must not be close.\", \"If the F 11 is open, the K 11 must not be closed.\"], \"pool_checked\": \"If F11 is open, K11 must not close.\", \"pool_reason\": \"no-unique-proof\", \"prior\": \"If F11 is open, K11 must not close.\", \"prior_reason\": \"technical-or-condition-anchor\", \"references\": [\"If F11 is open, K11 must not close.\"], \"score\": 0, \"score_reason\": \"technical-or-condition-anchor\", \"screen_pass\": true, \"screen_reasons\": [], \"source\": \"If F11 is open, K11 must not close.\", \"split\": \"disclosed-fresh_development\", \"t5\": \"If the F 11 is open, K 11 must not be closed.\"}"
+  ]
+}

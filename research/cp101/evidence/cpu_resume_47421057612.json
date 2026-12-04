@@ -1,0 +1,173 @@
+{
+  "scope": "Real CP101 CPU FP32 two-step recovery diagnostic; not GPU speedup, independent pedagogy or release qualification",
+  "run_id": 47421057612,
+  "source_commit": "eebd887bc94e7f9359e1b1fdbe872b264f96d39f",
+  "jobs": {
+    "t5": {
+      "job_id": 145349383664,
+      "original_log_bytes_utf8_estimate": 62433,
+      "checkpoint_resume_verified": true,
+      "baseline_seconds": 8.118365279000002,
+      "interrupted_plus_resumed_seconds": 11.272119219999993,
+      "overhead_seconds": 3.153753940999991,
+      "overhead_percent": 38.84715497044575,
+      "peak_rss_kib": 1113156,
+      "comparison": {
+        "global_batch": 64,
+        "scope": "real pinned models, synthetic pilot, CPU only; not GPU or final quality",
+        "steps": {
+          "1": {
+            "max_weight_delta": 0,
+            "optimizer_exact": true,
+            "scheduler_exact": true,
+            "weights_exact": true
+          },
+          "2": {
+            "max_weight_delta": 0,
+            "optimizer_exact": true,
+            "scheduler_exact": true,
+            "weights_exact": true
+          }
+        },
+        "track": "t5"
+      },
+      "original_selected_log_lines": [
+        "2026-12-04T20:41:05.2282023Z research/cp101/cp101_common.py: OK",
+        "2026-12-04T20:41:05.2298703Z research/cp101/parallel_checks.py: OK",
+        "2026-12-04T20:41:05.2364279Z CPU(s):                                  4",
+        "2026-12-04T20:41:05.2365539Z Model name:                              AMD EPYC 9V74 80-Core Processor",
+        "2026-12-04T20:41:05.2374855Z NUMA node0 CPU(s):                       0-3",
+        "2026-12-04T20:41:05.2382349Z Mem:     16760320000  1072779264 15052406784    45764608   980336640 15687540736",
+        "2026-12-04T20:41:05.2397269Z /dev/root      154894188544 63907094528 90970316800  42% /",
+        "2026-12-04T20:41:59.1498771Z CP101_CPU_STEP {\"lr\": 0.0001, \"phase\": \"baseline\", \"step\": 1, \"track\": \"t5\"}",
+        "2026-12-04T20:41:59.7536731Z {'loss': 0.1759, 'grad_norm': 1.0695571899414062, 'learning_rate': 0.0, 'epoch': 0.08}",
+        "2026-12-04T20:41:59.7542907Z CP101_CPU_SEAL {\"hashes\": {\"config.json\": \"1bea6102cc67f4a2827ea33d4af6ddf416f45569fc4357a66a1b873df0a05b0a\", \"cp101-seal.json\": \"a0bad0def8088bfd4940f199f90af208e7fee0667e14282da45e892acb11f141\", \"generation_config.json\": \"845873f3fc5fffaa03e5a9188a5a98f4d01d3b13fe9e11ab971b0b9260157341\", \"model.safetensors\": \"3285b0538d6fe775ca279e6fe740dda7b003644b1d6576afe0a376315f0009f6\", \"optimizer.pt\": \"7a96d6dbf59b2cd4d8fff180b01c0b6bda95d647625907f7231d4a748dffe9cb\", \"rng_state.pth\": \"e41dbfaf163f4719157b20fbf371ec6947f20b404caf2cf232e6b8196b21f66f\", \"scheduler.pt\": \"bf79f0946c5108e6f138ec4fd8074fe514997a8b92796e7dbd577b410ee9e72b\", \"special_tokens_map.json\": \"7a1985a994c41886db38c719d2a3d2f40606663cc19d7c5d6a85d349320e06d2\", \"tokenizer.json\": \"4d4b21a8cc7c0407dafd8ac6215269cd05c8e49a521c3580479b567879526160\", \"tokenizer_config.json\": \"459511596211834ca10c344f3b9b096e9745ee1b3b6255a638962900315c762a\", \"trainer_state.json\": \"49ad748e1e4c3bb33e871ce9f3ed5ce9e71b14489e24086363a007e56b9a49dc\", \"training_args.bin\": \"16f881c28d9d4cd3194f4366d0d7a87df36d09e05e63fe44c9a302d48e65b88a\"}, \"phase\": \"baseline\", \"step\": 1, \"track\": \"t5\"}",
+        "2026-12-04T20:42:00.5456942Z CP101_CPU_STEP {\"lr\": 0.0, \"phase\": \"baseline\", \"step\": 2, \"track\": \"t5\"}",
+        "2026-12-04T20:42:01.2131771Z {'loss': 0.1509, 'grad_norm': 1.041237235069275, 'learning_rate': 0.0001, 'epoch': 0.16}",
+        "2026-12-04T20:42:01.2137195Z CP101_CPU_SEAL {\"hashes\": {\"config.json\": \"1bea6102cc67f4a2827ea33d4af6ddf416f45569fc4357a66a1b873df0a05b0a\", \"cp101-seal.json\": \"d1a7abf43f20e228ab2027f21ed994b995846a8c15feb7c79779c48f12b58e34\", \"generation_config.json\": \"845873f3fc5fffaa03e5a9188a5a98f4d01d3b13fe9e11ab971b0b9260157341\", \"model.safetensors\": \"7f5e2f128eb6145c628c2d2d52f0d14a679218eb01a432a6741c3f6961e0892a\", \"optimizer.pt\": \"bd7d02ce0b8a2bfb3b0663a6de5d72c9a7a6538356688deb05326cd29b06779f\", \"rng_state.pth\": \"5cc486846b35d200e630d0e910e7ac5a2efcfbd89f207c58f59cc093b21e789c\", \"scheduler.pt\": \"b2a5aa6cab52bdf0942e6b057dccc7ca9a8b45ae6da834a9bf34a445647b8991\", \"special_tokens_map.json\": \"7a1985a994c41886db38c719d2a3d2f40606663cc19d7c5d6a85d349320e06d2\", \"tokenizer.json\": \"4d4b21a8cc7c0407dafd8ac6215269cd05c8e49a521c3580479b567879526160\", \"tokenizer_config.json\": \"459511596211834ca10c344f3b9b096e9745ee1b3b6255a638962900315c762a\", \"trainer_state.json\": \"c28ffa4c7ad26eb4032cd55a33e7729483b43425ee666b73dfa8b0b67deb8c86\", \"training_args.bin\": \"16f881c28d9d4cd3194f4366d0d7a87df36d09e05e63fe44c9a302d48e65b88a\"}, \"phase\": \"baseline\", \"step\": 2, \"track\": \"t5\"}",
+        "2026-12-04T20:42:01.5383296Z CP101_CPU_PHASE {\"checkpoint1_unchanged\": null, \"global_batch\": 64, \"peak_rss_kib\": 1097304, \"phase\": \"baseline\", \"seen_steps\": [1, 2], \"status\": {\"complete\": true, \"global_step\": 2, \"target_steps\": 2}, \"track\": \"t5\", \"wall_seconds\": 8.118365279000002}",
+        "2026-12-04T20:42:08.2474150Z CP101_CPU_STEP {\"lr\": 0.0001, \"phase\": \"interrupt\", \"step\": 1, \"track\": \"t5\"}",
+        "2026-12-04T20:42:08.9168675Z {'loss': 0.1759, 'grad_norm': 1.0695571899414062, 'learning_rate': 0.0, 'epoch': 0.08}",
+        "2026-12-04T20:42:08.9174246Z CP101_CPU_SEAL {\"hashes\": {\"config.json\": \"1bea6102cc67f4a2827ea33d4af6ddf416f45569fc4357a66a1b873df0a05b0a\", \"cp101-seal.json\": \"c2c0ae48b170afb43822b14facb2b324c54977eaf28b9d92f528c99e16d5139b\", \"generation_config.json\": \"845873f3fc5fffaa03e5a9188a5a98f4d01d3b13fe9e11ab971b0b9260157341\", \"model.safetensors\": \"3285b0538d6fe775ca279e6fe740dda7b003644b1d6576afe0a376315f0009f6\", \"optimizer.pt\": \"7a96d6dbf59b2cd4d8fff180b01c0b6bda95d647625907f7231d4a748dffe9cb\", \"rng_state.pth\": \"e41dbfaf163f4719157b20fbf371ec6947f20b404caf2cf232e6b8196b21f66f\", \"scheduler.pt\": \"bf79f0946c5108e6f138ec4fd8074fe514997a8b92796e7dbd577b410ee9e72b\", \"special_tokens_map.json\": \"7a1985a994c41886db38c719d2a3d2f40606663cc19d7c5d6a85d349320e06d2\", \"tokenizer.json\": \"4d4b21a8cc7c0407dafd8ac6215269cd05c8e49a521c3580479b567879526160\", \"tokenizer_config.json\": \"459511596211834ca10c344f3b9b096e9745ee1b3b6255a638962900315c762a\", \"trainer_state.json\": \"46a764f14cc44e2dcabf7989c545308315aa8fea5937435ccf40fbaf5a34c6d4\", \"training_args.bin\": \"251542f68e90573343a82367c48c54e8f30bf3e118cf7a8c20ada4ca21588396\"}, \"phase\": \"interrupt\", \"step\": 1, \"track\": \"t5\"}",
+        "2026-12-04T20:42:09.4144671Z CP101_CPU_PHASE {\"checkpoint1_unchanged\": null, \"global_batch\": 64, \"peak_rss_kib\": 987596, \"phase\": \"interrupt\", \"seen_steps\": [1], \"status\": {\"complete\": false, \"global_step\": 1, \"target_steps\": 2}, \"track\": \"t5\", \"wall_seconds\": 5.864433676999994}",
+        "2026-12-04T20:42:14.9538219Z CP101_CPU_RESUME_LOADED {\"checkpoint_hashes\": {\"config.json\": \"1bea6102cc67f4a2827ea33d4af6ddf416f45569fc4357a66a1b873df0a05b0a\", \"cp101-seal.json\": \"c2c0ae48b170afb43822b14facb2b324c54977eaf28b9d92f528c99e16d5139b\", \"generation_config.json\": \"845873f3fc5fffaa03e5a9188a5a98f4d01d3b13fe9e11ab971b0b9260157341\", \"model.safetensors\": \"3285b0538d6fe775ca279e6fe740dda7b003644b1d6576afe0a376315f0009f6\", \"optimizer.pt\": \"7a96d6dbf59b2cd4d8fff180b01c0b6bda95d647625907f7231d4a748dffe9cb\", \"rng_state.pth\": \"e41dbfaf163f4719157b20fbf371ec6947f20b404caf2cf232e6b8196b21f66f\", \"scheduler.pt\": \"bf79f0946c5108e6f138ec4fd8074fe514997a8b92796e7dbd577b410ee9e72b\", \"special_tokens_map.json\": \"7a1985a994c41886db38c719d2a3d2f40606663cc19d7c5d6a85d349320e06d2\", \"tokenizer.json\": \"4d4b21a8cc7c0407dafd8ac6215269cd05c8e49a521c3580479b567879526160\", \"tokenizer_config.json\": \"459511596211834ca10c344f3b9b096e9745ee1b3b6255a638962900315c762a\", \"trainer_state.json\": \"46a764f14cc44e2dcabf7989c545308315aa8fea5937435ccf40fbaf5a34c6d4\", \"training_args.bin\": \"251542f68e90573343a82367c48c54e8f30bf3e118cf7a8c20ada4ca21588396\"}, \"global_step\": 1, \"model_equal\": true, \"optimizer_equal\": true, \"scheduler_equal\": true, \"track\": \"t5\"}",
+        "2026-12-04T20:42:15.7950029Z CP101_CPU_STEP {\"lr\": 0.0, \"phase\": \"resume\", \"step\": 2, \"track\": \"t5\"}",
+        "2026-12-04T20:42:16.4601885Z {'loss': 0.1509, 'grad_norm': 1.041237235069275, 'learning_rate': 0.0001, 'epoch': 0.16}",
+        "2026-12-04T20:42:16.4607396Z CP101_CPU_SEAL {\"hashes\": {\"config.json\": \"1bea6102cc67f4a2827ea33d4af6ddf416f45569fc4357a66a1b873df0a05b0a\", \"cp101-seal.json\": \"f6d01516193dbf39505a8b4522f4a59b5601f400ab81c3ab01a46360c492dcee\", \"generation_config.json\": \"845873f3fc5fffaa03e5a9188a5a98f4d01d3b13fe9e11ab971b0b9260157341\", \"model.safetensors\": \"7f5e2f128eb6145c628c2d2d52f0d14a679218eb01a432a6741c3f6961e0892a\", \"optimizer.pt\": \"bd7d02ce0b8a2bfb3b0663a6de5d72c9a7a6538356688deb05326cd29b06779f\", \"rng_state.pth\": \"5cc486846b35d200e630d0e910e7ac5a2efcfbd89f207c58f59cc093b21e789c\", \"scheduler.pt\": \"b2a5aa6cab52bdf0942e6b057dccc7ca9a8b45ae6da834a9bf34a445647b8991\", \"special_tokens_map.json\": \"7a1985a994c41886db38c719d2a3d2f40606663cc19d7c5d6a85d349320e06d2\", \"tokenizer.json\": \"4d4b21a8cc7c0407dafd8ac6215269cd05c8e49a521c3580479b567879526160\", \"tokenizer_config.json\": \"459511596211834ca10c344f3b9b096e9745ee1b3b6255a638962900315c762a\", \"trainer_state.json\": \"c28ffa4c7ad26eb4032cd55a33e7729483b43425ee666b73dfa8b0b67deb8c86\", \"training_args.bin\": \"fc8c2834c6fae63ae37a8b4ba1b31cab2e0c166b99564761a388778271885d0f\"}, \"phase\": \"resume\", \"step\": 2, \"track\": \"t5\"}",
+        "2026-12-04T20:42:17.2323619Z CP101_CPU_PHASE {\"checkpoint1_unchanged\": true, \"global_batch\": 64, \"peak_rss_kib\": 1113156, \"phase\": \"resume\", \"seen_steps\": [2], \"status\": {\"complete\": true, \"global_step\": 2, \"target_steps\": 2}, \"track\": \"t5\", \"wall_seconds\": 5.4076855429999995}",
+        "2026-12-04T20:42:19.7334327Z CP101_CPU_COMPARISON {\"global_batch\": 64, \"scope\": \"real pinned models, synthetic pilot, CPU only; not GPU or final quality\", \"steps\": {\"1\": {\"max_weight_delta\": 0.0, \"optimizer_exact\": true, \"scheduler_exact\": true, \"weights_exact\": true}, \"2\": {\"max_weight_delta\": 0.0, \"optimizer_exact\": true, \"scheduler_exact\": true, \"weights_exact\": true}}, \"track\": \"t5\"}"
+      ]
+    },
+    "verifier": {
+      "job_id": 145349383109,
+      "original_log_bytes_utf8_estimate": 63623,
+      "checkpoint_resume_verified": true,
+      "baseline_seconds": 5.423786817999996,
+      "interrupted_plus_resumed_seconds": 8.32426657500001,
+      "overhead_seconds": 2.9004797570000136,
+      "overhead_percent": 53.477023605982275,
+      "peak_rss_kib": 895520,
+      "comparison": {
+        "global_batch": 64,
+        "scope": "real pinned models, synthetic pilot, CPU only; not GPU or final quality",
+        "steps": {
+          "1": {
+            "max_weight_delta": 0,
+            "optimizer_exact": true,
+            "scheduler_exact": true,
+            "weights_exact": true
+          },
+          "2": {
+            "max_weight_delta": 0,
+            "optimizer_exact": true,
+            "scheduler_exact": true,
+            "weights_exact": true
+          }
+        },
+        "track": "verifier"
+      },
+      "original_selected_log_lines": [
+        "2026-12-04T20:41:05.4342250Z research/cp101/cp101_common.py: OK",
+        "2026-12-04T20:41:05.4360235Z research/cp101/parallel_checks.py: OK",
+        "2026-12-04T20:41:05.4418876Z CPU(s):                                  4",
+        "2026-12-04T20:41:05.4422391Z Model name:                              AMD EPYC 9V74 80-Core Processor",
+        "2026-12-04T20:41:05.4459472Z NUMA node0 CPU(s):                       0-3",
+        "2026-12-04T20:41:05.4488060Z Mem:     16760315904  1070317568 15055941632    43196416   976670720 15689998336",
+        "2026-12-04T20:41:05.4491842Z /dev/root      154894188544 63907078144 90970333184  42% /",
+        "2026-12-04T20:41:55.6842603Z CP101_CPU_STEP {\"lr\": 2e-05, \"phase\": \"baseline\", \"step\": 1, \"track\": \"verifier\"}",
+        "2026-12-04T20:41:56.0997899Z {'loss': 0.7035, 'grad_norm': 1.9200084209442139, 'learning_rate': 0.0, 'epoch': 0.05}",
+        "2026-12-04T20:41:56.1002320Z CP101_CPU_SEAL {\"hashes\": {\"config.json\": \"c57745c551b408db05db3f6575e63d6c32dc14cadc7896dc299fce2edeeca3c0\", \"cp101-seal.json\": \"361440b00fc143e6fdfac30ad88f2348b5c311eee19c5c86667ebf4ab619b3da\", \"model.safetensors\": \"17821125fd02e73d3f2f4797e077a9ba678c7cff75a18bb8d6f7c3abbe021d75\", \"optimizer.pt\": \"0a654197690b375b31221e4e0d9a7f08854c774453fea9b2fa91467935d49044\", \"rng_state.pth\": \"0cb2cb26b312a34fc7c8f9834c9f9d3fbd3ee5ee0b26203b7f9421afadd7714b\", \"scheduler.pt\": \"32fd674a2f040b8480f1192e3fa4ec1131dbc43297e15a8144fda84f3eba5749\", \"special_tokens_map.json\": \"b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3\", \"tokenizer.json\": \"8b79639ec74b46604e730f505186eaafb1006d2fd00f2c4930d168bb7f894680\", \"tokenizer_config.json\": \"e711904cac23112776b678356ccf702cf934babaa01125f698ac43bf9ad38e73\", \"trainer_state.json\": \"5947195739d7667c302afd158b5abbf8f4bf8373145fcd4de65eaa6c95994e57\", \"training_args.bin\": \"af3c38662637cca342ec2efc78b0a6798426e7519b856d13f60492fb9621b0c0\", \"vocab.txt\": \"07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3\"}, \"phase\": \"baseline\", \"step\": 1, \"track\": \"verifier\"}",
+        "2026-12-04T20:41:56.4012542Z CP101_CPU_STEP {\"lr\": 0.0, \"phase\": \"baseline\", \"step\": 2, \"track\": \"verifier\"}",
+        "2026-12-04T20:41:56.8798399Z {'loss': 0.6983, 'grad_norm': 1.1462961435317993, 'learning_rate': 2e-05, 'epoch': 0.1}",
+        "2026-12-04T20:41:56.8802380Z CP101_CPU_SEAL {\"hashes\": {\"config.json\": \"c57745c551b408db05db3f6575e63d6c32dc14cadc7896dc299fce2edeeca3c0\", \"cp101-seal.json\": \"b6677cce834d297801cba67f59dca91f1e50c4094cfe09d4d3bf7a458505a692\", \"model.safetensors\": \"19b860f1387b27770da6eb5ff0c9e990f1f2dd741676483129d6971022a90c7b\", \"optimizer.pt\": \"c00a8b637b6284cff42d1749e87c692c868b9979a00293dc3d84a69a3ca1d5f1\", \"rng_state.pth\": \"ca9ab2efa56472c9d8988b92184a90b563ecc7bad686b5d8d66b6b341ce56c7a\", \"scheduler.pt\": \"426e4bff8e6d6d20581b3490b21650e219696e00914362a438fc0a74add37214\", \"special_tokens_map.json\": \"b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3\", \"tokenizer.json\": \"8b79639ec74b46604e730f505186eaafb1006d2fd00f2c4930d168bb7f894680\", \"tokenizer_config.json\": \"e711904cac23112776b678356ccf702cf934babaa01125f698ac43bf9ad38e73\", \"trainer_state.json\": \"bc2884bee6050dd4b21384529a167765cb09a536175dd5c22882be7608cd7c11\", \"training_args.bin\": \"af3c38662637cca342ec2efc78b0a6798426e7519b856d13f60492fb9621b0c0\", \"vocab.txt\": \"07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3\"}, \"phase\": \"baseline\", \"step\": 2, \"track\": \"verifier\"}",
+        "2026-12-04T20:41:57.3682534Z CP101_CPU_PHASE {\"checkpoint1_unchanged\": null, \"global_batch\": 64, \"peak_rss_kib\": 895520, \"phase\": \"baseline\", \"seen_steps\": [1, 2], \"status\": {\"complete\": true, \"global_step\": 2, \"target_steps\": 2}, \"track\": \"verifier\", \"wall_seconds\": 5.423786817999996}",
+        "2026-12-04T20:42:02.0268820Z CP101_CPU_STEP {\"lr\": 2e-05, \"phase\": \"interrupt\", \"step\": 1, \"track\": \"verifier\"}",
+        "2026-12-04T20:42:02.5071782Z {'loss': 0.7035, 'grad_norm': 1.9200084209442139, 'learning_rate': 0.0, 'epoch': 0.05}",
+        "2026-12-04T20:42:02.5077045Z CP101_CPU_SEAL {\"hashes\": {\"config.json\": \"c57745c551b408db05db3f6575e63d6c32dc14cadc7896dc299fce2edeeca3c0\", \"cp101-seal.json\": \"e3e4af7b9add7c611113a4a502f1451a50c7ac70367c9dc7e977463ba3cc713f\", \"model.safetensors\": \"17821125fd02e73d3f2f4797e077a9ba678c7cff75a18bb8d6f7c3abbe021d75\", \"optimizer.pt\": \"0a654197690b375b31221e4e0d9a7f08854c774453fea9b2fa91467935d49044\", \"rng_state.pth\": \"0cb2cb26b312a34fc7c8f9834c9f9d3fbd3ee5ee0b26203b7f9421afadd7714b\", \"scheduler.pt\": \"32fd674a2f040b8480f1192e3fa4ec1131dbc43297e15a8144fda84f3eba5749\", \"special_tokens_map.json\": \"b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3\", \"tokenizer.json\": \"8b79639ec74b46604e730f505186eaafb1006d2fd00f2c4930d168bb7f894680\", \"tokenizer_config.json\": \"e711904cac23112776b678356ccf702cf934babaa01125f698ac43bf9ad38e73\", \"trainer_state.json\": \"132bb508f972102c8e777f731a33fcfd5ea0daa3185a1a4185d46be65562816c\", \"training_args.bin\": \"2bb06a4647e16d0979fb1c4d74b14502baf8923516da491840c6478dbf3a5176\", \"vocab.txt\": \"07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3\"}, \"phase\": \"interrupt\", \"step\": 1, \"track\": \"verifier\"}",
+        "2026-12-04T20:42:03.3144995Z CP101_CPU_PHASE {\"checkpoint1_unchanged\": null, \"global_batch\": 64, \"peak_rss_kib\": 845524, \"phase\": \"interrupt\", \"seen_steps\": [1], \"status\": {\"complete\": false, \"global_step\": 1, \"target_steps\": 2}, \"track\": \"verifier\", \"wall_seconds\": 4.038689941000001}",
+        "2026-12-04T20:42:08.2116364Z CP101_CPU_RESUME_LOADED {\"checkpoint_hashes\": {\"config.json\": \"c57745c551b408db05db3f6575e63d6c32dc14cadc7896dc299fce2edeeca3c0\", \"cp101-seal.json\": \"e3e4af7b9add7c611113a4a502f1451a50c7ac70367c9dc7e977463ba3cc713f\", \"model.safetensors\": \"17821125fd02e73d3f2f4797e077a9ba678c7cff75a18bb8d6f7c3abbe021d75\", \"optimizer.pt\": \"0a654197690b375b31221e4e0d9a7f08854c774453fea9b2fa91467935d49044\", \"rng_state.pth\": \"0cb2cb26b312a34fc7c8f9834c9f9d3fbd3ee5ee0b26203b7f9421afadd7714b\", \"scheduler.pt\": \"32fd674a2f040b8480f1192e3fa4ec1131dbc43297e15a8144fda84f3eba5749\", \"special_tokens_map.json\": \"b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3\", \"tokenizer.json\": \"8b79639ec74b46604e730f505186eaafb1006d2fd00f2c4930d168bb7f894680\", \"tokenizer_config.json\": \"e711904cac23112776b678356ccf702cf934babaa01125f698ac43bf9ad38e73\", \"trainer_state.json\": \"132bb508f972102c8e777f731a33fcfd5ea0daa3185a1a4185d46be65562816c\", \"training_args.bin\": \"2bb06a4647e16d0979fb1c4d74b14502baf8923516da491840c6478dbf3a5176\", \"vocab.txt\": \"07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3\"}, \"global_step\": 1, \"model_equal\": true, \"optimizer_equal\": true, \"scheduler_equal\": true, \"track\": \"verifier\"}",
+        "2026-12-04T20:42:08.5412220Z CP101_CPU_STEP {\"lr\": 0.0, \"phase\": \"resume\", \"step\": 2, \"track\": \"verifier\"}",
+        "2026-12-04T20:42:09.0250447Z {'loss': 0.6983, 'grad_norm': 1.1462961435317993, 'learning_rate': 2e-05, 'epoch': 0.1}",
+        "2026-12-04T20:42:09.0257065Z CP101_CPU_SEAL {\"hashes\": {\"config.json\": \"c57745c551b408db05db3f6575e63d6c32dc14cadc7896dc299fce2edeeca3c0\", \"cp101-seal.json\": \"58d4a601ddd89714e7791172397f24a296419cc2672f494ebba454d541c5241e\", \"model.safetensors\": \"19b860f1387b27770da6eb5ff0c9e990f1f2dd741676483129d6971022a90c7b\", \"optimizer.pt\": \"c00a8b637b6284cff42d1749e87c692c868b9979a00293dc3d84a69a3ca1d5f1\", \"rng_state.pth\": \"ca9ab2efa56472c9d8988b92184a90b563ecc7bad686b5d8d66b6b341ce56c7a\", \"scheduler.pt\": \"426e4bff8e6d6d20581b3490b21650e219696e00914362a438fc0a74add37214\", \"special_tokens_map.json\": \"b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3\", \"tokenizer.json\": \"8b79639ec74b46604e730f505186eaafb1006d2fd00f2c4930d168bb7f894680\", \"tokenizer_config.json\": \"e711904cac23112776b678356ccf702cf934babaa01125f698ac43bf9ad38e73\", \"trainer_state.json\": \"bc2884bee6050dd4b21384529a167765cb09a536175dd5c22882be7608cd7c11\", \"training_args.bin\": \"171a2b5fee5b08c26d34d6dafc8ae1ec7648a0df8c0c5f22a1520ce1a1a9d25b\", \"vocab.txt\": \"07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3\"}, \"phase\": \"resume\", \"step\": 2, \"track\": \"verifier\"}",
+        "2026-12-04T20:42:09.8154469Z CP101_CPU_PHASE {\"checkpoint1_unchanged\": true, \"global_batch\": 64, \"peak_rss_kib\": 855320, \"phase\": \"resume\", \"seen_steps\": [2], \"status\": {\"complete\": true, \"global_step\": 2, \"target_steps\": 2}, \"track\": \"verifier\", \"wall_seconds\": 4.285576634000009}",
+        "2026-12-04T20:42:12.0738613Z CP101_CPU_COMPARISON {\"global_batch\": 64, \"scope\": \"real pinned models, synthetic pilot, CPU only; not GPU or final quality\", \"steps\": {\"1\": {\"max_weight_delta\": 0.0, \"optimizer_exact\": true, \"scheduler_exact\": true, \"weights_exact\": true}, \"2\": {\"max_weight_delta\": 0.0, \"optimizer_exact\": true, \"scheduler_exact\": true, \"weights_exact\": true}}, \"track\": \"verifier\"}"
+      ]
+    },
+    "qwen": {
+      "job_id": 145349383628,
+      "original_log_bytes_utf8_estimate": 62026,
+      "checkpoint_resume_verified": true,
+      "baseline_seconds": 69.857816525,
+      "interrupted_plus_resumed_seconds": 72.47551927699999,
+      "overhead_seconds": 2.6177027519999854,
+      "overhead_percent": 3.7471866173532486,
+      "peak_rss_kib": 3512908,
+      "comparison": {
+        "global_batch": 8,
+        "scope": "real pinned models, synthetic pilot, CPU only; not GPU or final quality",
+        "steps": {
+          "1": {
+            "max_weight_delta": 0,
+            "optimizer_exact": true,
+            "scheduler_exact": true,
+            "weights_exact": true
+          },
+          "2": {
+            "max_weight_delta": 0,
+            "optimizer_exact": true,
+            "scheduler_exact": true,
+            "weights_exact": true
+          }
+        },
+        "track": "qwen"
+      },
+      "original_selected_log_lines": [
+        "2026-12-04T20:41:03.9725824Z research/cp101/cp101_common.py: OK",
+        "2026-12-04T20:41:03.9750036Z research/cp101/parallel_checks.py: OK",
+        "2026-12-04T20:41:03.9841812Z CPU(s):                                  4",
+        "2026-12-04T20:41:03.9844205Z Model name:                              AMD EPYC 9V74 80-Core Processor",
+        "2026-12-04T20:41:03.9857741Z NUMA node0 CPU(s):                       0-3",
+        "2026-12-04T20:41:03.9869475Z Mem:     16760315904  1026940928 15096442880    43237376   979529728 15733374976",
+        "2026-12-04T20:41:03.9882343Z /dev/root      154894188544 63907053568 90970357760  42% /",
+        "2026-12-04T20:42:36.8913587Z CP101_CPU_STEP {\"lr\": 0.0001, \"phase\": \"baseline\", \"step\": 1, \"track\": \"qwen\"}",
+        "2026-12-04T20:42:37.1981066Z {'loss': 2.7568, 'grad_norm': 5.640532493591309, 'learning_rate': 0.0, 'epoch': 0.01}",
+        "2026-12-04T20:42:37.1991631Z CP101_CPU_SEAL {\"hashes\": {\"README.md\": \"163a490166e965e76f58e3fa78fae697dee4cae84aac0809826bc4d001aa54ac\", \"adapter_config.json\": \"a1a292cb49179e78ce6bdce805260ad5d434661f8789a8f3d0caef20c460289c\", \"adapter_model.safetensors\": \"3f6af89ca70d6602e854712f885bf01e27e542782adcd3d2c5f2c1f58504c98b\", \"added_tokens.json\": \"58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b\", \"cp101-seal.json\": \"91f4b584ae7a7cffa38cff8ef026dc88791a45b3d8608a4a39a189cf6ad31533\", \"merges.txt\": \"8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5\", \"optimizer.pt\": \"f38c122813328462bf0dce99a79f6a12e226121d35d65f814cc6e569e6b50e9b\", \"rng_state.pth\": \"b11affca9fd7849d114b0b59f15ea72f9c57ed5c7864abd7216ab62d594a41c3\", \"scheduler.pt\": \"bf79f0946c5108e6f138ec4fd8074fe514997a8b92796e7dbd577b410ee9e72b\", \"special_tokens_map.json\": \"76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd\", \"tokenizer.json\": \"9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa\", \"tokenizer_config.json\": \"57fea41fa99fce34f91450643e48b3bfbb078c32c6831a3c06834f122c200510\", \"trainer_state.json\": \"6f17af106294e02cfd403f8826f4a23a0d869b673982f2137f9b43cc729ed23b\", \"training_args.bin\": \"662eebe7bf110ba5df11b28f81b1c4b3a1172e2d28c4197981b02b610bd70621\", \"vocab.json\": \"ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910\"}, \"phase\": \"baseline\", \"step\": 1, \"track\": \"qwen\"}",
+        "2026-12-04T20:43:06.4665081Z CP101_CPU_STEP {\"lr\": 0.0, \"phase\": \"baseline\", \"step\": 2, \"track\": \"qwen\"}",
+        "2026-12-04T20:43:06.7649780Z {'loss': 2.7946, 'grad_norm': 4.962696552276611, 'learning_rate': 0.0001, 'epoch': 0.02}",
+        "2026-12-04T20:43:06.7659456Z CP101_CPU_SEAL {\"hashes\": {\"README.md\": \"163a490166e965e76f58e3fa78fae697dee4cae84aac0809826bc4d001aa54ac\", \"adapter_config.json\": \"a1a292cb49179e78ce6bdce805260ad5d434661f8789a8f3d0caef20c460289c\", \"adapter_model.safetensors\": \"402b156135a9b1827e3265f408e71ce42c099a3edbf1aea6b512d88d4a91e173\", \"added_tokens.json\": \"58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b\", \"cp101-seal.json\": \"64ebf4ac0a0cf24fe081585c92fc79aded85041a77fafa4ba860b5ff4e639828\", \"merges.txt\": \"8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5\", \"optimizer.pt\": \"2d8f9835d640b36c78b510588160a92c3572ef1fdf52e91ebe7c24ef3bf67c75\", \"rng_state.pth\": \"bc8a36e65b24955fd450953ec46e94c4c65679ab5b837f4ec4e2361cbad8eec2\", \"scheduler.pt\": \"b2a5aa6cab52bdf0942e6b057dccc7ca9a8b45ae6da834a9bf34a445647b8991\", \"special_tokens_map.json\": \"76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd\", \"tokenizer.json\": \"9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa\", \"tokenizer_config.json\": \"57fea41fa99fce34f91450643e48b3bfbb078c32c6831a3c06834f122c200510\", \"trainer_state.json\": \"53f3c104e86e0ddcce8b01de48dbdee5716797bda16d7683a3a549bf2864a7f7\", \"training_args.bin\": \"662eebe7bf110ba5df11b28f81b1c4b3a1172e2d28c4197981b02b610bd70621\", \"vocab.json\": \"ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910\"}, \"phase\": \"baseline\", \"step\": 2, \"track\": \"qwen\"}",
+        "2026-12-04T20:43:07.2157963Z CP101_CPU_PHASE {\"checkpoint1_unchanged\": null, \"global_batch\": 8, \"peak_rss_kib\": 3512908, \"phase\": \"baseline\", \"seen_steps\": [1, 2], \"status\": {\"complete\": true, \"global_step\": 2, \"target_steps\": 2}, \"track\": \"qwen\", \"wall_seconds\": 69.857816525}",
+        "2026-12-04T20:43:44.9773058Z CP101_CPU_STEP {\"lr\": 0.0001, \"phase\": \"interrupt\", \"step\": 1, \"track\": \"qwen\"}",
+        "2026-12-04T20:43:45.2816836Z {'loss': 2.7568, 'grad_norm': 5.640532493591309, 'learning_rate': 0.0, 'epoch': 0.01}",
+        "2026-12-04T20:43:45.2824977Z CP101_CPU_SEAL {\"hashes\": {\"README.md\": \"163a490166e965e76f58e3fa78fae697dee4cae84aac0809826bc4d001aa54ac\", \"adapter_config.json\": \"872dff03f40b45b8c182f087780e9657b6c2a984f680ab350449a12cba20baf7\", \"adapter_model.safetensors\": \"3f6af89ca70d6602e854712f885bf01e27e542782adcd3d2c5f2c1f58504c98b\", \"added_tokens.json\": \"58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b\", \"cp101-seal.json\": \"26d9596ee1f36a0041b58bd3cdfa6ad7a09869db53b02804d01bcc53c9821c45\", \"merges.txt\": \"8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5\", \"optimizer.pt\": \"f38c122813328462bf0dce99a79f6a12e226121d35d65f814cc6e569e6b50e9b\", \"rng_state.pth\": \"b11affca9fd7849d114b0b59f15ea72f9c57ed5c7864abd7216ab62d594a41c3\", \"scheduler.pt\": \"bf79f0946c5108e6f138ec4fd8074fe514997a8b92796e7dbd577b410ee9e72b\", \"special_tokens_map.json\": \"76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd\", \"tokenizer.json\": \"9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa\", \"tokenizer_config.json\": \"57fea41fa99fce34f91450643e48b3bfbb078c32c6831a3c06834f122c200510\", \"trainer_state.json\": \"832fec81c1db35a9d4133e39ae325cb96511b31650f8238b3814b881abe35a4b\", \"training_args.bin\": \"44481c330a7753c461f1f4ac2b8764c037a84c5694ab6e91dfbe83599f2d7ac9\", \"vocab.json\": \"ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910\"}, \"phase\": \"interrupt\", \"step\": 1, \"track\": \"qwen\"}",
+        "2026-12-04T20:43:45.7395773Z CP101_CPU_PHASE {\"checkpoint1_unchanged\": null, \"global_batch\": 8, \"peak_rss_kib\": 3469144, \"phase\": \"interrupt\", \"seen_steps\": [1], \"status\": {\"complete\": false, \"global_step\": 1, \"target_steps\": 2}, \"track\": \"qwen\", \"wall_seconds\": 36.094887564000004}",
+        "2026-12-04T20:43:54.0636709Z CP101_CPU_RESUME_LOADED {\"checkpoint_hashes\": {\"README.md\": \"163a490166e965e76f58e3fa78fae697dee4cae84aac0809826bc4d001aa54ac\", \"adapter_config.json\": \"872dff03f40b45b8c182f087780e9657b6c2a984f680ab350449a12cba20baf7\", \"adapter_model.safetensors\": \"3f6af89ca70d6602e854712f885bf01e27e542782adcd3d2c5f2c1f58504c98b\", \"added_tokens.json\": \"58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b\", \"cp101-seal.json\": \"26d9596ee1f36a0041b58bd3cdfa6ad7a09869db53b02804d01bcc53c9821c45\", \"merges.txt\": \"8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5\", \"optimizer.pt\": \"f38c122813328462bf0dce99a79f6a12e226121d35d65f814cc6e569e6b50e9b\", \"rng_state.pth\": \"b11affca9fd7849d114b0b59f15ea72f9c57ed5c7864abd7216ab62d594a41c3\", \"scheduler.pt\": \"bf79f0946c5108e6f138ec4fd8074fe514997a8b92796e7dbd577b410ee9e72b\", \"special_tokens_map.json\": \"76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd\", \"tokenizer.json\": \"9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa\", \"tokenizer_config.json\": \"57fea41fa99fce34f91450643e48b3bfbb078c32c6831a3c06834f122c200510\", \"trainer_state.json\": \"832fec81c1db35a9d4133e39ae325cb96511b31650f8238b3814b881abe35a4b\", \"training_args.bin\": \"44481c330a7753c461f1f4ac2b8764c037a84c5694ab6e91dfbe83599f2d7ac9\", \"vocab.json\": \"ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910\"}, \"global_step\": 1, \"model_equal\": true, \"optimizer_equal\": true, \"scheduler_equal\": true, \"track\": \"qwen\"}",
+        "2026-12-04T20:44:23.9583361Z CP101_CPU_STEP {\"lr\": 0.0, \"phase\": \"resume\", \"step\": 2, \"track\": \"qwen\"}",
+        "2026-12-04T20:44:24.2600375Z {'loss': 2.7946, 'grad_norm': 4.962696552276611, 'learning_rate': 0.0001, 'epoch': 0.02}",
+        "2026-12-04T20:44:24.2610354Z CP101_CPU_SEAL {\"hashes\": {\"README.md\": \"163a490166e965e76f58e3fa78fae697dee4cae84aac0809826bc4d001aa54ac\", \"adapter_config.json\": \"92c3238d2841c0f9dde25e5c41a290583e7b8b2bba7d583a130e0825f095ede0\", \"adapter_model.safetensors\": \"402b156135a9b1827e3265f408e71ce42c099a3edbf1aea6b512d88d4a91e173\", \"added_tokens.json\": \"58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b\", \"cp101-seal.json\": \"d96c25f6019269fe2f020650eb22892dfbce72421eae9005f0b68e25846ef5f3\", \"merges.txt\": \"8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5\", \"optimizer.pt\": \"2d8f9835d640b36c78b510588160a92c3572ef1fdf52e91ebe7c24ef3bf67c75\", \"rng_state.pth\": \"bc8a36e65b24955fd450953ec46e94c4c65679ab5b837f4ec4e2361cbad8eec2\", \"scheduler.pt\": \"b2a5aa6cab52bdf0942e6b057dccc7ca9a8b45ae6da834a9bf34a445647b8991\", \"special_tokens_map.json\": \"76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd\", \"tokenizer.json\": \"9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa\", \"tokenizer_config.json\": \"57fea41fa99fce34f91450643e48b3bfbb078c32c6831a3c06834f122c200510\", \"trainer_state.json\": \"53f3c104e86e0ddcce8b01de48dbdee5716797bda16d7683a3a549bf2864a7f7\", \"training_args.bin\": \"c0e13e3173bdee9c7c3f80c41cebc9303553e73fa336a7c99f705d5a14f0a865\", \"vocab.json\": \"ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910\"}, \"phase\": \"resume\", \"step\": 2, \"track\": \"qwen\"}",
+        "2026-12-04T20:44:24.7150693Z CP101_CPU_PHASE {\"checkpoint1_unchanged\": true, \"global_batch\": 8, \"peak_rss_kib\": 3469320, \"phase\": \"resume\", \"seen_steps\": [2], \"status\": {\"complete\": true, \"global_step\": 2, \"target_steps\": 2}, \"track\": \"qwen\", \"wall_seconds\": 36.380631712999985}",
+        "2026-12-04T20:44:27.1053318Z CP101_CPU_COMPARISON {\"global_batch\": 8, \"scope\": \"real pinned models, synthetic pilot, CPU only; not GPU or final quality\", \"steps\": {\"1\": {\"max_weight_delta\": 0.0, \"optimizer_exact\": true, \"scheduler_exact\": true, \"weights_exact\": true}, \"2\": {\"max_weight_delta\": 0.0, \"optimizer_exact\": true, \"scheduler_exact\": true, \"weights_exact\": true}}, \"track\": \"qwen\"}"
+      ]
+    }
+  },
+  "artifact_policy": "No artifact upload or public model publication; billing storage allowance unverified. Original runner binaries ephemeral; hashes/logs preserved."
+}

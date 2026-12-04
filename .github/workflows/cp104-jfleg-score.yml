@@ -1,0 +1,43 @@
+name: CP104 JFLEG score-only recovery
+on:
+  push:
+    branches: ['qualification/wolfie-cp104-external-20261204']
+    paths: ['.github/workflows/cp104-jfleg-score.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      OMP_NUM_THREADS: '2'
+      PYTHONPATH: research/cp101:research/cp102:research/cp103
+      CUDA_VISIBLE_DEVICES: ''
+      PYTHONHASHSEED: '0'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Pinned original rule assets and unmodified JFLEG scorer
+        run: |
+          git init cp102-product
+          git -C cp102-product remote add origin https://github.com/19wolfalone92/English.git
+          git -C cp102-product fetch --depth 1 origin c810edd09f643fd9915cba0c8d249079a5bf049d
+          git -C cp102-product checkout --detach FETCH_HEAD
+          git init jfleg
+          git -C jfleg remote add origin https://github.com/keisks/jfleg.git
+          git -C jfleg fetch --depth 1 origin ee06ff806a208aba815ac45313f4e750a48330a5
+          git -C jfleg checkout --detach FETCH_HEAD
+          echo 'b8bf3605b3c23a899734b406855dcfd8404ec7d8aa84cdfb25114439e5af9c29  jfleg/eval/gleu.py' | sha256sum -c
+          cat research/cp104/evidence/jfleg/rows_*.jsonl | sha256sum
+          git rev-parse HEAD HEAD^{tree}
+          python -m pip install numpy==1.26.4 scipy==1.15.3 onnxruntime==1.22.1 tokenizers==0.21.1 huggingface_hub==0.30.2 nltk==3.9.1
+      - name: Verify identical manifest, 730 row digests and 30 safety cases; run original GLEU
+        run: python research/cp104/recover_jfleg_score.py

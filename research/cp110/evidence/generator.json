@@ -1,0 +1,4344 @@
+{
+  "run": 47672786108,
+  "job": 146155555097,
+  "scope": "real CPU training; fixed disclosed diagnostic evaluation; discarded, not for production",
+  "tags": {
+    "CP110_GENERATOR_CONTRACT": [
+      {
+        "beam": [
+          1,
+          4,
+          8
+        ],
+        "clean_weight": 2,
+        "eval_sha": "eee98b42982f5ba672d5d0e2848829d9f62073c6cb3b6f93cc4dcdf1ffcc9efa",
+        "evaluator": "699cba428d79811329bbff670cd3e89b3e03cd27cb24c88dd5f2008ca6ee9f76",
+        "gpu": 0,
+        "input_sha": "52c8840fb7e3162c16010f1e4cef2eafca910179cdb099af4057c62ae9745a96",
+        "lr": 0.0002,
+        "model": "visheratin/t5-efficient-tiny-grammar-correction",
+        "model_files": {
+          "README.md": "a3b7c63e0fd486b16eee7c8685fd9aacc3a51045d1c38f3f14f7d680e4584553",
+          "config.json": "0919c7f98a166258a31c8787b3692e898e2138d4b7ef644d901df70d4ecfa12c",
+          "pytorch_model.bin": "90ddeb20517df53f91ecda2a310465ebdf2eef5e6115d4dad5602c35b8c941e8",
+          "special_tokens_map.json": "5c87151ef0f72a99d1f766a4c418bd2a1f90aaa30a8e22fe5eca9641daebb64f",
+          "tokenizer.json": "d7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335",
+          "tokenizer_config.json": "fb20bc34a5b9e424c29d0aa8cf4754a7f0e42cf8ff5ba304dec219c54854dba9"
+        },
+        "revision": "a98f126664317cf2e68d33234c7072fdd6b289f3",
+        "seed": 42,
+        "steps": 60,
+        "test_ids": [
+          "cweb-S-00354",
+          "cweb-G-01531",
+          "cweb-S-02088",
+          "cweb-G-01242",
+          "cweb-S-02505",
+          "cweb-S-01335",
+          "cweb-G-01780",
+          "cweb-G-03231",
+          "cweb-S-00501",
+          "cweb-S-01846",
+          "cweb-G-00826",
+          "cweb-G-00454",
+          "cweb-G-02194",
+          "cweb-S-00977",
+          "cweb-G-01118",
+          "cweb-G-01572",
+          "cweb-S-02595",
+          "cweb-S-02715",
+          "cweb-G-02690",
+          "cweb-S-01636",
+          "cweb-G-00909",
+          "cweb-G-03562",
+          "cweb-G-03731",
+          "cweb-S-00799",
+          "cweb-G-03772",
+          "cweb-G-03355",
+          "cweb-G-03647",
+          "cweb-S-02417",
+          "cweb-S-02057",
+          "cweb-S-00265",
+          "cweb-S-00088",
+          "cweb-G-00578",
+          "jfleg-dev-0331",
+          "jfleg-dev-0111",
+          "jfleg-dev-0241",
+          "jfleg-dev-0306",
+          "jfleg-dev-0703",
+          "jfleg-dev-0410",
+          "jfleg-dev-0305",
+          "jfleg-dev-0067",
+          "jfleg-dev-0391",
+          "jfleg-dev-0627",
+          "jfleg-dev-0549",
+          "jfleg-dev-0119",
+          "jfleg-dev-0292",
+          "jfleg-dev-0555",
+          "jfleg-dev-0701",
+          "jfleg-dev-0504",
+          "jfleg-dev-0602",
+          "jfleg-dev-0328",
+          "jfleg-dev-0167",
+          "jfleg-dev-0418",
+          "jfleg-dev-0690",
+          "jfleg-dev-0440",
+          "jfleg-dev-0206",
+          "jfleg-dev-0105",
+          "jfleg-dev-0593",
+          "jfleg-dev-0730",
+          "jfleg-dev-0473",
+          "jfleg-dev-0531",
+          "jfleg-dev-0083",
+          "jfleg-dev-0478",
+          "jfleg-dev-0237",
+          "jfleg-dev-0066"
+        ],
+        "test_scope": "disclosed CP104 diagnostic; no independent final",
+        "train_rows": 800,
+        "train_sha": "7b2118f2c9c119779cc9fded03c122eb9279d2567b27a34ac680db2dbf4d435c",
+        "trainer": "1f015320399b0acdc43be51f94ab1543505129dddc249cd62d00211e803030ff",
+        "wall_seconds": 720
+      }
+    ],
+    "CP110_GOVERNOR_ADMISSION": [
+      {
+        "expires": 1796575000.748037,
+        "id": "cp110-t5-lora-cpu-001",
+        "reason": "ADMITTED",
+        "scope": "fixed separate diagnostic scorer; not expert independent gold",
+        "slots": []
+      }
+    ],
+    "CP110_TRAIN_STEP": [
+      {
+        "elapsed": 0.6005656730000055,
+        "loss": 0.12557651102542877,
+        "step": 10
+      },
+      {
+        "elapsed": 1.2046410399999985,
+        "loss": 0.15712633728981018,
+        "step": 20
+      },
+      {
+        "elapsed": 1.816173438000007,
+        "loss": 0.24775639176368713,
+        "step": 30
+      },
+      {
+        "elapsed": 2.4308513499999975,
+        "loss": 0.1359400749206543,
+        "step": 40
+      },
+      {
+        "elapsed": 3.043223116000007,
+        "loss": 0.12335597723722458,
+        "step": 50
+      },
+      {
+        "elapsed": 3.626805599000008,
+        "loss": 0.0846642255783081,
+        "step": 60
+      }
+    ],
+    "CP110_ADAPTER": [
+      {
+        "clean_rows": 400,
+        "files": {
+          "README.md": {
+            "bytes": 5217,
+            "sha256": "d205025f24d6722674240615965f14e3c22e700703f8de9b0fd0bf57b8b14406"
+          },
+          "adapter_config.json": {
+            "bytes": 889,
+            "sha256": "538809277564b5db8cee0fd747c82c31d0055f2c0daa09fc082d450623b6aa48"
+          },
+          "adapter_model.safetensors": {
+            "bytes": 203152,
+            "sha256": "fed3b26942c827bc2c85f3d2f345fc07058f08e27acf1b1dd9bf007766d321b1"
+          }
+        },
+        "losses": [
+          0.16674552857875824,
+          0.13041356205940247,
+          0.1997786909341812,
+          0.18261867761611938,
+          0.13419096171855927,
+          0.21279413998126984,
+          0.15438640117645264,
+          0.1448209285736084,
+          0.16477566957473755,
+          0.12557651102542877,
+          0.14214809238910675,
+          0.15867789089679718,
+          0.14151044189929962,
+          0.14888358116149902,
+          0.10506142675876617,
+          0.15339945256710052,
+          0.22595150768756866,
+          0.16001620888710022,
+          0.16620893776416779,
+          0.15712633728981018,
+          0.14005827903747559,
+          0.15208356082439423,
+          0.1493992954492569,
+          0.14661122858524323,
+          0.1699991077184677,
+          0.21344415843486786,
+          0.16050918400287628,
+          0.11319946497678757,
+          0.09838118404150009,
+          0.24775639176368713,
+          0.08786021918058395,
+          0.10846498608589172,
+          0.21472325921058655,
+          0.10477075725793839,
+          0.12059883028268814,
+          0.09875825047492981,
+          0.1528974026441574,
+          0.17512984573841095,
+          0.0975148156285286,
+          0.1359400749206543,
+          0.07403445243835449,
+          0.08493737876415253,
+          0.15975631773471832,
+          0.09293720871210098,
+          0.15063165128231049,
+          0.08511443436145782,
+          0.09737692773342133,
+          0.09204236418008804,
+          0.13319362699985504,
+          0.12335597723722458,
+          0.137114480137825,
+          0.08398624509572983,
+          0.08144547045230865,
+          0.09396060556173325,
+          0.07745698094367981,
+          0.07101720571517944,
+          0.06879665702581406,
+          0.08122678846120834,
+          0.12089397013187408,
+          0.0846642255783081
+        ],
+        "seconds": 3.657669548000001,
+        "steps": 60,
+        "train_rows": 800,
+        "trainable": 49152
+      }
+    ],
+    "CP110_GENERATOR_RUNTIME": [
+      {
+        "cuda": 0,
+        "peak_rss_kib": 627516,
+        "rows": 64,
+        "torch": "2.6.0+cpu"
+      }
+    ],
+    "CP110_GENERATOR_EVAL": [
+      {
+        "cweb": {
+          "adapted_beam4": {
+            "atomic": {
+              "f05": 0.5208333333333334,
+              "fn": 23,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.17857142857142858,
+              "tp": 5
+            },
+            "clean_false_rate": 0.9411764705882353,
+            "counts": {
+              "best_fn": 23,
+              "best_fp": 69,
+              "best_tp": 5,
+              "changed": 29,
+              "clean": 17,
+              "clean_changed": 16,
+              "errors": 0,
+              "fn": 26,
+              "fp": 78,
+              "gold": 28,
+              "oracle_tp": 5,
+              "rows": 32,
+              "tp": 2,
+              "unique_candidates": 69
+            },
+            "latency_p50": 0.22485212499999818,
+            "latency_p95": 0.39545281899999907,
+            "pairs": 64,
+            "top": {
+              "f05": 0.028735632183908046,
+              "fn": 26,
+              "fp": 78,
+              "precision": 0.025,
+              "recall": 0.07142857142857142,
+              "tp": 2
+            },
+            "whole": {
+              "f05": 0.07716049382716049,
+              "fn": 23,
+              "fp": 69,
+              "precision": 0.06756756756756757,
+              "recall": 0.17857142857142858,
+              "tp": 5
+            }
+          },
+          "adapted_greedy": {
+            "atomic": {
+              "f05": 0.45454545454545453,
+              "fn": 24,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.14285714285714285,
+              "tp": 4
+            },
+            "clean_false_rate": 0.47058823529411764,
+            "counts": {
+              "best_fn": 24,
+              "best_fp": 46,
+              "best_tp": 4,
+              "changed": 19,
+              "clean": 17,
+              "clean_changed": 8,
+              "errors": 0,
+              "fn": 24,
+              "fp": 46,
+              "gold": 28,
+              "oracle_tp": 4,
+              "rows": 32,
+              "tp": 4,
+              "unique_candidates": 32
+            },
+            "latency_p50": 0.13847925899999325,
+            "latency_p95": 0.24257041100000265,
+            "pairs": 64,
+            "top": {
+              "f05": 0.08771929824561403,
+              "fn": 24,
+              "fp": 46,
+              "precision": 0.08,
+              "recall": 0.14285714285714285,
+              "tp": 4
+            },
+            "whole": {
+              "f05": 0.08771929824561403,
+              "fn": 24,
+              "fp": 46,
+              "precision": 0.08,
+              "recall": 0.14285714285714285,
+              "tp": 4
+            }
+          },
+          "base_beam4": {
+            "atomic": {
+              "f05": 0.5208333333333334,
+              "fn": 23,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.17857142857142858,
+              "tp": 5
+            },
+            "clean_false_rate": 0.9411764705882353,
+            "counts": {
+              "best_fn": 23,
+              "best_fp": 73,
+              "best_tp": 5,
+              "changed": 29,
+              "clean": 17,
+              "clean_changed": 16,
+              "errors": 0,
+              "fn": 26,
+              "fp": 82,
+              "gold": 28,
+              "oracle_tp": 5,
+              "rows": 32,
+              "tp": 2,
+              "unique_candidates": 67
+            },
+            "latency_p50": 0.20473384000000294,
+            "latency_p95": 0.3545353850000055,
+            "pairs": 64,
+            "top": {
+              "f05": 0.027472527472527472,
+              "fn": 26,
+              "fp": 82,
+              "precision": 0.023809523809523808,
+              "recall": 0.07142857142857142,
+              "tp": 2
+            },
+            "whole": {
+              "f05": 0.07352941176470588,
+              "fn": 23,
+              "fp": 73,
+              "precision": 0.0641025641025641,
+              "recall": 0.17857142857142858,
+              "tp": 5
+            }
+          },
+          "base_diverse8": {
+            "atomic": {
+              "f05": 0.5208333333333334,
+              "fn": 23,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.17857142857142858,
+              "tp": 5
+            },
+            "clean_false_rate": 0.5294117647058824,
+            "counts": {
+              "best_fn": 23,
+              "best_fp": 31,
+              "best_tp": 5,
+              "changed": 21,
+              "clean": 17,
+              "clean_changed": 9,
+              "errors": 0,
+              "fn": 24,
+              "fp": 50,
+              "gold": 28,
+              "oracle_tp": 5,
+              "rows": 32,
+              "tp": 4,
+              "unique_candidates": 207
+            },
+            "latency_p50": 0.23037762600000633,
+            "latency_p95": 0.39439283100000466,
+            "pairs": 64,
+            "top": {
+              "f05": 0.08196721311475409,
+              "fn": 24,
+              "fp": 50,
+              "precision": 0.07407407407407407,
+              "recall": 0.14285714285714285,
+              "tp": 4
+            },
+            "whole": {
+              "f05": 0.14534883720930233,
+              "fn": 23,
+              "fp": 31,
+              "precision": 0.1388888888888889,
+              "recall": 0.17857142857142858,
+              "tp": 5
+            }
+          },
+          "base_greedy": {
+            "atomic": {
+              "f05": 0.45454545454545453,
+              "fn": 24,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.14285714285714285,
+              "tp": 4
+            },
+            "clean_false_rate": 0.5294117647058824,
+            "counts": {
+              "best_fn": 24,
+              "best_fp": 48,
+              "best_tp": 4,
+              "changed": 20,
+              "clean": 17,
+              "clean_changed": 9,
+              "errors": 0,
+              "fn": 24,
+              "fp": 48,
+              "gold": 28,
+              "oracle_tp": 4,
+              "rows": 32,
+              "tp": 4,
+              "unique_candidates": 32
+            },
+            "latency_p50": 0.13170546300000296,
+            "latency_p95": 0.23268829799999935,
+            "pairs": 64,
+            "top": {
+              "f05": 0.0847457627118644,
+              "fn": 24,
+              "fp": 48,
+              "precision": 0.07692307692307693,
+              "recall": 0.14285714285714285,
+              "tp": 4
+            },
+            "whole": {
+              "f05": 0.0847457627118644,
+              "fn": 24,
+              "fp": 48,
+              "precision": 0.07692307692307693,
+              "recall": 0.14285714285714285,
+              "tp": 4
+            }
+          },
+          "stored_beam3": {
+            "atomic": {
+              "f05": 0.5208333333333334,
+              "fn": 23,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.17857142857142858,
+              "tp": 5
+            },
+            "clean_false_rate": 0.47058823529411764,
+            "counts": {
+              "best_fn": 23,
+              "best_fp": 35,
+              "best_tp": 5,
+              "changed": 20,
+              "clean": 17,
+              "clean_changed": 8,
+              "errors": 0,
+              "fn": 24,
+              "fp": 48,
+              "gold": 28,
+              "oracle_tp": 5,
+              "rows": 32,
+              "tp": 4,
+              "unique_candidates": 95
+            },
+            "latency_p50": null,
+            "latency_p95": null,
+            "pairs": 64,
+            "top": {
+              "f05": 0.0847457627118644,
+              "fn": 24,
+              "fp": 48,
+              "precision": 0.07692307692307693,
+              "recall": 0.14285714285714285,
+              "tp": 4
+            },
+            "whole": {
+              "f05": 0.13297872340425532,
+              "fn": 23,
+              "fp": 35,
+              "precision": 0.125,
+              "recall": 0.17857142857142858,
+              "tp": 5
+            }
+          },
+          "stored_greedy": {
+            "atomic": {
+              "f05": 0.45454545454545453,
+              "fn": 24,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.14285714285714285,
+              "tp": 4
+            },
+            "clean_false_rate": 0.5294117647058824,
+            "counts": {
+              "best_fn": 24,
+              "best_fp": 52,
+              "best_tp": 4,
+              "changed": 21,
+              "clean": 17,
+              "clean_changed": 9,
+              "errors": 0,
+              "fn": 24,
+              "fp": 52,
+              "gold": 28,
+              "oracle_tp": 4,
+              "rows": 32,
+              "tp": 4,
+              "unique_candidates": 32
+            },
+            "latency_p50": null,
+            "latency_p95": null,
+            "pairs": 64,
+            "top": {
+              "f05": 0.07936507936507936,
+              "fn": 24,
+              "fp": 52,
+              "precision": 0.07142857142857142,
+              "recall": 0.14285714285714285,
+              "tp": 4
+            },
+            "whole": {
+              "f05": 0.07936507936507936,
+              "fn": 24,
+              "fp": 52,
+              "precision": 0.07142857142857142,
+              "recall": 0.14285714285714285,
+              "tp": 4
+            }
+          },
+          "stored_syntax": {
+            "atomic": {
+              "f05": 0,
+              "fn": 28,
+              "fp": 0,
+              "precision": null,
+              "recall": 0,
+              "tp": 0
+            },
+            "clean_false_rate": 0,
+            "counts": {
+              "best_fn": 28,
+              "best_fp": 0,
+              "best_tp": 0,
+              "changed": 0,
+              "clean": 17,
+              "clean_changed": 0,
+              "errors": 0,
+              "fn": 28,
+              "fp": 0,
+              "gold": 28,
+              "oracle_tp": 0,
+              "rows": 32,
+              "tp": 0,
+              "unique_candidates": 32
+            },
+            "latency_p50": null,
+            "latency_p95": null,
+            "pairs": 64,
+            "top": {
+              "f05": 0,
+              "fn": 28,
+              "fp": 0,
+              "precision": null,
+              "recall": 0,
+              "tp": 0
+            },
+            "whole": {
+              "f05": 0,
+              "fn": 28,
+              "fp": 0,
+              "precision": null,
+              "recall": 0,
+              "tp": 0
+            }
+          }
+        },
+        "jfleg": {
+          "adapted_beam4": {
+            "atomic": {
+              "f05": 0.6982942430703625,
+              "fn": 283,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.3164251207729469,
+              "tp": 131
+            },
+            "clean_false_rate": 1,
+            "counts": {
+              "best_fn": 283,
+              "best_fp": 202,
+              "best_tp": 131,
+              "changed": 32,
+              "clean": 1,
+              "clean_changed": 1,
+              "errors": 0,
+              "fn": 287,
+              "fp": 233,
+              "gold": 414,
+              "oracle_tp": 131,
+              "rows": 32,
+              "tp": 127,
+              "unique_candidates": 59
+            },
+            "latency_p50": 0.1317485430000005,
+            "latency_p95": 0.3422746129999865,
+            "pairs": 128,
+            "top": {
+              "f05": 0.34250269687162893,
+              "fn": 287,
+              "fp": 233,
+              "precision": 0.3527777777777778,
+              "recall": 0.30676328502415456,
+              "tp": 127
+            },
+            "whole": {
+              "f05": 0.37514318442153494,
+              "fn": 283,
+              "fp": 202,
+              "precision": 0.3933933933933934,
+              "recall": 0.3164251207729469,
+              "tp": 131
+            }
+          },
+          "adapted_greedy": {
+            "atomic": {
+              "f05": 0.6632653061224489,
+              "fn": 297,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.2826086956521739,
+              "tp": 117
+            },
+            "clean_false_rate": 1,
+            "counts": {
+              "best_fn": 297,
+              "best_fp": 195,
+              "best_tp": 117,
+              "changed": 32,
+              "clean": 1,
+              "clean_changed": 1,
+              "errors": 0,
+              "fn": 297,
+              "fp": 195,
+              "gold": 414,
+              "oracle_tp": 117,
+              "rows": 32,
+              "tp": 117,
+              "unique_candidates": 32
+            },
+            "latency_p50": 0.07874752200000046,
+            "latency_p95": 0.2138926240000103,
+            "pairs": 128,
+            "top": {
+              "f05": 0.351985559566787,
+              "fn": 297,
+              "fp": 195,
+              "precision": 0.375,
+              "recall": 0.2826086956521739,
+              "tp": 117
+            },
+            "whole": {
+              "f05": 0.351985559566787,
+              "fn": 297,
+              "fp": 195,
+              "precision": 0.375,
+              "recall": 0.2826086956521739,
+              "tp": 117
+            }
+          },
+          "base_beam4": {
+            "atomic": {
+              "f05": 0.7029598308668076,
+              "fn": 281,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.321256038647343,
+              "tp": 133
+            },
+            "clean_false_rate": 1,
+            "counts": {
+              "best_fn": 281,
+              "best_fp": 217,
+              "best_tp": 133,
+              "changed": 32,
+              "clean": 1,
+              "clean_changed": 1,
+              "errors": 0,
+              "fn": 283,
+              "fp": 249,
+              "gold": 414,
+              "oracle_tp": 133,
+              "rows": 32,
+              "tp": 131,
+              "unique_candidates": 59
+            },
+            "latency_p50": 0.12421075299999984,
+            "latency_p95": 0.2972593960000012,
+            "pairs": 128,
+            "top": {
+              "f05": 0.33867631851085833,
+              "fn": 283,
+              "fp": 249,
+              "precision": 0.3447368421052632,
+              "recall": 0.3164251207729469,
+              "tp": 131
+            },
+            "whole": {
+              "f05": 0.36659316427783906,
+              "fn": 281,
+              "fp": 217,
+              "precision": 0.38,
+              "recall": 0.321256038647343,
+              "tp": 133
+            }
+          },
+          "base_diverse8": {
+            "atomic": {
+              "f05": 0.7590132827324478,
+              "fn": 254,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.3864734299516908,
+              "tp": 160
+            },
+            "clean_false_rate": 1,
+            "counts": {
+              "best_fn": 261,
+              "best_fp": 154,
+              "best_tp": 153,
+              "changed": 32,
+              "clean": 1,
+              "clean_changed": 1,
+              "errors": 0,
+              "fn": 292,
+              "fp": 218,
+              "gold": 414,
+              "oracle_tp": 160,
+              "rows": 32,
+              "tp": 122,
+              "unique_candidates": 190
+            },
+            "latency_p50": 0.13127219799999068,
+            "latency_p95": 0.3601735640000072,
+            "pairs": 128,
+            "top": {
+              "f05": 0.3438556933483653,
+              "fn": 292,
+              "fp": 218,
+              "precision": 0.3588235294117647,
+              "recall": 0.2946859903381642,
+              "tp": 122
+            },
+            "whole": {
+              "f05": 0.4658952496954933,
+              "fn": 261,
+              "fp": 154,
+              "precision": 0.498371335504886,
+              "recall": 0.3695652173913043,
+              "tp": 153
+            }
+          },
+          "base_greedy": {
+            "atomic": {
+              "f05": 0.6737193763919822,
+              "fn": 293,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.2922705314009662,
+              "tp": 121
+            },
+            "clean_false_rate": 1,
+            "counts": {
+              "best_fn": 293,
+              "best_fp": 215,
+              "best_tp": 121,
+              "changed": 32,
+              "clean": 1,
+              "clean_changed": 1,
+              "errors": 0,
+              "fn": 293,
+              "fp": 215,
+              "gold": 414,
+              "oracle_tp": 121,
+              "rows": 32,
+              "tp": 121,
+              "unique_candidates": 32
+            },
+            "latency_p50": 0.07689136000000474,
+            "latency_p95": 0.18263262799999325,
+            "pairs": 128,
+            "top": {
+              "f05": 0.3441410693970421,
+              "fn": 293,
+              "fp": 215,
+              "precision": 0.3601190476190476,
+              "recall": 0.2922705314009662,
+              "tp": 121
+            },
+            "whole": {
+              "f05": 0.3441410693970421,
+              "fn": 293,
+              "fp": 215,
+              "precision": 0.3601190476190476,
+              "recall": 0.2922705314009662,
+              "tp": 121
+            }
+          },
+          "stored_beam3": {
+            "atomic": {
+              "f05": 0.7052631578947368,
+              "fn": 280,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.32367149758454106,
+              "tp": 134
+            },
+            "clean_false_rate": 1,
+            "counts": {
+              "best_fn": 280,
+              "best_fp": 153,
+              "best_tp": 134,
+              "changed": 32,
+              "clean": 1,
+              "clean_changed": 1,
+              "errors": 0,
+              "fn": 292,
+              "fp": 226,
+              "gold": 414,
+              "oracle_tp": 134,
+              "rows": 32,
+              "tp": 122,
+              "unique_candidates": 96
+            },
+            "latency_p50": null,
+            "latency_p95": null,
+            "pairs": 128,
+            "top": {
+              "f05": 0.3377630121816168,
+              "fn": 292,
+              "fp": 226,
+              "precision": 0.3505747126436782,
+              "recall": 0.2946859903381642,
+              "tp": 122
+            },
+            "whole": {
+              "f05": 0.42893725992317544,
+              "fn": 280,
+              "fp": 153,
+              "precision": 0.46689895470383275,
+              "recall": 0.32367149758454106,
+              "tp": 134
+            }
+          },
+          "stored_greedy": {
+            "atomic": {
+              "f05": 0.6632653061224489,
+              "fn": 297,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.2826086956521739,
+              "tp": 117
+            },
+            "clean_false_rate": 1,
+            "counts": {
+              "best_fn": 297,
+              "best_fp": 215,
+              "best_tp": 117,
+              "changed": 32,
+              "clean": 1,
+              "clean_changed": 1,
+              "errors": 0,
+              "fn": 297,
+              "fp": 215,
+              "gold": 414,
+              "oracle_tp": 117,
+              "rows": 32,
+              "tp": 117,
+              "unique_candidates": 32
+            },
+            "latency_p50": null,
+            "latency_p95": null,
+            "pairs": 128,
+            "top": {
+              "f05": 0.3358208955223881,
+              "fn": 297,
+              "fp": 215,
+              "precision": 0.35240963855421686,
+              "recall": 0.2826086956521739,
+              "tp": 117
+            },
+            "whole": {
+              "f05": 0.3358208955223881,
+              "fn": 297,
+              "fp": 215,
+              "precision": 0.35240963855421686,
+              "recall": 0.2826086956521739,
+              "tp": 117
+            }
+          },
+          "stored_syntax": {
+            "atomic": {
+              "f05": 0.035211267605633804,
+              "fn": 411,
+              "fp": 0,
+              "precision": 1,
+              "recall": 0.007246376811594203,
+              "tp": 3
+            },
+            "clean_false_rate": 0,
+            "counts": {
+              "best_fn": 411,
+              "best_fp": 1,
+              "best_tp": 3,
+              "changed": 1,
+              "clean": 1,
+              "clean_changed": 0,
+              "errors": 0,
+              "fn": 411,
+              "fp": 1,
+              "gold": 414,
+              "oracle_tp": 3,
+              "rows": 32,
+              "tp": 3,
+              "unique_candidates": 32
+            },
+            "latency_p50": null,
+            "latency_p95": null,
+            "pairs": 128,
+            "top": {
+              "f05": 0.03488372093023256,
+              "fn": 411,
+              "fp": 1,
+              "precision": 0.75,
+              "recall": 0.007246376811594203,
+              "tp": 3
+            },
+            "whole": {
+              "f05": 0.03488372093023256,
+              "fn": 411,
+              "fp": 1,
+              "precision": 0.75,
+              "recall": 0.007246376811594203,
+              "tp": 3
+            }
+          }
+        }
+      }
+    ],
+    "CP110_GOVERNOR_FINAL": [
+      {
+        "contract_sha": "5b89dff92d5aeabd087e549af17bed0fbd1c5305dc7437f7cfa29b214837ca34",
+        "decision": "DISCARDED",
+        "id": "cp110-t5-lora-cpu-001",
+        "pred_sha": "6faeeb5f7980789eb31cad6e4d56da22b741c640cea5a750031d3cf280e9b4ff",
+        "reasons": [
+          "cweb: recall below .35",
+          "cweb: precision below .60",
+          "cweb: F0.5 below .45",
+          "cweb: clean-change gate not met",
+          "jfleg: recall below .35",
+          "jfleg: precision below .60",
+          "jfleg: F0.5 below .45",
+          "jfleg: clean-change gate not met",
+          "independent meaning and teacher examination not available"
+        ],
+        "result_sha": "48cc6ab47be2cdcbf00350bea74c989fbb67443d234353997a791f83291dc24a"
+      }
+    ],
+    "CP110_GENERATOR_ROW": [
+      {
+        "id": "cweb-S-00354",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Eventually, I started keeping up, but it was a very gradual."
+            ],
+            "seconds": 0.12812722700000023
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Eventually, I started keeping up, but it was very gradual.",
+              "Eventually, I started keeping up, but it was a very gradual.",
+              "Eventually, I started to keep up, but it was very gradual.",
+              "Recently, I started keeping up, but it was very gradual.",
+              "Recently, I started keeping up, but it was really gradual.",
+              "In the meantime, I started keeping up, but it was very gradual."
+            ],
+            "seconds": 0.13535306200000008
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Eventually, I started keeping up, but it was very gradual."
+            ],
+            "seconds": 0.07429313499999779
+          }
+        }
+      },
+      {
+        "id": "cweb-G-01531",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "I would love to see a video on how you feel about soy and imitation meat, vegan foods.",
+              "I would love to see a video about how you feel about soy and imitation meat, vegan foods.",
+              "I would love to see a video on how you feel about soy and imitation meat and vegan foods.",
+              "I would love to see a video on how you feel about soy and imitation meat, vegan food."
+            ],
+            "seconds": 0.16930724200000213
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "I would love to see a video on how you feel about soy and imitation meat, vegan foods.",
+              "I would love to see a video about how you feel about soy and imitation meat, vegan foods.",
+              "But I would love to see a video on how you feel about soy and imitation meat, vegan foods.",
+              "But I would love to see a video about how you feel about soy and imitation meat, vegan foods.",
+              "I would love to see a video on how you feel about soy and imitation meat and vegan foods.",
+              "I would love to see a video on how you feel about soy and imitation meat, vegan food."
+            ],
+            "seconds": 0.18761175600000257
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "I would love to see a video on how you feel about soy and imitation meat, vegan foods."
+            ],
+            "seconds": 0.11364105599999874
+          }
+        }
+      },
+      {
+        "id": "cweb-S-02088",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "We were doing more than just a network activity.",
+              "We are doing more than just a network activity."
+            ],
+            "seconds": 0.09155185200000204
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "We are doing more than just network activity.",
+              "We were doing more than just a network activity.",
+              "We do more than just network activity.",
+              "We do more than just a network activity."
+            ],
+            "seconds": 0.09653301799999525
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "We are doing more than just network activity."
+            ],
+            "seconds": 0.05132171000000341
+          }
+        }
+      },
+      {
+        "id": "cweb-G-01242",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "At that time, New Zealand had a modest reputation for its ability to make a decent white wine, but the country was not even on the map as a red wine producer."
+            ],
+            "seconds": 0.29728191899999956
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "At that time, New Zealand had a modest reputation for its ability to make decent white wine, but the country was not even on the map as a red wine producer.",
+              "At that time, New Zealand had a modest reputation for its ability to make a decent white wine, but the country was not even on the map as a red wine producer.",
+              "Finally, New Zealand had a modest reputation for its ability to make decent white wine, but the country was not even on the map as a red wine producer.",
+              "Finally, New Zealand had a modest reputation for its ability to make decent white wine, but the country was not even on the map, as a red wine producer.",
+              "At that time New Zealand had a modest reputation for its ability to make a decent white wine, but the country was not even on the map as a red wine producer.",
+              "At that time New Zealand had a modest reputation for its ability to make decent white wine, but the country was not even on the map as a red wine producer."
+            ],
+            "seconds": 0.3082632009999955
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "At that time, New Zealand had a modest reputation for its ability to make decent white wine, but the country was not even on the map as a red wine producer."
+            ],
+            "seconds": 0.17837316299999628
+          }
+        }
+      },
+      {
+        "id": "cweb-S-02505",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Born Adrian Adolph Greenburgh (1903-1995) into a family of milliners, the young Adrian became a film costumer after training at the Parson School and working on Broadway.",
+              "Born Adrian Adolph Greenburgh (1903-1959) into a family of milliners, the young Adrian became a film costumer after training at the Parson School and working on Broadway."
+            ],
+            "seconds": 0.32255281500000166
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Born Adrian Adolph Greenburgh (1903-1995) into a family of milliners, the young Adrian became a film customer after training at the Parson School and working on Broadway.",
+              "Born Adrian Adolph Greenburgh (1903-1959) into a family of milliners, the young Adrian became a film customer after training at the Parson School and working on Broadway.",
+              "Born Adrian Adolph Greenburgh (1903-191995) into a family of milliners, the young Adrian became a film costumer after training at the Parson School and working on Broadway.",
+              "Born Adrian Adolph Greenburgh (1903-191995) into a family of milliners, the young Adrian became a film costumer after training at the Parson's School and working on Broadway.",
+              "He was born Adrian Adolph Greenburgh (1903-1995) into a family of milliners. The young Adrian became a film customer after training at the Parson School and working on Broadway.",
+              "He was born Adrian Adolph Greenburgh (1903-1995) into a family of milliners, the young Adrian became a film customer after training at the Parson School and working on Broadway.",
+              "Born Adrian Adolph Greenburgh (1903-1995) into a family of milliners, the young Adrian became a film costumer after training at the Parson School and working on Broadway.",
+              "Born Adrian Adolph Greenburgh (1903-1959) into a family of milliners, the young Adrian became a film costumer after training at the Parson School and working on Broadway."
+            ],
+            "seconds": 0.36135198699999904
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Born Adrian Adolph Greenburgh (1903-1995) into a family of milliners, the young Adrian became a film customer after training at the Parson School and working on Broadway."
+            ],
+            "seconds": 0.19844402200000388
+          }
+        }
+      },
+      {
+        "id": "cweb-S-01335",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "The author of Excellent Daughters, Katherine Zoepf, has \" lived in or traveled throughout the Arab world, reporting on the lives of women, whose role in the region has never been more in flux.",
+              "The author of excellent Daughters, Katherine Zoepf, has \" lived in or traveled throughout the Arab world, reporting on the lives of women, whose role in the region has never been more in flux."
+            ],
+            "seconds": 0.3453845690000037
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "The author of Excellent Daughters, Katherine Zoepf, has \" lived in or traveled throughout the Arab world, reporting on the lives of women, whose role in the region has never been more in flux.",
+              "The author of Excellent Daughters, Katherine Zoef, has \" lived in or traveled throughout the Arab world, reporting on the lives of women, whose role in the region has never been more in flux."
+            ],
+            "seconds": 0.3594686249999981
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "The author of Excellent Daughters, Katherine Zoepf, has \" lived in or traveled throughout the Arab world, reporting on the lives of women, whose role in the region has never been more in flux."
+            ],
+            "seconds": 0.22464924899999517
+          }
+        }
+      },
+      {
+        "id": "cweb-G-01780",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Well... I am here to be a bearer of bad news.",
+              "Well... I have been here to be the bearer of bad news."
+            ],
+            "seconds": 0.12113161999999988
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Well... I am here to be the bearer of bad news.",
+              "Well... I am here to be a bearer of bad news.",
+              "Well ... I am here to be a bearer of bad news.",
+              "Well ... I am here to be a bearer at bad news.",
+              "Well... I here to be the bearer of bad news.",
+              "Well... I here to be the bearer of the bad news."
+            ],
+            "seconds": 0.13567435600000266
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Well... I am here to be the bearer of bad news."
+            ],
+            "seconds": 0.07588809300000321
+          }
+        }
+      },
+      {
+        "id": "cweb-G-03231",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Devices with MTN SIM card making an internet connection must be configured with an APN to present a MTN."
+            ],
+            "seconds": 0.19658008900000112
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Devices with MTN SIM card making an internet connection must be configured with an APN to present to MTN.",
+              "Devices with MTN SIM card making an internet connection must be configured with an APN to present the MTN.",
+              "Devices with the MTN SIM card making an internet connection must be configured with an APN to present to MTN.",
+              "Devices with the MTN SIM card making an internet connection must be configured with an APN to present the MTN.",
+              "Devices with a MTN SIM card making an internet connection must be configured with an APN to present to MTN.",
+              "Devices with a MTN SIM card making an internet connection must be configured with an APN to present an MTN.",
+              "Those devices with MTN SIM card making an internet connection must be configured with an APN to present them to MTN.",
+              "Those devices with MTN SIM card making an internet connection must be configured with an APN to present to MTN."
+            ],
+            "seconds": 0.21219411299999535
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Devices with MTN SIM card making an internet connection must be configured with an APN to present to MTN."
+            ],
+            "seconds": 0.12112086399999811
+          }
+        }
+      },
+      {
+        "id": "cweb-S-00501",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "When people think of a missionary, they think about going overseas, but we have such an opportunity to minister in our own cities ,\" Ruder begins."
+            ],
+            "seconds": 0.2589562219999948
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "When people think of a missionary, they think about going overseas, but we have such an opportunity to minister in our own cities ,\" Ruder begins.",
+              "When people think of a missionary, they think about going overseas, we have such an opportunity to minister in our own cities ,\" Ruder begins.",
+              "When the people think of a missionary, they think about going overseas, but we have such an opportunity to minister in our own cities ,\" Ruder begins.",
+              "When people think of a missionary they think about going overseas, we have such an opportunity to minister in our own cities ,\" Ruder begins.",
+              "When the people think of a missionary, they think about going overseas, but we have such an opportunity to minister into our own cities ,\" Ruder begins.",
+              "When people think of a missionary they think about going overseas, we have such an opportunity to minister in our own cities, Ruder begins.",
+              "People think of a missionary, they think about going overseas, but we have such an opportunity to minister in our own cities ,\" Ruder begins.",
+              "People think of a missionary, they think about going overseas, but we have such an opportunity to minister into our own cities ,\" Ruder begins."
+            ],
+            "seconds": 0.28091148400000066
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "When people think of a missionary, they think about going overseas, but we have such an opportunity to minister in our own cities ,\" Ruder begins."
+            ],
+            "seconds": 0.16910940399999674
+          }
+        }
+      },
+      {
+        "id": "cweb-S-01846",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "For other people, obtaining permission from the rights holders) and the Center for Western Studies is required.",
+              "For other uses, obtaining permission from the rights holders) and the Center for Western Studies is required.",
+              "For other users, obtaining permission from the rights holders) and the Center for Western Studies is required.",
+              "For other purposes, obtaining permission from the rights holders) and the Center for Western Studies is required."
+            ],
+            "seconds": 0.1637319080000026
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "For other people, obtaining permission from the rights holders) and the Center for Western Studies is required.",
+              "For other uses, obtaining permission from the rights holders) and the Center for Western Studies is required.",
+              "For other people, obtaining permission from the rights holders and the Center for Western Studies is required.",
+              "For other people, obtaining permission from the rights holders and the Center for Western Studies are required.",
+              "For other purposes, obtaining permission from the rights holders and the Center for Western Studies is required.",
+              "For other uses, obtaining permission from the rightsholders) and the Center for Western Studies is required.",
+              "For other users, obtaining permission from the rightsholders) and the Center for Western Studies is required.",
+              "For other purposes, obtaining permission from the rights holders and the Center for Western Studies are required."
+            ],
+            "seconds": 0.18309061200000087
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "For other people, obtaining permission from the rights holders) and the Center for Western Studies is required."
+            ],
+            "seconds": 0.11013514500000099
+          }
+        }
+      },
+      {
+        "id": "cweb-G-00826",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Even the highest concept of Advaita was, according to Swami Vivekananda, a product of some thinkers.",
+              "Even the highest concept of Advaita was, according to the Swami Vivekananda, the product of some thinkers.",
+              "Even the highest concept of Advaita was, according to Swami, Vivekananda, the product of some thinkers."
+            ],
+            "seconds": 0.21055702200000326
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Even the highest concept of Advaita was, according to Swami Vivekananda, the product of some thinkers.",
+              "Even the highest concept of Advaita was, according to Swami Vivekananda, a product of some thinkers.",
+              "Even if the highest concept of Advaita was, according to Swami Vivekananda, the product of some thinkers.",
+              "Even if the highest concept of Advaita was, according to Swami Vivekananda, a product of some thinkers.",
+              "Even the highest concept of Advaita was, according to the Swami Vivekananda, the product of some thinkers.",
+              "Even though the highest concept of Advaita was, according to the Swami Vivekananda, the product of some thinkers.",
+              "Even though the highest concept of Advaita was, according to the Swami Vivekananda, the product of some things."
+            ],
+            "seconds": 0.24645012899999585
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Even the highest concept of Advaita was, according to Swami Vivekananda, the product of some thinkers."
+            ],
+            "seconds": 0.1372438049999971
+          }
+        }
+      },
+      {
+        "id": "cweb-G-00454",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "It was a bigger move, overall, than in Britain in 1924.",
+              "It was a bigger move, overall, better than Britain in 1924."
+            ],
+            "seconds": 0.12878530099999352
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "It was a bigger move, overall, than Britain in 1924.",
+              "It was a bigger movie, overall, than Britain in 1924.",
+              "It was a bigger move, overall, than in Britain in 1924.",
+              "It was a bigger move, overall, better than Britain in 1924.",
+              "It was a bigger move, overall, better than Britain, in 1924.",
+              "It was a bigger move, the overall, better than Britain in 1924.",
+              "It was a bigger move, the overall, than Britain in 1924."
+            ],
+            "seconds": 0.14146224099999927
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "It was a bigger move, overall, than Britain in 1924."
+            ],
+            "seconds": 0.07684996499999386
+          }
+        }
+      },
+      {
+        "id": "cweb-G-02194",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Because the fracture may be found on the only one side of the vertebra, oblique views are required from both sides.",
+              "Because the fracture may be found only on the one side of the vertebra, oblique views are required from both sides."
+            ],
+            "seconds": 0.20473384000000294
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Because the fracture may be found on only one side of the vertebra, oblique views are required from both sides.",
+              "Because the fracture may be found only on one side of the vertebra, oblique views are required from both sides.",
+              "Because the fracture may be found only on the one side of the vertebra, oblique views are required from both sides.",
+              "Because the fracture may be found only on the one side of the vertebra, the oblique views are required from both sides.",
+              "Because the fracture may be found on the only one side of the vertebra, oblique views are required from both sides.",
+              "Because the fracture may be found on the only one side of the vertebra, oblique view is required from both sides."
+            ],
+            "seconds": 0.23009889499999758
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Because the fracture may be found on only one side of the vertebra, oblique views are required from both sides."
+            ],
+            "seconds": 0.13170546300000296
+          }
+        }
+      },
+      {
+        "id": "cweb-S-00977",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "It is very important for both inbound and outbound families to make contact with the School Liaison Officer prior to the PCS moves this year.",
+              "It is very important for both inbound and outbound families to make contact with the School Liaison Officer prior to the PCS move this year."
+            ],
+            "seconds": 0.22867318900000555
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "It is very important for both inbound and outbound families to make contact with the School Liaison Officer prior to the PCS moves this year.",
+              "It is very important for both inbound and outbound families to make contact with the School Liaison Officer prior to PCS moves this year.",
+              "It is very important for both inbound and outbound families to make a contact with the School Liaison Officer prior to the PCS moves this year.",
+              "It is very important for both inbound and outbound families to make a contact with the School Liaison Officer prior to PCS moves this year.",
+              "Is it very important for both inbound and outbound families to make contact with the School Liaison Officer prior to PCS moves this year.",
+              "It is very important for both inbounds and outbound families to make contact with the School Liaison Officer prior to the PCS moves this year.",
+              "Is it very important for both inbound and outbound families to make contact with the School Liaison Officer prior to PCS moves this year?",
+              "It is very important for both inbounds and outbound families to make contact with the School Liaison Officer prior to the PCS move this year."
+            ],
+            "seconds": 0.2539722800000135
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "It is very important for both inbound and outbound families to make contact with the School Liaison Officer prior to the PCS moves this year."
+            ],
+            "seconds": 0.1468738760000008
+          }
+        }
+      },
+      {
+        "id": "cweb-G-01118",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "You may be staying in a beautiful, secluded Smoky Mountain environment, but you won't be far from all of the fun, excitement, and food in downtown Pigeon Forge & Gatlinburg.",
+              "You may be staying in a beautiful, secluded Smoky Mountain environment, but you won't be far from all of the fun, excitement, and food in downtown Pigeon Forge & Gatlinburg!"
+            ],
+            "seconds": 0.3545353850000055
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "You may be staying in a beautiful, secluded Smoky Mountain environment, but you won't be far from all of the fun, excitement, and food in downtown Pigeon Forge & Gatlinburg.",
+              "You may be staying in a beautiful, secluded Smoky Mountain environment, but you will be far from all of the fun, excitement, and food in downtown Pigeon Forge & Gatlinburg.",
+              "You may stay in a beautiful, secluded Smoky Mountain environment, but you won't be far from all of the fun, excitement, and food in downtown Pigeon Forge & Gatlinburg.",
+              "You may stay in a beautiful, secluded Smoky Mountain environment, but you won't be far from all of the fun, excitement, and food in downtown Pigeon Forge & Gatlinburg,"
+            ],
+            "seconds": 0.39439283100000466
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "You may be staying in a beautiful, secluded Smoky Mountain environment, but you won't be far from all of the fun, excitement, and food in downtown Pigeon Forge & Gatlinburg."
+            ],
+            "seconds": 0.23268829799999935
+          }
+        }
+      },
+      {
+        "id": "cweb-G-01572",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "I had not brought a sleeping mat as I thought it would be too heavy, and this turned out to be a mistake.",
+              "I had not brought a sleeping mat, as I thought it would be too heavy and this turned out to be a mistake."
+            ],
+            "seconds": 0.19606763499999147
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "I had not brought a sleeping mat as I thought it would be too heavy and this turned out to be a mistake.",
+              "I had not brought a sleeping mat as I thought it would be too heavy, and this turned out to be a mistake.",
+              "I had not brought a sleeping mat, as I thought it would be too heavy, and this turned out to be a mistake.",
+              "I had not brought a sleeping mat, as I thought it would be too heavy and this turned out to be a mistake.",
+              "I had not brought a sleeping mat, as I thought, it would be too heavy, and this turned out to be a mistake.",
+              "I had not brought a sleeping mat, as I thought, it would be too heavy and this turned out to be a mistake."
+            ],
+            "seconds": 0.23037762600000633
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "I had not brought a sleeping mat as I thought it would be too heavy and this turned out to be a mistake."
+            ],
+            "seconds": 0.1290986780000054
+          }
+        }
+      },
+      {
+        "id": "cweb-S-02595",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "You must get signatures from your committee members on the Non-Thesis MA Examination Card and submit it to the Graduate School before the published deadline during the semester, you intend to graduate (see below ).",
+              "You must get signatures from your committee members on the Non-Thesis MA Examination Card and submit them to the Graduate School before the published deadline during the semester, you intend to graduate (see below )."
+            ],
+            "seconds": 0.32149993000000165
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "You must get signatures from your committee members on the Non-Thesis MA Examination Card and submit it to the Graduate School before the published deadline during the semester you intend to graduate (see below ).",
+              "You must get signatures from your committee members on the Non-Thesis MA Examination Card and submit it to the Graduate School before the published deadline during the semester, you intend to graduate (see below ).",
+              "You must get signatures from your committee members on the Non-This MA Examination Card and submit it to the Graduate School before the published deadline during the semester you intend to graduate (see below ).",
+              "You must get signatures from your committee members on the Non-This MA Examination Card and submit it to the Graduate School before the published deadline during the semester, you intend to graduate (see below ).",
+              "You must get the signatures from your committee members on the Non-Thesis MA Examination Card and submit it to the Graduate School before the published deadline during the semester, you intend to graduate (see below ).",
+              "You must get the signatures from your committee members on the Non-Thesis MA Examination Card and submit it to the Graduate School before the published deadline during the semester, you intend to graduate (see below).",
+              "You must get signatures from your committee members on a Non-Thesis MA Examination Card, and submit it to the Graduate School before the published deadline during the semester, you intend to graduate (see below ).",
+              "You must get signatures from your committee members on a Non-Thesis MA Examination Card, and submit it to the Graduate School before the published deadline during the semester, you intend to graduate (see below)."
+            ],
+            "seconds": 0.3579672620000025
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "You must get signatures from your committee members on the Non-Thesis MA Examination Card and submit it to the Graduate School before the published deadline during the semester you intend to graduate (see below )."
+            ],
+            "seconds": 0.20072195000000193
+          }
+        }
+      },
+      {
+        "id": "cweb-S-02715",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Choose the lower case c to get a concave rectangle (only in paragraph mode )."
+            ],
+            "seconds": 0.15288301900000079
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Choose a lower case c to get a concave rectangle (only in paragraph mode ).",
+              "Choose the lower case c to get a concave rectangle (only in paragraph mode ).",
+              "Choose a lower case to get a concave rectangle (only in paragraph mode ).",
+              "Choose a lower case to get a concave rectangle (only in paragraph mode).",
+              "Choose lower case c to get a concrete rectangle (only in paragraph mode ).",
+              "Choose the lower case to get a concave rectangle (only in paragraph mode ).",
+              "Choose the lower case to get a concave rectangle (only in paragraph mode).",
+              "Choose lower case c to get a concave rectangle (only in paragraph mode)."
+            ],
+            "seconds": 0.17851039599999297
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Choose a lower case c to get a concave rectangle (only in paragraph mode )."
+            ],
+            "seconds": 0.10888163799999973
+          }
+        }
+      },
+      {
+        "id": "cweb-G-02690",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "I recently started blogging a few months ago, so I am technically a newbie.",
+              "I recently started blogging a few months ago, so I technically liked a newbie.",
+              "I recently started blogging a few months ago, so I technically became a newbie.",
+              "I recently started blogging a few months ago, so I technically started a newbie."
+            ],
+            "seconds": 0.13953529300000866
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "I recently started blogging a few months ago, so I am technically a newbie.",
+              "I recently started blogging a few months ago, so I technically liked a newbie.",
+              "I started blogging a few months ago, so I technically started a newbie.",
+              "I started blogging a few months ago, so I technically liked a newbie.",
+              "I started blogging a few months ago so I technically started a newbie.",
+              "I started blogging a few months ago so I technically liked a newbie.",
+              "I recently started blogging a few months ago, so I technically became a newbie.",
+              "I recently started blogging a few months ago, so I technically started a newbie."
+            ],
+            "seconds": 0.1544924920000028
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "I recently started blogging a few months ago, so I technically liked a newbie."
+            ],
+            "seconds": 0.09331584100000612
+          }
+        }
+      },
+      {
+        "id": "cweb-S-01636",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "It was a gradual and challenging process for me to shift my mindset from that of employee to one of the entrepreneurs."
+            ],
+            "seconds": 0.19876455099999646
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "It was a gradual and challenging process for me to shift my mindset from that of employee to one of the entrepreneurs.",
+              "It was a gradual and challenging process for me to shift my mindset from that of employee to one of the entrepreneur.",
+              "It had been a gradual and challenging process for me to shift my mindset from that of an employee to one of the entrepreneurs.",
+              "It had been a gradual and challenging process for me to shift my mindset from that of an employee to one of the entrepreneur.",
+              "It has been a gradual and challenging process for me, to shift my mindset from that of employee to one of the entrepreneurs.",
+              "It has been a gradual and challenging process for me, to shift my mindset from that of employee to one of the entrepreneur."
+            ],
+            "seconds": 0.21533171299999765
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "It was a gradual and challenging process for me to shift my mindset from that of employee to one of the entrepreneurs."
+            ],
+            "seconds": 0.12663163900000995
+          }
+        }
+      },
+      {
+        "id": "cweb-G-00909",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "If you are considering using nootropics, no doubt you are curious as to whether or not they are safe and if there are any possible side effects.",
+              "If you are considering using nootropics, no doubt you are curious as to whether or not they are safe and if there are any possible side effects,"
+            ],
+            "seconds": 0.2433907959999999
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "If you are considering using nootropics, no doubt you are curious as to whether or not they are safe and if there are any possible side effects.",
+              "If you are considering using nootropics, no doubt you are curious about whether or not they are safe and if there are any possible side effects.",
+              "If you are considering using the nootropics, no doubt you are curious as to whether or not they are safe and if there are any possible side effects.",
+              "If you are considering using the nootropics, no doubt you are curious as to whether or not they are safe, and if there are any possible side effects.",
+              "If you are considering using nootropics, no doubt you are curious as to whether or not they are safe, and if there are any possible side effects.",
+              "If you are considering using nootropics no doubt you are curious about whether or not they are safe and if there are any possible side effects.",
+              "If you are considering using nootropics no doubt you are curious about whether or not they are safe and if there are any possible side effects,"
+            ],
+            "seconds": 0.2899185740000121
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "If you are considering using nootropics, no doubt you are curious as to whether or not they are safe and if there are any possible side effects."
+            ],
+            "seconds": 0.16029334999998923
+          }
+        }
+      },
+      {
+        "id": "cweb-G-03562",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "The world hopes for even more passionate writers like you, who are not afraid to mention how they believe.",
+              "The world hopes for even more passionate writers, like you who are not afraid to mention how they believe.",
+              "The world hopes for even more passionate writers like you who are not afraid to mention how they believe it."
+            ],
+            "seconds": 0.1567390879999948
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "The world hopes for even more passionate writers like you, who are not afraid to mention how they believe.",
+              "The world hopes for even more passionate writers like you who are not afraid to mention how they believe.",
+              "The world hopes even more passionate writers like you who are not afraid to mention how they believe.",
+              "The world hopes even more passionate writers like you who are not afraid to mention how they believe it.",
+              "But the world hopes for even more passionate writers like you, who are not afraid to mention how they believe.",
+              "But the world hopes for even more passionate writers like you, who are not afraid to mention how they believe it.",
+              "And the world hopes for even more passionate writers like you, who are not afraid to mention how they believe.",
+              "And the world hopes for even more passionate writers like you who are not afraid to mention how they believe."
+            ],
+            "seconds": 0.18654372000000308
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "The world hopes for even more passionate writers like you who are not afraid to mention how they believe."
+            ],
+            "seconds": 0.10021991600000035
+          }
+        }
+      },
+      {
+        "id": "cweb-G-03731",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "They were pleasant enough, with the exception of their conversation volume being stuck on 1 level below shouting (at 4 am, this was a tad annoying).",
+              "They were pleasant enough, with the exception of their conversation volume being stuck on 1 level below shouting (at 4 am, this was a tad annoying."
+            ],
+            "seconds": 0.2617729010000005
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "They were pleasant enough, with the exception of their conversation volume being stuck on 1 level below shouting (at 4 am, this was a bit annoying ).",
+              "They were pleasant enough, with the exception of their conversation volume being stuck on 1 level below shouting (at 4 am, this was a tad annoying).",
+              "They were very pleasant enough, with the exception of their conversation volume being stuck on the 1 level below shouting (at 4 am, this was a bit annoying ).",
+              "They were very pleasant enough, with the exception of their conversation volume being stuck on the 1 level below shouting (at 4 am, this was a tiring thing ).",
+              "They were pleasant enough, with the exception of their conversation volume being stuck on the 1 level below shouting (at 4 am, this was a bit annoying ).",
+              "They were pleasant enough, with the exception of their conversation volume being stuck on the 1 level below shouting (at 4 am, this was a tad annoying).",
+              "They were pleasant enough, with the exception of their conversation volume being stuck on the 1 level below shouting (at 4 am, this was a tiring thing ).",
+              "They were pleasant enough, with the exception of their conversation volume being stuck on the 1 level below shouting (at 4 am, this was a sad annoying )."
+            ],
+            "seconds": 0.285147821999999
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "They were pleasant enough, with the exception of their conversation volume being stuck on 1 level below shouting (at 4 am, this was a tad annoying )."
+            ],
+            "seconds": 0.17472277000000247
+          }
+        }
+      },
+      {
+        "id": "cweb-S-00799",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Alternatively, your goal may be to produce artistic work, whether in a series of performances, or in a professional artist's show in a national or international setting."
+            ],
+            "seconds": 0.27579073500000106
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Alternatively, your goal may be to produce artistic work, whether in a series of performances, or in a professional artist show in a national or international setting.",
+              "Alternatively, your goal may be to produce an artistic work, whether in a series of performances, or in a professional artist show in a national or international setting.",
+              "Alternatively, your goal is to produce artistic work, whether in a series of performances, or in a professional artist show in a national or international setting.",
+              "Alternatively, your goal is to produce artistic work, whether in a series of performances, or in a professional artist shows in a national or international setting.",
+              "Alternatively, your goal may be to produce artistic work, whether in a series of performances, or in a professional artist shows in a national or international setting."
+            ],
+            "seconds": 0.28611328000000924
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Alternatively, your goal may be to produce artistic work, whether in a series of performances, or in a professional artist show in a national or international setting."
+            ],
+            "seconds": 0.16760844700000632
+          }
+        }
+      },
+      {
+        "id": "cweb-G-03772",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "While I had good intentions of getting this done earlier or even last night, it didn't happen.",
+              "While I had good intentions on getting this done earlier or even last night, it didn't happen.",
+              "While I had good intentions for getting this done earlier or even last night, it didn't happen."
+            ],
+            "seconds": 0.16499712399999567
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "While I had good intentions of getting this done earlier or even last night, it didn't happen.",
+              "While I had good intentions of getting this done earlier or even last night, it did not happen.",
+              "During the fact that I had good intentions of getting this done earlier or even last night, it didn't happen.",
+              "During the fact that I had good intentions of getting this done earlier or even last night, it did not happen.",
+              "While I had good intentions to get this done earlier or even last night, it didn't happen.",
+              "While I had good intentions about getting this done earlier or even last night, it did not happen.",
+              "While I had good intentions for getting this done earlier or even last night, it did not happen."
+            ],
+            "seconds": 0.20413971700000388
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "While I had good intentions of getting this done earlier or even last night, it didn't happen."
+            ],
+            "seconds": 0.10810847700000181
+          }
+        }
+      },
+      {
+        "id": "cweb-G-03355",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "The bird's walk starts in the parking lot #3."
+            ],
+            "seconds": 0.09527043200000662
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "The bird walk starts in the parking lot #3.",
+              "The bird walk starts in a parking lot #3.",
+              "The bird's walk starts in a parking lot #3.",
+              "The bird's walk starts in the parking lot #3."
+            ],
+            "seconds": 0.10888101400000494
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "The bird walk starts in the parking lot #3."
+            ],
+            "seconds": 0.05345795899999928
+          }
+        }
+      },
+      {
+        "id": "cweb-G-03647",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "EnergiToken has a current supply of 2,052,153,500 ETK with 1,852,153,500 ETK in circulation.",
+              "EnergiToken has a current supply of 2,052,153,500 ETK with 1,5852,153,500 ETK in circulation.",
+              "EnergiToken has a current supply of 2,052,153,500 ETK with 1852,153,500 ETK in circulation."
+            ],
+            "seconds": 0.2330753469999962
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "EnergiToken has a current supply of 2,052,153,500 ETK with 1,852,153,500 ETK in circulation.",
+              "EnergiToken has the current supply of 2,052,153,500 ETK with 1,852,153,500 ETK in circulation.",
+              "EnergiToken has a current supply of 2,052,153,500 ETK with 1,5852,153,500 ETK in circulation.",
+              "EnergiToken has a current supply of 2,052,153,500 ETK, with 1,852,153,500 ETK in circulation.",
+              "EnergiToken has a current supply of 2,052,153,500 ETK, with 1,852,153,500 ETK in the circulation.",
+              "EnergiToken has the current supply of 2,052,153,500 ETK with 1,852,153,500 ETK in the circulation."
+            ],
+            "seconds": 0.261366253999995
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "EnergiToken has a current supply of 2,052,153,500 ETK with 1,852,153,500 ETK in circulation."
+            ],
+            "seconds": 0.1470518109999972
+          }
+        }
+      },
+      {
+        "id": "cweb-S-02417",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Filled with electrons and energetic charged particles, the radiation belts swell and shrink in response to the incoming solar energy, but no one is quite sure how.",
+              "Filled with electrons and energetic charged particles, the radiation belts swell and shrink in response to incoming solar energy, but no one is quite sure how to."
+            ],
+            "seconds": 0.2811796659999999
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Filled with electrons and energetic charged particles, the radiation belts swell and shrink in response to incoming solar energy, but no one is quite sure how.",
+              "Filled with electrons and energetic charged particles, the radiation belts swell and shrink in response to the incoming solar energy, but no one is quite sure how.",
+              "It is filled with electrons and energetic charged particles, the radiation belts swell and shrinks in response to the incoming solar energy, but no one is quite sure how.",
+              "It is filled with electrons and energetic charged particles, the radiation belts swell and shrinks in response to incoming solar energy, but no one is quite sure how.",
+              "Filled with electronic and energetic charged particles, radiation belts swell and shrink in response to incoming solar energy, but no one is quite sure how.",
+              "Filled with electronic and energetic charged particles, radiation belts swell and shrink in response to the incoming solar energy, but no one is quite sure how."
+            ],
+            "seconds": 0.30914558300000294
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Filled with electrons and energetic charged particles, the radiation belts swell and shrink in response to incoming solar energy, but no one is quite sure how."
+            ],
+            "seconds": 0.17740009199999918
+          }
+        }
+      },
+      {
+        "id": "cweb-S-02057",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "The key might be to build algorithms that analyze the development of other algorithms, learning which methods are successful and which are not -leading to more effective machine learning.",
+              "The key might be to build algorithms that analyze the development of other algorithms, learning which methods are successful, and which are not-leading to more effective machine learning."
+            ],
+            "seconds": 0.2624854139999968
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "The key might be to build algorithms that analyze the development of other algorithms, learning which methods are successful and which are not-leading to more effective machine learning.",
+              "The key might be to build algorithms that analyze the development of other algorithms, learning which methods are successful and which are not -leading to more effective machine learning.",
+              "The key might be able to build algorithms that analyze the development of other algorithms, learning which methods are successful and which are not -leading to more effective machine learning.",
+              "The key might be able to build algorithms that analyze the development of other algorithms, learning which methods are successful and which are not-leading to more effective machine learning.",
+              "But the key might be to build algorithms that analyze the development of other algorithms, learning which methods are successful, and which are not -leading to more effective machine learning.",
+              "The key might be to build algorithms that analyze the development of other algorithms, learning, which methods are successful and which are not -leading to more effective machine learning.",
+              "But the key might be to build algorithms that analyze the development of other algorithms, learning which methods are successful, and which are not-leading to more effective machine learning.",
+              "The key might be to build algorithms that analyze the development of other algorithms, learning, which methods are successful and which are not-leading to more effective machine learning."
+            ],
+            "seconds": 0.2887000660000041
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "The key might be to build algorithms that analyze the development of other algorithms, learning which methods are successful and which are not-leading to more effective machine learning."
+            ],
+            "seconds": 0.15707193299999744
+          }
+        }
+      },
+      {
+        "id": "cweb-S-00265",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Bringing a proactive plan of reporting to focus, the Safe 2Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth.",
+              "Bringing a proactive plan of reporting to focus, the Safe 2 Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth.",
+              "Bringing a proactive plan of reporting to focus, the Safe2Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth.",
+              "Bringing a proactive plan for reporting to focus, the Safe 2Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth."
+            ],
+            "seconds": 0.3953620099999995
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Bringing a proactive plan of reporting to focus, the Safe 2Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth.",
+              "Bringing a proactive plan of reporting to focus, the Safe 2 Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth.",
+              "Bringing a proactive plan of reporting to focus, Safe 2Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth.",
+              "Bringing a proactive plan of reporting to focus, Safe 2 Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth.",
+              "Bringing the proactive plan of reporting to focus, the Safe 2Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth.",
+              "Bringing the proactive plan of reporting to focus, the Safe 2 Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth.",
+              "Bringing a proactive plan to report to focus, the Safe 2Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth."
+            ],
+            "seconds": 0.41553644799999745
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Bringing a proactive plan of reporting to focus, the Safe 2Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth."
+            ],
+            "seconds": 0.2630985790000011
+          }
+        }
+      },
+      {
+        "id": "cweb-S-00088",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "I work in a method to detect any kind of polymorphisms with a high specificity.",
+              "I am working in a method to detect any kind of polymorphisms with a high specification."
+            ],
+            "seconds": 0.1839109379999968
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "I am working in a method to detect any kind of polymorphisms with high specificity.",
+              "I am working in a method to detect any kind of polymorphisms with a high specificity.",
+              "I work in a method to detect any kind of polymorphisms with a high specificity.",
+              "I work in a method to detect any kind of polymorphisms with high specificity.",
+              "I am working in a method to detect any kind of polymorphisms with a high specification."
+            ],
+            "seconds": 0.20076397300000792
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "I am working in a method to detect any kind of polymorphisms with high specificity."
+            ],
+            "seconds": 0.11015203099999837
+          }
+        }
+      },
+      {
+        "id": "cweb-G-00578",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "In Manhattan alone, rental apartments make up 75% of all the homes, and can be quite costly, as well."
+            ],
+            "seconds": 0.19285382500000026
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "In Manhattan alone, rental apartments make up 75% of all homes and can be quite costly, as well.",
+              "In Manhattan alone, rental apartments make up 75% of all the homes and can be quite costly, as well.",
+              "In Manhattan alone, rental apartments make 75% of all homes and can be quite costly, as well.",
+              "In Manhattan alone, rental apartments make 75% of all homes and can be quite costly as well.",
+              "In Manhattan, alone, rental apartments make up 75% of all the homes and can be quite costly, as well.",
+              "In Manhattan, alone, rental apartments make up 75% of all the homes and can be quite costly, like well."
+            ],
+            "seconds": 0.19641576099999725
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "In Manhattan alone, rental apartments make up 75% of all homes and can be quite costly, as well."
+            ],
+            "seconds": 0.11489129299999945
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0331",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "The cars were our answer to the needs of transportation sixty years ago, and they will continue to be twenty more years from now ..."
+            ],
+            "seconds": 0.20719267600000535
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "The cars were our answer to the needs of transportation sixty years ago, and they will continue to be twenty more years from now.",
+              "The cars were our answer to the needs of transportation sixty years ago, and they will continue to be twenty more years from now ...",
+              "The cars were in our answer to the needs of transportation sixty years ago, and they will continue to be twenty more years from now.",
+              "The cars were in our answer to the needs of transportation sixty years ago, and they will continue to be twenty more years from now ...",
+              "The cars were our answer to the needs to transport sixty years ago, and they will continue to be twenty more years from now.",
+              "The cars were our answer to the needs of transportation sixty years ago, and they will continue to be twenty more years from now ..",
+              "The cars were our answer to the needs to transport sixty years ago, and they will continue to be twenty more years from now .."
+            ],
+            "seconds": 0.23179546599999412
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "The cars were our answer to the needs of transportation sixty years ago, and they will continue to be twenty more years from now."
+            ],
+            "seconds": 0.12854413900001305
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0111",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "and you can change your views and ideas, but you cannot change your facts.",
+              "and you can change your views and ideas, but you cannot change your fact."
+            ],
+            "seconds": 0.12776238899999726
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "and you can change your views and ideas, but you cannot change your facts.",
+              "and you can change your views and ideas, but you cannot change your fact.",
+              "and you can change your views and ideas but you cannot change your facts ..",
+              "and you can change your views and ideas but you cannot change your facts.",
+              "and you can change your views and ideas, but you cannot change your fact ...",
+              "and you can change your views and ideas but you cannot change your facts ..."
+            ],
+            "seconds": 0.14236502699999676
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "and you can change your views and ideas but you cannot change your fact."
+            ],
+            "seconds": 0.08001674100000855
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0241",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "He actually changed the way he played in the latter part of his career, when he won all those championships.",
+              "He actually changed the way he played in the latter part of his career, when he won all those championships..."
+            ],
+            "seconds": 0.19705383299999824
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "He actually changed the way he played in the latter part of his career when he won all those championships...",
+              "He actually changed the way he played in the latter part of his career when he won all those championships.",
+              "Actually, he changed the way he played in the latter part of his career when he won all those championships.",
+              "Actually, he changed the way he played in the latter part of his career when he won all those championships...",
+              "Actually he changed the way he played in the latter part of his career when he won all those championships.",
+              "Actually he changed the way he played in the latter part of his career when he won all those championships...",
+              "But he actually changed the way he played in the latter part of his career, when he won all those championships.",
+              "But he actually changed the way he played in the latter part of his career, when he won all those championships..."
+            ],
+            "seconds": 0.2221838899999966
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "He actually changed the way he played in the latter part of his career when he won all those championships..."
+            ],
+            "seconds": 0.11884537099999193
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0306",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "alternative reading passage emphesizes about alternative to priscibing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrubs and stimulates the growth of new plant life.",
+              "alternative reading passage emphesizes about alternative to priscibing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrubs and stimulates the growth of new plant life..."
+            ],
+            "seconds": 0.3604863359999939
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "alternative reading passage emphesizes about alternative to priscibing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrubs and stimulates the growth of new plant life.",
+              "alternative reading passage emphesizes about alternative to priscibing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrubs and stimulates the growth of new plant life...",
+              "The alternative reading passage emphesizes about alternative to priscibing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrubs and stimulates the growth of new plant life.",
+              "The alternative reading passage emphesizes about alternative to priscibing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrubs and stimulates the growth of new plant life...",
+              "Alternative Reading passage emphasizes alternative to pursuing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrub and stimulates the growth of new plant life.",
+              "Alternative Reading passage emphasizes alternative to pursuing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrub and stimulates the growth of new plant life...",
+              "alternative Reading passage emphesizes about alternatives to priscibing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrub and stimulates the growth of new plant life.",
+              "Alternative Reading passage emphesizes about alternatives to priscibing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrub and stimulates the growth of new plant life."
+            ],
+            "seconds": 0.4037482260000047
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "alternative reading passage emphesizes about alternative to pursuing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrubs and stimulates the growth of new plant life."
+            ],
+            "seconds": 0.21223586699998975
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0703",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Many scientists searched for the area, but they couldn't find particles."
+            ],
+            "seconds": 0.12456506099999842
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Many scientists searched for the area, but they could not find particles.",
+              "Many scientists searched for the area, but they cannot find particles.",
+              "Many scientists searched for the area, but they couldn't find particles.",
+              "Many scientists searched for the area, but they couldn't find particles...",
+              "Many scientists searched for the area, but they cannot find particles..."
+            ],
+            "seconds": 0.13153657099999805
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Many scientists searched for the area, but they could not find particles."
+            ],
+            "seconds": 0.07624024599999757
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0410",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "The high cost produces high quality medicine.",
+              "The high cost produces high quality medicine..."
+            ],
+            "seconds": 0.06821679799999458
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "High cost produces high quality medicine...",
+              "High cost produces high quality medicine.",
+              "High cost produces a high quality medicine.",
+              "High cost produces a high quality medicine...",
+              "The high cost produces high quality medicine.",
+              "The high cost produces high-quality medicine.",
+              "High cost produces high quality medicine ..."
+            ],
+            "seconds": 0.08082567099999949
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "High cost produces high quality medicine..."
+            ],
+            "seconds": 0.04127490799999123
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0305",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "In commercials, they are all good.",
+              "In the commercials they are all good.",
+              "In the commercials they are all good..."
+            ],
+            "seconds": 0.07304217600000129
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "In the commercials, they are all good.",
+              "In commercials, they are all good.",
+              "In commercials they are all good.",
+              "In commercials they are all good...",
+              "In the commercials they are all good."
+            ],
+            "seconds": 0.08824494700000685
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "In the commercials, they are all good."
+            ],
+            "seconds": 0.053254230000007396
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0067",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "but most times it is important because most students are not busy and their thinking and ideas are very important.",
+              "but most time it is important because most students are not busy and their thinking and ideas are very important.",
+              "but most times it is important because most students are not lazy and their thinking and ideas are very important.",
+              "but most times it is important because most students are not able to think and ideas are very important."
+            ],
+            "seconds": 0.15787481399999592
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "but most times it is important because most students are not busy and their thinking and ideas are very important.",
+              "but most time it is important because most students are not busy and their thinking and ideas are very important.",
+              "but the most important time it is because most students are not busy and their thinking and ideas are very important.",
+              "but the most important time it is because most students are not busy and their thinking and ideas are very important...",
+              "but most times it is important because most students are not able to and their thinking and ideas are very important.",
+              "but most times it is important because most students are not able to and their thinking and ideas are very important...",
+              "but the most important time is because most students are not always and their thinking and ideas are very important.",
+              "but the most important time is because most students are not always and their thoughts and ideas are very important."
+            ],
+            "seconds": 0.1898235980000038
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "but most times it is important because most students are not busy and their thinking and ideas are very important."
+            ],
+            "seconds": 0.10522340100000349
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0391",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "And it is important to have emotions in classes, like history or social studies...",
+              "And it is important to have emotions in classes, like history or social studies."
+            ],
+            "seconds": 0.1201443289999986
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "And it is important to have emotions in classes like history or social studies...",
+              "And it is important to have emotions in classes like history or social studies.",
+              "And it is important to have emotions in the classes like history or social studies.",
+              "And it is important to have emotions in the classes like history or social studies..."
+            ],
+            "seconds": 0.13127219799999068
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "And it is important to have emotions in classes like history or social studies..."
+            ],
+            "seconds": 0.07689136000000474
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0627",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "So we are more successful in the day of the exam...",
+              "So we are more successful in the day of the exam.",
+              "So we are more successful at the day of the exam...",
+              "So we are more successful at the day of the exam."
+            ],
+            "seconds": 0.09431999500000643
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "So we are more successful in the day of the exam...",
+              "So we are more successful in the day of the exam.",
+              "So, we are more successful in the day of the exam.",
+              "So, we are more successful at the day of the exam.",
+              "So we are more successful at the day of the exam...",
+              "So we are more successful with the day of the exam.",
+              "So we are more successful than the day of the exam."
+            ],
+            "seconds": 0.11132767599998772
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "So we are more successful in the day of the exam..."
+            ],
+            "seconds": 0.06423199099999977
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0549",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "We do not usually study these subjects very deeply ..."
+            ],
+            "seconds": 0.08964359000000854
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "We do not usually study these subjects very deeply.",
+              "We do not usually study these subjects very deeply...",
+              "We do not usually study these subjects very deeply ..."
+            ],
+            "seconds": 0.09675284600000111
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "We do not usually study these subjects very deeply."
+            ],
+            "seconds": 0.055842601999998465
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0119",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Its cost is half more than the other, but lifecycle is the same.",
+              "Its cost is half more than the other, but lifecycle is the same..."
+            ],
+            "seconds": 0.13602341600000045
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Its cost is half more than the other but lifecycle is the same.",
+              "Its cost is half more than the other, but lifecycle is the same.",
+              "It cost is half more than the other but lifecycle is the same.",
+              "It cost is half more than the other but lifecycle is the same...",
+              "It costs half more than the other but lifecycle is the same.",
+              "It costs half more than the other but lifecycle is the same..."
+            ],
+            "seconds": 0.14572179799999674
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Its cost is half more than the other but lifecycle is the same."
+            ],
+            "seconds": 0.08102324499999725
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0292",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "The actual market requires more specific knowledge that broad knowledge ..",
+              "Actual market requires more specific knowledge that broad knowledge is .."
+            ],
+            "seconds": 0.10470223099999032
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Actual market requires more specific knowledge that broad knowledge ..",
+              "The actual market requires more specific knowledge that broad knowledge ..",
+              "Actually, the market requires more specific knowledge that broad knowledge ..",
+              "Actually, the market requires more specific knowledge that broad knowledge is ..",
+              "Actual market requires more specific knowledge than broad knowledge...",
+              "Actual market requires more specific knowledge that broad knowledge...",
+              "The actual market requires more specific knowledge than broad knowledge...",
+              "The actual market requires more specific knowledge that broad knowledge is."
+            ],
+            "seconds": 0.12868416300000263
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Actual market requires more specific knowledge that broad knowledge .."
+            ],
+            "seconds": 0.06503137699999684
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0555",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "There are a lot of big streets in my town ..."
+            ],
+            "seconds": 0.10637053700000365
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "There are a lot of big streets in my town...",
+              "There are a lot of big streets in my town.",
+              "There are a lot of big street streets in my town...",
+              "There are a lot of big street streets in my town."
+            ],
+            "seconds": 0.11511780500001123
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "There are a lot of big streets in my town..."
+            ],
+            "seconds": 0.06390328399999134
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0701",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Some people might bring a good plan to you ..."
+            ],
+            "seconds": 0.09635799999999506
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Some people might bring a good plan to you.",
+              "Some people might bring a good plan to you...",
+              "Some people might bring a good plan to you ...",
+              "Someone might bring a good plan to you.",
+              "Someone might bring a good plan to you..."
+            ],
+            "seconds": 0.10532490900000369
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Some people might bring a good plan to you."
+            ],
+            "seconds": 0.05964817500000663
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0504",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "We know that prescribed burning should be repaired every few years, but it's very expensive to spend every few years."
+            ],
+            "seconds": 0.17634269799999913
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "We know that prescribed burning should be repaired every few years but it's very expensive to spend every few years.",
+              "We know that prescribed burning should be repaired every few years but it's very expensive to spend every few years...",
+              "We know that prescribed burning should be repaired every few years, but it's very expensive to spend every few years.",
+              "We know that prescribed burning should be repaired every few years, but it's very expensive to spend every few years...",
+              "We know that the prescribed burning should be repaired every few years but it's very expensive to spend every few years.",
+              "We know that the prescribed burning should be repeated every few years but it's very expensive to spend every few years.",
+              "We know that the prescribed burning should be repaired every few years, but it's very expensive to spend every few years.",
+              "We know that the prescribed burning should be repaired every few years, but it's very expensive to spend every few years..."
+            ],
+            "seconds": 0.201266963000009
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "We know that prescribed burning should be repaired every few years but it's very expensive to spend every few years."
+            ],
+            "seconds": 0.1137321240000091
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0602",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Second, many of the cars disadvantages will face or decrease in the coming years, which will rather make it more popular than at the current time."
+            ],
+            "seconds": 0.2696977980000099
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Second, many cars disadvantages will face or decrease in the coming years, which will rather make it more popular than at the current time.",
+              "Second, many of the cars disadvantages will face or decrease in the coming years, which will rather make it more popular than at the current time.",
+              "Second, many cars disadvantages will face or decrease in the coming years, which will rather make them more popular than at the current time.",
+              "Second, many of the cars disadvantages will face or decrease in the coming years, which will rather make them more popular than at the current time.",
+              "Second, many cars disadvantages will occur or decrease in the coming years, which will rather make it more popular than at the current time...",
+              "Second, many cars disadvantages will become or decrease in the coming years, which will rather make them more popular than at the current time..."
+            ],
+            "seconds": 0.24298251199999754
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Second, many cars disadvantages will face or decrease in the coming years, which will rather make it more popular than at the current time."
+            ],
+            "seconds": 0.14001841399999648
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0328",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "This has to do with the signs of our nature that we encounter nowadays ..."
+            ],
+            "seconds": 0.12421075299999984
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "This has to do with the signs of our nature that we encounter nowadays.",
+              "This has to do with the signs of our nature that we encounter nowadays...",
+              "This has to do it with the signs of our nature that we encounter nowadays.",
+              "This has to do it with the signs of our nature that we encounter nowadays...",
+              "This is hard to do with the signs of our nature that we encounter nowadays.",
+              "This is hard to do with the signs of our nature that we encounter nowadays...",
+              "This is how to do with the signs of our nature that we encounter nowadays.",
+              "This is how to do with the signs of our nature that we encounter nowadays..."
+            ],
+            "seconds": 0.13049772899999823
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "This has to do with the signs of our nature that we encounter nowadays."
+            ],
+            "seconds": 0.07657290999999589
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0167",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "When many people were very young, they must have a lot of time to learn knowledge. They don't have much time to enjoy life as much as possible.",
+              "When many people were very young, they must have a lot of time to learn knowledge, they don't have much time to enjoy life as much as possible."
+            ],
+            "seconds": 0.2497205479999991
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "When many people were very young, they must have a lot of time to learn knowledge. They don't have much time to enjoy life as much as possible.",
+              "When many people were very young, they must have a lot of time to learn knowledge, they don't have much time to enjoy life as much as possible.",
+              "When many people were very young, they must have many times to learn knowledge. They don't have much time to enjoy life as much as possible.",
+              "When many people were very young, they must have many times to learn knowledge. They don't have much time to enjoy life as much as possible...",
+              "When many people were very young, they must have many times to learn knowledge, they don't have much time to enjoy life as much as possible.",
+              "When many people were very young, they must have many times to learn knowledge, they don't have much time to enjoy life as much as possible...",
+              "When many people were very young. They must have many times to learn knowledge. They do not have much time to enjoy life as much as possible.",
+              "When many people were very young. They must have many times to learn knowledge. They do not have much time to enjoy life as much as possible..."
+            ],
+            "seconds": 0.3205647430000056
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "When many people were very young, they must have many times to learn knowledge, they don't have much time to enjoy life as much as possible."
+            ],
+            "seconds": 0.15010386999999525
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0418",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Next, the kids are more attractive to the advertisements."
+            ],
+            "seconds": 0.08829042899999706
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Next, kids are more attractive to the advertisements.",
+              "Next, kids are more attractive to the advertisements...",
+              "Next, the kids are more attractive to the advertisements.",
+              "Next day, kids are more attractive to the advertisements.",
+              "Next day, kids are more attractive to the advertisements..."
+            ],
+            "seconds": 0.09299034999999378
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Next, kids are more attractive to the advertisements."
+            ],
+            "seconds": 0.05623380300001202
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0690",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "The definition of young or older is not apparent .."
+            ],
+            "seconds": 0.09547441800000911
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "The definition of young or older is not apparent.",
+              "The definition of young or older is not apparent...",
+              "The definication young or older is not apparent.",
+              "The definication young or older is not apparent...",
+              "The definication of young or older is not apparent.",
+              "The definication of young or older is not apparent..."
+            ],
+            "seconds": 0.11380760700001247
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "The definition of young or older is not apparent."
+            ],
+            "seconds": 0.05395357300000114
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0440",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "I think the same other people see many times on TV rich people are interested in politics, sports, new technologies and also in space.",
+              "I know the same other people see many times on TV rich people are interested in politics, sports, new technologies and also in space.",
+              "I see the same other people see many times on TV rich people are interested in politics, sports, new technologies and also in space."
+            ],
+            "seconds": 0.20558470699999987
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "I think the same other people see many times on TV rich people are interested in politics, sports, new technologies and also in space.",
+              "I think the same other people see many times on TV rich people are interested in politics, sports new technologies and also in space.",
+              "I like the same other people see many times on TV. Rich people are interested in politics, sports, new technologies and also in space.",
+              "I like the same other people see many times on TV. Rich people are interested in politics, sports, new technologies and also in Japanese.",
+              "I see the same other people seeing many times on TV, rich people are interested in politics, sports, new technologies and also in space.",
+              "I see the same other people seeing many times on TV, rich people are interested in politics, sports, new technologies and also in space..."
+            ],
+            "seconds": 0.2328750020000001
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "I think the same other people see many times on TV rich people are interested in politics, sports, new technologies and also in space."
+            ],
+            "seconds": 0.1324669409999899
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0206",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "So measures should be taken to check the fish's population .."
+            ],
+            "seconds": 0.11588671500000203
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "So the measures should be taken to check the fish's population.",
+              "So measures should be taken to check the fish's population.",
+              "So measures should be taken to check the fish's population ..",
+              "So, measures should be taken to check the fish population.",
+              "So, measures should be taken to check the fish's population."
+            ],
+            "seconds": 0.1253982960000002
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "So the measures should be taken to check the fish's population."
+            ],
+            "seconds": 0.07127172199999166
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0105",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Although the few lucky ones struck gold, most people simply vanished as they left their homes, only to be forgotten, and some of them even developed obsessions for the western mirage ..",
+              "Although the few lucky ones struck gold, most of the people simply vanished as they left their homes, only to be forgotten, and some of them even developed obsessions for the western mirage."
+            ],
+            "seconds": 0.2972593960000012
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Although the few lucky ones struck gold, most people simply vanished as they left their homes, only to be forgotten, and some of them even developed obsessions for the western mirage.",
+              "Although the few lucky ones struck gold, most people simply vanished as they left their homes, only to be forgotten, and some of them even developed obsessions for the western mirage...",
+              "Although few lucky ones struck gold, most people simply vanished as they left their homes, only to be forgotten, and some of them even developed obsessions for the western mirage.",
+              "Although few lucky ones struck gold, most people simply vanished as they left their homes, only to be forgotten, and some of them even developed obsessions for the western mirage...",
+              "Although a few lucky ones struck gold, most people simply vanished as they left their homes, only to be forgotten, and some of them even developed obsessions for the western mirage.",
+              "Although a few lucky ones struck gold, most people simply vanished as they left their homes, only to be forgotten, and some of them even developed obsessions for the western mirage...",
+              "Although few lucky ones struck gold, most of the people simply vanished as they left their homes, only to be forgotten, and some of them even developed obsessions for the western mirage."
+            ],
+            "seconds": 0.3601735640000072
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Although the few lucky ones struck gold, most people simply vanished as they left their homes, only to be forgotten, and some of them even developed obsessions for the western mirage."
+            ],
+            "seconds": 0.18263262799999325
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0593",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "and you stand nowhere in any subject ..."
+            ],
+            "seconds": 0.07582143899999494
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "and you stand nowhere in any subject...",
+              "and you stand nowhere on any subject...",
+              "and you stand nowhere in any subject.",
+              "and you stand nowhere in any subject ..."
+            ],
+            "seconds": 0.08001766600000337
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "and you stand nowhere in any subject..."
+            ],
+            "seconds": 0.051243433999999866
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0730",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "In 2 nd, our young people can learn a lot of academic subjects.",
+              "On 2 nd, our young people can learn a lot of academic subjects.",
+              "In 2 th, our young people can learn a lot of academic subjects."
+            ],
+            "seconds": 0.1366605229999891
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "In 2nd, our young people can learn a lot of academic subjects.",
+              "In 2 nd, our young people can learn a lot of academic subjects.",
+              "In 2, with our young people can learn a lot of academic subjects.",
+              "In 2, with our young people can learn a lot of academic subjects...",
+              "In 2nd, our young people can learn a lot of academic subjects...",
+              "In 2 th, our young people can learn a lot of academic subjects.",
+              "In 2 th, our young people can learn a lot of academic subjects..."
+            ],
+            "seconds": 0.14375196199999607
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "In 2 nd, our young people can learn a lot of academic subjects."
+            ],
+            "seconds": 0.08491179699998952
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0473",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "So, the importance of communities in society decreased.",
+              "So, the importance of communities in society decreased..."
+            ],
+            "seconds": 0.0796862549999986
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "So the importance of communities in society decreased...",
+              "So, the importance of communities in society decreased.",
+              "So the importance of communities in society decreased."
+            ],
+            "seconds": 0.0860886239999985
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "So the importance of communities in society decreased..."
+            ],
+            "seconds": 0.05130865200000301
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0531",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "It is composed of not only senior but also university students ..."
+            ],
+            "seconds": 0.10433312499999658
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "It is composed of not only senior but also university students.",
+              "It is composed of not only senior but also university students...",
+              "It is composed of not only a senior but also university students.",
+              "It is composed of not only a senior but also university students..."
+            ],
+            "seconds": 0.11869409199999836
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "It is composed of not only senior but also university students."
+            ],
+            "seconds": 0.059482575999993514
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0083",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Furthermore, my friends who are nineteen years old, drive their own car, and they would always like to buy another one.",
+              "Furthermore, my friends who are nineteen years old, drive their own car, and they would like to always buy another one."
+            ],
+            "seconds": 0.20423021300000244
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Furthermore, my friends who are nineteen years old drive their own car, and they would always like to buy another one.",
+              "Furthermore, my friends who are nineteen years old, drive their own car, and they would always like to buy another one.",
+              "Furthermore, my friends, who are nineteen years old, drive their own car, and they would always like to buy another one.",
+              "Furthermore, my friends, who are nineteen years old, drive their own car, and they would always like to buy another one...",
+              "Furthermore, my friends who are nineteen years old drive their own car, and they would like to always buy another one.",
+              "Furthermore, my friends who are nineteen years old drive their own car, and they would like to always buy another one..."
+            ],
+            "seconds": 0.21769240000000423
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Furthermore, my friends who are nineteen years old drive their own car, and they would always like to buy another one."
+            ],
+            "seconds": 0.11788418300000103
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0478",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Considering a family going shopping at the weekend...",
+              "Considering a family going shopping in the weekend...",
+              "Considering a family going shopping at the weekend."
+            ],
+            "seconds": 0.08894211099999438
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Considering a family going shopping at the weekend...",
+              "Considering family going shopping at the weekend...",
+              "Considering the family going shopping at the weekend...",
+              "Considering the family going shopping in the weekend...",
+              "Considering a family going shopping in the weekend...",
+              "Considering family going shopping in the weekend..."
+            ],
+            "seconds": 0.09532331600000532
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Considering a family going shopping at the weekend..."
+            ],
+            "seconds": 0.0571834290000055
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0237",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "Maybe doing what they already know how to do well is better than to be enjoyed with something that sounds the news.",
+              "Maybe doing what they already know about how to do well is better than to be enjoyed with something that sounds news.",
+              "Maybe doing what they already know how to do well is better than to be enjoyed with something that sounds the news!"
+            ],
+            "seconds": 0.17477796699999715
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "Maybe doing what they already know how to do well is better than to be enjoyed with something that sounds the news.",
+              "Maybe doing what they already know how to do well is better than to be enjoyed with something that sounds news.",
+              "Maybe doing what they already know about how to do well is better than to be enjoyed with something that sounds the news.",
+              "Maybe doing what they already know how to do well is better than to be enjoyed with something sounds the news.",
+              "Maybe doing what they already know how to do well is better than being enjoyed with something that sounds news.",
+              "Maybe doing what they already know how to do well is better than being enjoyed with something that sounds the news."
+            ],
+            "seconds": 0.20934264100000632
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "Maybe doing what they already know how to do well is better than to be enjoyed with something that sounds the news."
+            ],
+            "seconds": 0.10888354099999731
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0066",
+        "variants": {
+          "base_beam4": {
+            "error": null,
+            "pool": [
+              "So this test is very important with theirs ..."
+            ],
+            "seconds": 0.09162926300000152
+          },
+          "base_diverse8": {
+            "error": null,
+            "pool": [
+              "So this test is very important with theirs...",
+              "So this test is very important with theirs.",
+              "So, this test is very important with theirs...",
+              "So, this test is very important with theirs."
+            ],
+            "seconds": 0.0935459799999876
+          },
+          "base_greedy": {
+            "error": null,
+            "pool": [
+              "So this test is very important with theirs..."
+            ],
+            "seconds": 0.08249645899999791
+          }
+        }
+      },
+      {
+        "id": "cweb-S-00354",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Eventually, I started keeping up, but it was a very gradual."
+            ],
+            "seconds": 0.13018983499999592
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Eventually, I started keeping up, but it was very gradual."
+            ],
+            "seconds": 0.07533195000000603
+          }
+        }
+      },
+      {
+        "id": "cweb-G-01531",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "I would love to see a video on how you feel about soy and imitation meat, vegan foods.",
+              "I would love to see a video about how you feel about soy and imitation meat, vegan foods.",
+              "I would love to see a video on how you feel about soy and imitation meat and vegan foods.",
+              "I would love to see a video on how you feel about soy and imitation meat, vegan food."
+            ],
+            "seconds": 0.1684622719999993
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "I would love to see a video on how you feel about soy and imitation meat, vegan foods."
+            ],
+            "seconds": 0.10790186700000959
+          }
+        }
+      },
+      {
+        "id": "cweb-S-02088",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "We were doing more than just a network activity.",
+              "We are doing more than just a network activity."
+            ],
+            "seconds": 0.09099824899999476
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "We are doing more than just network activity."
+            ],
+            "seconds": 0.04928018399999701
+          }
+        }
+      },
+      {
+        "id": "cweb-G-01242",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "At that time, New Zealand had a modest reputation for its ability to make a decent white wine, but the country was not even on the map as a red wine producer."
+            ],
+            "seconds": 0.30742797099999564
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "At that time, New Zealand had a modest reputation for its ability to make decent white wine, but the country was not even on the map as a red wine producer."
+            ],
+            "seconds": 0.17418776499999922
+          }
+        }
+      },
+      {
+        "id": "cweb-S-02505",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Born Adrian Adolph Greenburgh (1903-1995) into a family of milliners, the young Adrian became a film costumer after training at the Parson School and working on Broadway.",
+              "Born Adrian Adolph Greenburgh (1903-1959) into a family of milliners, the young Adrian became a film costumer after training at the Parson School and working on Broadway."
+            ],
+            "seconds": 0.32653784400000063
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Born Adrian Adolph Greenburgh (1903-1995) into a family of milliners, the young Adrian became a film customer after training at the Parson School and working on Broadway."
+            ],
+            "seconds": 0.19453215499999033
+          }
+        }
+      },
+      {
+        "id": "cweb-S-01335",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "The author of Excellent Daughters, Katherine Zoepf, has \" lived in or traveled throughout the Arab world, reporting on the lives of women, whose role in the region has never been more in flux.",
+              "The author of excellent Daughters, Katherine Zoepf, has \" lived in or traveled throughout the Arab world, reporting on the lives of women, whose role in the region has never been more in flux."
+            ],
+            "seconds": 0.354749293999987
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "The author of Excellent Daughters, Katherine Zoepf, has \" lived in or traveled throughout the Arab world, reporting on the lives of women, whose role in the region has never been more in flux."
+            ],
+            "seconds": 0.20900589699999728
+          }
+        }
+      },
+      {
+        "id": "cweb-G-01780",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Well... I am here to be a bearer of bad news.",
+              "Well... I have been here to be the bearer of bad news."
+            ],
+            "seconds": 0.12656037499999684
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Well... I am here to be the bearer of bad news."
+            ],
+            "seconds": 0.07754839599999741
+          }
+        }
+      },
+      {
+        "id": "cweb-G-03231",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Devices with MTN SIM card making an internet connection must be configured with an APN to present a MTN."
+            ],
+            "seconds": 0.20182492299998955
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Devices with MTN SIM card making an internet connection must be configured with an APN to present to MTN."
+            ],
+            "seconds": 0.12241961299999105
+          }
+        }
+      },
+      {
+        "id": "cweb-S-00501",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "When people think of a missionary, they think about going overseas, but we have such an opportunity to minister in our own cities ,\" Ruder begins."
+            ],
+            "seconds": 0.2731963069999921
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "When people think of a missionary, they think about going overseas, but we have such an opportunity to minister in our own cities ,\" Ruder begins."
+            ],
+            "seconds": 0.17038252300000067
+          }
+        }
+      },
+      {
+        "id": "cweb-S-01846",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "For other people, obtaining permission from the rights holders) and the Center for Western Studies is required.",
+              "For other uses, obtaining permission from the rights holders) and the Center for Western Studies is required.",
+              "For other users, obtaining permission from the rights holders) and the Center for Western Studies is required.",
+              "For other purposes, obtaining permission from the rights holders) and the Center for Western Studies is required."
+            ],
+            "seconds": 0.20828917499999022
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "For other people, obtaining permission from the rights holders) and the Center for Western Studies is required."
+            ],
+            "seconds": 0.1306090750000095
+          }
+        }
+      },
+      {
+        "id": "cweb-G-00826",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Even the highest concept of Advaita was, according to Swami Vivekananda, a product of some thinkers.",
+              "Even the highest concept of Advaita was, according to Swami, Vivekananda, the product of some thinkers.",
+              "Even the highest concept of Advaita was, according to the Swami Vivekananda, the product of some thinkers."
+            ],
+            "seconds": 0.22655251300000145
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Even the highest concept of Advaita was, according to Swami Vivekananda, the product of some thinkers."
+            ],
+            "seconds": 0.1388599539999973
+          }
+        }
+      },
+      {
+        "id": "cweb-G-00454",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "It was a bigger move, overall, than in Britain in 1924.",
+              "It was a bigger move, overall, rather than Britain in 1924."
+            ],
+            "seconds": 0.13443336999999644
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "It was a bigger move, overall, than Britain in 1924."
+            ],
+            "seconds": 0.0808171270000031
+          }
+        }
+      },
+      {
+        "id": "cweb-G-02194",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Because the fracture may be found on the only one side of the vertebra, oblique views are required from both sides."
+            ],
+            "seconds": 0.22485212499999818
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Because the fracture may be found on only one side of the vertebra, oblique views are required from both sides."
+            ],
+            "seconds": 0.13847925899999325
+          }
+        }
+      },
+      {
+        "id": "cweb-S-00977",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "It is very important for both inbound and outbound families to make contact with the School Liaison Officer prior to the PCS moves this year.",
+              "It is very important for both inbound and outbound families to make contact with the School Liaison Officer prior to the PCS move this year."
+            ],
+            "seconds": 0.24887692400000105
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "It is very important for both inbound and outbound families to make contact with the School Liaison Officer prior to PCS moves this year."
+            ],
+            "seconds": 0.15357773799999563
+          }
+        }
+      },
+      {
+        "id": "cweb-G-01118",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "You may be staying in a beautiful, secluded Smoky Mountain environment, but you won't be far from all of the fun, excitement, and food in downtown Pigeon Forge & Gatlinburg.",
+              "You may be staying in a beautiful, secluded Smoky Mountain environment, but you won't be far from all of the fun, excitement, and food in downtown Pigeon Forge & Gatlinburg,"
+            ],
+            "seconds": 0.39545281899999907
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "You may be staying in a beautiful, secluded Smoky Mountain environment, but you won't be far from all of the fun, excitement, and food in downtown Pigeon Forge & Gatlinburg."
+            ],
+            "seconds": 0.24652101600000265
+          }
+        }
+      },
+      {
+        "id": "cweb-G-01572",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "I had not brought a sleeping mat as I thought it would be too heavy, and this turned out to be a mistake.",
+              "I had not brought a sleeping mat, as I thought it would be too heavy and this turned out to be a mistake."
+            ],
+            "seconds": 0.20756751500000803
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "I had not brought a sleeping mat as I thought it would be too heavy and this turned out to be a mistake."
+            ],
+            "seconds": 0.12878821500000015
+          }
+        }
+      },
+      {
+        "id": "cweb-S-02595",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "You must get signatures from your committee members on the Non-Thesis MA Examination Card and submit it to the Graduate School before the published deadline during the semester, you intend to graduate (see below ).",
+              "You must get signatures from your committee members on the Non-Thesis MA Examination Card and submit them to the Graduate School before the published deadline during the semester, you intend to graduate (see below )."
+            ],
+            "seconds": 0.3233223200000026
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "You must get signatures from your committee members on the Non-Thesis MA Examination Card and submit it to the Graduate School before the published deadline during the semester you intend to graduate (see below )."
+            ],
+            "seconds": 0.20516522700000905
+          }
+        }
+      },
+      {
+        "id": "cweb-S-02715",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Choose the lower case c to get a concave rectangle (only in paragraph mode ).",
+              "Choose a lower case c to get a concave rectangle (only in paragraph mode)."
+            ],
+            "seconds": 0.16066857599999196
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Choose a lower case c to get a concave rectangle (only in paragraph mode )."
+            ],
+            "seconds": 0.10756263300000057
+          }
+        }
+      },
+      {
+        "id": "cweb-G-02690",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "I recently started blogging a few months ago, so I am technically a newbie.",
+              "I recently started blogging a few months ago, so I technically liked a newbie.",
+              "I recently started blogging a few months ago, so I technically became a newbie.",
+              "I recently started blogging a few months ago, so I technically started a newbie."
+            ],
+            "seconds": 0.14938328300000592
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "I recently started blogging a few months ago, so I technically liked a newbie."
+            ],
+            "seconds": 0.101532528000007
+          }
+        }
+      },
+      {
+        "id": "cweb-S-01636",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "It was a gradual and challenging process for me to shift my mindset from that of employee to one of the entrepreneur.",
+              "It was a gradual and challenging process for me to shift my mindset from that employee to one of the entrepreneurs.",
+              "It was a gradual and challenging process for me to shift my mindset from that of an employee to one of the entrepreneurs."
+            ],
+            "seconds": 0.20179645099999277
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "It was a gradual and challenging process for me to shift my mindset from that of employee to one of the entrepreneurs."
+            ],
+            "seconds": 0.13444666999998844
+          }
+        }
+      },
+      {
+        "id": "cweb-G-00909",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "If you are considering using nootropics, no doubt you are curious as to whether or not they are safe and if there are any possible side effects.",
+              "If you are considering using nootropics, no doubt you are curious as to whether or not they are safe and if there are any possible side effects,"
+            ],
+            "seconds": 0.2432617450000123
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "If you are considering using nootropics, no doubt you are curious as to whether or not they are safe and if there are any possible side effects."
+            ],
+            "seconds": 0.1577407749999935
+          }
+        }
+      },
+      {
+        "id": "cweb-G-03562",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "The world hopes for even more passionate writers like you, who are not afraid to mention how they believe.",
+              "The world hopes for even more passionate writers, like you who are not afraid to mention how they believe."
+            ],
+            "seconds": 0.17142031199999508
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "The world hopes for even more passionate writers like you who are not afraid to mention how they believe."
+            ],
+            "seconds": 0.09625653100000875
+          }
+        }
+      },
+      {
+        "id": "cweb-G-03731",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "They were pleasant enough, with the exception of their conversation volume being stuck on 1 level below shouting (at 4 am, this was a tad annoying).",
+              "They were pleasant enough, with the exception of their conversation volume being stuck on 1 level below shouting (at 4 am, this was a tad annoying."
+            ],
+            "seconds": 0.2805026399999946
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "They were pleasant enough, with the exception of their conversation volume being stuck on 1 level below shouting (at 4 am, this was a tad annoying )."
+            ],
+            "seconds": 0.18179898399999672
+          }
+        }
+      },
+      {
+        "id": "cweb-S-00799",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Alternatively, your goal may be to produce artistic work, whether in a series of performances, or in a professional artist's show in a national or international setting."
+            ],
+            "seconds": 0.2903556079999987
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Alternatively, your goal may be to produce artistic work, whether in a series of performances, or in a professional artist show in a national or international setting."
+            ],
+            "seconds": 0.17251875099999836
+          }
+        }
+      },
+      {
+        "id": "cweb-G-03772",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "While I had good intentions of getting this done earlier or even last night, it didn't happen.",
+              "While I had good intentions on getting this done earlier or even last night, it didn't happen.",
+              "While I had good intentions about getting this done earlier or even last night, it didn't happen."
+            ],
+            "seconds": 0.16755108799999618
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "While I had good intentions of getting this done earlier or even last night, it didn't happen."
+            ],
+            "seconds": 0.10929138400000227
+          }
+        }
+      },
+      {
+        "id": "cweb-G-03355",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "The bird's walk starts in the parking lot #3."
+            ],
+            "seconds": 0.10303795199999399
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "The bird walk starts in the parking lot #3."
+            ],
+            "seconds": 0.05681991999999525
+          }
+        }
+      },
+      {
+        "id": "cweb-G-03647",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "EnergiToken has a current supply of 2,052,153,500 ETK with 1,852,153,500 ETK in circulation.",
+              "EnergiToken has a current supply of 2,052,153,500 ETK with 1,5852,153,500 ETK in circulation.",
+              "EnergiToken has a current supply of 2,052,153,500 ETK with 1852,153,500 ETK in circulation."
+            ],
+            "seconds": 0.23373373699999433
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "EnergiToken has a current supply of 2,052,153,500 ETK with 1,852,153,500 ETK in circulation."
+            ],
+            "seconds": 0.14561562599999434
+          }
+        }
+      },
+      {
+        "id": "cweb-S-02417",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Filled with electrons and energetic charged particles, the radiation belts swell and shrink in response to the incoming solar energy, but no one is quite sure how."
+            ],
+            "seconds": 0.2774292989999907
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Filled with electrons and energetic charged particles, the radiation belts swell and shrink in response to incoming solar energy, but no one is quite sure how."
+            ],
+            "seconds": 0.17271575699999175
+          }
+        }
+      },
+      {
+        "id": "cweb-S-02057",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "The key might be to build algorithms that analyze the development of other algorithms, learning which methods are successful and which are not -leading to more effective machine learning.",
+              "The key might be to build algorithms that analyze the development of other algorithms, learning which methods are successful, and which are not-leading to more effective machine learning."
+            ],
+            "seconds": 0.2543539449999912
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "The key might be to build algorithms that analyze the development of other algorithms, learning which methods are successful and which are not-leading to more effective machine learning."
+            ],
+            "seconds": 0.15823382000000663
+          }
+        }
+      },
+      {
+        "id": "cweb-S-00265",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Bringing a proactive plan of reporting to focus, the Safe 2Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth.",
+              "Bringing a proactive plan of reporting to focus, the Safe 2 Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth.",
+              "Bringing a proactive plan of reporting to focus, the Safe2Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth.",
+              "Bringing a proactive plan for reporting to focus, the Safe 2Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth."
+            ],
+            "seconds": 0.40260847100000774
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Bringing a proactive plan of reporting to focus, the Safe 2Tell Colorado model allows for early interventions to take place in regards to behaviors identified as precipitators to violence and for those behaviors that endanger the health and well-being of youth."
+            ],
+            "seconds": 0.24257041100000265
+          }
+        }
+      },
+      {
+        "id": "cweb-S-00088",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "I work in a method to detect any kind of polymorphisms with a high specificity.",
+              "I am working in a method to detect any kind of polymorphisms with a high specification."
+            ],
+            "seconds": 0.19605260300001248
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "I am working in a method to detect any kind of polymorphisms with high specificity."
+            ],
+            "seconds": 0.11737046999999734
+          }
+        }
+      },
+      {
+        "id": "cweb-G-00578",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "In Manhattan alone, rental apartments make up 75% of all the homes and can be quite costly, as well.",
+              "In Manhattan alone, rental apartments make up 75% of all homes, and can be quite costly, as well.",
+              "In Manhattan, alone, rental apartments make up 75% of all homes and can be quite costly, as well."
+            ],
+            "seconds": 0.19548269299998822
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "In Manhattan alone, rental apartments make up 75% of all homes and can be quite costly, as well."
+            ],
+            "seconds": 0.11762203000000682
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0331",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "The cars were our answer to the needs of transportation sixty years ago, and they will continue to be twenty more years from now ..."
+            ],
+            "seconds": 0.22335647699999583
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "The cars were our answer to the needs of transportation sixty years ago, and they will continue to be twenty more years from now."
+            ],
+            "seconds": 0.14038394399999277
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0111",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "and you can change your views and ideas, but you cannot change your fact.",
+              "and you can change your views and ideas, but you cannot change your facts."
+            ],
+            "seconds": 0.1317485430000005
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "and you can change your views and ideas but you cannot change your fact."
+            ],
+            "seconds": 0.08201292299999352
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0241",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "He actually changed the way he played in the latter part of his career, when he won all those championships.",
+              "He actually changed the way he played in the latter part of his career, when he won all those championships..."
+            ],
+            "seconds": 0.20906110800000022
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "He actually changed the way he played in the latter part of his career when he won all those championships."
+            ],
+            "seconds": 0.12418027400001108
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0306",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "alternative reading passage emphesizes about alternative to priscibing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrub and stimulates the growth of new plant life.",
+              "alternative reading passage emphesizes about alternative to priscibing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrub and stimulates the growth of new plant life..."
+            ],
+            "seconds": 0.37320586500000275
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "alternative reading passage emphesizes about alternative to pursuing burning by giving some stuff like \"disking\" in this fire clears out dry and dead shrubs and stimulates the growth of new plant life."
+            ],
+            "seconds": 0.2827669769999943
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0703",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Many scientists searched for the area, but they couldn't find particles."
+            ],
+            "seconds": 0.12157074299999238
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Many scientists searched for the area, but they could not find particles."
+            ],
+            "seconds": 0.07649020300000586
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0410",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "High cost produces high-quality medicine.",
+              "High cost produces high-quality medicine..."
+            ],
+            "seconds": 0.068756012999998
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "High cost produces high quality medicine."
+            ],
+            "seconds": 0.04068778599999234
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0305",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "In commercials, they are all good.",
+              "In the commercials they are all good.",
+              "In the commercials they are all good..."
+            ],
+            "seconds": 0.07855537200001095
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "In commercials, they are all good."
+            ],
+            "seconds": 0.050408406000002515
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0067",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "but most times it is important because most students are not busy and their thinking and ideas are very important.",
+              "but most time it is important because most students are not busy and their thinking and ideas are very important.",
+              "but most times it is important because most students are not able to think and ideas are very important.",
+              "but most time it is important because most students are not able to think and ideas are very important."
+            ],
+            "seconds": 0.17388230299999918
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "but most time it is important because most students are not busy and their thinking and ideas are very important."
+            ],
+            "seconds": 0.10550237700000764
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0391",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "And it is important to have emotions in classes, like history or social studies.",
+              "And it is important to have emotions in classes, like history or social studies..."
+            ],
+            "seconds": 0.13750946300000066
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "And it is important to have emotions in classes like history or social studies..."
+            ],
+            "seconds": 0.08235689299999649
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0627",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "So we are more successful in the day of the exam.",
+              "So we are more successful in the day of the exam...",
+              "So we are more successful at the day of the exam.",
+              "So we are more successful than the day of the exam."
+            ],
+            "seconds": 0.10642052299999705
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "So we are more successful in the day of the exam."
+            ],
+            "seconds": 0.0677921380000015
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0549",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "We do not usually study these subjects very deeply ..."
+            ],
+            "seconds": 0.09714497599999561
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "We do not usually study these subjects very deeply."
+            ],
+            "seconds": 0.058268655999995644
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0119",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Its cost is half more than the other, but lifecycle is the same.",
+              "Its cost is half more than the other, but lifecycle is the same..."
+            ],
+            "seconds": 0.13526260999999806
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Its cost is half more than the other but lifecycle is the same."
+            ],
+            "seconds": 0.08477456500000358
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0292",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "The actual market requires more specific knowledge that broad knowledge...",
+              "The actual market requires more specific knowledge that broad knowledge."
+            ],
+            "seconds": 0.08995800200000303
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Actual market requires more specific knowledge that broad knowledge..."
+            ],
+            "seconds": 0.05295989799999745
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0555",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "There are a lot of big streets in my town ..."
+            ],
+            "seconds": 0.10510790100001088
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "There are a lot of big streets in my town..."
+            ],
+            "seconds": 0.06231420499999274
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0701",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Some people might bring a good plan to you ..."
+            ],
+            "seconds": 0.09678332000000012
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Some people might bring a good plan to you."
+            ],
+            "seconds": 0.05876278200000229
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0504",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "We know that prescribed burning should be repaired every few years, but it's very expensive to spend every few years."
+            ],
+            "seconds": 0.18410891599999957
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "We know that prescribed burning should be repaired every few years but it's very expensive to spend every few years."
+            ],
+            "seconds": 0.11280963199999405
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0602",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Second, many of the cars disadvantages will face or decrease in the coming years, which will rather make it more popular than at the current time."
+            ],
+            "seconds": 0.259723858000001
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Second, many cars disadvantages will face or decrease in the coming years, which will rather make it more popular than at the current time."
+            ],
+            "seconds": 0.2138926240000103
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0328",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "This has to do with the signs of our nature that we encounter nowadays ..."
+            ],
+            "seconds": 0.13265725600000167
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "This has to do with the signs of our nature that we encounter nowadays."
+            ],
+            "seconds": 0.07874752200000046
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0167",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "When many people were very young, they must have a lot of time to learn knowledge. They don't have much time to enjoy life as much as possible.",
+              "When many people were very young, they must have a lot of time to learn knowledge, they don't have much time to enjoy life as much as possible."
+            ],
+            "seconds": 0.2775603139999987
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "When many people were very young, they must have many times to learn knowledge. They don't have much time to enjoy life as much as possible."
+            ],
+            "seconds": 0.15373999300000207
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0418",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Next, the kids are more attractive to the advertisements."
+            ],
+            "seconds": 0.09419073399999434
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Next, kids are more attractive to the advertisements."
+            ],
+            "seconds": 0.05623627700001066
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0690",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "The definition of young or older is not apparent ..",
+              "The definication young or older is not apparent."
+            ],
+            "seconds": 0.1061344409999947
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "The definition of young or older is not apparent."
+            ],
+            "seconds": 0.05881537199999798
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0440",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "I think the same other people see many times on TV rich people are interested in politics, sports, new technologies and also in space."
+            ],
+            "seconds": 0.2267958009999944
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "I think the same other people see many times on TV rich people are interested in politics, sports new technologies and also in space."
+            ],
+            "seconds": 0.135114865999995
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0206",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "So measures should be taken to check the fish's population.",
+              "So measures should be taken to check the fish's population..."
+            ],
+            "seconds": 0.11628314800000794
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "So measures should be taken to check the fish's population."
+            ],
+            "seconds": 0.07371715600000073
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0105",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Although the few lucky ones struck gold, most people simply vanished as they left their homes, only to be forgotten, and some of them even developed obsessions for the western mirage ..",
+              "Although the few lucky ones struck gold, most of the people simply vanished as they left their homes, only to be forgotten, and some of them even developed obsessions for the western mirage."
+            ],
+            "seconds": 0.3422746129999865
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Although the few lucky ones struck gold, most people simply vanished as they left their homes, only to be forgotten, and some of them even developed obsessions for the western mirage."
+            ],
+            "seconds": 0.2066024249999998
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0593",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "and you stand nowhere in any subject ..."
+            ],
+            "seconds": 0.08499994500000696
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "and you stand nowhere in any subject..."
+            ],
+            "seconds": 0.051976393000003895
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0730",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "In 2 nd, our young people can learn a lot of academic subjects.",
+              "On 2 nd, our young people can learn a lot of academic subjects.",
+              "In 2 th, our young people can learn a lot of academic subjects."
+            ],
+            "seconds": 0.14764538999999388
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "In 2 nd, our young people can learn a lot of academic subjects."
+            ],
+            "seconds": 0.09684366999999838
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0473",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "So, the importance of communities in society decreased.",
+              "So, the importance of communities in society decreased..."
+            ],
+            "seconds": 0.09372435899999232
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "So the importance of communities in society decreased..."
+            ],
+            "seconds": 0.056427264999996396
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0531",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "It is composed of not only senior but also university students ..."
+            ],
+            "seconds": 0.11662435300000595
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "It is composed of not only senior but also university students."
+            ],
+            "seconds": 0.0701555370000051
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0083",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Furthermore, my friends who are nineteen years old, drive their own car, and they would always like to buy another one.",
+              "Furthermore, my friends who are nineteen years old, drive their own car, and they would like to always buy another one."
+            ],
+            "seconds": 0.23538914400000976
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Furthermore, my friends who are nineteen years old drive their own car, and they would always like to buy another one."
+            ],
+            "seconds": 0.14045433399999752
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0478",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Considering a family going shopping at the weekend...",
+              "Considering a family going shopping in the weekend...",
+              "Considering a family going shopping at the weekend."
+            ],
+            "seconds": 0.1023577800000055
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Considering a family going shopping at the weekend..."
+            ],
+            "seconds": 0.06527665000000127
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0237",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "Maybe doing what they already know how to do well is better than to be enjoyed with something that sounds the news.",
+              "Maybe doing what they already know about how to do well is better than to be enjoyed with something that sounds news.",
+              "Maybe doing what they already know how to do well is better than to be enjoyed with something that sounds the news!"
+            ],
+            "seconds": 0.19423527300000387
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "Maybe doing what they already know how to do well is better than to be enjoyed with something that sounds news."
+            ],
+            "seconds": 0.12135630199999525
+          }
+        }
+      },
+      {
+        "id": "jfleg-dev-0066",
+        "variants": {
+          "adapted_beam4": {
+            "error": null,
+            "pool": [
+              "So this test is very important with theirs ..."
+            ],
+            "seconds": 0.09860544299999674
+          },
+          "adapted_greedy": {
+            "error": null,
+            "pool": [
+              "So this test is very important with theirs..."
+            ],
+            "seconds": 0.060639046999995116
+          }
+        }
+      }
+    ]
+  }
+}

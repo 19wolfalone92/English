@@ -1,0 +1,2 @@
+# CP111 research evidence — NO GO
+Actual research weights and inference rows; no production promotion. CP110 preserved unchanged. Original raw CI logs and upstream base weights stay external; the package does not claim to contain them. The 922 disclosed CWEB/JFLEG rows are regression only, not a closed exam. No independent meaning/teacher/device acceptance. Original CP100 trained checkpoint not recovered. See the JSON receipts and original CI links.

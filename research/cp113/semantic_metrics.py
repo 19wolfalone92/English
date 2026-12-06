@@ -2,7 +2,15 @@
 from math import sqrt
 import numpy as np
 from scipy.stats import beta
-from sklearn.metrics import roc_auc_score,average_precision_score
+from scipy.stats import rankdata
+def roc_auc_score(y,p):
+    n=int(y.sum()); z=len(y)-n
+    return (rankdata(p)[y==1].sum()-n*(n+1)/2)/(n*z)
+def average_precision_score(y,p):
+    t=sorted(set(p),reverse=True); last=0.; ap=0.
+    for x in t:
+        a=p>=x; recall=float(y[a].sum()/y.sum()); ap+=(recall-last)*float(y[a].mean()); last=recall
+    return ap
 def upper(errors,n):
     if n==0:return None
     if errors==n:return 1.

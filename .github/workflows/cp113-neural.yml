@@ -1,0 +1,85 @@
+name: CP113 semantic contrastive learning and official GEC regression
+on:
+  push:
+    branches: ['research/wolfie-cp113-semantic-native-20261206']
+    paths: ['.github/workflows/cp113-neural.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: cp113-neural
+  cancel-in-progress: false
+jobs:
+  experiment:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        mode: [semantic, regression]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      CUDA_VISIBLE_DEVICES: ''
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      PYTHONHASHSEED: '0'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: cp112-neural-evidence
+          run-id: 47699629118
+          github-token: ${{ github.token }}
+          path: cp112-original
+      - name: Verify resources and immutable protected code
+        run: |
+          set -euo pipefail
+          mkdir -p cp113-semantic cp113-regression
+          git rev-parse HEAD HEAD^{tree}
+          lscpu
+          free -m
+          df -h "$RUNNER_TEMP"
+          echo '419a5386766e9be25dd850fe5bd2bf4f07b299d2184954395ac99051f1d2fd30  research/cp111/archives/CP111_research_evidence.zip' | sha256sum -c
+          echo 'f4b95f3b6ae81d4223f1533a5c75baebfed1498ab3fa7a00de51e48bd75aa2b4  cp112-original/candidate_rows.json' | sha256sum -c
+          echo '351de5a4ba80150c2e32e8844787f224e050e3691893e09e256ebac305e0bc3b  cp112-original/bert_multitask_head.safetensors' | sha256sum -c
+          git diff --exit-code a225d0f95c09f903be158bb1bfbed62a049f4a85 HEAD -- research/cp112 research/cp111 research/cp110 research/cp109 research/cp104 app
+          python -m compileall -q research/cp113
+          python -m pip install --require-hashes -r research/cp111/locks/cpu-cp312-linux-x86_64.txt --extra-index-url https://download.pytorch.org/whl/cpu
+          python -m pip check
+          python -m pip freeze > cp113-${{ matrix.mode }}/pip-freeze.txt
+      - name: Obtain exact original official evaluator corpora
+        if: matrix.mode == 'regression'
+        run: |
+          set -euo pipefail
+          git init cweb
+          git -C cweb remote add origin https://github.com/SimonHFL/CWEB.git
+          git -C cweb fetch --depth 1 origin 08d1da0ff2b78885b1f060b4fa11460a98eb9218
+          git -C cweb checkout --detach FETCH_HEAD
+          git init jfleg
+          git -C jfleg remote add origin https://github.com/keisks/jfleg.git
+          git -C jfleg fetch --depth 1 origin ee06ff806a208aba815ac45313f4e750a48330a5
+          git -C jfleg checkout --detach FETCH_HEAD
+      - name: Actual bounded experiment
+        run: |
+          set -euo pipefail
+          /usr/bin/time -v -o cp113-${{ matrix.mode }}/resource.txt python research/cp113/${{ matrix.mode }}.py 2>&1 | tee cp113-${{ matrix.mode }}/run.log
+      - name: Archive research-safe evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cp113-${{ matrix.mode }}-evidence
+          path: |
+            cp113-${{ matrix.mode }}/*.json
+            !cp113-regression/diverse_raw.json
+            cp113-${{ matrix.mode }}/*.log
+            cp113-${{ matrix.mode }}/*.txt
+          retention-days: 7
+          if-no-files-found: warn

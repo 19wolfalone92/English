@@ -1,0 +1,2 @@
+# CP113 — diagnostic research only, NO GO
+Original CP112 artifacts verified and preserved separately in the owner's Library. CP112 195 unknown candidates individually reviewed with conservative MODEL_ASSISTED labels. U/Q remain unknown where context insufficient. Never train on CP112 DEVELOPMENT/CALIBRATION/REGRESSION. No sealed human exam. Use directional SNLI only for auxiliary NLI and do not redistribute restricted/uncleared weights; do not assume Tatoeba sentences are grammatical. No new product integration. Existing CP100 thresholds unchanged. CPU only.

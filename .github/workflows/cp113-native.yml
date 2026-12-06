@@ -1,0 +1,98 @@
+name: CP113 native Qwen termination and grounding
+on:
+  push:
+    branches: ['research/wolfie-cp113-semantic-native-20261206']
+    paths: ['.github/workflows/cp113-native.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: cp113-native
+  cancel-in-progress: false
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        size: ['0.5B','1.5B']
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ggml-org/llama.cpp
+          ref: a7a98e0fffed794396b3fbad4dcdbbc184963645
+          path: native-source
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        if: matrix.size == '0.5B'
+        with:
+          name: cp112-qwen-evidence
+          run-id: 47699499477
+          github-token: ${{ github.token }}
+          path: cp112-qwen-original
+      - name: Confirm model bytes and resource inventory
+        env:
+          SIZE: ${{ matrix.size }}
+        run: |
+          set -euo pipefail
+          mkdir -p cp113-native
+          lscpu
+          free -m
+          df -h "$RUNNER_TEMP"
+          git rev-parse HEAD HEAD^{tree}
+          test "$(git -C native-source rev-parse HEAD)" = a7a98e0fffed794396b3fbad4dcdbbc184963645
+          if [[ "$SIZE" == "0.5B" ]]; then
+            url='https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/872f8a96064a1242ac3a3359cad77c3042548405/qwen2.5-0.5b-instruct-q4_k_m.gguf'
+            digest=74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db
+          else
+            url='https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/dd26da440ef0330c47919d1ecae0966d24022222/qwen2.5-1.5b-instruct-q4_k_m.gguf'
+            digest=6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e
+          fi
+          curl --fail --silent --show-error --location --retry 2 --max-time 300 "$url" -o "$RUNNER_TEMP/model.gguf"
+          printf '%s  %s\n' "$digest" "$RUNNER_TEMP/model.gguf" | sha256sum -c
+          stat -c '%s' "$RUNNER_TEMP/model.gguf"
+          sha256sum "$RUNNER_TEMP/model.gguf" > cp113-native/model.sha256
+          python3 scripts/cp96_qwen_host/metadata.py "$RUNNER_TEMP/model.gguf" > cp113-native/model_metadata.txt
+          sha256sum research/cp113/native.cpp research/cp113/grammar_kb.json research/cp113/teacher_*.tsv > cp113-native/inputs.sha256
+      - name: Build instrumented native and generate actual responses
+        env:
+          SIZE: ${{ matrix.size }}
+        run: |
+          set -euo pipefail
+          cmake -S research/cp113 -B cp113-build -DCMAKE_BUILD_TYPE=Release
+          cmake --build cp113-build --target wolfie_cp113 -j 4
+          sha256sum cp113-build/wolfie_cp113 > cp113-native/runtime.sha256
+          if [[ "$SIZE" == "0.5B" ]]; then
+            for budget in 64 128 256 512; do
+              /usr/bin/time -v -o "cp113-native/old${budget}.rss" cp113-build/wolfie_cp113 "$RUNNER_TEMP/model.gguf" research/cp112/qwen_prompts.tsv persistent "$budget" > "cp113-native/old${budget}.tsv" 2> "cp113-native/old${budget}.stderr"
+            done
+          fi
+          for variant in plain grounded; do
+            /usr/bin/time -v -o "cp113-native/${variant}.rss" cp113-build/wolfie_cp113 "$RUNNER_TEMP/model.gguf" "research/cp113/teacher_${variant}.tsv" persistent 128 > "cp113-native/${variant}.tsv" 2> "cp113-native/${variant}.stderr"
+          done
+          python3 research/cp113/native_parse.py | tee cp113-native/inference.log
+      - name: Independent official llama-server frontend parity
+        if: matrix.size == '0.5B'
+        run: |
+          set -euo pipefail
+          cmake --build cp113-build --target llama-server -j 4
+          server="$(find cp113-build -type f -name llama-server -executable -print -quit)"
+          test -n "$server"
+          sha256sum "$server" > cp113-native/server_runtime.sha256
+          "$server" -m "$RUNNER_TEMP/model.gguf" --host 127.0.0.1 --port 8089 -ngl 0 -c 1024 -b 64 -ub 32 -t 2 -tb 2 --parallel 1 > cp113-native/server.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          python3 research/cp113/server_parity.py
+      - name: Preserve original runtime evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cp113-native-${{ matrix.size }}-evidence
+          path: cp113-native/
+          retention-days: 7
+          if-no-files-found: warn

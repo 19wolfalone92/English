@@ -1,0 +1,87 @@
+name: CP113 official SNLI alternative and Tatoeba real candidate expansion
+on:
+  push:
+    branches: ['research/wolfie-cp113-semantic-native-20261206']
+    paths: ['.github/workflows/cp113-data-expansion.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: cp113-data-expansion
+  cancel-in-progress: false
+jobs:
+  experiment:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - mode: semantic_nli
+            output: cp113-semantic
+          - mode: tatoeba_inference
+            output: cp113-tatoeba
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      CUDA_VISIBLE_DEVICES: ''
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      PYTHONHASHSEED: '0'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        if: matrix.mode == 'semantic_nli'
+        with:
+          name: cp112-neural-evidence
+          run-id: 47699629118
+          github-token: ${{ github.token }}
+          path: cp112-original
+      - uses: actions/download-artifact@v4
+        if: matrix.mode == 'tatoeba_inference'
+        with:
+          name: cp113-semantic-evidence
+          run-id: 47701869501
+          github-token: ${{ github.token }}
+          path: cp113-prior-semantic
+      - name: Pinned CPU dependencies and resource inventory
+        run: |
+          set -euo pipefail
+          mkdir -p "${{ matrix.output }}"
+          git rev-parse HEAD HEAD^{tree}
+          lscpu
+          free -m
+          df -h "$RUNNER_TEMP"
+          git diff --exit-code a225d0f95c09f903be158bb1bfbed62a049f4a85 HEAD -- research/cp112 research/cp111 research/cp110 research/cp109 research/cp104 app
+          python -m pip install --require-hashes -r research/cp111/locks/cpu-cp312-linux-x86_64.txt --extra-index-url https://download.pytorch.org/whl/cpu
+          if [[ "${{ matrix.mode }}" == "semantic_nli" ]]; then
+            python -m pip download --only-binary=:all: --no-deps pyarrow==19.0.1 -d "$RUNNER_TEMP/cp113-arrow"
+            sha256sum "$RUNNER_TEMP"/cp113-arrow/* | tee cp113-semantic/arrow-wheel.sha256
+            python -m pip install --no-deps --no-index "$RUNNER_TEMP"/cp113-arrow/*.whl
+          fi
+          python -m pip check
+          python -m pip freeze > "${{ matrix.output }}/pip-freeze.txt"
+          python -m compileall -q research/cp113
+      - name: Actual new experiment
+        run: |
+          set -euo pipefail
+          /usr/bin/time -v -o "${{ matrix.output }}/resource.txt" python "research/cp113/${{ matrix.mode }}.py" 2>&1 | tee "${{ matrix.output }}/run.log"
+      - name: Save research-safe outputs, no SNLI original records or weights
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cp113-${{ matrix.mode }}-evidence
+          path: |
+            ${{ matrix.output }}/*.json
+            ${{ matrix.output }}/*.log
+            ${{ matrix.output }}/*.txt
+            ${{ matrix.output }}/*.sha256
+          retention-days: 7
+          if-no-files-found: warn

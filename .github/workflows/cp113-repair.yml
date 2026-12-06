@@ -1,0 +1,120 @@
+name: CP113 terminal-token repair and official server retry
+on:
+  push:
+    branches: ['research/wolfie-cp113-semantic-native-20261206']
+    paths: ['.github/workflows/cp113-repair.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: cp113-repair
+  cancel-in-progress: false
+jobs:
+  decode:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      CUDA_VISIBLE_DEVICES: ''
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: cp112-neural-evidence
+          run-id: 47699629118
+          github-token: ${{ github.token }}
+          path: cp112-original
+      - uses: actions/download-artifact@v4
+        with:
+          name: cp113-tatoeba_inference-evidence
+          run-id: 47702509045
+          github-token: ${{ github.token }}
+          path: cp113-tatoeba-original
+      - name: Pinned original evaluator and CPU dependencies
+        run: |
+          set -euo pipefail
+          mkdir -p cp113-decode
+          git rev-parse HEAD HEAD^{tree}
+          git diff --exit-code a225d0f95c09f903be158bb1bfbed62a049f4a85 HEAD -- research/cp112 research/cp111 research/cp110 research/cp109 research/cp104 app
+          python -m pip install --require-hashes -r research/cp111/locks/cpu-cp312-linux-x86_64.txt --extra-index-url https://download.pytorch.org/whl/cpu
+          python -m pip check
+          git init cweb
+          git -C cweb remote add origin https://github.com/SimonHFL/CWEB.git
+          git -C cweb fetch --depth 1 origin 08d1da0ff2b78885b1f060b4fa11460a98eb9218
+          git -C cweb checkout --detach FETCH_HEAD
+          git init jfleg
+          git -C jfleg remote add origin https://github.com/keisks/jfleg.git
+          git -C jfleg fetch --depth 1 origin ee06ff806a208aba815ac45313f4e750a48330a5
+          git -C jfleg checkout --detach FETCH_HEAD
+          python -m pip freeze > cp113-decode/pip-freeze.txt
+      - name: Actual saved-token replay and official paired decoder diagnostic
+        run: |
+          set -euo pipefail
+          /usr/bin/time -v -o cp113-decode/resource.txt python research/cp113/decode_replay.py 2>&1 | tee cp113-decode/run.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cp113-decode-evidence
+          path: |
+            cp113-decode/*.json
+            cp113-decode/*.txt
+            cp113-decode/*.log
+          retention-days: 7
+          if-no-files-found: warn
+  server:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ggml-org/llama.cpp
+          ref: a7a98e0fffed794396b3fbad4dcdbbc184963645
+          path: native-source
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: cp113-native-0.5B-evidence
+          run-id: 47702223376
+          github-token: ${{ github.token }}
+          path: cp113-native
+      - name: Verify exact original model and prompt-token artifact
+        run: |
+          set -euo pipefail
+          echo '189aba8fae8ba639fb51fce5179c8a8e5fb7d1cf7dcf9e79ad3d2553c6054ee2  cp113-native/decoded.json' | sha256sum -c
+          test "$(git -C native-source rev-parse HEAD)" = a7a98e0fffed794396b3fbad4dcdbbc184963645
+          curl --fail --silent --show-error --location --retry 2 --max-time 240 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/872f8a96064a1242ac3a3359cad77c3042548405/qwen2.5-0.5b-instruct-q4_k_m.gguf' -o "$RUNNER_TEMP/model.gguf"
+          printf '%s  %s\n' 74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db "$RUNNER_TEMP/model.gguf" | sha256sum -c
+      - name: Compile standalone upstream official server, common and server explicitly enabled
+        run: |
+          set -euo pipefail
+          cmake -S native-source -B cp113-server-build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=ON -DGGML_CUDA=OFF -DLLAMA_CURL=OFF -DLLAMA_BUILD_COMMON=ON -DLLAMA_BUILD_TOOLS=ON -DLLAMA_BUILD_SERVER=ON -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF
+          cmake --build cp113-server-build --target llama-server -j 4
+          server="$(find cp113-server-build -type f -name llama-server -executable -print -quit)"
+          test -n "$server"
+          sha256sum "$server" > cp113-native/server_runtime.sha256
+          "$server" -m "$RUNNER_TEMP/model.gguf" --host 127.0.0.1 --port 8089 -ngl 0 -c 1024 -b 64 -ub 32 -t 2 -tb 2 --parallel 1 > cp113-native/server.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          python3 research/cp113/server_parity.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cp113-server-evidence
+          path: |
+            cp113-native/server_parity.json
+            cp113-native/server_runtime.sha256
+            cp113-native/server.log
+          retention-days: 7
+          if-no-files-found: warn

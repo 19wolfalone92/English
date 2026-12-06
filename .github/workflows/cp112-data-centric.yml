@@ -1,0 +1,99 @@
+name: CP112 bounded data-centric neural and native teacher diagnostic
+on:
+  push:
+    branches: ['research/wolfie-cp112-data-centric-20261206']
+    paths: ['.github/workflows/cp112-data-centric.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cp112-data-centric
+  cancel-in-progress: false
+jobs:
+  neural:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      CUDA_VISIBLE_DEVICES: ''
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      PYTHONHASHSEED: '0'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify resource inventory, original CP111 archive and unchanged protected evaluator
+        run: |
+          set -euo pipefail
+          mkdir -p cp112-output
+          git rev-parse HEAD HEAD^{tree}
+          lscpu
+          free -m
+          df -h "$RUNNER_TEMP"
+          echo '419a5386766e9be25dd850fe5bd2bf4f07b299d2184954395ac99051f1d2fd30  research/cp111/archives/CP111_research_evidence.zip' | sha256sum -c
+          git diff --exit-code 5a11e7467a723b221f13c8025337750f9f0f8a5c HEAD -- research/cp111 research/cp110 research/cp109 research/cp104 app
+          python -m compileall -q research/cp112
+          python -m pip install --require-hashes -r research/cp111/locks/cpu-cp312-linux-x86_64.txt --extra-index-url https://download.pytorch.org/whl/cpu
+          python -m pip check
+          python -m pip freeze > cp112-output/pip-freeze.txt
+      - name: Actual bounded T5 and candidate-aware BERT training
+        run: |
+          set -euo pipefail
+          /usr/bin/time -v -o cp112-output/resource.txt python research/cp112/pilot.py 2>&1 | tee cp112-output/pilot.log
+      - name: Save research-safe outputs only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cp112-neural-evidence
+          path: |
+            cp112-output/*.json
+            cp112-output/*.safetensors
+            cp112-output/*.txt
+            cp112-output/*.log
+          if-no-files-found: warn
+          retention-days: 7
+  qwen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ggml-org/llama.cpp
+          ref: a7a98e0fffed794396b3fbad4dcdbbc184963645
+          path: native-source
+          persist-credentials: false
+      - name: Verify original CP96 native model and source; CPU only
+        run: |
+          set -euo pipefail
+          mkdir -p cp112-output-qwen
+          lscpu
+          free -m
+          df -h "$RUNNER_TEMP"
+          test "$(git -C native-source rev-parse HEAD)" = a7a98e0fffed794396b3fbad4dcdbbc184963645
+          curl --fail --silent --show-error --location --retry 2 --max-time 240 'https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/872f8a96064a1242ac3a3359cad77c3042548405/qwen2.5-0.5b-instruct-q4_k_m.gguf' -o "$RUNNER_TEMP/model.gguf"
+          test "$(stat -c %s "$RUNNER_TEMP/model.gguf")" = 491400032
+          printf '%s  %s\n' 74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db "$RUNNER_TEMP/model.gguf" | sha256sum -c
+          python3 scripts/cp96_qwen_host/metadata.py "$RUNNER_TEMP/model.gguf"
+          sha256sum research/cp112/qwen_prompts.tsv
+      - name: Real single-turn native teacher inference
+        run: |
+          set -euo pipefail
+          cmake -S scripts/cp96_qwen_host -B cp112-build -DCMAKE_BUILD_TYPE=Release
+          cmake --build cp112-build --target wolfie_cp96 -j 4
+          /usr/bin/time -v -o cp112-output-qwen/resource.txt cp112-build/wolfie_cp96 "$RUNNER_TEMP/model.gguf" research/cp112/qwen_prompts.tsv persistent > cp112-output-qwen/native.tsv 2> cp112-output-qwen/native.stderr
+          python3 research/cp112/qwen_parse.py | tee cp112-output-qwen/inference.log
+      - name: Save original native teacher outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cp112-qwen-evidence
+          path: cp112-output-qwen/
+          if-no-files-found: warn
+          retention-days: 7

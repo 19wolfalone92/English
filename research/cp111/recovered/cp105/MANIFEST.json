@@ -1,0 +1,82 @@
+{
+  "source_run": 47438627988,
+  "source_job": 145410228389,
+  "source_log_chars": 8325729,
+  "tag_counts": {
+    "CP105_SAFETY": 42,
+    "CP105_SPLIT": 1,
+    "CP105_RUNTIME": 1,
+    "CP105_ORACLE_ROW": 922,
+    "CP105_ORACLE": 1,
+    "CP105_EXTRA_ADMISSION": 1,
+    "CP105_MODEL": 1,
+    "CP105_CALIBRATION": 1,
+    "CP105_RANK_ROW": 980,
+    "CP105_REVIEW_ITEM": 55,
+    "CP105_REVIEW_KEY": 55,
+    "CP105_SUMMARY": 1
+  },
+  "parts": [
+    {
+      "path": "research/cp111/recovered/cp105/original-tagged-log-00.txt",
+      "git_blob_sha": "686c7e62b9a67a52912312ddad1b92630044fc33",
+      "chars": 693998
+    },
+    {
+      "path": "research/cp111/recovered/cp105/original-tagged-log-01.txt",
+      "git_blob_sha": "c7f850476d09301635f7763bf1a9488d4df52d2e",
+      "chars": 695555
+    },
+    {
+      "path": "research/cp111/recovered/cp105/original-tagged-log-02.txt",
+      "git_blob_sha": "dc872fea36c767f6ac5390052a42806cdd2a1117",
+      "chars": 696836
+    },
+    {
+      "path": "research/cp111/recovered/cp105/original-tagged-log-03.txt",
+      "git_blob_sha": "a60e79c09b42b08512cbae0bf8ed4b2c4d2b0df1",
+      "chars": 693691
+    },
+    {
+      "path": "research/cp111/recovered/cp105/original-tagged-log-04.txt",
+      "git_blob_sha": "729607297d7de08c81cb6a66ecc017753bc5bcf5",
+      "chars": 695497
+    },
+    {
+      "path": "research/cp111/recovered/cp105/original-tagged-log-05.txt",
+      "git_blob_sha": "c120a0ba18c891e596230b971ffb504a340ae649",
+      "chars": 697071
+    },
+    {
+      "path": "research/cp111/recovered/cp105/original-tagged-log-06.txt",
+      "git_blob_sha": "479ac6b15e8f3eab194f7db15690f48fcebee20f",
+      "chars": 695189
+    },
+    {
+      "path": "research/cp111/recovered/cp105/original-tagged-log-07.txt",
+      "git_blob_sha": "4e92092aebe79a60431b7f1bee4b4d85b8d4c3ab",
+      "chars": 697473
+    },
+    {
+      "path": "research/cp111/recovered/cp105/original-tagged-log-08.txt",
+      "git_blob_sha": "f82472e58eb21b3c098e71dc9338e00e7d58c6ab",
+      "chars": 695859
+    },
+    {
+      "path": "research/cp111/recovered/cp105/original-tagged-log-09.txt",
+      "git_blob_sha": "ab68bab5f1e3e52cd62a23754f1187601df161d6",
+      "chars": 698568
+    },
+    {
+      "path": "research/cp111/recovered/cp105/original-tagged-log-10.txt",
+      "git_blob_sha": "435d908e637ed68a191efe4b54241c48c1de5a66",
+      "chars": 698203
+    },
+    {
+      "path": "research/cp111/recovered/cp105/original-tagged-log-11.txt",
+      "git_blob_sha": "bb9e9c15930e81ab9902e3e8dbf91f426be6dca9",
+      "chars": 607408
+    }
+  ],
+  "scope": "Original timestamped CP105 tagged lines, no recomputation; noncommercial research only. Untagged CI diagnostics remain at original GitHub log. CWEB Flachs et al. 2020 and JFLEG Napoles et al. 2017, CC BY-NC-SA 4.0, https://github.com/SimonHFL/CWEB and https://github.com/keisks/jfleg. Preserve attribution and license. No production training."
+}

@@ -1,0 +1,74 @@
+{
+  "status": "PARTIAL / NO GO",
+  "canonical_revision": 142,
+  "parent_cp112": "a225d0f95c09f903be158bb1bfbed62a049f4a85",
+  "experiment_head": "b91f68afcf318cb2393a2930cbaee8758b1b7bfa",
+  "runs": [
+    {
+      "run": 47701869501,
+      "job": 146247505463,
+      "name": "experiment (regression)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "run": 47701869501,
+      "job": 146247505802,
+      "name": "experiment (semantic)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "run": 47702509045,
+      "job": 146249527728,
+      "name": "experiment (tatoeba_inference, cp113-tatoeba)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "run": 47702509045,
+      "job": 146249527965,
+      "name": "experiment (semantic_nli, cp113-semantic)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "run": 47702223376,
+      "job": 146248620641,
+      "name": "native (0.5B)",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "run": 47702223376,
+      "job": 146248620906,
+      "name": "native (1.5B)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "run": 47703042273,
+      "job": 146251217752,
+      "name": "decode",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "run": 47703042273,
+      "job": 146251218111,
+      "name": "server",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "archive": {
+    "name": "CP113_Evidence.zip",
+    "sha256": "4a9e7012a30d206b471c716bf45371d8ce558084fb176288321009c3c9617854",
+    "bytes": 570469,
+    "library_id": "libfile_02244ae89e788191b19bd0403042d4da",
+    "original_zip_readback": "8/8 SHA256 and CRC PASS"
+  },
+  "cp112_preservation": "Original neural and Qwen ZIPs independently read back from Library; original T5 adapter absent",
+  "model_weights": "new trained weights not retained: derivative redistribution rights not cleared; no claim of reusable binaries",
+  "evaluation": "no independent human sealed set; no release"
+}

@@ -1,0 +1,50 @@
+name: CP110 external BLiMP grammar-only CPU diagnostic
+on:
+  push:
+    branches: ['research/wolfie-cp110-real-neural-20261206']
+    paths: ['.github/workflows/cp110-blimp.yml']
+permissions:
+  contents: read
+jobs:
+  laya:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - model: convaiinnovations/laya
+            revision: ed6524f5ce8961e6b8dbd25004fa9b8ac8e80ec5
+          - model: convaiinnovations/laya-multilingual
+            revision: d271d5625fc09acfb6e28398584275fdbec9134f
+    env:
+      CUDA_VISIBLE_DEVICES: ''
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      PYTHONHASHSEED: '0'
+      CP110_LAYA_MODEL: ${{ matrix.model }}
+      CP110_LAYA_REV: ${{ matrix.revision }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          getent hosts pypi.org github.com huggingface.co
+          git rev-parse HEAD HEAD^{tree}
+          git init /tmp/laya
+          git -C /tmp/laya remote add origin https://github.com/NandhaKishorM/laya.git
+          git -C /tmp/laya fetch --depth 1 origin a105ae3e720666d8b75907ce2e77576344829718
+          git -C /tmp/laya checkout --detach FETCH_HEAD
+          git init blimp
+          git -C blimp remote add origin https://github.com/alexwarstadt/blimp.git
+          git -C blimp fetch --depth 1 origin 3e56b06fcabca9b30822fc66435fca6b1aa40bb1
+          git -C blimp checkout --detach FETCH_HEAD
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
+          python -m pip install numpy==1.26.4 transformers==4.51.3 safetensors==0.5.3 huggingface_hub==0.30.2 cryptography
+          python -m pip install --no-deps /tmp/laya
+          python research/cp110/blimp_probe.py

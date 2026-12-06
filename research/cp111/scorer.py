@@ -23,7 +23,7 @@ def official(rows,preds,root):
   subprocess.run(['errant_parallel','-orig',str(orig),'-cor',str(h),'-out',str(m)],check=True)
   raw=subprocess.check_output(['errant_compare','-hyp',str(m),'-ref',str(ref)],text=True)
   lines(jh,[p[r['id']] for r in j])
-  gleu=subprocess.check_output([sys.executable,'jfleg/eval/gleu.py','-r',*map(str,refs),'-s',str(src),'--hyp',str(jh),'-n','4','--iter','500'],text=True)
+  gleu=subprocess.check_output([sys.executable,'jfleg/eval/gleu.py','-r',*map(str,refs),'-s',str(src),'--hyp',str(jh),'-n','4'],text=True)
   clean=[r for r in rows if r['clean_proxy']=='all-unchanged'];need=[r for r in rows if r['clean_proxy']=='all-different']
   out[name]=dict(cweb_n=len(c),jfleg_n=len(j),errant=raw,gleu=gleu,clean_proxy_n=len(clean),clean_proxy_changed=sum(p[r['id']]!=r['source'] for r in clean),needed_proxy_n=len(need),coverage=sum(p[r['id']]!=r['source'] for r in rows)/len(rows),m2_sha256=sha(m),gleu_hyp_sha256=sha(jh),semantic='UNVERIFIED')
   log('OFFICIAL',dict(name=name,**out[name]))

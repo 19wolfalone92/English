@@ -37,7 +37,13 @@ def run(root,inp,train,out):
     with torch.inference_mode():z=model.generate(**x,do_sample=False,max_new_tokens=128,**cfg)
     elapsed=time.perf_counter()-st
     # Failed or unfinished generation is retained as source, not hidden.
-    outputs=[tok.decode(y,skip_special_tokens=True).strip() for y in z if int(y[-1])==1 and all(3<=int(t)<32000 for t in y[1:-1] if int(t)!=1 and int(t)!=0)]
+    outputs=[]
+    for y in z.tolist():
+     if not y or y[0]!=0 or 1 not in y[1:]:continue
+     e=y.index(1,1)
+     if any(not 3<=v<32000 for v in y[1:e]) or any(v!=0 for v in y[e+1:]):continue
+     v=tok.decode(y[1:e],skip_special_tokens=True).strip()
+     if v:outputs.append(v)
     outputs=[v for v in outputs if v]
     data['variants'][name]=dict(pool=list(dict.fromkeys(outputs)) or [s],seconds=elapsed,error=None if outputs else 'no valid EOS output')
    write(out,data)

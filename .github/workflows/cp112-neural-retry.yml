@@ -1,0 +1,59 @@
+name: CP112 neural retry — full Git ancestry
+on:
+  push:
+    branches: ['research/wolfie-cp112-data-centric-20261206']
+    paths: ['.github/workflows/cp112-neural-retry.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cp112-neural-retry
+  cancel-in-progress: false
+jobs:
+  neural:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      CUDA_VISIBLE_DEVICES: ''
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      PYTHONHASHSEED: '0'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify resource inventory, original CP111 archive and unchanged protected evaluator
+        run: |
+          set -euo pipefail
+          mkdir -p cp112-output
+          git rev-parse HEAD HEAD^{tree}
+          lscpu
+          free -m
+          df -h "$RUNNER_TEMP"
+          echo '419a5386766e9be25dd850fe5bd2bf4f07b299d2184954395ac99051f1d2fd30  research/cp111/archives/CP111_research_evidence.zip' | sha256sum -c
+          git diff --exit-code 5a11e7467a723b221f13c8025337750f9f0f8a5c HEAD -- research/cp111 research/cp110 research/cp109 research/cp104 app
+          python -m compileall -q research/cp112
+          python -m pip install --require-hashes -r research/cp111/locks/cpu-cp312-linux-x86_64.txt --extra-index-url https://download.pytorch.org/whl/cpu
+          python -m pip check
+          python -m pip freeze > cp112-output/pip-freeze.txt
+      - name: Actual bounded T5 and candidate-aware BERT training
+        run: |
+          set -euo pipefail
+          /usr/bin/time -v -o cp112-output/resource.txt python research/cp112/pilot.py 2>&1 | tee cp112-output/pilot.log
+      - name: Save research-safe outputs only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cp112-neural-evidence
+          path: |
+            cp112-output/*.json
+            cp112-output/*.safetensors
+            cp112-output/*.txt
+            cp112-output/*.log
+          if-no-files-found: warn
+          retention-days: 7

@@ -1,0 +1,79 @@
+{
+  "stage": "CP109_SHADOW_ONLY",
+  "parent": "e2eecc044c4d851fffb57546ecaba72e87d59564",
+  "checkpoint_parent": "wolfie-english-cp108 revision 1",
+  "upstream": {
+    "laya": {
+      "version": "0.5.12",
+      "commit": "a105ae3e720666d8b75907ce2e77576344829718",
+      "model_revision": "ed6524f5ce8961e6b8dbd25004fa9b8ac8e80ec5",
+      "license": "Apache-2.0",
+      "engine": "classic explicit checkpoint; no default Vega"
+    },
+    "autoresearch": {
+      "version": "0.1.0",
+      "commit": "228791fb499afffb54b46200aca536f79142f117",
+      "license": "README MIT; LICENSE absent; methodology only"
+    }
+  },
+  "constraints": [
+    "FEATURE FREEZE",
+    "CONTENT FREEZE",
+    "KV OFF",
+    "NO GO",
+    "no paid resources",
+    "no product integration",
+    "no closed exam access by trainer"
+  ],
+  "evaluation": {
+    "prior_gates": "preserve all prior criteria; no promotion if missing",
+    "calibration": "threshold not set; fit only on lawful separate calibration data before holdout exposure",
+    "corpora": "CP104 922 disclosed rows diagnostic only; independent final absent",
+    "metrics": [
+      "edit precision",
+      "edit recall",
+      "F0.5",
+      "GLEU",
+      "candidate oracle",
+      "semantic harm",
+      "explanation correctness",
+      "coverage",
+      "selective risk",
+      "CEFR strata"
+    ],
+    "arms": [
+      "existing arbiter",
+      "T5",
+      "BERT",
+      "classic Laya",
+      "fine-tuned Laya",
+      "T5+BERT+Laya"
+    ],
+    "experiment_required": [
+      "id",
+      "parent checkpoint",
+      "hypothesis",
+      "config digest",
+      "seed",
+      "data digest",
+      "compute allowance",
+      "time limit",
+      "independent metric result",
+      "baseline",
+      "keep/discard"
+    ],
+    "admission": "HOLD; no independent labels, no verified model bytes, no qualified runtime or GPU; no numerical threshold from disclosed data"
+  },
+  "local_tests": {
+    "scope": "mock backend only",
+    "pass": 14,
+    "fail": 0,
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "cuda_devices": 0,
+    "sha256": {
+      "arbiter.py": "2bfaf0148877b1b1ce3bd06f8e574e1ae19548817932629285df460a54711d1e",
+      "test_arbiter.py": "8fc57e49e72434904e13aa4c0d6e40a3283f9cc70d4cacf35e778c7a4741c650"
+    }
+  }
+}

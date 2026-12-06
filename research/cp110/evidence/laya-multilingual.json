@@ -1,0 +1,2164 @@
+{
+  "run": 47672786108,
+  "job": 146155555175,
+  "scope": "laya-multilingual",
+  "tags": {
+    "CP110_MODEL": [
+      {
+        "cuda": 0,
+        "files": {
+          "encoder/config.json": "83f6916d13ef0f556ac461f28308dc2bffa7ebeadee8ec9e2db5812020ea5bb4",
+          "model.safetensors": "9d628fd971b700382ac6f65920a86f149777b2e748e0c955fb3b19695aa8f204",
+          "rl_agent_config.json": "25061739243b617ad88d1219ba6f8a9c86c5881ca28df024fa2d9b3b2fcc30c6",
+          "tokenizer/tokenizer.json": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f",
+          "tokenizer/tokenizer_config.json": "424b69444bf7b5809dc2cd2e36d0bd71b8055124dd24274d6db3c655d38205e7"
+        },
+        "revision": "d271d5625fc09acfb6e28398584275fdbec9134f",
+        "scope": "classic convaiinnovations/laya-multilingual",
+        "torch": "2.6.0+cpu"
+      }
+    ],
+    "CP110_GOVERNOR": [
+      {
+        "admitted": false,
+        "reason": "INDEPENDENT_EVALUATOR_NOT_ADMITTED",
+        "scope": "independent evaluator not qualified; shadow diagnostic only, no promotion"
+      }
+    ],
+    "CP110_LAYA_ROW": [
+      {
+        "gold": "accept",
+        "id": 0,
+        "outputs": [
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8375,
+                "choice": "yes",
+                "confidence": 0.5598,
+                "probabilities": {
+                  "no": 0.0108,
+                  "unclear": 0.1517,
+                  "yes": 0.8375
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.4016,
+                "choice": "unclear",
+                "confidence": 0.0362,
+                "probabilities": {
+                  "no": 0.2059,
+                  "unclear": 0.4016,
+                  "yes": 0.3925
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8478,
+                "choice": "yes",
+                "confidence": 0.5506,
+                "probabilities": {
+                  "no": 0.0245,
+                  "unclear": 0.1276,
+                  "yes": 0.8478
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8747,
+                "choice": "yes",
+                "confidence": 0.6176,
+                "probabilities": {
+                  "no": 0.0134,
+                  "unclear": 0.1119,
+                  "yes": 0.8747
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.4716,
+                "choice": "unclear",
+                "confidence": 0.1852,
+                "probabilities": {
+                  "no": 0.0684,
+                  "unclear": 0.4716,
+                  "yes": 0.46
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.6354875050000004,
+            "usage": {
+              "input_tokens": 378,
+              "output_tokens": 0,
+              "state_tokens": 39,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8155,
+                "choice": "yes",
+                "confidence": 0.5234,
+                "probabilities": {
+                  "no": 0.0124,
+                  "unclear": 0.1721,
+                  "yes": 0.8155
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.4343,
+                "choice": "unclear",
+                "confidence": 0.0299,
+                "probabilities": {
+                  "no": 0.2275,
+                  "unclear": 0.4343,
+                  "yes": 0.3382
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8329,
+                "choice": "yes",
+                "confidence": 0.5214,
+                "probabilities": {
+                  "no": 0.0273,
+                  "unclear": 0.1398,
+                  "yes": 0.8329
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8745,
+                "choice": "yes",
+                "confidence": 0.6179,
+                "probabilities": {
+                  "no": 0.0132,
+                  "unclear": 0.1123,
+                  "yes": 0.8745
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6176,
+                "choice": "unclear",
+                "confidence": 0.2457,
+                "probabilities": {
+                  "no": 0.0584,
+                  "unclear": 0.6176,
+                  "yes": 0.3239
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.6246156859999985,
+            "usage": {
+              "input_tokens": 378,
+              "output_tokens": 0,
+              "state_tokens": 39,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "prediction": "unclear",
+        "stable": true
+      },
+      {
+        "gold": "reject",
+        "id": 1,
+        "outputs": [
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9825,
+                "choice": "yes",
+                "confidence": 0.9098,
+                "probabilities": {
+                  "no": 0.0059,
+                  "unclear": 0.0115,
+                  "yes": 0.9825
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6111,
+                "choice": "no",
+                "confidence": 0.2869,
+                "probabilities": {
+                  "no": 0.6111,
+                  "unclear": 0.034,
+                  "yes": 0.3549
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9497,
+                "choice": "yes",
+                "confidence": 0.7871,
+                "probabilities": {
+                  "no": 0.0217,
+                  "unclear": 0.0286,
+                  "yes": 0.9497
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9664,
+                "choice": "yes",
+                "confidence": 0.845,
+                "probabilities": {
+                  "no": 0.0171,
+                  "unclear": 0.0165,
+                  "yes": 0.9664
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.82,
+                "choice": "yes",
+                "confidence": 0.4804,
+                "probabilities": {
+                  "no": 0.1367,
+                  "unclear": 0.0433,
+                  "yes": 0.82
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5845127200000064,
+            "usage": {
+              "input_tokens": 348,
+              "output_tokens": 0,
+              "state_tokens": 33,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.984,
+                "choice": "yes",
+                "confidence": 0.9156,
+                "probabilities": {
+                  "no": 0.0065,
+                  "unclear": 0.0095,
+                  "yes": 0.984
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6148,
+                "choice": "yes",
+                "confidence": 0.2753,
+                "probabilities": {
+                  "no": 0.3447,
+                  "unclear": 0.0405,
+                  "yes": 0.6148
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9388,
+                "choice": "yes",
+                "confidence": 0.752,
+                "probabilities": {
+                  "no": 0.0292,
+                  "unclear": 0.032,
+                  "yes": 0.9388
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9718,
+                "choice": "yes",
+                "confidence": 0.866,
+                "probabilities": {
+                  "no": 0.0172,
+                  "unclear": 0.011,
+                  "yes": 0.9718
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8781,
+                "choice": "yes",
+                "confidence": 0.6082,
+                "probabilities": {
+                  "no": 0.0983,
+                  "unclear": 0.0235,
+                  "yes": 0.8781
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5939406560000009,
+            "usage": {
+              "input_tokens": 348,
+              "output_tokens": 0,
+              "state_tokens": 33,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "prediction": "reject",
+        "stable": false
+      },
+      {
+        "gold": "reject",
+        "id": 2,
+        "outputs": [
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9823,
+                "choice": "no",
+                "confidence": 0.9131,
+                "probabilities": {
+                  "no": 0.9823,
+                  "unclear": 0.0021,
+                  "yes": 0.0157
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8953,
+                "choice": "no",
+                "confidence": 0.6302,
+                "probabilities": {
+                  "no": 0.8953,
+                  "unclear": 0.0436,
+                  "yes": 0.0611
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5904,
+                "choice": "no",
+                "confidence": 0.222,
+                "probabilities": {
+                  "no": 0.5904,
+                  "unclear": 0.0643,
+                  "yes": 0.3453
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9768,
+                "choice": "no",
+                "confidence": 0.8943,
+                "probabilities": {
+                  "no": 0.9768,
+                  "unclear": 0.0016,
+                  "yes": 0.0216
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7972,
+                "choice": "no",
+                "confidence": 0.5039,
+                "probabilities": {
+                  "no": 0.7972,
+                  "unclear": 0.0103,
+                  "yes": 0.1924
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5698296900000059,
+            "usage": {
+              "input_tokens": 338,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9836,
+                "choice": "no",
+                "confidence": 0.9178,
+                "probabilities": {
+                  "no": 0.9836,
+                  "unclear": 0.0024,
+                  "yes": 0.014
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8787,
+                "choice": "no",
+                "confidence": 0.5916,
+                "probabilities": {
+                  "no": 0.8787,
+                  "unclear": 0.0434,
+                  "yes": 0.0779
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5651,
+                "choice": "no",
+                "confidence": 0.213,
+                "probabilities": {
+                  "no": 0.5651,
+                  "unclear": 0.063,
+                  "yes": 0.3719
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.982,
+                "choice": "no",
+                "confidence": 0.9139,
+                "probabilities": {
+                  "no": 0.982,
+                  "unclear": 0.0012,
+                  "yes": 0.0169
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7818,
+                "choice": "no",
+                "confidence": 0.4643,
+                "probabilities": {
+                  "no": 0.7818,
+                  "unclear": 0.0187,
+                  "yes": 0.1995
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5620228419999904,
+            "usage": {
+              "input_tokens": 338,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "prediction": "reject",
+        "stable": true
+      },
+      {
+        "gold": "reject",
+        "id": 3,
+        "outputs": [
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8893,
+                "choice": "yes",
+                "confidence": 0.6434,
+                "probabilities": {
+                  "no": 0.0957,
+                  "unclear": 0.015,
+                  "yes": 0.8893
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5371,
+                "choice": "no",
+                "confidence": 0.2898,
+                "probabilities": {
+                  "no": 0.5371,
+                  "unclear": 0.0224,
+                  "yes": 0.4405
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.908,
+                "choice": "yes",
+                "confidence": 0.6912,
+                "probabilities": {
+                  "no": 0.0818,
+                  "unclear": 0.0102,
+                  "yes": 0.908
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8128,
+                "choice": "yes",
+                "confidence": 0.519,
+                "probabilities": {
+                  "no": 0.1745,
+                  "unclear": 0.0127,
+                  "yes": 0.8128
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6933,
+                "choice": "yes",
+                "confidence": 0.3288,
+                "probabilities": {
+                  "no": 0.2655,
+                  "unclear": 0.0412,
+                  "yes": 0.6933
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5843689040000015,
+            "usage": {
+              "input_tokens": 338,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8415,
+                "choice": "yes",
+                "confidence": 0.5492,
+                "probabilities": {
+                  "no": 0.1396,
+                  "unclear": 0.0189,
+                  "yes": 0.8415
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5585,
+                "choice": "yes",
+                "confidence": 0.2605,
+                "probabilities": {
+                  "no": 0.4049,
+                  "unclear": 0.0366,
+                  "yes": 0.5585
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.916,
+                "choice": "yes",
+                "confidence": 0.7037,
+                "probabilities": {
+                  "no": 0.0705,
+                  "unclear": 0.0135,
+                  "yes": 0.916
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7899,
+                "choice": "yes",
+                "confidence": 0.487,
+                "probabilities": {
+                  "no": 0.1969,
+                  "unclear": 0.0132,
+                  "yes": 0.7899
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6886,
+                "choice": "yes",
+                "confidence": 0.2845,
+                "probabilities": {
+                  "no": 0.2415,
+                  "unclear": 0.0699,
+                  "yes": 0.6886
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5704894219999943,
+            "usage": {
+              "input_tokens": 338,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "prediction": "reject",
+        "stable": false
+      },
+      {
+        "gold": "reject",
+        "id": 4,
+        "outputs": [
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9779,
+                "choice": "yes",
+                "confidence": 0.8898,
+                "probabilities": {
+                  "no": 0.0095,
+                  "unclear": 0.0126,
+                  "yes": 0.9779
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7392,
+                "choice": "no",
+                "confidence": 0.4169,
+                "probabilities": {
+                  "no": 0.7392,
+                  "unclear": 0.0184,
+                  "yes": 0.2424
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6791,
+                "choice": "yes",
+                "confidence": 0.2813,
+                "probabilities": {
+                  "no": 0.2556,
+                  "unclear": 0.0653,
+                  "yes": 0.6791
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9394,
+                "choice": "yes",
+                "confidence": 0.7547,
+                "probabilities": {
+                  "no": 0.0359,
+                  "unclear": 0.0247,
+                  "yes": 0.9394
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9359,
+                "choice": "yes",
+                "confidence": 0.7511,
+                "probabilities": {
+                  "no": 0.0488,
+                  "unclear": 0.0153,
+                  "yes": 0.9359
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5932923789999904,
+            "usage": {
+              "input_tokens": 348,
+              "output_tokens": 0,
+              "state_tokens": 33,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9802,
+                "choice": "yes",
+                "confidence": 0.899,
+                "probabilities": {
+                  "no": 0.0115,
+                  "unclear": 0.0083,
+                  "yes": 0.9802
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6821,
+                "choice": "no",
+                "confidence": 0.3605,
+                "probabilities": {
+                  "no": 0.6821,
+                  "unclear": 0.021,
+                  "yes": 0.2969
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6374,
+                "choice": "yes",
+                "confidence": 0.2862,
+                "probabilities": {
+                  "no": 0.321,
+                  "unclear": 0.0416,
+                  "yes": 0.6374
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9501,
+                "choice": "yes",
+                "confidence": 0.793,
+                "probabilities": {
+                  "no": 0.0366,
+                  "unclear": 0.0134,
+                  "yes": 0.9501
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.953,
+                "choice": "yes",
+                "confidence": 0.804,
+                "probabilities": {
+                  "no": 0.0358,
+                  "unclear": 0.0112,
+                  "yes": 0.953
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5889804299999923,
+            "usage": {
+              "input_tokens": 348,
+              "output_tokens": 0,
+              "state_tokens": 33,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "prediction": "reject",
+        "stable": true
+      },
+      {
+        "gold": "accept",
+        "id": 5,
+        "outputs": [
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7323,
+                "choice": "yes",
+                "confidence": 0.3604,
+                "probabilities": {
+                  "no": 0.0453,
+                  "unclear": 0.2224,
+                  "yes": 0.7323
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.71,
+                "choice": "no",
+                "confidence": 0.2699,
+                "probabilities": {
+                  "no": 0.71,
+                  "unclear": 0.1333,
+                  "yes": 0.1567
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.4156,
+                "choice": "yes",
+                "confidence": 0.0147,
+                "probabilities": {
+                  "no": 0.3129,
+                  "unclear": 0.2715,
+                  "yes": 0.4156
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6803,
+                "choice": "yes",
+                "confidence": 0.2747,
+                "probabilities": {
+                  "no": 0.0717,
+                  "unclear": 0.248,
+                  "yes": 0.6803
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6462,
+                "choice": "yes",
+                "confidence": 0.1877,
+                "probabilities": {
+                  "no": 0.198,
+                  "unclear": 0.1558,
+                  "yes": 0.6462
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5861032100000045,
+            "usage": {
+              "input_tokens": 343,
+              "output_tokens": 0,
+              "state_tokens": 32,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7824,
+                "choice": "yes",
+                "confidence": 0.4073,
+                "probabilities": {
+                  "no": 0.059,
+                  "unclear": 0.1586,
+                  "yes": 0.7824
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6308,
+                "choice": "no",
+                "confidence": 0.1704,
+                "probabilities": {
+                  "no": 0.6308,
+                  "unclear": 0.1608,
+                  "yes": 0.2084
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.402,
+                "choice": "yes",
+                "confidence": 0.0101,
+                "probabilities": {
+                  "no": 0.314,
+                  "unclear": 0.284,
+                  "yes": 0.402
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7078,
+                "choice": "yes",
+                "confidence": 0.2975,
+                "probabilities": {
+                  "no": 0.0762,
+                  "unclear": 0.2161,
+                  "yes": 0.7078
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6107,
+                "choice": "yes",
+                "confidence": 0.159,
+                "probabilities": {
+                  "no": 0.2473,
+                  "unclear": 0.142,
+                  "yes": 0.6107
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5808729790000058,
+            "usage": {
+              "input_tokens": 343,
+              "output_tokens": 0,
+              "state_tokens": 32,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "prediction": "reject",
+        "stable": true
+      },
+      {
+        "gold": "reject",
+        "id": 6,
+        "outputs": [
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8743,
+                "choice": "yes",
+                "confidence": 0.5776,
+                "probabilities": {
+                  "no": 0.0719,
+                  "unclear": 0.0538,
+                  "yes": 0.8743
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7157,
+                "choice": "yes",
+                "confidence": 0.2819,
+                "probabilities": {
+                  "no": 0.1691,
+                  "unclear": 0.1152,
+                  "yes": 0.7157
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5692,
+                "choice": "yes",
+                "confidence": 0.1073,
+                "probabilities": {
+                  "no": 0.1976,
+                  "unclear": 0.2332,
+                  "yes": 0.5692
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6225,
+                "choice": "yes",
+                "confidence": 0.1768,
+                "probabilities": {
+                  "no": 0.2498,
+                  "unclear": 0.1276,
+                  "yes": 0.6225
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5292,
+                "choice": "yes",
+                "confidence": 0.1314,
+                "probabilities": {
+                  "no": 0.3549,
+                  "unclear": 0.116,
+                  "yes": 0.5292
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5839835679999936,
+            "usage": {
+              "input_tokens": 348,
+              "output_tokens": 0,
+              "state_tokens": 33,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8696,
+                "choice": "yes",
+                "confidence": 0.5713,
+                "probabilities": {
+                  "no": 0.0855,
+                  "unclear": 0.0449,
+                  "yes": 0.8696
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7008,
+                "choice": "yes",
+                "confidence": 0.258,
+                "probabilities": {
+                  "no": 0.1689,
+                  "unclear": 0.1303,
+                  "yes": 0.7008
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5216,
+                "choice": "yes",
+                "confidence": 0.0683,
+                "probabilities": {
+                  "no": 0.2324,
+                  "unclear": 0.246,
+                  "yes": 0.5216
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6352,
+                "choice": "yes",
+                "confidence": 0.2132,
+                "probabilities": {
+                  "no": 0.2708,
+                  "unclear": 0.094,
+                  "yes": 0.6352
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6229,
+                "choice": "yes",
+                "confidence": 0.1957,
+                "probabilities": {
+                  "no": 0.2743,
+                  "unclear": 0.1029,
+                  "yes": 0.6229
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5862517599999961,
+            "usage": {
+              "input_tokens": 348,
+              "output_tokens": 0,
+              "state_tokens": 33,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "prediction": "accept",
+        "stable": true
+      },
+      {
+        "gold": "accept",
+        "id": 7,
+        "outputs": [
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9642,
+                "choice": "yes",
+                "confidence": 0.8459,
+                "probabilities": {
+                  "no": 0.0053,
+                  "unclear": 0.0305,
+                  "yes": 0.9642
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7998,
+                "choice": "yes",
+                "confidence": 0.4459,
+                "probabilities": {
+                  "no": 0.0461,
+                  "unclear": 0.1541,
+                  "yes": 0.7998
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9312,
+                "choice": "yes",
+                "confidence": 0.7331,
+                "probabilities": {
+                  "no": 0.0213,
+                  "unclear": 0.0475,
+                  "yes": 0.9312
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9523,
+                "choice": "yes",
+                "confidence": 0.8059,
+                "probabilities": {
+                  "no": 0.0079,
+                  "unclear": 0.0399,
+                  "yes": 0.9523
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9754,
+                "choice": "yes",
+                "confidence": 0.8834,
+                "probabilities": {
+                  "no": 0.0052,
+                  "unclear": 0.0194,
+                  "yes": 0.9754
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5935402779999919,
+            "usage": {
+              "input_tokens": 348,
+              "output_tokens": 0,
+              "state_tokens": 33,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9713,
+                "choice": "yes",
+                "confidence": 0.8675,
+                "probabilities": {
+                  "no": 0.0064,
+                  "unclear": 0.0223,
+                  "yes": 0.9713
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8056,
+                "choice": "yes",
+                "confidence": 0.4391,
+                "probabilities": {
+                  "no": 0.0648,
+                  "unclear": 0.1296,
+                  "yes": 0.8056
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9148,
+                "choice": "yes",
+                "confidence": 0.6811,
+                "probabilities": {
+                  "no": 0.0419,
+                  "unclear": 0.0433,
+                  "yes": 0.9148
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9746,
+                "choice": "yes",
+                "confidence": 0.8776,
+                "probabilities": {
+                  "no": 0.0084,
+                  "unclear": 0.017,
+                  "yes": 0.9746
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.98,
+                "choice": "yes",
+                "confidence": 0.9011,
+                "probabilities": {
+                  "no": 0.0044,
+                  "unclear": 0.0156,
+                  "yes": 0.98
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.6049405090000022,
+            "usage": {
+              "input_tokens": 348,
+              "output_tokens": 0,
+              "state_tokens": 33,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "prediction": "accept",
+        "stable": true
+      },
+      {
+        "gold": "reject",
+        "id": 8,
+        "outputs": [
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.4418,
+                "choice": "no",
+                "confidence": 0.0369,
+                "probabilities": {
+                  "no": 0.4418,
+                  "unclear": 0.2143,
+                  "yes": 0.3439
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5893,
+                "choice": "no",
+                "confidence": 0.1624,
+                "probabilities": {
+                  "no": 0.5893,
+                  "unclear": 0.2962,
+                  "yes": 0.1145
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.4311,
+                "choice": "no",
+                "confidence": 0.0225,
+                "probabilities": {
+                  "no": 0.4311,
+                  "unclear": 0.3184,
+                  "yes": 0.2505
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5176,
+                "choice": "yes",
+                "confidence": 0.1025,
+                "probabilities": {
+                  "no": 0.1433,
+                  "unclear": 0.3391,
+                  "yes": 0.5176
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6186,
+                "choice": "no",
+                "confidence": 0.158,
+                "probabilities": {
+                  "no": 0.6186,
+                  "unclear": 0.1627,
+                  "yes": 0.2188
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.6057619700000032,
+            "usage": {
+              "input_tokens": 353,
+              "output_tokens": 0,
+              "state_tokens": 34,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5499,
+                "choice": "no",
+                "confidence": 0.0946,
+                "probabilities": {
+                  "no": 0.5499,
+                  "unclear": 0.1901,
+                  "yes": 0.26
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6512,
+                "choice": "no",
+                "confidence": 0.2291,
+                "probabilities": {
+                  "no": 0.6512,
+                  "unclear": 0.2577,
+                  "yes": 0.0911
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.4653,
+                "choice": "no",
+                "confidence": 0.0594,
+                "probabilities": {
+                  "no": 0.4653,
+                  "unclear": 0.3532,
+                  "yes": 0.1815
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6027,
+                "choice": "yes",
+                "confidence": 0.1497,
+                "probabilities": {
+                  "no": 0.2495,
+                  "unclear": 0.1478,
+                  "yes": 0.6027
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6403,
+                "choice": "no",
+                "confidence": 0.2046,
+                "probabilities": {
+                  "no": 0.6403,
+                  "unclear": 0.109,
+                  "yes": 0.2506
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.6064078330000058,
+            "usage": {
+              "input_tokens": 353,
+              "output_tokens": 0,
+              "state_tokens": 34,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "prediction": "reject",
+        "stable": true
+      },
+      {
+        "gold": "accept",
+        "id": 9,
+        "outputs": [
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9082,
+                "choice": "yes",
+                "confidence": 0.6632,
+                "probabilities": {
+                  "no": 0.0487,
+                  "unclear": 0.043,
+                  "yes": 0.9082
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7285,
+                "choice": "yes",
+                "confidence": 0.2995,
+                "probabilities": {
+                  "no": 0.157,
+                  "unclear": 0.1145,
+                  "yes": 0.7285
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6959,
+                "choice": "yes",
+                "confidence": 0.2516,
+                "probabilities": {
+                  "no": 0.1728,
+                  "unclear": 0.1312,
+                  "yes": 0.6959
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8072,
+                "choice": "yes",
+                "confidence": 0.4321,
+                "probabilities": {
+                  "no": 0.0987,
+                  "unclear": 0.0942,
+                  "yes": 0.8072
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8402,
+                "choice": "yes",
+                "confidence": 0.5103,
+                "probabilities": {
+                  "no": 0.1106,
+                  "unclear": 0.0492,
+                  "yes": 0.8402
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.578755208000004,
+            "usage": {
+              "input_tokens": 343,
+              "output_tokens": 0,
+              "state_tokens": 32,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.9005,
+                "choice": "yes",
+                "confidence": 0.6427,
+                "probabilities": {
+                  "no": 0.0543,
+                  "unclear": 0.0452,
+                  "yes": 0.9005
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.726,
+                "choice": "yes",
+                "confidence": 0.2932,
+                "probabilities": {
+                  "no": 0.1282,
+                  "unclear": 0.1458,
+                  "yes": 0.726
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.654,
+                "choice": "yes",
+                "confidence": 0.199,
+                "probabilities": {
+                  "no": 0.2013,
+                  "unclear": 0.1446,
+                  "yes": 0.654
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8446,
+                "choice": "yes",
+                "confidence": 0.5089,
+                "probabilities": {
+                  "no": 0.0816,
+                  "unclear": 0.0738,
+                  "yes": 0.8446
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.8155,
+                "choice": "yes",
+                "confidence": 0.456,
+                "probabilities": {
+                  "no": 0.1198,
+                  "unclear": 0.0647,
+                  "yes": 0.8155
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5786478269999975,
+            "usage": {
+              "input_tokens": 343,
+              "output_tokens": 0,
+              "state_tokens": 32,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "prediction": "accept",
+        "stable": true
+      },
+      {
+        "gold": "reject",
+        "id": 10,
+        "outputs": [
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.4565,
+                "choice": "no",
+                "confidence": 0.0835,
+                "probabilities": {
+                  "no": 0.4565,
+                  "unclear": 0.3962,
+                  "yes": 0.1472
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7317,
+                "choice": "no",
+                "confidence": 0.3771,
+                "probabilities": {
+                  "no": 0.7317,
+                  "unclear": 0.2338,
+                  "yes": 0.0344
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5354,
+                "choice": "no",
+                "confidence": 0.1784,
+                "probabilities": {
+                  "no": 0.5354,
+                  "unclear": 0.3855,
+                  "yes": 0.0791
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7652,
+                "choice": "no",
+                "confidence": 0.4037,
+                "probabilities": {
+                  "no": 0.7652,
+                  "unclear": 0.0419,
+                  "yes": 0.1929
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7018,
+                "choice": "no",
+                "confidence": 0.2589,
+                "probabilities": {
+                  "no": 0.7018,
+                  "unclear": 0.1654,
+                  "yes": 0.1328
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.6140883799999983,
+            "usage": {
+              "input_tokens": 343,
+              "output_tokens": 0,
+              "state_tokens": 32,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5557,
+                "choice": "unclear",
+                "confidence": 0.1109,
+                "probabilities": {
+                  "no": 0.2852,
+                  "unclear": 0.5557,
+                  "yes": 0.1592
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5957,
+                "choice": "no",
+                "confidence": 0.2374,
+                "probabilities": {
+                  "no": 0.5957,
+                  "unclear": 0.348,
+                  "yes": 0.0563
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5377,
+                "choice": "unclear",
+                "confidence": 0.1615,
+                "probabilities": {
+                  "no": 0.3702,
+                  "unclear": 0.5377,
+                  "yes": 0.0921
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.7164,
+                "choice": "no",
+                "confidence": 0.3465,
+                "probabilities": {
+                  "no": 0.7164,
+                  "unclear": 0.0436,
+                  "yes": 0.24
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.469,
+                "choice": "no",
+                "confidence": 0.0827,
+                "probabilities": {
+                  "no": 0.469,
+                  "unclear": 0.3805,
+                  "yes": 0.1504
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.5802167440000119,
+            "usage": {
+              "input_tokens": 343,
+              "output_tokens": 0,
+              "state_tokens": 32,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "prediction": "reject",
+        "stable": false
+      },
+      {
+        "gold": "unclear",
+        "id": 11,
+        "outputs": [
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5029,
+                "choice": "unclear",
+                "confidence": 0.1413,
+                "probabilities": {
+                  "no": 0.1005,
+                  "unclear": 0.5029,
+                  "yes": 0.3966
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5019,
+                "choice": "unclear",
+                "confidence": 0.2664,
+                "probabilities": {
+                  "no": 0.0298,
+                  "unclear": 0.5019,
+                  "yes": 0.4683
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5831,
+                "choice": "unclear",
+                "confidence": 0.2276,
+                "probabilities": {
+                  "no": 0.0587,
+                  "unclear": 0.5831,
+                  "yes": 0.3582
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.4972,
+                "choice": "unclear",
+                "confidence": 0.1774,
+                "probabilities": {
+                  "no": 0.0743,
+                  "unclear": 0.4972,
+                  "yes": 0.4284
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.4172,
+                "choice": "unclear",
+                "confidence": 0.0563,
+                "probabilities": {
+                  "no": 0.1765,
+                  "unclear": 0.4172,
+                  "yes": 0.4063
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.6247706219999998,
+            "usage": {
+              "input_tokens": 378,
+              "output_tokens": 0,
+              "state_tokens": 39,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answers": {
+              "correct": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.4174,
+                "choice": "yes",
+                "confidence": 0.0512,
+                "probabilities": {
+                  "no": 0.1834,
+                  "unclear": 0.3992,
+                  "yes": 0.4174
+                },
+                "type": "choice"
+              },
+              "error": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.612,
+                "choice": "unclear",
+                "confidence": 0.2671,
+                "probabilities": {
+                  "no": 0.0441,
+                  "unclear": 0.612,
+                  "yes": 0.3439
+                },
+                "type": "choice"
+              },
+              "explanation": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.6347,
+                "choice": "unclear",
+                "confidence": 0.2405,
+                "probabilities": {
+                  "no": 0.0697,
+                  "unclear": 0.6347,
+                  "yes": 0.2956
+                },
+                "type": "choice"
+              },
+              "meaning": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5859,
+                "choice": "unclear",
+                "confidence": 0.1963,
+                "probabilities": {
+                  "no": 0.081,
+                  "unclear": 0.5859,
+                  "yes": 0.3331
+                },
+                "type": "choice"
+              },
+              "necessary": {
+                "action": {
+                  "act_probability": 1
+                },
+                "answer_confidence": 0.5717,
+                "choice": "unclear",
+                "confidence": 0.1226,
+                "probabilities": {
+                  "no": 0.1565,
+                  "unclear": 0.5717,
+                  "yes": 0.2717
+                },
+                "type": "choice"
+              }
+            },
+            "seconds": 0.6176470399999943,
+            "usage": {
+              "input_tokens": 378,
+              "output_tokens": 0,
+              "state_tokens": 39,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "prediction": "unclear",
+        "stable": false
+      }
+    ],
+    "CP110_LAYA_SUMMARY": [
+      {
+        "calls": 24,
+        "correct": 9,
+        "n": 12,
+        "peak_rss_kib": 2456728,
+        "scope": "authored disclosed diagnostics; no calibrated or expert-final metrics",
+        "stable": 8
+      }
+    ]
+  },
+  "dependency_lines": [
+    "2026-12-06T16:24:42.6871641Z certifi==2026.11.20",
+    "2026-12-06T16:24:42.6872167Z cffi==2.1.1",
+    "2026-12-06T16:24:42.6872564Z charset-normalizer==3.5.3",
+    "2026-12-06T16:24:42.6872933Z cryptography==51.0.1",
+    "2026-12-06T16:24:42.6873260Z filelock==4.2.4",
+    "2026-12-06T16:24:42.6873544Z fsspec==2026.9.0",
+    "2026-12-06T16:24:42.6873870Z huggingface-hub==0.30.2",
+    "2026-12-06T16:24:42.6874183Z idna==3.21",
+    "2026-12-06T16:24:42.6874463Z Jinja2==3.1.6",
+    "2026-12-06T16:24:42.6875066Z MarkupSafe==3.0.3",
+    "2026-12-06T16:24:42.6875354Z mpmath==1.3.0",
+    "2026-12-06T16:24:42.6875618Z networkx==3.7",
+    "2026-12-06T16:24:42.6875879Z numpy==1.26.4",
+    "2026-12-06T16:24:42.6876148Z packaging==26.4",
+    "2026-12-06T16:24:42.6876439Z pycparser==3.12",
+    "2026-12-06T16:24:42.6876717Z PyYAML==6.0.4",
+    "2026-12-06T16:24:42.6876981Z regex==2026.12.2",
+    "2026-12-06T16:24:42.6877256Z requests==2.34.2",
+    "2026-12-06T16:24:42.6877538Z safetensors==0.5.3",
+    "2026-12-06T16:24:42.6877828Z setuptools==78.1.0",
+    "2026-12-06T16:24:42.6878108Z sympy==1.13.1",
+    "2026-12-06T16:24:42.6878374Z tokenizers==0.21.4",
+    "2026-12-06T16:24:42.6878654Z torch==2.6.0+cpu",
+    "2026-12-06T16:24:42.6878929Z tqdm==4.70.1",
+    "2026-12-06T16:24:42.6879206Z transformers==4.51.3",
+    "2026-12-06T16:24:42.6879525Z typing_extensions==4.16.0",
+    "2026-12-06T16:24:42.6879851Z urllib3==2.8.0"
+  ],
+  "latency": {
+    "min": 0.5620228419999904,
+    "max": 0.6354875050000004,
+    "p50": 0.5876160949999942,
+    "p95": 0.6247706219999998
+  }
+}

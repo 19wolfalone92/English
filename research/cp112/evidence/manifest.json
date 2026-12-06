@@ -1,0 +1,51 @@
+{
+  "status": "PARTIAL_REJECTED_NO_GO",
+  "parent_cp111": "5a11e7467a723b221f13c8025337750f9f0f8a5c",
+  "compute_head": "6eb72ffa377c35a6cd6dc6caad715229e13a8164",
+  "compute_tree": "a0191d1115037e7ba961eb330ef1b6c7e6c2380d",
+  "pr": 9,
+  "runs": {
+    "initial": 47699499477,
+    "neural_retry": 47699629118,
+    "qwen_job": 146240062440,
+    "neural_job": 146240461781,
+    "initial_neural_job": 146240061827
+  },
+  "artifacts": [
+    {
+      "id": 16008289152,
+      "name": "cp112-qwen-evidence",
+      "bytes": 17609,
+      "sha256": "6d422861d2b988de1911a3b9fd0c9b37365d73b3d64bf47122bc3efaade32f83"
+    },
+    {
+      "id": 16008706248,
+      "name": "cp112-neural-evidence",
+      "bytes": 229613,
+      "sha256": "5e3db54452e2e6e6c6f5595d63a1e5557fd98d32854e29df70185b6dee7f2104"
+    }
+  ],
+  "artifact_zip_hashes_verified_locally": true,
+  "zip_integrity": "PASS",
+  "bert_weights_sha256": "351de5a4ba80150c2e32e8844787f224e050e3691893e09e256ebac305e0bc3b",
+  "bert_weights_hash_verified_locally": true,
+  "t5_adapter_sha256": "8970549992e4d73ef1318827c396e0ec1eb2ddfa9bd8f66cf9bb5d4baea6f08f",
+  "t5_adapter": "not redistributed; runner ephemeral, rights unresolved",
+  "calibration": {
+    "grid": 108,
+    "nonzero_coverage": 4,
+    "selected": null,
+    "max_f05_lower": 0.2777777777777778,
+    "configurations_recall_ge_035": 0,
+    "configurations_precision_ge_060": 0,
+    "configurations_semantic_ge_099": 0
+  },
+  "qwen": {
+    "runtime": "PASS",
+    "pedagogy_diagnostic": "FAIL",
+    "independent": "UNVERIFIED"
+  },
+  "official_regression": "NOT RUN",
+  "release": "NO GO",
+  "scope": "Original CI-tagged records retained verbatim; full logs and artifact archives in linked Actions runs. No restricted learner data."
+}

@@ -1,0 +1,485 @@
+{
+  "adapted": {
+    "CALIBRATION": {
+      "adapted_beam": {
+        "changed": 3,
+        "clean": 10,
+        "clean_false_rate": 0.2,
+        "coverage": 0.15,
+        "f05_lower": 0,
+        "fn": 10,
+        "fp_conservative": 3,
+        "known_harmful": 0,
+        "n": 20,
+        "needed": 10,
+        "precision_lower": 0,
+        "recall_lower": 0,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0,
+        "tp": 0,
+        "unknown_changed": 3
+      },
+      "adapted_greedy": {
+        "changed": 9,
+        "clean": 10,
+        "clean_false_rate": 0,
+        "coverage": 0.45,
+        "f05_lower": 0.8695652173913043,
+        "fn": 2,
+        "fp_conservative": 1,
+        "known_harmful": 0,
+        "n": 20,
+        "needed": 10,
+        "precision_lower": 0.8888888888888888,
+        "recall_lower": 0.8,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0.8888888888888888,
+        "tp": 8,
+        "unknown_changed": 1
+      }
+    },
+    "DEVELOPMENT": {
+      "adapted_beam": {
+        "changed": 2,
+        "clean": 10,
+        "clean_false_rate": 0.1,
+        "coverage": 0.1,
+        "f05_lower": 0.2777777777777778,
+        "fn": 9,
+        "fp_conservative": 1,
+        "known_harmful": 0,
+        "n": 20,
+        "needed": 10,
+        "precision_lower": 0.5,
+        "recall_lower": 0.1,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0.5,
+        "tp": 1,
+        "unknown_changed": 1
+      },
+      "adapted_greedy": {
+        "changed": 10,
+        "clean": 10,
+        "clean_false_rate": 0.2,
+        "coverage": 0.5,
+        "f05_lower": 0.7,
+        "fn": 3,
+        "fp_conservative": 3,
+        "known_harmful": 0,
+        "n": 20,
+        "needed": 10,
+        "precision_lower": 0.7,
+        "recall_lower": 0.7,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0.8,
+        "tp": 7,
+        "unknown_changed": 2
+      }
+    },
+    "TRAIN": {
+      "adapted_beam": {
+        "changed": 15,
+        "clean": 38,
+        "clean_false_rate": 0.2894736842105263,
+        "coverage": 0.19736842105263158,
+        "f05_lower": 0.05102040816326531,
+        "fn": 37,
+        "fp_conservative": 14,
+        "known_harmful": 0,
+        "n": 76,
+        "needed": 38,
+        "precision_lower": 0.06666666666666667,
+        "recall_lower": 0.02631578947368421,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0.13333333333333333,
+        "tp": 1,
+        "unknown_changed": 13
+      },
+      "adapted_greedy": {
+        "changed": 39,
+        "clean": 38,
+        "clean_false_rate": 0.05263157894736842,
+        "coverage": 0.5131578947368421,
+        "f05_lower": 0.7474226804123711,
+        "fn": 9,
+        "fp_conservative": 10,
+        "known_harmful": 0,
+        "n": 76,
+        "needed": 38,
+        "precision_lower": 0.7435897435897436,
+        "recall_lower": 0.7631578947368421,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0.7435897435897436,
+        "tp": 29,
+        "unknown_changed": 10
+      }
+    }
+  },
+  "adapted_generation_seconds": {
+    "adapted_beam": 3.1123135699999978,
+    "adapted_greedy": 1.996280205000005
+  },
+  "adapter": {
+    "bytes": 203152,
+    "distribution": "WITHHELD pending base-model derivative rights; ephemeral runner only",
+    "seconds": 2.380875482999997,
+    "sha256": "8970549992e4d73ef1318827c396e0ec1eb2ddfa9bd8f66cf9bb5d4baea6f08f",
+    "steps": 32
+  },
+  "base_generation_seconds": {
+    "beam": 3.0254490459999914,
+    "diverse": 3.228408273999989,
+    "greedy": 1.8915923569999933
+  },
+  "baseline": {
+    "CALIBRATION": {
+      "beam": {
+        "changed": 3,
+        "clean": 10,
+        "clean_false_rate": 0.2,
+        "coverage": 0.15,
+        "f05_lower": 0,
+        "fn": 10,
+        "fp_conservative": 3,
+        "known_harmful": 0,
+        "n": 20,
+        "needed": 10,
+        "precision_lower": 0,
+        "recall_lower": 0,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0,
+        "tp": 0,
+        "unknown_changed": 3
+      },
+      "diverse": {
+        "changed": 9,
+        "clean": 10,
+        "clean_false_rate": 0,
+        "coverage": 0.45,
+        "f05_lower": 0.8695652173913043,
+        "fn": 2,
+        "fp_conservative": 1,
+        "known_harmful": 0,
+        "n": 20,
+        "needed": 10,
+        "precision_lower": 0.8888888888888888,
+        "recall_lower": 0.8,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0.8888888888888888,
+        "tp": 8,
+        "unknown_changed": 1
+      },
+      "greedy": {
+        "changed": 9,
+        "clean": 10,
+        "clean_false_rate": 0,
+        "coverage": 0.45,
+        "f05_lower": 0.8695652173913043,
+        "fn": 2,
+        "fp_conservative": 1,
+        "known_harmful": 0,
+        "n": 20,
+        "needed": 10,
+        "precision_lower": 0.8888888888888888,
+        "recall_lower": 0.8,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0.8888888888888888,
+        "tp": 8,
+        "unknown_changed": 1
+      },
+      "oracle": {
+        "known_whole_candidate_hits": 10,
+        "known_whole_candidate_oracle_lower": 1,
+        "needed": 10
+      }
+    },
+    "DEVELOPMENT": {
+      "beam": {
+        "changed": 2,
+        "clean": 10,
+        "clean_false_rate": 0.1,
+        "coverage": 0.1,
+        "f05_lower": 0.2777777777777778,
+        "fn": 9,
+        "fp_conservative": 1,
+        "known_harmful": 0,
+        "n": 20,
+        "needed": 10,
+        "precision_lower": 0.5,
+        "recall_lower": 0.1,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0.5,
+        "tp": 1,
+        "unknown_changed": 1
+      },
+      "diverse": {
+        "changed": 8,
+        "clean": 10,
+        "clean_false_rate": 0.1,
+        "coverage": 0.4,
+        "f05_lower": 0.8333333333333334,
+        "fn": 3,
+        "fp_conservative": 1,
+        "known_harmful": 0,
+        "n": 20,
+        "needed": 10,
+        "precision_lower": 0.875,
+        "recall_lower": 0.7,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 1,
+        "tp": 7,
+        "unknown_changed": 0
+      },
+      "greedy": {
+        "changed": 10,
+        "clean": 10,
+        "clean_false_rate": 0.2,
+        "coverage": 0.5,
+        "f05_lower": 0.7,
+        "fn": 3,
+        "fp_conservative": 3,
+        "known_harmful": 0,
+        "n": 20,
+        "needed": 10,
+        "precision_lower": 0.7,
+        "recall_lower": 0.7,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0.8,
+        "tp": 7,
+        "unknown_changed": 2
+      },
+      "oracle": {
+        "known_whole_candidate_hits": 7,
+        "known_whole_candidate_oracle_lower": 0.7,
+        "needed": 10
+      }
+    },
+    "TRAIN": {
+      "beam": {
+        "changed": 16,
+        "clean": 38,
+        "clean_false_rate": 0.3157894736842105,
+        "coverage": 0.21052631578947367,
+        "f05_lower": 0.049019607843137254,
+        "fn": 37,
+        "fp_conservative": 15,
+        "known_harmful": 0,
+        "n": 76,
+        "needed": 38,
+        "precision_lower": 0.0625,
+        "recall_lower": 0.02631578947368421,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0.125,
+        "tp": 1,
+        "unknown_changed": 14
+      },
+      "diverse": {
+        "changed": 37,
+        "clean": 38,
+        "clean_false_rate": 0.05263157894736842,
+        "coverage": 0.4868421052631579,
+        "f05_lower": 0.7795698924731183,
+        "fn": 9,
+        "fp_conservative": 8,
+        "known_harmful": 0,
+        "n": 76,
+        "needed": 38,
+        "precision_lower": 0.7837837837837838,
+        "recall_lower": 0.7631578947368421,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0.7837837837837838,
+        "tp": 29,
+        "unknown_changed": 8
+      },
+      "greedy": {
+        "changed": 39,
+        "clean": 38,
+        "clean_false_rate": 0.05263157894736842,
+        "coverage": 0.5131578947368421,
+        "f05_lower": 0.7474226804123711,
+        "fn": 9,
+        "fp_conservative": 10,
+        "known_harmful": 0,
+        "n": 76,
+        "needed": 38,
+        "precision_lower": 0.7435897435897436,
+        "recall_lower": 0.7631578947368421,
+        "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+        "semantic_lower": 0.7435897435897436,
+        "tp": 29,
+        "unknown_changed": 10
+      },
+      "oracle": {
+        "known_whole_candidate_hits": 33,
+        "known_whole_candidate_oracle_lower": 0.868421052631579,
+        "needed": 38
+      }
+    }
+  },
+  "decision": "DISCARDED",
+  "decisions": {
+    "W112-039-C": "ABSTAIN",
+    "W112-039-E": "ABSTAIN",
+    "W112-040-C": "ABSTAIN",
+    "W112-040-E": "ABSTAIN",
+    "W112-041-C": "ABSTAIN",
+    "W112-041-E": "ABSTAIN",
+    "W112-042-C": "ABSTAIN",
+    "W112-042-E": "ABSTAIN",
+    "W112-043-C": "ABSTAIN",
+    "W112-043-E": "ABSTAIN",
+    "W112-044-C": "ABSTAIN",
+    "W112-044-E": "ABSTAIN",
+    "W112-045-C": "ABSTAIN",
+    "W112-045-E": "ABSTAIN",
+    "W112-046-C": "ABSTAIN",
+    "W112-046-E": "ABSTAIN",
+    "W112-047-C": "ABSTAIN",
+    "W112-047-E": "ABSTAIN",
+    "W112-048-C": "ABSTAIN",
+    "W112-048-E": "ABSTAIN"
+  },
+  "independent_semantics": "UNVERIFIED",
+  "joint_development": {
+    "changed": 0,
+    "clean": 10,
+    "clean_false_rate": 0,
+    "coverage": 0,
+    "f05_lower": 0,
+    "fn": 10,
+    "fp_conservative": 0,
+    "known_harmful": 0,
+    "n": 20,
+    "needed": 10,
+    "precision_lower": null,
+    "recall_lower": 0,
+    "scope": "source-level controlled weak labels, unknown outputs not credited; not official ERRANT/semantic",
+    "semantic_lower": null,
+    "tp": 0,
+    "unknown_changed": 0
+  },
+  "joint_oracle": {
+    "CALIBRATION": {
+      "known_whole_candidate_hits": 10,
+      "known_whole_candidate_oracle_lower": 1,
+      "needed": 10
+    },
+    "DEVELOPMENT": {
+      "known_whole_candidate_hits": 7,
+      "known_whole_candidate_oracle_lower": 0.7,
+      "needed": 10
+    },
+    "TRAIN": {
+      "known_whole_candidate_hits": 33,
+      "known_whole_candidate_oracle_lower": 0.868421052631579,
+      "needed": 38
+    }
+  },
+  "official_regression": "NOT RUN: no independent semantic/expert gate; disclosed baselines retained",
+  "peak_rss_kib": 687156,
+  "ranker": {
+    "base": "google/bert_uncased_L-4_H-256_A-4",
+    "base_revision": "e202cd790ed869c2af754c3ce19de62ccb3d5f26",
+    "best_dev_bce": 0.5621698498725891,
+    "embed_seconds": 1.4679572739999855,
+    "field_order": [
+      "grammar_validity",
+      "correction_necessity",
+      "semantic_preservation",
+      "style_only",
+      "edit_appropriateness"
+    ],
+    "head_metrics": {
+      "CALIBRATION": {
+        "correction_necessity": {
+          "accuracy": 0.5263158082962036,
+          "n": 95,
+          "negative": 49,
+          "positive": 46
+        },
+        "edit_appropriateness": {
+          "accuracy": 0.421875,
+          "n": 64,
+          "negative": 42,
+          "positive": 22
+        },
+        "grammar_validity": {
+          "accuracy": 0.6875,
+          "n": 64,
+          "negative": 20,
+          "positive": 44
+        },
+        "semantic_preservation": {
+          "accuracy": 0.6875,
+          "false_reject": 0,
+          "false_rejection_rate": 0,
+          "false_safe": 20,
+          "false_safe_rate": 1,
+          "n": 64,
+          "negative": 20,
+          "positive": 44
+        },
+        "style_only": {
+          "accuracy": 0.96875,
+          "n": 64,
+          "negative": 62,
+          "positive": 2
+        }
+      },
+      "DEVELOPMENT": {
+        "correction_necessity": {
+          "accuracy": 0.5051546096801758,
+          "n": 97,
+          "negative": 50,
+          "positive": 47
+        },
+        "edit_appropriateness": {
+          "accuracy": 0.40625,
+          "n": 64,
+          "negative": 42,
+          "positive": 22
+        },
+        "grammar_validity": {
+          "accuracy": 0.6875,
+          "n": 64,
+          "negative": 20,
+          "positive": 44
+        },
+        "semantic_preservation": {
+          "accuracy": 0.6875,
+          "false_reject": 0,
+          "false_rejection_rate": 0,
+          "false_safe": 20,
+          "false_safe_rate": 1,
+          "n": 64,
+          "negative": 20,
+          "positive": 44
+        },
+        "style_only": {
+          "accuracy": 0.96875,
+          "n": 64,
+          "negative": 62,
+          "positive": 2
+        }
+      }
+    },
+    "pairs": 170,
+    "ranking_pairwise_generated": 12,
+    "real_labeled_train": 85,
+    "real_nonidentity_train": 39,
+    "scope": "weak authored diagnostic; no independent semantic gold",
+    "temperatures": [
+      1.5,
+      0.5,
+      2,
+      1.5,
+      5
+    ],
+    "training_rows": 371,
+    "training_seconds": 0.20881435600000486,
+    "weights_bytes": 166540,
+    "weights_sha256": "351de5a4ba80150c2e32e8844787f224e050e3691893e09e256ebac305e0bc3b"
+  },
+  "release": "NO GO",
+  "selected": null
+}

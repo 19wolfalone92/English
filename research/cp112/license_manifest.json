@@ -1,0 +1,84 @@
+{
+  "scope": "CP112 research only; public repo. No restricted learner corpus ingested or uploaded.",
+  "sources": [
+    {
+      "id": "WOLFIE_ORIGINAL_PROJECT_RESEARCH",
+      "status": "RESEARCH_ADMITTED",
+      "owner": "project-authored model-assisted original examples",
+      "rights": "User-directed research use; no external learner records; no human verification",
+      "privacy": "synthetic scenarios; no real individuals"
+    },
+    {
+      "id": "FCE",
+      "status": "HOLD",
+      "owner": "Cambridge University Press & Assessment",
+      "source": "https://researchdatasets.cambridge.org/datasets/clc-fce-dataset",
+      "terms": "non-commercial research/education only; no derived output distribution without prior written consent; no commercial product development or teaching materials",
+      "size": "1244 scripts; XML/JSONL; BEA M2 alternative version",
+      "action": "written permission for commercial use and derived output release"
+    },
+    {
+      "id": "WI_LOCNESS",
+      "status": "HOLD",
+      "source": "https://www.cl.cam.ac.uk/research/nl/bea2019st/",
+      "owner": "Write & Improve/Cambridge; LOCNESS UCLouvain",
+      "terms": "non-commercial shared task; original archive licenses and derivative weights must be checked",
+      "size": "43169 sentences, M2"
+    },
+    {
+      "id": "NUCLE",
+      "status": "HOLD",
+      "source": "https://www.comp.nus.edu.sg/~nlp/corpora.html",
+      "owner": "NUS NLP/CELC",
+      "terms": "official license form required; noncommercial BEA release",
+      "size": "1400 essays, >1M words, professional error annotations"
+    },
+    {
+      "id": "LANG8",
+      "status": "HOLD",
+      "source": "https://sites.google.com/site/naistlang8corpora/",
+      "owner": "Lang-8 contributors / NAIST corpus team",
+      "terms": "research/education only; official registration; privacy/weight rights unresolved"
+    },
+    {
+      "id": "EFCAMDAT",
+      "status": "HOLD",
+      "source": "https://ef-lab.mmll.cam.ac.uk/EFCAMDAT.html",
+      "owner": "EF-Cambridge Research Lab",
+      "terms": "academic affiliation and approved access, agreement required",
+      "size": "1180310 texts from 174743 learners; XML and cleaned XLSX"
+    },
+    {
+      "id": "TATOEBA",
+      "status": "NOT_INGESTED",
+      "source": "https://tatoeba.org/en/terms_of_use",
+      "terms": "CC BY 2.0 FR default; CC0 separate export; per-sentence attribution/license; original vs translation provenance; grammar not guaranteed"
+    },
+    {
+      "id": "SNLI",
+      "status": "NOT_INGESTED",
+      "source": "https://nlp.stanford.edu/projects/snli/",
+      "owner": "Stanford NLP Group",
+      "terms": "CC BY-SA 4.0; derivative weight treatment not assumed; 570k NLI pairs, not grammar data; directional entailment only"
+    },
+    {
+      "id": "T5_BASE",
+      "status": "EXISTING_RESEARCH_BASE_ONLY",
+      "source": "https://huggingface.co/visheratin/t5-efficient-tiny-grammar-correction",
+      "terms": "pinned historical inference model; model redistribution and training-data rights not cleared for release"
+    },
+    {
+      "id": "BERT_BASE",
+      "status": "RESEARCH_ADMITTED",
+      "source": "https://huggingface.co/google/bert_uncased_L-4_H-256_A-4",
+      "terms": "Apache-2.0 base; preserve notices"
+    },
+    {
+      "id": "QWEN_BASE",
+      "status": "RESEARCH_ADMITTED",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct",
+      "terms": "Apache-2.0 base; no product qualification inferred"
+    }
+  ],
+  "unverified": "Actual restricted corpus error distributions, full derivative permissions, external pretraining overlap. No real learner corpus used."
+}

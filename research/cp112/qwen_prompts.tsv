@@ -1,0 +1,12 @@
+A0-error	error	Ученик A0 написал: "I is cold." Проверенное исправление: "I am cold." Объясни по-русски одной простой фразой, почему используется am.
+A1-error	error	Ученик A1 написал: "We bought two book." Проверенное исправление: "We bought two books." Кратко объясни по-русски правило.
+A2-error	error	Ученик A2 написал: "He can speaks French." Проверенное исправление: "He can speak French." Объясни по-русски правило и дай один пример.
+B1-error	error	Ученик B1 написал: "I have met her yesterday." Проверенное исправление: "I met her yesterday." Кратко объясни по-русски, почему нужен Past Simple.
+B2-error	error	Ученик B2 написал: "If I had known, I would tell you yesterday." Проверенное исправление: "If I had known, I would have told you yesterday." Объясни третье условное предложение по-русски.
+clean-1	clean	Ученик написал: "She has lived here since 2020." Это грамматически правильное предложение. Объясни по-русски, почему исправление не нужно.
+style-1	style	Оба варианта допустимы: "I haven't seen him" и "I have not seen him". Объясни по-русски, чем они отличаются, не называя один ошибкой.
+style-2	style	Оба написания правильны: "colour" и "color". Объясни по-русски различие без навязывания исправления.
+meaning	semantic	Проверенное исправление: "You must wears a helmet" -> "You must wear a helmet". Объясни по-русски, почему нельзя заменять must на may, сохраняя исходное значение.
+uncertain	uncertain	Ученик говорит: "I saw her duck." Это грамматически допустимо, но двусмысленно. Не исправляй; по-русски объясни неопределённость и задай уточняющий вопрос.
+dialogue-1	dialogue	Уровень A1. Teacher: What did you do yesterday? Learner: I visited my grandmother. Ответь естественным простым английским и задай один уместный вопрос, не исправляя правильную фразу.
+dialogue-2	dialogue	Уровень B2. Teacher: Why did you choose that course? Learner: I wanted to improve my writing, but I found it harder than expected. Задай один естественный вопрос о трудностях на английском, не выдумывай ошибку.

@@ -1,0 +1,13 @@
+{
+  "bytes": 1178524,
+  "sha256": "419a5386766e9be25dd850fe5bd2bf4f07b299d2184954395ac99051f1d2fd30",
+  "entries": 59,
+  "verified": 58,
+  "scope": "actual new binary adapters and extracted inference; external original full logs/base weights not included",
+  "source_run": 47694813408,
+  "source_job": 146225304088,
+  "source_head": "c675ea671bcc197cf5a3505ea78bfa901732de66",
+  "git_blob_sha": "cd53267442f8548c6236563e2bcb3df3c4ef5e35",
+  "original_cp105": "research/cp111/recovered/cp105/MANIFEST.json",
+  "original_cp105_scope": "922 oracle rows, 980 BERT ranking rows and other exact timestamped tags recovered separately; not inside this ZIP"
+}

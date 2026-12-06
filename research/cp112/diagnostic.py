@@ -13,7 +13,7 @@ def metrics(rows,pred):
         known_harm+=bool(label and not label['semantic'])
         unknown+=label is None
     fp=changed-tp; fn=need-tp
-    return dict(n=n,needed=need,clean=clean,tp=tp,fp_lower_bound_experiment=fp,fn=fn,changed=changed,
+    return dict(n=n,needed=need,clean=clean,tp=tp,fp_conservative=fp,fn=fn,changed=changed,
         precision_lower=tp/changed if changed else None,recall_lower=tp/need if need else None,
         f05_lower=1.25*tp/(1.25*tp+fp+.25*fn) if 1.25*tp+fp+.25*fn else None,
         clean_false_rate=clean_changed/clean if clean else None,coverage=changed/n if n else None,

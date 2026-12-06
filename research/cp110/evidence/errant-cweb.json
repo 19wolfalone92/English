@@ -1,0 +1,52 @@
+{
+  "source_run": 47671488468,
+  "job": 146151401158,
+  "scope": "actual CWEB official ERRANT results, GLEU blocked by scipy missing",
+  "smoke": [
+    [
+      1,
+      2,
+      "goes",
+      "R:VERB:SVA"
+    ]
+  ],
+  "errant": [
+    {
+      "beam_fallback": 0,
+      "categories": "\n===================== Span-Based Correction ======================\nCategory       TP       FP       FN       P        R        F0.5\nM:ADJ          0        1        0        0.0      1.0      0.0\nM:DET          1        27       0        0.0357   1.0      0.0442\nM:NOUN:POSS    0        1        0        0.0      1.0      0.0\nM:OTHER        0        2        1        0.0      0.0      0.0\nM:PREP         0        2        0        0.0      1.0      0.0\nM:PRON         0        3        0        0.0      1.0      0.0\nM:PUNCT        6        25       9        0.1935   0.4      0.2158\nM:VERB         0        1        0        0.0      1.0      0.0\nR:CONJ         1        0        0        1.0      1.0      1.0\nR:CONTR        0        6        0        0.0      1.0      0.0\nR:DET          0        2        1        0.0      0.0      0.0\nR:MORPH        1        0        0        1.0      1.0      1.0\nR:NOUN         0        6        2        0.0      0.0      0.0\nR:NOUN:NUM     0        3        0        0.0      1.0      0.0\nR:ORTH         1        12       1        0.0769   0.5      0.0926\nR:OTHER        2        9        6        0.1818   0.25     0.1923\nR:PART         0        1        0        0.0      1.0      0.0\nR:PREP         0        8        4        0.0      0.0      0.0\nR:PUNCT        2        1        0        0.6667   1.0      0.7143\nR:SPELL        0        5        1        0.0      0.0      0.0\nR:VERB         0        2        0        0.0      1.0      0.0\nR:VERB:FORM    0        2        0        0.0      1.0      0.0\nR:VERB:SVA     1        1        0        0.5      1.0      0.5556\nR:VERB:TENSE   0        1        0        0.0      1.0      0.0\nR:WO           0        1        0        0.0      1.0      0.0\nU:CONTR        0        6        0        0.0      1.0      0.0\nU:DET          0        12       1        0.0      0.0      0.0\nU:NOUN:POSS    0        6        0        0.0      1.0      0.0\nU:PART         1        0        0        1.0      1.0      1.0\nU:PREP         2        1        1        0.6667   0.6667   0.6667\nU:PRON         0        0        1        1.0      0.0      0.0\nU:VERB         0        0        2        1.0      0.0      0.0\nU:VERB:TENSE   0        1        0        0.0      1.0      0.0\n\n=========== Span-Based Correction ============\nTP\tFP\tFN\tPrec\tRec\tF0.5\n18\t148\t30\t0.1084\t0.375\t0.1264\n==============================================\n\n",
+      "field": "t5",
+      "gold_sha": "2d3b78afa7f63576eef928e7d3d53d656a74ecbbe0c90bab8a2b92c11edba6d7",
+      "hyp_sha": "193f4825c6246b5632efb81ade4c53f2631411820775237fda8151215d19a062",
+      "n": 192,
+      "raw": "\n=========== Span-Based Correction ============\nTP\tFP\tFN\tPrec\tRec\tF0.5\n18\t148\t30\t0.1084\t0.375\t0.1264\n==============================================\n\n"
+    },
+    {
+      "beam_fallback": 0,
+      "categories": "\n===================== Span-Based Correction ======================\nCategory       TP       FP       FN       P        R        F0.5\nM:ADJ          0        1        0        0.0      1.0      0.0\nM:DET          1        30       0        0.0323   1.0      0.04\nM:NOUN:POSS    0        1        0        0.0      1.0      0.0\nM:OTHER        0        0        1        1.0      0.0      0.0\nM:PREP         0        1        0        0.0      1.0      0.0\nM:PRON         0        2        0        0.0      1.0      0.0\nM:PUNCT        7        24       9        0.2258   0.4375   0.25\nR:CONJ         1        0        0        1.0      1.0      1.0\nR:CONTR        0        7        0        0.0      1.0      0.0\nR:DET          1        3        0        0.25     1.0      0.2941\nR:MORPH        1        0        0        1.0      1.0      1.0\nR:NOUN         0        7        2        0.0      0.0      0.0\nR:NOUN:NUM     0        2        0        0.0      1.0      0.0\nR:ORTH         1        12       1        0.0769   0.5      0.0926\nR:OTHER        2        9        6        0.1818   0.25     0.1923\nR:PART         0        1        0        0.0      1.0      0.0\nR:PREP         0        7        4        0.0      0.0      0.0\nR:PUNCT        2        1        0        0.6667   1.0      0.7143\nR:SPELL        0        5        1        0.0      0.0      0.0\nR:VERB         0        3        0        0.0      1.0      0.0\nR:VERB:FORM    0        2        0        0.0      1.0      0.0\nR:VERB:SVA     1        2        0        0.3333   1.0      0.3846\nR:VERB:TENSE   0        1        0        0.0      1.0      0.0\nR:WO           0        1        0        0.0      1.0      0.0\nU:CONTR        0        4        0        0.0      1.0      0.0\nU:DET          0        12       1        0.0      0.0      0.0\nU:NOUN:POSS    0        5        0        0.0      1.0      0.0\nU:PART         1        0        0        1.0      1.0      1.0\nU:PREP         2        2        1        0.5      0.6667   0.5263\nU:PRON         0        0        1        1.0      0.0      0.0\nU:VERB         0        0        2        1.0      0.0      0.0\nU:VERB:TENSE   0        1        0        0.0      1.0      0.0\n\n=========== Span-Based Correction ============\nTP\tFP\tFN\tPrec\tRec\tF0.5\n20\t146\t29\t0.1205\t0.4082\t0.1403\n==============================================\n\n",
+      "field": "beam_top",
+      "gold_sha": "2d3b78afa7f63576eef928e7d3d53d656a74ecbbe0c90bab8a2b92c11edba6d7",
+      "hyp_sha": "2cc65222935dc83746a05d7a40ca6daeff1f8437cae9bd61c669ed61054300f1",
+      "n": 192,
+      "raw": "\n=========== Span-Based Correction ============\nTP\tFP\tFN\tPrec\tRec\tF0.5\n20\t146\t29\t0.1205\t0.4082\t0.1403\n==============================================\n\n"
+    },
+    {
+      "beam_fallback": 0,
+      "categories": "\n===================== Span-Based Correction ======================\nCategory       TP       FP       FN       P        R        F0.5\nM:OTHER        0        0        1        1.0      0.0      0.0\nM:PUNCT        0        0        12       1.0      0.0      0.0\nR:CONJ         0        0        1        1.0      0.0      0.0\nR:DET          0        0        1        1.0      0.0      0.0\nR:MORPH        0        0        1        1.0      0.0      0.0\nR:NOUN         0        0        1        1.0      0.0      0.0\nR:OTHER        0        0        8        1.0      0.0      0.0\nR:PREP         0        0        4        1.0      0.0      0.0\nR:PUNCT        0        0        2        1.0      0.0      0.0\nR:SPELL        0        0        1        1.0      0.0      0.0\nR:VERB         0        0        1        1.0      0.0      0.0\nR:VERB:SVA     0        1        0        0.0      1.0      0.0\nU:DET          0        0        1        1.0      0.0      0.0\nU:PREP         0        0        2        1.0      0.0      0.0\nU:PRON         0        0        1        1.0      0.0      0.0\nU:VERB         0        0        1        1.0      0.0      0.0\n\n=========== Span-Based Correction ============\nTP\tFP\tFN\tPrec\tRec\tF0.5\n0\t1\t38\t0.0\t0.0\t0.0\n==============================================\n\n",
+      "field": "cp102",
+      "gold_sha": "2d3b78afa7f63576eef928e7d3d53d656a74ecbbe0c90bab8a2b92c11edba6d7",
+      "hyp_sha": "9dfbeeb38d46997d9d0b4fa7b98c442bd61c872c012c4150bb299574296838ee",
+      "n": 192,
+      "raw": "\n=========== Span-Based Correction ============\nTP\tFP\tFN\tPrec\tRec\tF0.5\n0\t1\t38\t0.0\t0.0\t0.0\n==============================================\n\n"
+    },
+    {
+      "beam_fallback": 0,
+      "categories": "\n===================== Span-Based Correction ======================\nCategory       TP       FP       FN       P        R        F0.5\nM:OTHER        0        0        1        1.0      0.0      0.0\nM:PUNCT        0        0        12       1.0      0.0      0.0\nR:CONJ         0        0        1        1.0      0.0      0.0\nR:DET          0        0        1        1.0      0.0      0.0\nR:MORPH        0        0        1        1.0      0.0      0.0\nR:NOUN         0        0        1        1.0      0.0      0.0\nR:OTHER        0        0        8        1.0      0.0      0.0\nR:PREP         0        0        4        1.0      0.0      0.0\nR:PUNCT        0        0        2        1.0      0.0      0.0\nR:SPELL        0        0        1        1.0      0.0      0.0\nR:VERB         0        0        1        1.0      0.0      0.0\nR:VERB:SVA     0        1        0        0.0      1.0      0.0\nU:DET          0        0        1        1.0      0.0      0.0\nU:PREP         0        0        2        1.0      0.0      0.0\nU:PRON         0        0        1        1.0      0.0      0.0\nU:VERB         0        0        1        1.0      0.0      0.0\n\n=========== Span-Based Correction ============\nTP\tFP\tFN\tPrec\tRec\tF0.5\n0\t1\t38\t0.0\t0.0\t0.0\n==============================================\n\n",
+      "field": "syntax_independent",
+      "gold_sha": "2d3b78afa7f63576eef928e7d3d53d656a74ecbbe0c90bab8a2b92c11edba6d7",
+      "hyp_sha": "9dfbeeb38d46997d9d0b4fa7b98c442bd61c872c012c4150bb299574296838ee",
+      "n": 192,
+      "raw": "\n=========== Span-Based Correction ============\nTP\tFP\tFN\tPrec\tRec\tF0.5\n0\t1\t38\t0.0\t0.0\t0.0\n==============================================\n\n"
+    }
+  ],
+  "wheel_count": 49
+}

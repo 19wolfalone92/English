@@ -1,0 +1,65 @@
+{
+  "run": 47672786108,
+  "job": 146155554965,
+  "scope": "gleu",
+  "tags": {
+    "CP110_GLEU": [
+      {
+        "n": 730,
+        "fields": [
+          "source",
+          "t5",
+          "beam_top",
+          "cp102",
+          "syntax_independent"
+        ],
+        "raw": "cp110-gleu/source.hyp\n[['0.382695', '0.010263', '(0.363,0.403)']]\ncp110-gleu/t5.hyp\n[['0.384919', '0.007648', '(0.370,0.400)']]\ncp110-gleu/beam_top.hyp\n[['0.385556', '0.007666', '(0.371,0.401)']]\ncp110-gleu/cp102.hyp\n[['0.386804', '0.010209', '(0.367,0.407)']]\ncp110-gleu/syntax_independent.hyp\n[['0.388642', '0.010226', '(0.369,0.409)']]\n",
+        "source_sha": "dea73b7d23ba165dc49f6d33a001323474877601db6c511aefe42a51cd76f3a3",
+        "reference_sha": [
+          "f15e14d14c9d5e8fb98aff94fd41f0fb256a4679373f533dda07bb1f44058e1b",
+          "919f4169801091f1014b92338b95cd239142b03fa9b8cd1a68596eba8323a79f",
+          "6b42ef61464cae232a103a41f629303129d5efb61d3c5b88c2f42dd65e8213f9",
+          "143117ea85d2aa962cd19b4ddeed53cb9136e6f3167e0514cd047aa9b7cdf53b"
+        ],
+        "hyp_sha": {
+          "source": "dea73b7d23ba165dc49f6d33a001323474877601db6c511aefe42a51cd76f3a3",
+          "t5": "17ff700b9484683311541f0182a5153edef905973dc94eca93bd3715534f6c58",
+          "beam_top": "9bf7c6ea8296b01a01b57258ce4a78588882f9fa7ca0531a4df7f23350683dbf",
+          "cp102": "f1efe1d51fcbb0ed2051f54a3c5c24422f2b3acc47620e7fab74ba2e8c52204c",
+          "syntax_independent": "8b36dcebb17b3a3628a043da5bedfb0316ce85db7d40a18b15f92d96e1952830"
+        },
+        "scorer_sha": "b8bf3605b3c23a899734b406855dcfd8404ec7d8aa84cdfb25114439e5af9c29",
+        "beam_fallback": 1
+      }
+    ]
+  },
+  "dependency_lines": [
+    "2026-12-06T16:24:15.8039047Z Saved /tmp/gleu-wheels/numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "2026-12-06T16:24:15.8145528Z Saved /tmp/gleu-wheels/scipy-1.15.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "2026-12-06T16:24:15.8152877Z Saved /tmp/gleu-wheels/nltk-3.9.1-py3-none-any.whl",
+    "2026-12-06T16:24:15.8158480Z Saved /tmp/gleu-wheels/regex-2026.12.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "2026-12-06T16:24:15.8159650Z Saved /tmp/gleu-wheels/click-8.5.1-py3-none-any.whl",
+    "2026-12-06T16:24:15.8163439Z Saved /tmp/gleu-wheels/joblib-1.6.0-py3-none-any.whl",
+    "2026-12-06T16:24:15.8165705Z Saved /tmp/gleu-wheels/cloudpickle-3.1.3-py3-none-any.whl",
+    "2026-12-06T16:24:15.8168278Z Saved /tmp/gleu-wheels/tqdm-4.70.1-py3-none-any.whl",
+    "2026-12-06T16:24:15.9156325Z 0f936d294db51e03444eebf1f59b7293ee37d8293d876ed82032a4214667701c  /tmp/gleu-wheels/regex-2026.12.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "2026-12-06T16:24:15.9157593Z 1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb  /tmp/gleu-wheels/cloudpickle-3.1.3-py3-none-any.whl",
+    "2026-12-06T16:24:15.9158758Z 271e3713e645149ea5ea3e97b57fdab61ce61333f97cfae392c28ba786f9bb49  /tmp/gleu-wheels/scipy-1.15.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "2026-12-06T16:24:15.9159726Z 3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba  /tmp/gleu-wheels/joblib-1.6.0-py3-none-any.whl",
+    "2026-12-06T16:24:15.9160364Z 4fa26829c5b00715afe3061398a8989dc643b92ce7dd93fb4585a70930d168a1  /tmp/gleu-wheels/nltk-3.9.1-py3-none-any.whl",
+    "2026-12-06T16:24:15.9161051Z 675d61ffbfa78604709862923189bad94014bef562cc35cf61d3a07bba02a7ed  /tmp/gleu-wheels/numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "2026-12-06T16:24:15.9161814Z 8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37  /tmp/gleu-wheels/click-8.5.1-py3-none-any.whl",
+    "2026-12-06T16:24:15.9162465Z c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73  /tmp/gleu-wheels/tqdm-4.70.1-py3-none-any.whl",
+    "2026-12-06T16:24:16.6258331Z Processing /tmp/gleu-wheels/numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "2026-12-06T16:24:16.6493413Z Processing /tmp/gleu-wheels/scipy-1.15.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "2026-12-06T16:24:16.6873909Z Processing /tmp/gleu-wheels/nltk-3.9.1-py3-none-any.whl",
+    "2026-12-06T16:24:22.1226960Z click==8.5.1",
+    "2026-12-06T16:24:22.1227599Z cloudpickle==3.1.3",
+    "2026-12-06T16:24:22.1228449Z joblib==1.6.0",
+    "2026-12-06T16:24:22.1228866Z nltk==3.9.1",
+    "2026-12-06T16:24:22.1229282Z numpy==1.26.4",
+    "2026-12-06T16:24:22.1229706Z regex==2026.12.2",
+    "2026-12-06T16:24:22.1230143Z scipy==1.15.3",
+    "2026-12-06T16:24:22.1230568Z tqdm==4.70.1"
+  ]
+}

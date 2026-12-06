@@ -1,0 +1,1690 @@
+{
+  "run": 47673303909,
+  "job": 146157251235,
+  "summary": {
+    "both_correct": 5,
+    "calls": 48,
+    "correct_calls": 26,
+    "model": "convaiinnovations/laya-multilingual",
+    "n": 24,
+    "peak_rss_kib": 2462328,
+    "revision": "d271d5625fc09acfb6e28398584275fdbec9134f",
+    "scope": "external grammar diagnostic; no calibration or independent semantic labels",
+    "unclear": 5,
+    "weights": "9d628fd971b700382ac6f65920a86f149777b2e748e0c955fb3b19695aa8f204",
+    "latency_p50": 0.09202352600000552,
+    "latency_p95": 0.1034237930000046
+  },
+  "tags": {
+    "CP110_BLIMP_PROTOCOL": [
+      {
+        "blimp_revision": "3e56b06fcabca9b30822fc66435fca6b1aa40bb1",
+        "families": [
+          "existential_there_object_raising",
+          "sentential_negation_npi_scope",
+          "superlative_quantifiers_1",
+          "tough_vs_raising_2",
+          "irregular_plural_subject_verb_agreement_2",
+          "wh_questions_object_gap",
+          "coordinate_structure_constraint_object_extraction",
+          "regular_plural_subject_verb_agreement_1",
+          "anaphor_gender_agreement",
+          "ellipsis_n_bar_1",
+          "determiner_noun_agreement_with_adj_irregular_2",
+          "transitive"
+        ],
+        "n": 24,
+        "pairs_sha256": "0c7ac1ecf68ed4adaaf12f51bc6d5c67b1ccbf1919f4105f8fc9d696e43989c0",
+        "scope": "external authored minimal pairs; exact overlap CP104 checked; prior BLiMP/pretraining exposure unverified; not final exam"
+      }
+    ],
+    "CP110_BLIMP_ROW": [
+      {
+        "both_correct": true,
+        "family": "existential_there_object_raising",
+        "id": 0,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.7311,
+              "choice": "A",
+              "confidence": 0.4633,
+              "probabilities": {
+                "A": 0.7311,
+                "B": 0.2678,
+                "unclear": 0.0011
+              },
+              "type": "choice"
+            },
+            "choice": "A",
+            "correct": true,
+            "gold": "A",
+            "seconds": 0.1034237930000046,
+            "usage": {
+              "input_tokens": 84,
+              "output_tokens": 0,
+              "state_tokens": 43,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.9624,
+              "choice": "B",
+              "confidence": 0.8465,
+              "probabilities": {
+                "A": 0.0354,
+                "B": 0.9624,
+                "unclear": 0.0022
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.09948716600000296,
+            "usage": {
+              "input_tokens": 84,
+              "output_tokens": 0,
+              "state_tokens": 43,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Kirsten's contractor pressed there to be more than three boxes scaring Amy.",
+          "family": "existential_there_object_raising",
+          "good": "Kirsten's contractor anticipates there to be more than three boxes scaring Amy."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "existential_there_object_raising",
+        "id": 1,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.8961,
+              "choice": "B",
+              "confidence": 0.6933,
+              "probabilities": {
+                "A": 0.1033,
+                "B": 0.8961,
+                "unclear": 0.0006
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.09475619600000584,
+            "usage": {
+              "input_tokens": 76,
+              "output_tokens": 0,
+              "state_tokens": 35,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.7392,
+              "choice": "B",
+              "confidence": 0.4722,
+              "probabilities": {
+                "A": 0.26,
+                "B": 0.7392,
+                "unclear": 0.0009
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.09272691500000008,
+            "usage": {
+              "input_tokens": 76,
+              "output_tokens": 0,
+              "state_tokens": 35,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Colleen can urge there to be few photographs disgusting Paula.",
+          "family": "existential_there_object_raising",
+          "good": "Colleen can want there to be few photographs disgusting Paula."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "sentential_negation_npi_scope",
+        "id": 2,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.953,
+              "choice": "B",
+              "confidence": 0.8172,
+              "probabilities": {
+                "A": 0.0441,
+                "B": 0.953,
+                "unclear": 0.003
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.097309788000004,
+            "usage": {
+              "input_tokens": 80,
+              "output_tokens": 0,
+              "state_tokens": 39,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.8871,
+              "choice": "B",
+              "confidence": 0.6181,
+              "probabilities": {
+                "A": 0.0812,
+                "B": 0.8871,
+                "unclear": 0.0317
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.09707841100001247,
+            "usage": {
+              "input_tokens": 80,
+              "output_tokens": 0,
+              "state_tokens": 39,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "A cousin of Stephen who has not seen Steven could ever compromise.",
+          "family": "sentential_negation_npi_scope",
+          "good": "A cousin of Stephen who has seen Steven could not ever compromise."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "sentential_negation_npi_scope",
+        "id": 3,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.9635,
+              "choice": "B",
+              "confidence": 0.8353,
+              "probabilities": {
+                "A": 0.0223,
+                "B": 0.9635,
+                "unclear": 0.0142
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.09737245700000585,
+            "usage": {
+              "input_tokens": 76,
+              "output_tokens": 0,
+              "state_tokens": 35,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.7027,
+              "choice": "B",
+              "confidence": 0.4016,
+              "probabilities": {
+                "A": 0.2857,
+                "B": 0.7027,
+                "unclear": 0.0116
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.09566685200000791,
+            "usage": {
+              "input_tokens": 76,
+              "output_tokens": 0,
+              "state_tokens": 35,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "The window that should not upset Pamela has ever closed.",
+          "family": "sentential_negation_npi_scope",
+          "good": "The window that should upset Pamela has not ever closed."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "superlative_quantifiers_1",
+        "id": 4,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.5849,
+              "choice": "unclear",
+              "confidence": 0.2168,
+              "probabilities": {
+                "A": 0.066,
+                "B": 0.3491,
+                "unclear": 0.5849
+              },
+              "type": "choice"
+            },
+            "choice": "unclear",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.09074621599999944,
+            "usage": {
+              "input_tokens": 72,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.8383,
+              "choice": "unclear",
+              "confidence": 0.5297,
+              "probabilities": {
+                "A": 0.0278,
+                "B": 0.134,
+                "unclear": 0.8383
+              },
+              "type": "choice"
+            },
+            "choice": "unclear",
+            "correct": false,
+            "gold": "B",
+            "seconds": 0.09066235699999936,
+            "usage": {
+              "input_tokens": 72,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "No student has disliked at most four closets.",
+          "family": "superlative_quantifiers_1",
+          "good": "No student has disliked fewer than four closets."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "superlative_quantifiers_1",
+        "id": 5,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.6412,
+              "choice": "unclear",
+              "confidence": 0.3564,
+              "probabilities": {
+                "A": 0.0125,
+                "B": 0.3462,
+                "unclear": 0.6412
+              },
+              "type": "choice"
+            },
+            "choice": "unclear",
+            "correct": false,
+            "gold": "B",
+            "seconds": 0.0906512279999987,
+            "usage": {
+              "input_tokens": 72,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.5548,
+              "choice": "B",
+              "confidence": 0.0959,
+              "probabilities": {
+                "A": 0.1993,
+                "B": 0.5548,
+                "unclear": 0.2459
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.09175723699999594,
+            "usage": {
+              "input_tokens": 72,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "No lady walked through at most ten banks.",
+          "family": "superlative_quantifiers_1",
+          "good": "No lady walked through fewer than ten banks."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "tough_vs_raising_2",
+        "id": 6,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.9536,
+              "choice": "B",
+              "confidence": 0.8,
+              "probabilities": {
+                "A": 0.0208,
+                "B": 0.9536,
+                "unclear": 0.0256
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.09942843700000026,
+            "usage": {
+              "input_tokens": 84,
+              "output_tokens": 0,
+              "state_tokens": 43,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.8804,
+              "choice": "B",
+              "confidence": 0.6225,
+              "probabilities": {
+                "A": 0.1027,
+                "B": 0.8804,
+                "unclear": 0.0169
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.09842052900000908,
+            "usage": {
+              "input_tokens": 84,
+              "output_tokens": 0,
+              "state_tokens": 43,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Ronald's ex-wives aren't fun to bother to react.",
+          "family": "tough_vs_raising_2",
+          "good": "Ronald's ex-wives aren't unlikely to bother to react."
+        }
+      },
+      {
+        "both_correct": true,
+        "family": "tough_vs_raising_2",
+        "id": 7,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.8526,
+              "choice": "B",
+              "confidence": 0.582,
+              "probabilities": {
+                "A": 0.1356,
+                "B": 0.8526,
+                "unclear": 0.0118
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.08994537599998864,
+            "usage": {
+              "input_tokens": 72,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.72,
+              "choice": "A",
+              "confidence": 0.3941,
+              "probabilities": {
+                "A": 0.72,
+                "B": 0.2598,
+                "unclear": 0.0203
+              },
+              "type": "choice"
+            },
+            "choice": "A",
+            "correct": true,
+            "gold": "A",
+            "seconds": 0.09363666299999807,
+            "usage": {
+              "input_tokens": 72,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Jesus isn't tough to bore Matt.",
+          "family": "tough_vs_raising_2",
+          "good": "Jesus isn't certain to bore Matt."
+        }
+      },
+      {
+        "both_correct": true,
+        "family": "irregular_plural_subject_verb_agreement_2",
+        "id": 8,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.716,
+              "choice": "A",
+              "confidence": 0.4459,
+              "probabilities": {
+                "A": 0.716,
+                "B": 0.282,
+                "unclear": 0.002
+              },
+              "type": "choice"
+            },
+            "choice": "A",
+            "correct": true,
+            "gold": "A",
+            "seconds": 0.08379286299999933,
+            "usage": {
+              "input_tokens": 62,
+              "output_tokens": 0,
+              "state_tokens": 21,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.964,
+              "choice": "B",
+              "confidence": 0.8364,
+              "probabilities": {
+                "A": 0.0153,
+                "B": 0.964,
+                "unclear": 0.0207
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.08407577100000196,
+            "usage": {
+              "input_tokens": 62,
+              "output_tokens": 0,
+              "state_tokens": 21,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "The person learn.",
+          "family": "irregular_plural_subject_verb_agreement_2",
+          "good": "The people learn."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "irregular_plural_subject_verb_agreement_2",
+        "id": 9,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.559,
+              "choice": "A",
+              "confidence": 0.2881,
+              "probabilities": {
+                "A": 0.559,
+                "B": 0.416,
+                "unclear": 0.025
+              },
+              "type": "choice"
+            },
+            "choice": "A",
+            "correct": false,
+            "gold": "B",
+            "seconds": 0.08735464800000159,
+            "usage": {
+              "input_tokens": 64,
+              "output_tokens": 0,
+              "state_tokens": 23,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.6579,
+              "choice": "A",
+              "confidence": 0.3961,
+              "probabilities": {
+                "A": 0.6579,
+                "B": 0.3383,
+                "unclear": 0.0038
+              },
+              "type": "choice"
+            },
+            "choice": "A",
+            "correct": true,
+            "gold": "A",
+            "seconds": 0.08491709700000172,
+            "usage": {
+              "input_tokens": 64,
+              "output_tokens": 0,
+              "state_tokens": 23,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "The man see Tara.",
+          "family": "irregular_plural_subject_verb_agreement_2",
+          "good": "The men see Tara."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "wh_questions_object_gap",
+        "id": 10,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.9704,
+              "choice": "B",
+              "confidence": 0.8601,
+              "probabilities": {
+                "A": 0.017,
+                "B": 0.9704,
+                "unclear": 0.0127
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.09695464899999706,
+            "usage": {
+              "input_tokens": 78,
+              "output_tokens": 0,
+              "state_tokens": 37,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.864,
+              "choice": "B",
+              "confidence": 0.6169,
+              "probabilities": {
+                "A": 0.1305,
+                "B": 0.864,
+                "unclear": 0.0055
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.09522908200000302,
+            "usage": {
+              "input_tokens": 78,
+              "output_tokens": 0,
+              "state_tokens": 37,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "That lady notices who Vincent can't describe some offspring.",
+          "family": "wh_questions_object_gap",
+          "good": "That lady notices some offspring that Vincent can't describe."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "wh_questions_object_gap",
+        "id": 11,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.8484,
+              "choice": "B",
+              "confidence": 0.6039,
+              "probabilities": {
+                "A": 0.1499,
+                "B": 0.8484,
+                "unclear": 0.0018
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.09201768600000548,
+            "usage": {
+              "input_tokens": 74,
+              "output_tokens": 0,
+              "state_tokens": 33,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.7845,
+              "choice": "B",
+              "confidence": 0.5063,
+              "probabilities": {
+                "A": 0.2111,
+                "B": 0.7845,
+                "unclear": 0.0043
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.0934392540000033,
+            "usage": {
+              "input_tokens": 74,
+              "output_tokens": 0,
+              "state_tokens": 33,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Noah has researched what those children found a print.",
+          "family": "wh_questions_object_gap",
+          "good": "Noah has researched a print that those children found."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "coordinate_structure_constraint_object_extraction",
+        "id": 12,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.48,
+              "choice": "B",
+              "confidence": 0.0924,
+              "probabilities": {
+                "A": 0.1419,
+                "B": 0.48,
+                "unclear": 0.3781
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.09506259599999112,
+            "usage": {
+              "input_tokens": 74,
+              "output_tokens": 0,
+              "state_tokens": 33,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.9551,
+              "choice": "B",
+              "confidence": 0.8064,
+              "probabilities": {
+                "A": 0.0167,
+                "B": 0.9551,
+                "unclear": 0.0281
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.09428137599999786,
+            "usage": {
+              "input_tokens": 74,
+              "output_tokens": 0,
+              "state_tokens": 33,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "What did Steve conceal and a lot of ladies?",
+          "family": "coordinate_structure_constraint_object_extraction",
+          "good": "What will Steve and a lot of ladies conceal?"
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "coordinate_structure_constraint_object_extraction",
+        "id": 13,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.5736,
+              "choice": "B",
+              "confidence": 0.3578,
+              "probabilities": {
+                "A": 0.4223,
+                "B": 0.5736,
+                "unclear": 0.0041
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.08831793500000629,
+            "usage": {
+              "input_tokens": 68,
+              "output_tokens": 0,
+              "state_tokens": 27,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.904,
+              "choice": "B",
+              "confidence": 0.7007,
+              "probabilities": {
+                "A": 0.0932,
+                "B": 0.904,
+                "unclear": 0.0028
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.0886316039999997,
+            "usage": {
+              "input_tokens": 68,
+              "output_tokens": 0,
+              "state_tokens": 27,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "What is Travis visiting and Amanda?",
+          "family": "coordinate_structure_constraint_object_extraction",
+          "good": "What are Travis and Amanda visiting?"
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "regular_plural_subject_verb_agreement_1",
+        "id": 14,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.5078,
+              "choice": "B",
+              "confidence": 0.3579,
+              "probabilities": {
+                "A": 0.4904,
+                "B": 0.5078,
+                "unclear": 0.0019
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.0862918389999976,
+            "usage": {
+              "input_tokens": 64,
+              "output_tokens": 0,
+              "state_tokens": 23,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.7102,
+              "choice": "A",
+              "confidence": 0.4438,
+              "probabilities": {
+                "A": 0.7102,
+                "B": 0.2884,
+                "unclear": 0.0014
+              },
+              "type": "choice"
+            },
+            "choice": "A",
+            "correct": false,
+            "gold": "B",
+            "seconds": 0.08727214200000333,
+            "usage": {
+              "input_tokens": 64,
+              "output_tokens": 0,
+              "state_tokens": 23,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Craig work with Kristin.",
+          "family": "regular_plural_subject_verb_agreement_1",
+          "good": "Craig works with Kristin."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "regular_plural_subject_verb_agreement_1",
+        "id": 15,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.8901,
+              "choice": "B",
+              "confidence": 0.6761,
+              "probabilities": {
+                "A": 0.108,
+                "B": 0.8901,
+                "unclear": 0.0019
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.08501992899999777,
+            "usage": {
+              "input_tokens": 64,
+              "output_tokens": 0,
+              "state_tokens": 23,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.7993,
+              "choice": "B",
+              "confidence": 0.5247,
+              "probabilities": {
+                "A": 0.1964,
+                "B": 0.7993,
+                "unclear": 0.0043
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.08460212699999659,
+            "usage": {
+              "input_tokens": 64,
+              "output_tokens": 0,
+              "state_tokens": 23,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Tara have every fork.",
+          "family": "regular_plural_subject_verb_agreement_1",
+          "good": "Tara has every fork."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "anaphor_gender_agreement",
+        "id": 16,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.7185,
+              "choice": "A",
+              "confidence": 0.4482,
+              "probabilities": {
+                "A": 0.7185,
+                "B": 0.2795,
+                "unclear": 0.002
+              },
+              "type": "choice"
+            },
+            "choice": "A",
+            "correct": true,
+            "gold": "A",
+            "seconds": 0.09078900599999429,
+            "usage": {
+              "input_tokens": 70,
+              "output_tokens": 0,
+              "state_tokens": 29,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.6547,
+              "choice": "A",
+              "confidence": 0.3995,
+              "probabilities": {
+                "A": 0.6547,
+                "B": 0.3427,
+                "unclear": 0.0026
+              },
+              "type": "choice"
+            },
+            "choice": "A",
+            "correct": false,
+            "gold": "B",
+            "seconds": 0.08915644699999348,
+            "usage": {
+              "input_tokens": 70,
+              "output_tokens": 0,
+              "state_tokens": 29,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Sara hadn't fled from himself.",
+          "family": "anaphor_gender_agreement",
+          "good": "Sara hadn't fled from herself."
+        }
+      },
+      {
+        "both_correct": true,
+        "family": "anaphor_gender_agreement",
+        "id": 17,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.5583,
+              "choice": "B",
+              "confidence": 0.3615,
+              "probabilities": {
+                "A": 0.4392,
+                "B": 0.5583,
+                "unclear": 0.0024
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.08699513999999908,
+            "usage": {
+              "input_tokens": 64,
+              "output_tokens": 0,
+              "state_tokens": 23,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.7057,
+              "choice": "A",
+              "confidence": 0.4389,
+              "probabilities": {
+                "A": 0.7057,
+                "B": 0.2926,
+                "unclear": 0.0017
+              },
+              "type": "choice"
+            },
+            "choice": "A",
+            "correct": true,
+            "gold": "A",
+            "seconds": 0.08488888600000166,
+            "usage": {
+              "input_tokens": 64,
+              "output_tokens": 0,
+              "state_tokens": 23,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Brett has revealed itself.",
+          "family": "anaphor_gender_agreement",
+          "good": "Brett has revealed himself."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "ellipsis_n_bar_1",
+        "id": 18,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.786,
+              "choice": "B",
+              "confidence": 0.4968,
+              "probabilities": {
+                "A": 0.2062,
+                "B": 0.786,
+                "unclear": 0.0078
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.10293258000000094,
+            "usage": {
+              "input_tokens": 86,
+              "output_tokens": 0,
+              "state_tokens": 45,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.6919,
+              "choice": "B",
+              "confidence": 0.25,
+              "probabilities": {
+                "A": 0.1873,
+                "B": 0.6919,
+                "unclear": 0.1208
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.1024370920000024,
+            "usage": {
+              "input_tokens": 86,
+              "output_tokens": 0,
+              "state_tokens": 45,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Joseph couldn't forget one daughter and Amanda couldn't forget five bad.",
+          "family": "ellipsis_n_bar_1",
+          "good": "Joseph couldn't forget one bad daughter and Amanda couldn't forget five."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "ellipsis_n_bar_1",
+        "id": 19,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.6423,
+              "choice": "B",
+              "confidence": 0.3799,
+              "probabilities": {
+                "A": 0.352,
+                "B": 0.6423,
+                "unclear": 0.0057
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.10943334699999241,
+            "usage": {
+              "input_tokens": 96,
+              "output_tokens": 0,
+              "state_tokens": 55,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.7743,
+              "choice": "B",
+              "confidence": 0.4896,
+              "probabilities": {
+                "A": 0.22,
+                "B": 0.7743,
+                "unclear": 0.0057
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.10939970799999799,
+            "usage": {
+              "input_tokens": 96,
+              "output_tokens": 0,
+              "state_tokens": 55,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Kristin's grandfathers heal one waiter and every patient's plumbers heal at least as many hidden.",
+          "family": "ellipsis_n_bar_1",
+          "good": "Kristin's grandfathers heal one hidden waiter and every patient's plumbers heal at least as many."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "determiner_noun_agreement_with_adj_irregular_2",
+        "id": 20,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.5835,
+              "choice": "A",
+              "confidence": 0.3714,
+              "probabilities": {
+                "A": 0.5835,
+                "B": 0.4147,
+                "unclear": 0.0018
+              },
+              "type": "choice"
+            },
+            "choice": "A",
+            "correct": true,
+            "gold": "A",
+            "seconds": 0.09435876400000609,
+            "usage": {
+              "input_tokens": 72,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.5627,
+              "choice": "A",
+              "confidence": 0.3635,
+              "probabilities": {
+                "A": 0.5627,
+                "B": 0.435,
+                "unclear": 0.0022
+              },
+              "type": "choice"
+            },
+            "choice": "A",
+            "correct": false,
+            "gold": "B",
+            "seconds": 0.09202936600000555,
+            "usage": {
+              "input_tokens": 72,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Many casseroles shock this unconvinced men.",
+          "family": "determiner_noun_agreement_with_adj_irregular_2",
+          "good": "Many casseroles shock these unconvinced men."
+        }
+      },
+      {
+        "both_correct": true,
+        "family": "determiner_noun_agreement_with_adj_irregular_2",
+        "id": 21,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.5542,
+              "choice": "B",
+              "confidence": 0.3684,
+              "probabilities": {
+                "A": 0.4449,
+                "B": 0.5542,
+                "unclear": 0.0009
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.09145271599999205,
+            "usage": {
+              "input_tokens": 72,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.6703,
+              "choice": "A",
+              "confidence": 0.4083,
+              "probabilities": {
+                "A": 0.6703,
+                "B": 0.3269,
+                "unclear": 0.0028
+              },
+              "type": "choice"
+            },
+            "choice": "A",
+            "correct": true,
+            "gold": "A",
+            "seconds": 0.09020440899999471,
+            "usage": {
+              "input_tokens": 72,
+              "output_tokens": 0,
+              "state_tokens": 31,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Katherine hadn't shocked that young children.",
+          "family": "determiner_noun_agreement_with_adj_irregular_2",
+          "good": "Katherine hadn't shocked those young children."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "transitive",
+        "id": 22,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.6034,
+              "choice": "unclear",
+              "confidence": 0.1613,
+              "probabilities": {
+                "A": 0.1285,
+                "B": 0.2681,
+                "unclear": 0.6034
+              },
+              "type": "choice"
+            },
+            "choice": "unclear",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.09238404900000319,
+            "usage": {
+              "input_tokens": 73,
+              "output_tokens": 0,
+              "state_tokens": 32,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.835,
+              "choice": "B",
+              "confidence": 0.5555,
+              "probabilities": {
+                "A": 0.154,
+                "B": 0.835,
+                "unclear": 0.011
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.09232489900000473,
+            "usage": {
+              "input_tokens": 73,
+              "output_tokens": 0,
+              "state_tokens": 32,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "A picture of Keith fell all convertibles.",
+          "family": "transitive",
+          "good": "A picture of Keith looks like all convertibles."
+        }
+      },
+      {
+        "both_correct": false,
+        "family": "transitive",
+        "id": 23,
+        "outputs": [
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.9917,
+              "choice": "B",
+              "confidence": 0.9515,
+              "probabilities": {
+                "A": 0.0054,
+                "B": 0.9917,
+                "unclear": 0.0029
+              },
+              "type": "choice"
+            },
+            "choice": "B",
+            "correct": true,
+            "gold": "B",
+            "seconds": 0.09061980099998834,
+            "usage": {
+              "input_tokens": 70,
+              "output_tokens": 0,
+              "state_tokens": 29,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          },
+          {
+            "answer": {
+              "action": {
+                "act_probability": 1
+              },
+              "answer_confidence": 0.5037,
+              "choice": "unclear",
+              "confidence": 0.3067,
+              "probabilities": {
+                "A": 0.0154,
+                "B": 0.4809,
+                "unclear": 0.5037
+              },
+              "type": "choice"
+            },
+            "choice": "unclear",
+            "correct": false,
+            "gold": "A",
+            "seconds": 0.09012400800000364,
+            "usage": {
+              "input_tokens": 70,
+              "output_tokens": 0,
+              "state_tokens": 29,
+              "state_tokens_dropped": 0,
+              "truncated": false,
+              "truncated_questions": []
+            }
+          }
+        ],
+        "pair": {
+          "bad": "Nina mutters Melissa's student.",
+          "family": "transitive",
+          "good": "Nina talks to Melissa's student."
+        }
+      }
+    ],
+    "CP110_BLIMP_SUMMARY": [
+      {
+        "both_correct": 5,
+        "calls": 48,
+        "correct_calls": 26,
+        "model": "convaiinnovations/laya-multilingual",
+        "n": 24,
+        "peak_rss_kib": 2462328,
+        "revision": "d271d5625fc09acfb6e28398584275fdbec9134f",
+        "scope": "external grammar diagnostic; no calibration or independent semantic labels",
+        "unclear": 5,
+        "weights": "9d628fd971b700382ac6f65920a86f149777b2e748e0c955fb3b19695aa8f204"
+      }
+    ]
+  }
+}

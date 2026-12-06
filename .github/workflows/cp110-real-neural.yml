@@ -1,0 +1,69 @@
+name: CP110 real ERRANT and Laya CPU diagnostic
+on:
+  push:
+    branches: ['research/wolfie-cp110-real-neural-20261206']
+    paths: ['.github/workflows/cp110-real-neural.yml']
+permissions:
+  contents: read
+jobs:
+  errant:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    env:
+      OMP_NUM_THREADS: '2'
+      PYTHONHASHSEED: '0'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Network admission and wheel evidence
+        run: |
+          getent hosts pypi.org github.com
+          python -m pip download --only-binary=:all: -d /tmp/cp110-wheels numpy==1.26.4 errant==3.0.0 spacy==3.7.5 nltk==3.9.1 https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+          sha256sum /tmp/cp110-wheels/* | sort
+          python -m pip install --no-index --find-links=/tmp/cp110-wheels numpy==1.26.4 errant==3.0.0 spacy==3.7.5 nltk==3.9.1 en-core-web-sm==3.7.1
+          python -m pip freeze
+          git init cweb
+          git -C cweb remote add origin https://github.com/SimonHFL/CWEB.git
+          git -C cweb fetch --depth 1 origin 08d1da0ff2b78885b1f060b4fa11460a98eb9218
+          git -C cweb checkout --detach FETCH_HEAD
+          git init jfleg
+          git -C jfleg remote add origin https://github.com/keisks/jfleg.git
+          git -C jfleg fetch --depth 1 origin ee06ff806a208aba815ac45313f4e750a48330a5
+          git -C jfleg checkout --detach FETCH_HEAD
+      - name: Real smoke, baseline parity and beam score
+        run: python research/cp110/score.py
+  laya:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 22
+    env:
+      CUDA_VISIBLE_DEVICES: ''
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      PYTHONHASHSEED: '0'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Admission and pinned classic engine
+        run: |
+          getent hosts pypi.org github.com huggingface.co
+          lscpu; free -b; df -B1 .
+          git init /tmp/laya
+          git -C /tmp/laya remote add origin https://github.com/NandhaKishorM/laya.git
+          git -C /tmp/laya fetch --depth 1 origin a105ae3e720666d8b75907ce2e77576344829718
+          git -C /tmp/laya checkout --detach FETCH_HEAD
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
+          python -m pip install numpy==1.26.4 transformers==4.51.3 safetensors==0.5.3 huggingface_hub==0.30.2 cryptography
+          python -m pip install --no-deps /tmp/laya
+          python -m pip freeze
+      - name: Actual Laya inference on frozen diagnostics
+        run: python research/cp110/laya_probe.py

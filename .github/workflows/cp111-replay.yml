@@ -1,0 +1,57 @@
+name: CP111 exact saved inference official scoring
+on:
+  push:
+    branches: ['research/wolfie-cp111-ranker-20261206']
+    paths: ['.github/workflows/cp111-replay.yml']
+permissions:
+  contents: read
+jobs:
+  experiment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      CUDA_VISIBLE_DEVICES: ''
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      PYTHONHASHSEED: '0'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pinned CPU and record complete installed dependency versions and wheel hashes
+        run: |
+          set -euo pipefail
+          getent hosts pypi.org github.com huggingface.co
+          git rev-parse HEAD HEAD^{tree}
+          python -m pip install --require-hashes -r research/cp110/locks/errant-cp312-linux-x86_64.txt
+          mkdir -p /tmp/cp111-torch /tmp/cp111-ml
+          python -m pip download --only-binary=:all: --index-url https://download.pytorch.org/whl/cpu -d /tmp/cp111-torch torch==2.6.0
+          sha256sum /tmp/cp111-torch/* | sort
+          python -m pip install --no-index --find-links=/tmp/cp111-torch torch==2.6.0
+          python -m pip download --only-binary=:all: -d /tmp/cp111-ml numpy==1.26.4 scipy==1.15.3 transformers==4.51.3 huggingface_hub==0.30.2 safetensors==0.5.3 peft==0.15.2 accelerate==1.6.0 sentencepiece==0.2.0 --extra-index-url https://download.pytorch.org/whl/cpu torch==2.6.0+cpu
+          sha256sum /tmp/cp111-ml/* | sort
+          python -m pip install --no-index --find-links=/tmp/cp111-ml --find-links=/tmp/cp111-torch numpy==1.26.4 scipy==1.15.3 transformers==4.51.3 huggingface_hub==0.30.2 safetensors==0.5.3 peft==0.15.2 accelerate==1.6.0 sentencepiece==0.2.0 torch==2.6.0+cpu
+          python -m pip check
+          python -m pip freeze
+          git init blimp
+          git -C blimp remote add origin https://github.com/alexwarstadt/blimp.git
+          git -C blimp fetch --depth 1 origin 3e56b06fcabca9b30822fc66435fca6b1aa40bb1
+          git -C blimp checkout --detach FETCH_HEAD
+          test "$(git -C blimp rev-parse HEAD)" = 3e56b06fcabca9b30822fc66435fca6b1aa40bb1
+          grep -i 'CC-BY' blimp/README.md
+          git init cweb
+          git -C cweb remote add origin https://github.com/SimonHFL/CWEB.git
+          git -C cweb fetch --depth 1 origin 08d1da0ff2b78885b1f060b4fa11460a98eb9218
+          git -C cweb checkout --detach FETCH_HEAD
+          git init jfleg
+          git -C jfleg remote add origin https://github.com/keisks/jfleg.git
+          git -C jfleg fetch --depth 1 origin ee06ff806a208aba815ac45313f4e750a48330a5
+          git -C jfleg checkout --detach FETCH_HEAD
+          python -m compileall -q research/cp111
+      - name: Replay exact saved inference and verify original weight hashes
+        run: python research/cp111/replay.py

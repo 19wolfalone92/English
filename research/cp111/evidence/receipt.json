@@ -1,0 +1,1257 @@
+{
+  "source_run": 47693716306,
+  "source_jobs": {
+    "ranker": 146221797017,
+    "generator": 146221796715
+  },
+  "ranker": {
+    "DATA": [
+      {
+        "counts": {
+          "CALIBRATION": 288,
+          "DEVELOPMENT": 256,
+          "REGRESSION_BLIMP": 192,
+          "TRAIN": 3648
+        },
+        "digests": {
+          "CALIBRATION": "054bb994fc0488edef798a7c79ed7d08d58da54e9e7807a673e93dfa1fcff9bf",
+          "DEVELOPMENT": "54d69a25da35f5c926cd785fff8591d6e77b8ef65f2639e7ea2b71554e4c00d2",
+          "REGRESSION_BLIMP": "7a7c32ddbb44516b742dd653b8cf317f316d1fd51f408dd769bae617c0cb73b1",
+          "TRAIN": "2ae45fb890a34a8ef5a591c93245100cd5269bdb5015873a90b22ef19e823bb0"
+        },
+        "exact_normalized_overlap": 0,
+        "families": {
+          "CALIBRATION": [
+            "npi_present_1",
+            "determiner_noun_agreement_with_adj_irregular_1",
+            "determiner_noun_agreement_with_adj_2",
+            "determiner_noun_agreement_irregular_1",
+            "sentential_negation_npi_licensor_present",
+            "anaphor_number_agreement",
+            "passive_2",
+            "principle_A_reconstruction",
+            "expletive_it_object_raising"
+          ],
+          "DEVELOPMENT": [
+            "matrix_question_npi_licensor_present",
+            "principle_A_domain_2",
+            "tough_vs_raising_1",
+            "principle_A_domain_3",
+            "wh_vs_that_no_gap",
+            "determiner_noun_agreement_2",
+            "ellipsis_n_bar_2",
+            "coordinate_structure_constraint_complex_left_branch"
+          ],
+          "REGRESSION_BLIMP": [
+            "existential_there_object_raising",
+            "sentential_negation_npi_scope",
+            "superlative_quantifiers_1",
+            "tough_vs_raising_2",
+            "irregular_plural_subject_verb_agreement_2",
+            "wh_questions_object_gap",
+            "coordinate_structure_constraint_object_extraction",
+            "regular_plural_subject_verb_agreement_1",
+            "anaphor_gender_agreement",
+            "ellipsis_n_bar_1",
+            "determiner_noun_agreement_with_adj_irregular_2",
+            "transitive"
+          ],
+          "TRAIN": [
+            "passive_1",
+            "existential_there_quantifiers_2",
+            "wh_vs_that_with_gap",
+            "determiner_noun_agreement_irregular_2",
+            "left_branch_island_simple_question",
+            "existential_there_quantifiers_1",
+            "intransitive",
+            "wh_vs_that_with_gap_long_distance",
+            "animate_subject_trans",
+            "determiner_noun_agreement_with_adjective_1",
+            "sentential_subject_island",
+            "wh_vs_that_no_gap_long_distance",
+            "determiner_noun_agreement_1",
+            "principle_A_case_2",
+            "adjunct_island",
+            "left_branch_island_echo_question",
+            "wh_questions_subject_gap_long_distance",
+            "existential_there_subject_raising",
+            "complex_NP_island",
+            "distractor_agreement_relational_noun",
+            "causative",
+            "only_npi_licensor_present",
+            "animate_subject_passive",
+            "irregular_past_participle_verbs",
+            "inchoative",
+            "only_npi_scope",
+            "npi_present_2",
+            "distractor_agreement_relative_clause",
+            "irregular_plural_subject_verb_agreement_1",
+            "principle_A_domain_1",
+            "irregular_past_participle_adjectives",
+            "principle_A_case_1",
+            "regular_plural_subject_verb_agreement_2",
+            "superlative_quantifiers_2",
+            "principle_A_c_command",
+            "wh_island",
+            "drop_argument",
+            "wh_questions_subject_gap"
+          ]
+        },
+        "family_counts": {
+          "adjunct_island": 96,
+          "anaphor_gender_agreement": 16,
+          "anaphor_number_agreement": 32,
+          "animate_subject_passive": 96,
+          "animate_subject_trans": 96,
+          "causative": 96,
+          "complex_NP_island": 96,
+          "coordinate_structure_constraint_complex_left_branch": 32,
+          "coordinate_structure_constraint_object_extraction": 16,
+          "determiner_noun_agreement_1": 96,
+          "determiner_noun_agreement_2": 32,
+          "determiner_noun_agreement_irregular_1": 32,
+          "determiner_noun_agreement_irregular_2": 96,
+          "determiner_noun_agreement_with_adj_2": 32,
+          "determiner_noun_agreement_with_adj_irregular_1": 32,
+          "determiner_noun_agreement_with_adj_irregular_2": 16,
+          "determiner_noun_agreement_with_adjective_1": 96,
+          "distractor_agreement_relational_noun": 96,
+          "distractor_agreement_relative_clause": 96,
+          "drop_argument": 96,
+          "ellipsis_n_bar_1": 16,
+          "ellipsis_n_bar_2": 32,
+          "existential_there_object_raising": 16,
+          "existential_there_quantifiers_1": 96,
+          "existential_there_quantifiers_2": 96,
+          "existential_there_subject_raising": 96,
+          "expletive_it_object_raising": 32,
+          "inchoative": 96,
+          "intransitive": 96,
+          "irregular_past_participle_adjectives": 96,
+          "irregular_past_participle_verbs": 96,
+          "irregular_plural_subject_verb_agreement_1": 96,
+          "irregular_plural_subject_verb_agreement_2": 16,
+          "left_branch_island_echo_question": 96,
+          "left_branch_island_simple_question": 96,
+          "matrix_question_npi_licensor_present": 32,
+          "npi_present_1": 32,
+          "npi_present_2": 96,
+          "only_npi_licensor_present": 96,
+          "only_npi_scope": 96,
+          "passive_1": 96,
+          "passive_2": 32,
+          "principle_A_c_command": 96,
+          "principle_A_case_1": 96,
+          "principle_A_case_2": 96,
+          "principle_A_domain_1": 96,
+          "principle_A_domain_2": 32,
+          "principle_A_domain_3": 32,
+          "principle_A_reconstruction": 32,
+          "regular_plural_subject_verb_agreement_1": 16,
+          "regular_plural_subject_verb_agreement_2": 96,
+          "sentential_negation_npi_licensor_present": 32,
+          "sentential_negation_npi_scope": 16,
+          "sentential_subject_island": 96,
+          "superlative_quantifiers_1": 16,
+          "superlative_quantifiers_2": 96,
+          "tough_vs_raising_1": 32,
+          "tough_vs_raising_2": 16,
+          "transitive": 16,
+          "wh_island": 96,
+          "wh_questions_object_gap": 16,
+          "wh_questions_subject_gap": 96,
+          "wh_questions_subject_gap_long_distance": 96,
+          "wh_vs_that_no_gap": 32,
+          "wh_vs_that_no_gap_long_distance": 96,
+          "wh_vs_that_with_gap": 96,
+          "wh_vs_that_with_gap_long_distance": 96
+        },
+        "file_sha256": {
+          "adjunct_island.jsonl": "ecc71c452516de03deeb9262b4203e45220dc52727327a08eef07c79c01eac8b",
+          "anaphor_gender_agreement.jsonl": "fd7d6e47196fa1310a251d3aa88ae9a62bb64d3cec35fc02617229d5799767e1",
+          "anaphor_number_agreement.jsonl": "05c16b8bfe4feb5b3552dc2c53d1742ce0c91d9a1c896684335bdddd4373cc9b",
+          "animate_subject_passive.jsonl": "245e91961cf597150244c3945c6d0033e691b27ba6cf298c62920d355426e70c",
+          "animate_subject_trans.jsonl": "a7bffeda200f648c33dd215d91d8f5756fcd1e3f410bab467f1ed9235f215850",
+          "causative.jsonl": "2e1006cc24094a3049586888105b22181d77e09e11dea65a326b49977bb366f1",
+          "complex_NP_island.jsonl": "1c92472731dd9a21eb222d64bee756042a3763c3797b5283d5b84ab8e3cbb74c",
+          "coordinate_structure_constraint_complex_left_branch.jsonl": "47e0e04efeb320449a8eb2ac722b895041a8609580fec2880dbc719f50fba194",
+          "coordinate_structure_constraint_object_extraction.jsonl": "d01c27a7a893f3ec071a7913efa504d297671d86a987f26ddb565de914db2fd7",
+          "determiner_noun_agreement_1.jsonl": "f48065fd760d0fd1a895012860d38bdf3c2ac115cd221e521684cc430c0f1855",
+          "determiner_noun_agreement_2.jsonl": "8ae7eff7c7bd384ff5ef3113984834f4d78b34559203aa9d5cb14ea8394291a9",
+          "determiner_noun_agreement_irregular_1.jsonl": "4f350e88db9e29e53ae96f1f0b5991c7809fd4fd403190907330b721e1e6e264",
+          "determiner_noun_agreement_irregular_2.jsonl": "d688af0ccd0614d24a936e0929276784f37554f3ad3e247c3bade8dcaa9099df",
+          "determiner_noun_agreement_with_adj_2.jsonl": "8d2828d7dfbfc3f7191024514060fedb033ea2e232304f63448c33051a85d2b3",
+          "determiner_noun_agreement_with_adj_irregular_1.jsonl": "1f4c6e42a48f4220afec629679641479feac3883cd7fa346d9e9e129cd7e8f55",
+          "determiner_noun_agreement_with_adj_irregular_2.jsonl": "aa3f297a7ce0c03b5fc00458834f89e54eb855973be098497f766a390b4bc669",
+          "determiner_noun_agreement_with_adjective_1.jsonl": "2c3de4e7b7aea499fb7cf1b23b9c3b63662289880f991b9ffabe5ceb94cf7430",
+          "distractor_agreement_relational_noun.jsonl": "37c1553f4c6594b162256edce0f6b40bad1898b311c8aaa69605b526b6494a34",
+          "distractor_agreement_relative_clause.jsonl": "854728b6db8f23f12583f7332b654835351eaedb50783e6f2a3bf6c101b8c422",
+          "drop_argument.jsonl": "e262339a262a57a8f56dc41941ee1dc32c62eb97054b27d33cd8c356a6e62064",
+          "ellipsis_n_bar_1.jsonl": "3cc0bcf91631a4476ce573ea9dbf9627d52efbe071c26019e2c2448b68769d09",
+          "ellipsis_n_bar_2.jsonl": "3dfc2b378ea4867186917ec9cce5ce927e4d3bb6addf018bc31b870dd2aa8474",
+          "existential_there_object_raising.jsonl": "3781bfd54ec1208fc634f4d365189f948ec246526a7345b5148dd3ab6023ff4f",
+          "existential_there_quantifiers_1.jsonl": "4bd0f6dee3c1824b51b0dafb9fce2b00933e8053fcd4a7b99b6202e1b8b49f9e",
+          "existential_there_quantifiers_2.jsonl": "b1a80f4ebebae90a90927259f95b680059020e6bb4e38e64a41eb8e53bc3f617",
+          "existential_there_subject_raising.jsonl": "7c6f5b13225f73a777755c1948beef5cfa31d135ae8a0e7ba8853d256fbece23",
+          "expletive_it_object_raising.jsonl": "15ed3a52c978ecfe5eda7f64b0304b5bd133439cccb2c97fde20834f39874c93",
+          "inchoative.jsonl": "d9389a7130ca84c6f920c9d892cc60c1b20f378d28e7041b1c53ae589fc84f1d",
+          "intransitive.jsonl": "9af9f3f30c891cd21623922b62fd97685552b4ae94a6cfd5617a5f0cb0f731b3",
+          "irregular_past_participle_adjectives.jsonl": "5e490be0723989499391ac14d11b3bb6677f4b470514486b2db3fbfe76d56b3c",
+          "irregular_past_participle_verbs.jsonl": "75a990117c1a403d3b479e0fbe170f6919c2408def738ffcea8c62b49b70a555",
+          "irregular_plural_subject_verb_agreement_1.jsonl": "0066174143671bffa54232d89254d14221afab666273edfefdfb625fbb75e226",
+          "irregular_plural_subject_verb_agreement_2.jsonl": "9b22db814e7b7251f4abafe8beb9616f2f46eaa58f7cdb701cbc737cc8f1a124",
+          "left_branch_island_echo_question.jsonl": "7dadbe3c5a5ceadb78b9408807ac88230ddd748abfe8de8121f064e2bce94ad8",
+          "left_branch_island_simple_question.jsonl": "e2a64b8a1b7b8d94f931018cf9325836e9c79953a01379233da255eac5e8cd71",
+          "matrix_question_npi_licensor_present.jsonl": "657c9d6e6d50a9cd651881fcbc57cef2fd998611f6f53158ed05e48822fcd2b5",
+          "npi_present_1.jsonl": "9aa85dc5c2b0d85ea51f21db50d6d327ab5b45d1669e386d54b1360d3ac954af",
+          "npi_present_2.jsonl": "52fcfa230a40ae27998273cc08ecd062aad17025c92389df3404a85ed519909b",
+          "only_npi_licensor_present.jsonl": "475c6595187a32e4dcfb868d3db90394e89669a94a9312ebd60f88dad1665f1c",
+          "only_npi_scope.jsonl": "ca1f0671643e37936515f02125036bc2904ab9b35c4689b0e7a3ea3914e571f6",
+          "passive_1.jsonl": "e9374307bca5c24e9df18597a0859f7fb5ca4cfe5f136ec894d1ba69f4c90116",
+          "passive_2.jsonl": "4d49e438185bed4122a252dd9ee69bc8eccb2fe6c1b09ccc78198fd925fed8c5",
+          "principle_A_c_command.jsonl": "74c8111666542c797dee1c38c9e432b0b65751dfa0faa51874a990f2cbfc76fc",
+          "principle_A_case_1.jsonl": "7efb5246fe315dc2cf56b80739783cffcddee9e52650716cf5aa0f6987f7644d",
+          "principle_A_case_2.jsonl": "5de6db4c21a8433bc1f1030e81d5ee151efce02078460f7de7ca5e9566afd914",
+          "principle_A_domain_1.jsonl": "2276dc35a51396c7d11a401e378e0f4b31cd10d7916c73e9a361703cb96eddc5",
+          "principle_A_domain_2.jsonl": "9d14e5ae911fb8ddf571484ef2d6a6e6a053765c1c6d34253aec2c11f7d7306a",
+          "principle_A_domain_3.jsonl": "a0d66b9d8541ab1df08f629161c6c4e8bca3aa2693eaa342edd2097e6b579bdd",
+          "principle_A_reconstruction.jsonl": "65dc403c4d6e9a609f2c4cc2ec6c8baa05cf6fce89b920a816b0d9932204b2a3",
+          "regular_plural_subject_verb_agreement_1.jsonl": "1a18d94062c8e792c0a200a3b00dff0e051a92bb084c05e9b5e5c73bee32a620",
+          "regular_plural_subject_verb_agreement_2.jsonl": "e5b4668811e63b00ac4c9569cb9553281a39c21df43256905ad78e59ae24942c",
+          "sentential_negation_npi_licensor_present.jsonl": "c43405aca13ba4aa6ad87f9b051e4ba5fc458f24e683cfe0af23e6e09ec7268b",
+          "sentential_negation_npi_scope.jsonl": "6c341ccc39c94bea45c0412986751bf2f6eca48626728e30e23d2b6a22c8b949",
+          "sentential_subject_island.jsonl": "a286b67cc5912aafeb06750b38923abf3338786ffa4309e0a6a07b1dbe2444bd",
+          "superlative_quantifiers_1.jsonl": "bebc5c5ff28cf226cc35293c60cde1fcf7565a7b58cb219d01ac8908b952a497",
+          "superlative_quantifiers_2.jsonl": "4bef08f3e6bd3fbb46021dda34000f3c00222c5576babe4882a8541f6820a106",
+          "tough_vs_raising_1.jsonl": "8eb3a1ecbdbd969c5b77e2f85b12a39d33723bdc58d673e5067bb456da91d0e5",
+          "tough_vs_raising_2.jsonl": "a6db2f24a8aee0c90a9be63e6bb6787fe04e990c518761115f69f27c7438b5ae",
+          "transitive.jsonl": "48de2025571897c7590659c793d2d1ce85c247808d4199bad60f66cf2eb179ef",
+          "wh_island.jsonl": "77824ca8c0008fb7a204e785ca2dcee1b2803f666bb545bd95cb8a51e04f1a4c",
+          "wh_questions_object_gap.jsonl": "685c74eb8c199f30a24bba1bfabf9d9dff7962a64430e62b9b5f61d5369241ff",
+          "wh_questions_subject_gap.jsonl": "3c33e4efc7182824211ff3288694cf010f4ce84f85c8df67410d784139c722b3",
+          "wh_questions_subject_gap_long_distance.jsonl": "985bae202dbc5566b9b5c51bd77dd9d1dbcd87e0f38e008c34a11d7aa07db788",
+          "wh_vs_that_no_gap.jsonl": "6a25d0d1499e9f522696a62ce9dba8c49f58c5446fddc6d852bf562d1016163c",
+          "wh_vs_that_no_gap_long_distance.jsonl": "968faf59602a67f9cfd7c2e91a314a3f7342fd5daf41c21cadd25288fc85fdcf",
+          "wh_vs_that_with_gap.jsonl": "56f1ca988a8ca368234f12359792c414fdfec2891154e3f8ce6404da1d3f3212",
+          "wh_vs_that_with_gap_long_distance.jsonl": "3cb19100d6384264e512801e96c20e172a3c0c7778276b80ed60c65e97b86ab5"
+        },
+        "license": "CC BY 4.0; Warstadt et al. 2020",
+        "near_filter": "token-trigram Jaccard >= .8; no semantic paraphrase or pretraining guarantee",
+        "regression_digest": "6a9ecb5b9e6e61b978fb3c76528ba687f376616645a3380443af56515cca41cb",
+        "rejected": {
+          "CALIBRATION": 0,
+          "DEVELOPMENT": 0,
+          "REGRESSION_BLIMP": 0,
+          "TRAIN": 0
+        },
+        "sealed_test": null
+      }
+    ],
+    "GOVERNOR_ADMISSION": [
+      {
+        "id": "cp111-bert-pairwise-head-001",
+        "reason": "ADMITTED",
+        "slots": []
+      }
+    ],
+    "BERT": [
+      {
+        "files": {
+          "config.json": "61716a972c73e9cc1d6f1165e27e577c1f4012a3cc480e431f427a78d5071ece",
+          "pytorch_model.bin": "01671831dfec6818302153919efbfd6ee4ad91dd9fba7f3649bdd6cb7b0f16e4",
+          "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+        },
+        "loading": {
+          "error_msgs": [],
+          "mismatched_keys": [],
+          "missing_keys": [],
+          "unexpected_keys": [
+            "bert.pooler.dense.bias",
+            "bert.pooler.dense.weight",
+            "cls.seq_relationship.bias",
+            "cls.seq_relationship.weight"
+          ]
+        },
+        "parameters": 11201594,
+        "torch": "2.6.0+cpu"
+      }
+    ],
+    "TRAIN": [
+      {
+        "development_pair_accuracy": 0.54296875,
+        "epoch": 1,
+        "loss": 0.5511370918207001
+      },
+      {
+        "development_pair_accuracy": 0.494140625,
+        "epoch": 2,
+        "loss": 0.46086821979597997
+      },
+      {
+        "development_pair_accuracy": 0.525390625,
+        "epoch": 3,
+        "loss": 0.4177788796654919
+      },
+      {
+        "development_pair_accuracy": 0.537109375,
+        "epoch": 4,
+        "loss": 0.3753976753929205
+      },
+      {
+        "development_pair_accuracy": 0.525390625,
+        "epoch": 5,
+        "loss": 0.34205633362657145
+      },
+      {
+        "development_pair_accuracy": 0.541015625,
+        "epoch": 6,
+        "loss": 0.3034285385357706
+      },
+      {
+        "development_pair_accuracy": 0.57421875,
+        "epoch": 7,
+        "loss": 0.28464823739047634
+      },
+      {
+        "development_pair_accuracy": 0.5546875,
+        "epoch": 8,
+        "loss": 0.2576351764432171
+      }
+    ],
+    "CALIBRATION": [
+      {
+        "grid": [
+          {
+            "clean_false_rate": 0.3923611111111111,
+            "f05": 0.6555269922879178,
+            "fn": 84,
+            "fp": 113,
+            "precision": 0.6435331230283912,
+            "recall": 0.7083333333333334,
+            "threshold": 0,
+            "tp": 204
+          },
+          {
+            "clean_false_rate": 0.3819444444444444,
+            "f05": 0.6481481481481481,
+            "fn": 92,
+            "fp": 110,
+            "precision": 0.6405228758169934,
+            "recall": 0.6805555555555556,
+            "threshold": 0.1,
+            "tp": 196
+          },
+          {
+            "clean_false_rate": 0.3645833333333333,
+            "f05": 0.6421703296703297,
+            "fn": 101,
+            "fp": 105,
+            "precision": 0.6404109589041096,
+            "recall": 0.6493055555555556,
+            "threshold": 0.25,
+            "tp": 187
+          },
+          {
+            "clean_false_rate": 0.3368055555555556,
+            "f05": 0.6376811594202898,
+            "fn": 112,
+            "fp": 97,
+            "precision": 0.6446886446886447,
+            "recall": 0.6111111111111112,
+            "threshold": 0.5,
+            "tp": 176
+          },
+          {
+            "clean_false_rate": 0.2916666666666667,
+            "f05": 0.6,
+            "fn": 144,
+            "fp": 84,
+            "precision": 0.631578947368421,
+            "recall": 0.5,
+            "threshold": 1,
+            "tp": 144
+          },
+          {
+            "clean_false_rate": 0.16319444444444445,
+            "f05": 0.6004366812227074,
+            "fn": 178,
+            "fp": 47,
+            "precision": 0.7006369426751592,
+            "recall": 0.3819444444444444,
+            "threshold": 2,
+            "tp": 110
+          },
+          {
+            "clean_false_rate": 0.03819444444444445,
+            "f05": 0.4580152671755725,
+            "fn": 240,
+            "fp": 11,
+            "precision": 0.8135593220338984,
+            "recall": 0.16666666666666666,
+            "threshold": 4,
+            "tp": 48
+          }
+        ],
+        "scope": "weak grammar labels; semantic gate not evaluated",
+        "threshold": null
+      }
+    ],
+    "WEIGHT": [
+      {
+        "blimp_regression_accuracy": 0.6614583134651184,
+        "bytes": 66332,
+        "development_best": 0.57421875,
+        "development_initial": 0.525390625,
+        "parameters": 16513,
+        "sha256": "166459f564264be6a361255820b45bee17951301fa484c799061cc8bc249c366",
+        "training_seconds": 0.5659492559999535
+      }
+    ]
+  },
+  "generator": {
+    "GEN_DATA": [
+      {
+        "config": {
+          "alpha": 16,
+          "batch": 8,
+          "clean_weight": 1,
+          "family_ids": [
+            "distractor_agreement_relational_noun",
+            "distractor_agreement_relative_clause",
+            "irregular_past_participle_verbs",
+            "irregular_plural_subject_verb_agreement_1",
+            "regular_plural_subject_verb_agreement_2"
+          ],
+          "label_scope": "weak inflectional minimal pairs; semantic fidelity unverified",
+          "lr": 0.0001,
+          "rank": 8,
+          "seed": 112,
+          "source": "BLiMP CC BY 4.0",
+          "steps": 120,
+          "train_rows": 960
+        },
+        "splits": {
+          "CALIBRATION": "054bb994fc0488edef798a7c79ed7d08d58da54e9e7807a673e93dfa1fcff9bf",
+          "DEVELOPMENT": "54d69a25da35f5c926cd785fff8591d6e77b8ef65f2639e7ea2b71554e4c00d2",
+          "REGRESSION_BLIMP": "7a7c32ddbb44516b742dd653b8cf317f316d1fd51f408dd769bae617c0cb73b1",
+          "TRAIN": "2ae45fb890a34a8ef5a591c93245100cd5269bdb5015873a90b22ef19e823bb0"
+        },
+        "train_sha256": "7dbf7d17793a096f86dd61324d84a797bffc4a5fe3a97565dbb7135d2917a2dd"
+      }
+    ],
+    "GEN_GOVERNOR_ADMISSION": [
+      {
+        "id": "cp111-t5-blimp-r8-001",
+        "reason": "ADMITTED",
+        "slots": []
+      }
+    ],
+    "GEN_TRAIN": [
+      {
+        "elapsed": 1.9577050910000082,
+        "loss": 0.4938217103481293,
+        "step": 20
+      },
+      {
+        "elapsed": 3.8235960420000055,
+        "loss": 0.4789822995662689,
+        "step": 40
+      },
+      {
+        "elapsed": 5.780137608000004,
+        "loss": 0.4632716476917267,
+        "step": 60
+      },
+      {
+        "elapsed": 7.834767626000001,
+        "loss": 0.7292023301124573,
+        "step": 80
+      },
+      {
+        "elapsed": 9.772778661000004,
+        "loss": 0.656642735004425,
+        "step": 100
+      },
+      {
+        "elapsed": 11.669644538,
+        "loss": 0.44596126675605774,
+        "step": 120
+      }
+    ],
+    "GEN_WEIGHT": [
+      {
+        "bytes": 890,
+        "name": "adapter_config.json",
+        "sha256": "1dc68ff65190bcd08776742cfae94292a15353e34fa06283e59c5be6990ef043"
+      },
+      {
+        "bytes": 399792,
+        "name": "adapter_model.safetensors",
+        "sha256": "b4e67321b0183abc0c12133a5b3fa7bfa6d52169796554273cd749cd23d184ba"
+      }
+    ],
+    "GEN_RESULT": [
+      {
+        "adapter_sha256": "b4e67321b0183abc0c12133a5b3fa7bfa6d52169796554273cd749cd23d184ba",
+        "decision": "DISCARDED",
+        "peak_rss_kib": 835780,
+        "reasons": [
+          "cweb: fixed gates not met",
+          "jfleg: fixed gates not met"
+        ],
+        "results": {
+          "cweb": {
+            "adapted_beam4": {
+              "atomic": {
+                "f05": 0.375,
+                "fn": 25,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.10714285714285714,
+                "tp": 3
+              },
+              "clean_false_rate": 0.9411764705882353,
+              "counts": {
+                "best_fn": 25,
+                "best_fp": 65,
+                "best_tp": 3,
+                "changed": 29,
+                "clean": 17,
+                "clean_changed": 16,
+                "errors": 0,
+                "fn": 26,
+                "fp": 78,
+                "gold": 28,
+                "oracle_tp": 3,
+                "rows": 32,
+                "tp": 2,
+                "unique_candidates": 67
+              },
+              "latency_p50": 0.38394118899999796,
+              "latency_p95": 0.6158847730000048,
+              "pairs": 64,
+              "top": {
+                "f05": 0.028735632183908046,
+                "fn": 26,
+                "fp": 78,
+                "precision": 0.025,
+                "recall": 0.07142857142857142,
+                "tp": 2
+              },
+              "whole": {
+                "f05": 0.05,
+                "fn": 25,
+                "fp": 65,
+                "precision": 0.04411764705882353,
+                "recall": 0.10714285714285714,
+                "tp": 3
+              }
+            },
+            "adapted_greedy": {
+              "atomic": {
+                "f05": 0.45454545454545453,
+                "fn": 24,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.14285714285714285,
+                "tp": 4
+              },
+              "clean_false_rate": 0.47058823529411764,
+              "counts": {
+                "best_fn": 24,
+                "best_fp": 44,
+                "best_tp": 4,
+                "changed": 19,
+                "clean": 17,
+                "clean_changed": 8,
+                "errors": 0,
+                "fn": 24,
+                "fp": 44,
+                "gold": 28,
+                "oracle_tp": 4,
+                "rows": 32,
+                "tp": 4,
+                "unique_candidates": 32
+              },
+              "latency_p50": 0.2219931359999947,
+              "latency_p95": 0.39606365400000243,
+              "pairs": 64,
+              "top": {
+                "f05": 0.09090909090909091,
+                "fn": 24,
+                "fp": 44,
+                "precision": 0.08333333333333333,
+                "recall": 0.14285714285714285,
+                "tp": 4
+              },
+              "whole": {
+                "f05": 0.09090909090909091,
+                "fn": 24,
+                "fp": 44,
+                "precision": 0.08333333333333333,
+                "recall": 0.14285714285714285,
+                "tp": 4
+              }
+            },
+            "base_beam4": {
+              "atomic": {
+                "f05": 0.5208333333333334,
+                "fn": 23,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.17857142857142858,
+                "tp": 5
+              },
+              "clean_false_rate": 0.9411764705882353,
+              "counts": {
+                "best_fn": 23,
+                "best_fp": 73,
+                "best_tp": 5,
+                "changed": 29,
+                "clean": 17,
+                "clean_changed": 16,
+                "errors": 0,
+                "fn": 26,
+                "fp": 82,
+                "gold": 28,
+                "oracle_tp": 5,
+                "rows": 32,
+                "tp": 2,
+                "unique_candidates": 67
+              },
+              "latency_p50": 0.20473384000000294,
+              "latency_p95": 0.3545353850000055,
+              "pairs": 64,
+              "top": {
+                "f05": 0.027472527472527472,
+                "fn": 26,
+                "fp": 82,
+                "precision": 0.023809523809523808,
+                "recall": 0.07142857142857142,
+                "tp": 2
+              },
+              "whole": {
+                "f05": 0.07352941176470588,
+                "fn": 23,
+                "fp": 73,
+                "precision": 0.0641025641025641,
+                "recall": 0.17857142857142858,
+                "tp": 5
+              }
+            },
+            "base_diverse8": {
+              "atomic": {
+                "f05": 0.5208333333333334,
+                "fn": 23,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.17857142857142858,
+                "tp": 5
+              },
+              "clean_false_rate": 0.5294117647058824,
+              "counts": {
+                "best_fn": 23,
+                "best_fp": 31,
+                "best_tp": 5,
+                "changed": 21,
+                "clean": 17,
+                "clean_changed": 9,
+                "errors": 0,
+                "fn": 24,
+                "fp": 50,
+                "gold": 28,
+                "oracle_tp": 5,
+                "rows": 32,
+                "tp": 4,
+                "unique_candidates": 207
+              },
+              "latency_p50": 0.23037762600000633,
+              "latency_p95": 0.39439283100000466,
+              "pairs": 64,
+              "top": {
+                "f05": 0.08196721311475409,
+                "fn": 24,
+                "fp": 50,
+                "precision": 0.07407407407407407,
+                "recall": 0.14285714285714285,
+                "tp": 4
+              },
+              "whole": {
+                "f05": 0.14534883720930233,
+                "fn": 23,
+                "fp": 31,
+                "precision": 0.1388888888888889,
+                "recall": 0.17857142857142858,
+                "tp": 5
+              }
+            },
+            "base_greedy": {
+              "atomic": {
+                "f05": 0.45454545454545453,
+                "fn": 24,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.14285714285714285,
+                "tp": 4
+              },
+              "clean_false_rate": 0.5294117647058824,
+              "counts": {
+                "best_fn": 24,
+                "best_fp": 48,
+                "best_tp": 4,
+                "changed": 20,
+                "clean": 17,
+                "clean_changed": 9,
+                "errors": 0,
+                "fn": 24,
+                "fp": 48,
+                "gold": 28,
+                "oracle_tp": 4,
+                "rows": 32,
+                "tp": 4,
+                "unique_candidates": 32
+              },
+              "latency_p50": 0.13170546300000296,
+              "latency_p95": 0.23268829799999935,
+              "pairs": 64,
+              "top": {
+                "f05": 0.0847457627118644,
+                "fn": 24,
+                "fp": 48,
+                "precision": 0.07692307692307693,
+                "recall": 0.14285714285714285,
+                "tp": 4
+              },
+              "whole": {
+                "f05": 0.0847457627118644,
+                "fn": 24,
+                "fp": 48,
+                "precision": 0.07692307692307693,
+                "recall": 0.14285714285714285,
+                "tp": 4
+              }
+            },
+            "stored_beam3": {
+              "atomic": {
+                "f05": 0.5208333333333334,
+                "fn": 23,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.17857142857142858,
+                "tp": 5
+              },
+              "clean_false_rate": 0.47058823529411764,
+              "counts": {
+                "best_fn": 23,
+                "best_fp": 35,
+                "best_tp": 5,
+                "changed": 20,
+                "clean": 17,
+                "clean_changed": 8,
+                "errors": 0,
+                "fn": 24,
+                "fp": 48,
+                "gold": 28,
+                "oracle_tp": 5,
+                "rows": 32,
+                "tp": 4,
+                "unique_candidates": 95
+              },
+              "latency_p50": null,
+              "latency_p95": null,
+              "pairs": 64,
+              "top": {
+                "f05": 0.0847457627118644,
+                "fn": 24,
+                "fp": 48,
+                "precision": 0.07692307692307693,
+                "recall": 0.14285714285714285,
+                "tp": 4
+              },
+              "whole": {
+                "f05": 0.13297872340425532,
+                "fn": 23,
+                "fp": 35,
+                "precision": 0.125,
+                "recall": 0.17857142857142858,
+                "tp": 5
+              }
+            },
+            "stored_greedy": {
+              "atomic": {
+                "f05": 0.45454545454545453,
+                "fn": 24,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.14285714285714285,
+                "tp": 4
+              },
+              "clean_false_rate": 0.5294117647058824,
+              "counts": {
+                "best_fn": 24,
+                "best_fp": 52,
+                "best_tp": 4,
+                "changed": 21,
+                "clean": 17,
+                "clean_changed": 9,
+                "errors": 0,
+                "fn": 24,
+                "fp": 52,
+                "gold": 28,
+                "oracle_tp": 4,
+                "rows": 32,
+                "tp": 4,
+                "unique_candidates": 32
+              },
+              "latency_p50": null,
+              "latency_p95": null,
+              "pairs": 64,
+              "top": {
+                "f05": 0.07936507936507936,
+                "fn": 24,
+                "fp": 52,
+                "precision": 0.07142857142857142,
+                "recall": 0.14285714285714285,
+                "tp": 4
+              },
+              "whole": {
+                "f05": 0.07936507936507936,
+                "fn": 24,
+                "fp": 52,
+                "precision": 0.07142857142857142,
+                "recall": 0.14285714285714285,
+                "tp": 4
+              }
+            },
+            "stored_syntax": {
+              "atomic": {
+                "f05": 0,
+                "fn": 28,
+                "fp": 0,
+                "precision": null,
+                "recall": 0,
+                "tp": 0
+              },
+              "clean_false_rate": 0,
+              "counts": {
+                "best_fn": 28,
+                "best_fp": 0,
+                "best_tp": 0,
+                "changed": 0,
+                "clean": 17,
+                "clean_changed": 0,
+                "errors": 0,
+                "fn": 28,
+                "fp": 0,
+                "gold": 28,
+                "oracle_tp": 0,
+                "rows": 32,
+                "tp": 0,
+                "unique_candidates": 32
+              },
+              "latency_p50": null,
+              "latency_p95": null,
+              "pairs": 64,
+              "top": {
+                "f05": 0,
+                "fn": 28,
+                "fp": 0,
+                "precision": null,
+                "recall": 0,
+                "tp": 0
+              },
+              "whole": {
+                "f05": 0,
+                "fn": 28,
+                "fp": 0,
+                "precision": null,
+                "recall": 0,
+                "tp": 0
+              }
+            }
+          },
+          "jfleg": {
+            "adapted_beam4": {
+              "atomic": {
+                "f05": 0.6935483870967742,
+                "fn": 285,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.3115942028985507,
+                "tp": 129
+              },
+              "clean_false_rate": 1,
+              "counts": {
+                "best_fn": 285,
+                "best_fp": 198,
+                "best_tp": 129,
+                "changed": 32,
+                "clean": 1,
+                "clean_changed": 1,
+                "errors": 0,
+                "fn": 291,
+                "fp": 225,
+                "gold": 414,
+                "oracle_tp": 129,
+                "rows": 32,
+                "tp": 123,
+                "unique_candidates": 65
+              },
+              "latency_p50": 0.20723857600000883,
+              "latency_p95": 0.5512276579999877,
+              "pairs": 128,
+              "top": {
+                "f05": 0.34053156146179403,
+                "fn": 291,
+                "fp": 225,
+                "precision": 0.35344827586206895,
+                "recall": 0.2971014492753623,
+                "tp": 123
+              },
+              "whole": {
+                "f05": 0.37456445993031356,
+                "fn": 285,
+                "fp": 198,
+                "precision": 0.3944954128440367,
+                "recall": 0.3115942028985507,
+                "tp": 129
+              }
+            },
+            "adapted_greedy": {
+              "atomic": {
+                "f05": 0.6551724137931034,
+                "fn": 300,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.2753623188405797,
+                "tp": 114
+              },
+              "clean_false_rate": 1,
+              "counts": {
+                "best_fn": 300,
+                "best_fp": 194,
+                "best_tp": 114,
+                "changed": 32,
+                "clean": 1,
+                "clean_changed": 1,
+                "errors": 0,
+                "fn": 300,
+                "fp": 194,
+                "gold": 414,
+                "oracle_tp": 114,
+                "rows": 32,
+                "tp": 114,
+                "unique_candidates": 32
+              },
+              "latency_p50": 0.12955202300000224,
+              "latency_p95": 0.32215442699998675,
+              "pairs": 128,
+              "top": {
+                "f05": 0.3462940461725395,
+                "fn": 300,
+                "fp": 194,
+                "precision": 0.37012987012987014,
+                "recall": 0.2753623188405797,
+                "tp": 114
+              },
+              "whole": {
+                "f05": 0.3462940461725395,
+                "fn": 300,
+                "fp": 194,
+                "precision": 0.37012987012987014,
+                "recall": 0.2753623188405797,
+                "tp": 114
+              }
+            },
+            "base_beam4": {
+              "atomic": {
+                "f05": 0.7029598308668076,
+                "fn": 281,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.321256038647343,
+                "tp": 133
+              },
+              "clean_false_rate": 1,
+              "counts": {
+                "best_fn": 281,
+                "best_fp": 217,
+                "best_tp": 133,
+                "changed": 32,
+                "clean": 1,
+                "clean_changed": 1,
+                "errors": 0,
+                "fn": 283,
+                "fp": 249,
+                "gold": 414,
+                "oracle_tp": 133,
+                "rows": 32,
+                "tp": 131,
+                "unique_candidates": 59
+              },
+              "latency_p50": 0.12421075299999984,
+              "latency_p95": 0.2972593960000012,
+              "pairs": 128,
+              "top": {
+                "f05": 0.33867631851085833,
+                "fn": 283,
+                "fp": 249,
+                "precision": 0.3447368421052632,
+                "recall": 0.3164251207729469,
+                "tp": 131
+              },
+              "whole": {
+                "f05": 0.36659316427783906,
+                "fn": 281,
+                "fp": 217,
+                "precision": 0.38,
+                "recall": 0.321256038647343,
+                "tp": 133
+              }
+            },
+            "base_diverse8": {
+              "atomic": {
+                "f05": 0.7590132827324478,
+                "fn": 254,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.3864734299516908,
+                "tp": 160
+              },
+              "clean_false_rate": 1,
+              "counts": {
+                "best_fn": 261,
+                "best_fp": 154,
+                "best_tp": 153,
+                "changed": 32,
+                "clean": 1,
+                "clean_changed": 1,
+                "errors": 0,
+                "fn": 292,
+                "fp": 218,
+                "gold": 414,
+                "oracle_tp": 160,
+                "rows": 32,
+                "tp": 122,
+                "unique_candidates": 190
+              },
+              "latency_p50": 0.13127219799999068,
+              "latency_p95": 0.3601735640000072,
+              "pairs": 128,
+              "top": {
+                "f05": 0.3438556933483653,
+                "fn": 292,
+                "fp": 218,
+                "precision": 0.3588235294117647,
+                "recall": 0.2946859903381642,
+                "tp": 122
+              },
+              "whole": {
+                "f05": 0.4658952496954933,
+                "fn": 261,
+                "fp": 154,
+                "precision": 0.498371335504886,
+                "recall": 0.3695652173913043,
+                "tp": 153
+              }
+            },
+            "base_greedy": {
+              "atomic": {
+                "f05": 0.6737193763919822,
+                "fn": 293,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.2922705314009662,
+                "tp": 121
+              },
+              "clean_false_rate": 1,
+              "counts": {
+                "best_fn": 293,
+                "best_fp": 215,
+                "best_tp": 121,
+                "changed": 32,
+                "clean": 1,
+                "clean_changed": 1,
+                "errors": 0,
+                "fn": 293,
+                "fp": 215,
+                "gold": 414,
+                "oracle_tp": 121,
+                "rows": 32,
+                "tp": 121,
+                "unique_candidates": 32
+              },
+              "latency_p50": 0.07689136000000474,
+              "latency_p95": 0.18263262799999325,
+              "pairs": 128,
+              "top": {
+                "f05": 0.3441410693970421,
+                "fn": 293,
+                "fp": 215,
+                "precision": 0.3601190476190476,
+                "recall": 0.2922705314009662,
+                "tp": 121
+              },
+              "whole": {
+                "f05": 0.3441410693970421,
+                "fn": 293,
+                "fp": 215,
+                "precision": 0.3601190476190476,
+                "recall": 0.2922705314009662,
+                "tp": 121
+              }
+            },
+            "stored_beam3": {
+              "atomic": {
+                "f05": 0.7052631578947368,
+                "fn": 280,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.32367149758454106,
+                "tp": 134
+              },
+              "clean_false_rate": 1,
+              "counts": {
+                "best_fn": 280,
+                "best_fp": 153,
+                "best_tp": 134,
+                "changed": 32,
+                "clean": 1,
+                "clean_changed": 1,
+                "errors": 0,
+                "fn": 292,
+                "fp": 226,
+                "gold": 414,
+                "oracle_tp": 134,
+                "rows": 32,
+                "tp": 122,
+                "unique_candidates": 96
+              },
+              "latency_p50": null,
+              "latency_p95": null,
+              "pairs": 128,
+              "top": {
+                "f05": 0.3377630121816168,
+                "fn": 292,
+                "fp": 226,
+                "precision": 0.3505747126436782,
+                "recall": 0.2946859903381642,
+                "tp": 122
+              },
+              "whole": {
+                "f05": 0.42893725992317544,
+                "fn": 280,
+                "fp": 153,
+                "precision": 0.46689895470383275,
+                "recall": 0.32367149758454106,
+                "tp": 134
+              }
+            },
+            "stored_greedy": {
+              "atomic": {
+                "f05": 0.6632653061224489,
+                "fn": 297,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.2826086956521739,
+                "tp": 117
+              },
+              "clean_false_rate": 1,
+              "counts": {
+                "best_fn": 297,
+                "best_fp": 215,
+                "best_tp": 117,
+                "changed": 32,
+                "clean": 1,
+                "clean_changed": 1,
+                "errors": 0,
+                "fn": 297,
+                "fp": 215,
+                "gold": 414,
+                "oracle_tp": 117,
+                "rows": 32,
+                "tp": 117,
+                "unique_candidates": 32
+              },
+              "latency_p50": null,
+              "latency_p95": null,
+              "pairs": 128,
+              "top": {
+                "f05": 0.3358208955223881,
+                "fn": 297,
+                "fp": 215,
+                "precision": 0.35240963855421686,
+                "recall": 0.2826086956521739,
+                "tp": 117
+              },
+              "whole": {
+                "f05": 0.3358208955223881,
+                "fn": 297,
+                "fp": 215,
+                "precision": 0.35240963855421686,
+                "recall": 0.2826086956521739,
+                "tp": 117
+              }
+            },
+            "stored_syntax": {
+              "atomic": {
+                "f05": 0.035211267605633804,
+                "fn": 411,
+                "fp": 0,
+                "precision": 1,
+                "recall": 0.007246376811594203,
+                "tp": 3
+              },
+              "clean_false_rate": 0,
+              "counts": {
+                "best_fn": 411,
+                "best_fp": 1,
+                "best_tp": 3,
+                "changed": 1,
+                "clean": 1,
+                "clean_changed": 0,
+                "errors": 0,
+                "fn": 411,
+                "fp": 1,
+                "gold": 414,
+                "oracle_tp": 3,
+                "rows": 32,
+                "tp": 3,
+                "unique_candidates": 32
+              },
+              "latency_p50": null,
+              "latency_p95": null,
+              "pairs": 128,
+              "top": {
+                "f05": 0.03488372093023256,
+                "fn": 411,
+                "fp": 1,
+                "precision": 0.75,
+                "recall": 0.007246376811594203,
+                "tp": 3
+              },
+              "whole": {
+                "f05": 0.03488372093023256,
+                "fn": 411,
+                "fp": 1,
+                "precision": 0.75,
+                "recall": 0.007246376811594203,
+                "tp": 3
+              }
+            }
+          }
+        },
+        "scope": "disclosed regression; stored base results; no independent semantic/teacher exam",
+        "train_digest": "7dbf7d17793a096f86dd61324d84a797bffc4a5fe3a97565dbb7135d2917a2dd"
+      }
+    ],
+    "GEN_GOVERNOR_FINAL": [
+      {
+        "id": "cp111-t5-blimp-r8-001",
+        "sha256": "f5ef0754badca8036d08a6cb342c77735b511b5427395e739be770e3b8d411fc",
+        "status": "DISCARDED"
+      }
+    ]
+  },
+  "scope": "exact extracted CI JSON values, not complete raw CI logs; rejected research weights; no release"
+}

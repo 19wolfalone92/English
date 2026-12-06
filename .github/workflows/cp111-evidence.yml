@@ -1,0 +1,37 @@
+name: CP111 reproducibility and evidence archive
+on:
+  push:
+    branches: ['research/wolfie-cp111-ranker-20261206']
+    paths: ['.github/workflows/cp111-evidence.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reproduce exact observed dependency versions and hashes in clean venv
+        run: |
+          set -euo pipefail
+          python -m venv .cp111-verify
+          source .cp111-verify/bin/activate
+          python -m pip install --require-hashes --no-deps --only-binary=:all: --extra-index-url https://download.pytorch.org/whl/cpu -r research/cp111/locks/cpu-cp312-linux-x86_64.txt
+          python -m pip check
+          python - <<'PY'
+          import torch,errant,spacy,scipy,transformers,peft
+          assert torch.__version__=='2.6.0+cpu' and not torch.cuda.is_available()
+          assert spacy.__version__=='3.7.5'
+          assert scipy.__version__=='1.15.3'
+          assert transformers.__version__=='4.51.3'
+          assert peft.__version__=='0.15.2'
+          a=errant.load('en')
+          assert a.annotate(a.parse('She go .',tokenise=False),a.parse('She goes .',tokenise=False))
+          print('CP111_LOCK_IMPORT_SMOKE PASS')
+          PY
+          python research/cp111/package_evidence.py

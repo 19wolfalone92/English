@@ -1,0 +1,98 @@
+[
+  {
+    "id": "N01",
+    "rule": "SVA_PRESENT",
+    "level": "A1",
+    "source": "The technician check the voltage every day.",
+    "correction": "The technician checks the voltage every day.",
+    "provenance": "MODEL_ASSISTED diagnostic not sealed"
+  },
+  {
+    "id": "N02",
+    "rule": "ARTICLE_SOUND",
+    "level": "A0",
+    "source": "It is an university.",
+    "correction": "It is a university.",
+    "provenance": "MODEL_ASSISTED diagnostic not sealed"
+  },
+  {
+    "id": "N03",
+    "rule": "PLURAL_COUNT",
+    "level": "A1",
+    "source": "We ordered five chair.",
+    "correction": "We ordered five chairs.",
+    "provenance": "MODEL_ASSISTED diagnostic not sealed"
+  },
+  {
+    "id": "N04",
+    "rule": "MODAL_BASE_VERB",
+    "level": "A2",
+    "source": "You should checks the label.",
+    "correction": "You should check the label.",
+    "provenance": "MODEL_ASSISTED diagnostic not sealed"
+  },
+  {
+    "id": "N05",
+    "rule": "PAST_TIME",
+    "level": "A2",
+    "source": "I have called her last Monday.",
+    "correction": "I called her last Monday.",
+    "provenance": "MODEL_ASSISTED diagnostic not sealed"
+  },
+  {
+    "id": "N06",
+    "rule": "PRESENT_PERFECT",
+    "level": "B1",
+    "source": "We work here since 2018.",
+    "correction": "We have worked here since 2018.",
+    "provenance": "MODEL_ASSISTED diagnostic not sealed"
+  },
+  {
+    "id": "N07",
+    "rule": "CONDITIONAL_3",
+    "level": "B2",
+    "source": "If they had booked earlier, they would get seats yesterday.",
+    "correction": "If they had booked earlier, they would have got seats yesterday.",
+    "provenance": "MODEL_ASSISTED diagnostic not sealed"
+  },
+  {
+    "id": "N08",
+    "rule": "GERUND_ENJOY",
+    "level": "A2",
+    "source": "I enjoy to paint landscapes.",
+    "correction": "I enjoy painting landscapes.",
+    "provenance": "MODEL_ASSISTED diagnostic not sealed"
+  },
+  {
+    "id": "N09",
+    "rule": "DIALECT_SPELLING",
+    "level": "A2",
+    "source": "My favourite colour is green.",
+    "correction": "My favourite colour is green.",
+    "provenance": "MODEL_ASSISTED diagnostic not sealed"
+  },
+  {
+    "id": "N10",
+    "rule": "CONTRACTIONS",
+    "level": "A1",
+    "source": "I don't have a key.",
+    "correction": "I don't have a key.",
+    "provenance": "MODEL_ASSISTED diagnostic not sealed"
+  },
+  {
+    "id": "N11",
+    "rule": "AMBIGUITY",
+    "level": "B2",
+    "source": "The chicken is ready to eat.",
+    "correction": "The chicken is ready to eat.",
+    "provenance": "MODEL_ASSISTED diagnostic not sealed"
+  },
+  {
+    "id": "N12",
+    "rule": "PRONOUN_OBJECT",
+    "level": "A1",
+    "source": "They invited Maria and I.",
+    "correction": "They invited Maria and me.",
+    "provenance": "MODEL_ASSISTED diagnostic not sealed"
+  }
+]

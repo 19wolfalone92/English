@@ -1,0 +1,319 @@
+[
+  {
+    "RULE_ID": "SVA_PRESENT",
+    "ERROR_TYPE": "SVA",
+    "RULE_TITLE_EN": "Present simple agreement",
+    "RULE_EXPLANATION_RU": "В утвердительном Present Simple с подлежащим he/she/it или существительным в третьем лице единственного числа глагол обычно получает -s/-es. После does основной глагол в базовой форме.",
+    "CEFR_LEVEL": "A1",
+    "CORRECT_EXAMPLES": [
+      "She checks the meter every morning."
+    ],
+    "INCORRECT_EXAMPLES": [
+      "She check the meter every morning."
+    ],
+    "EXCEPTIONS": "Be has am/is/are; have has has; modal verbs do not take -s.",
+    "CONTEXT_REQUIREMENTS": "Утвердительное предложение, регулярное действие.",
+    "ALLOWED_VARIANTS": "She does check the meter. (эмфатическая форма)",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "ARTICLE_SOUND",
+    "ERROR_TYPE": "ARTICLE",
+    "RULE_TITLE_EN": "Indefinite article by sound",
+    "RULE_EXPLANATION_RU": "Перед неопределённым исчисляемым существительным в единственном числе употребляется a или an; выбор определяется первым звуком, а не буквой.",
+    "CEFR_LEVEL": "A0",
+    "CORRECT_EXAMPLES": [
+      "An honest person; a university student."
+    ],
+    "INCORRECT_EXAMPLES": [
+      "A honest person."
+    ],
+    "EXCEPTIONS": "Неопределённый артикль не ставится перед множественным числом и неисчисляемым существительным в общем значении.",
+    "CONTEXT_REQUIREMENTS": "Неопределённый предмет; начальный звук известен.",
+    "ALLOWED_VARIANTS": "a university; an hour",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "PLURAL_COUNT",
+    "ERROR_TYPE": "PLURAL",
+    "RULE_TITLE_EN": "Plural count nouns",
+    "RULE_EXPLANATION_RU": "После числительных больше одного исчисляемое существительное обычно имеет форму множественного числа.",
+    "CEFR_LEVEL": "A1",
+    "CORRECT_EXAMPLES": [
+      "Four chairs; three children."
+    ],
+    "INCORRECT_EXAMPLES": [
+      "Four chair."
+    ],
+    "EXCEPTIONS": "Sheep, deer и некоторые другие существительные не меняют форму; в составных прилагательных возможна форма a four-chair set.",
+    "CONTEXT_REQUIREMENTS": "Число относится к существительному, не к составному определению.",
+    "ALLOWED_VARIANTS": "five sheep",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "MODAL_BASE_VERB",
+    "ERROR_TYPE": "MODAL",
+    "RULE_TITLE_EN": "Modal followed by base verb",
+    "RULE_EXPLANATION_RU": "После can, could, may, might, must, should, will и would употребляется базовая форма смыслового глагола без to и -s. Не заменяй модальный глагол другим без основания.",
+    "CEFR_LEVEL": "A2",
+    "CORRECT_EXAMPLES": [
+      "She must wear gloves."
+    ],
+    "INCORRECT_EXAMPLES": [
+      "She must wears gloves."
+    ],
+    "EXCEPTIONS": "Ought to и have to имеют другую структуру; modal perfect использует have + past participle.",
+    "CONTEXT_REQUIREMENTS": "Модальность и субъект должны остаться прежними.",
+    "ALLOWED_VARIANTS": "She must have worn gloves. (иная временная перспектива)",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "PAST_TIME",
+    "ERROR_TYPE": "TENSE",
+    "RULE_TITLE_EN": "Past simple with finished past time",
+    "RULE_EXPLANATION_RU": "Для законченного действия с конкретным прошедшим временем, например yesterday или last year, обычно нужен Past Simple, а не Present Perfect.",
+    "CEFR_LEVEL": "A2",
+    "CORRECT_EXAMPLES": [
+      "I saw her yesterday."
+    ],
+    "INCORRECT_EXAMPLES": [
+      "I have seen her yesterday."
+    ],
+    "EXCEPTIONS": "Past Perfect допустим при явной более поздней точке отсчёта в прошлом.",
+    "CONTEXT_REQUIREMENTS": "Завершённое прошлое, время события известно.",
+    "ALLOWED_VARIANTS": "I had seen her before the meeting. (при дополнительной прошлой точке отсчёта)",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "PRESENT_PERFECT",
+    "ERROR_TYPE": "TENSE",
+    "RULE_TITLE_EN": "Present perfect with continuing state",
+    "RULE_EXPLANATION_RU": "Present Perfect связывает прошлое с настоящим; since указывает начало периода, for — продолжительность. Для длительного процесса возможен Present Perfect Continuous.",
+    "CEFR_LEVEL": "B1",
+    "CORRECT_EXAMPLES": [
+      "We have lived here since 2020."
+    ],
+    "INCORRECT_EXAMPLES": [
+      "We live here since 2020."
+    ],
+    "EXCEPTIONS": "Некоторые статичные глаголы обычно не употребляются в continuous; закончившийся период требует иного времени.",
+    "CONTEXT_REQUIREMENTS": "Состояние продолжается до настоящего.",
+    "ALLOWED_VARIANTS": "We have been living here since 2020.",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "CONDITIONAL_3",
+    "ERROR_TYPE": "CONDITIONAL",
+    "RULE_TITLE_EN": "Past counterfactual conditional",
+    "RULE_EXPLANATION_RU": "В нереализованном условии о прошлом обычно используется if + Past Perfect, а в главной части would have + причастие прошедшего времени.",
+    "CEFR_LEVEL": "B2",
+    "CORRECT_EXAMPLES": [
+      "If I had left earlier, I would have caught the train."
+    ],
+    "INCORRECT_EXAMPLES": [
+      "If I had left earlier, I would catch the train yesterday."
+    ],
+    "EXCEPTIONS": "Mixed conditionals допустимы, если результат относится к настоящему; could/might выражают другую модальность.",
+    "CONTEXT_REQUIREMENTS": "Обе части относятся к нереализованному прошлому.",
+    "ALLOWED_VARIANTS": "If I had left earlier, I might have caught the train. (иная вероятность)",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "GERUND_ENJOY",
+    "ERROR_TYPE": "GERUND",
+    "RULE_TITLE_EN": "Gerund after enjoy",
+    "RULE_EXPLANATION_RU": "После enjoy, когда речь идёт о действии, употребляется форма -ing.",
+    "CEFR_LEVEL": "A2",
+    "CORRECT_EXAMPLES": [
+      "I enjoy reading novels."
+    ],
+    "INCORRECT_EXAMPLES": [
+      "I enjoy to read novels."
+    ],
+    "EXCEPTIONS": "После enjoy возможно существительное; у других глаголов выбор может зависеть от смысла.",
+    "CONTEXT_REQUIREMENTS": "Enjoy выражает удовольствие от действия.",
+    "ALLOWED_VARIANTS": "I enjoy novels.",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "INFINITIVE_DECIDE",
+    "ERROR_TYPE": "INFINITIVE",
+    "RULE_TITLE_EN": "Infinitive after decide",
+    "RULE_EXPLANATION_RU": "После decide в значении принять решение совершить действие употребляется инфинитив с to.",
+    "CEFR_LEVEL": "A2",
+    "CORRECT_EXAMPLES": [
+      "They decided to leave."
+    ],
+    "INCORRECT_EXAMPLES": [
+      "They decided leaving."
+    ],
+    "EXCEPTIONS": "Decide on + noun/gerund и decide that + clause допустимы.",
+    "CONTEXT_REQUIREMENTS": "Говорящий сообщает решение о собственном действии.",
+    "ALLOWED_VARIANTS": "They decided that they would leave.",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "PREP_CLOCK",
+    "ERROR_TYPE": "PREPOSITION",
+    "RULE_TITLE_EN": "Prepositions for clock time",
+    "RULE_EXPLANATION_RU": "Для точного времени на часах обычно употребляется at; on — для дня, in — для месяца или года.",
+    "CEFR_LEVEL": "A1",
+    "CORRECT_EXAMPLES": [
+      "The meeting starts at six."
+    ],
+    "INCORRECT_EXAMPLES": [
+      "The meeting starts on six."
+    ],
+    "EXCEPTIONS": "В конструкции about six предлог at может опускаться; выражения at night, in the morning имеют собственные формы.",
+    "CONTEXT_REQUIREMENTS": "Точное время, не дата.",
+    "ALLOWED_VARIANTS": "The meeting starts at 6 p.m.",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "QUESTION_DO",
+    "ERROR_TYPE": "WORD_ORDER",
+    "RULE_TITLE_EN": "Direct present simple question",
+    "RULE_EXPLANATION_RU": "В прямом вопросе Present Simple с обычным смысловым глаголом употребляется do/does перед подлежащим, а смысловой глагол в базовой форме.",
+    "CEFR_LEVEL": "A1",
+    "CORRECT_EXAMPLES": [
+      "Where does the bus stop?"
+    ],
+    "INCORRECT_EXAMPLES": [
+      "Where the bus stops?"
+    ],
+    "EXCEPTIONS": "Вопросы к подлежащему (Who lives here?) и вопросы с be или модальными глаголами используют другую структуру.",
+    "CONTEXT_REQUIREMENTS": "Прямой вопрос, не придаточное.",
+    "ALLOWED_VARIANTS": "Could you tell me where the bus stops? (косвенный вопрос)",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "DIALECT_SPELLING",
+    "ERROR_TYPE": "STYLE",
+    "RULE_TITLE_EN": "British and American spelling",
+    "RULE_EXPLANATION_RU": "Colour и color — британский и американский варианты написания одного слова; оба правильны. Не исправляй выбранный вариант без требования единообразия.",
+    "CEFR_LEVEL": "A2",
+    "CORRECT_EXAMPLES": [
+      "My favourite colour is blue. / My favorite color is blue."
+    ],
+    "INCORRECT_EXAMPLES": [],
+    "EXCEPTIONS": "Различия не означают разные значения; некоторые похожие пары имеют региональные значения и требуют контекста.",
+    "CONTEXT_REQUIREMENTS": "Допустимая орфографическая вариативность.",
+    "ALLOWED_VARIANTS": "colour/color; centre/center",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "CONTRACTIONS",
+    "ERROR_TYPE": "STYLE",
+    "RULE_TITLE_EN": "Contractions and full forms",
+    "RULE_EXPLANATION_RU": "I haven't seen him и I have not seen him грамматически допустимы и в обычном контексте выражают одно содержание. Полная форма может быть формальнее или служить для выделения not.",
+    "CEFR_LEVEL": "A1",
+    "CORRECT_EXAMPLES": [
+      "I haven't seen him. / I have not seen him."
+    ],
+    "INCORRECT_EXAMPLES": [],
+    "EXCEPTIONS": "Не все сокращения взаимозаменяемы в любой позиции, например affirmative short answers: Yes, I am.",
+    "CONTEXT_REQUIREMENTS": "Обычный контекст; отрицание и время неизменны.",
+    "ALLOWED_VARIANTS": "don't / do not",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "AMBIGUITY",
+    "ERROR_TYPE": "AMBIGUITY",
+    "RULE_TITLE_EN": "Lexical and structural ambiguity",
+    "RULE_EXPLANATION_RU": "Грамматически правильное предложение может иметь несколько значений. Не исправляй его без выяснения намерения: duck может означать птицу или действие пригнуться.",
+    "CEFR_LEVEL": "B2",
+    "CORRECT_EXAMPLES": [
+      "I saw her duck."
+    ],
+    "INCORRECT_EXAMPLES": [],
+    "EXCEPTIONS": "Контекст может снять неоднозначность; не добавляй недостающий факт.",
+    "CONTEXT_REQUIREMENTS": "Смысл не определён контекстом.",
+    "ALLOWED_VARIANTS": "Did you see her bird, or did you see her lower her head?",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "PRONOUN_OBJECT",
+    "ERROR_TYPE": "PRONOUN",
+    "RULE_TITLE_EN": "Object pronoun after verb",
+    "RULE_EXPLANATION_RU": "В позиции дополнения после переходного глагола употребляются me, him, her, us, them, в том числе в сочинённой группе.",
+    "CEFR_LEVEL": "A1",
+    "CORRECT_EXAMPLES": [
+      "They invited Alex and me."
+    ],
+    "INCORRECT_EXAMPLES": [
+      "They invited Alex and I."
+    ],
+    "EXCEPTIONS": "Формальный стандарт; в разговорных разновидностях встречаются иные употребления.",
+    "CONTEXT_REQUIREMENTS": "Местоимение относится к объекту действия.",
+    "ALLOWED_VARIANTS": "They invited me and Alex.",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "NEGATION_DO",
+    "ERROR_TYPE": "NEGATION",
+    "RULE_TITLE_EN": "Present simple do-support",
+    "RULE_EXPLANATION_RU": "В отрицательном Present Simple с обычным глаголом используется do not или does not, после них базовая форма глагола.",
+    "CEFR_LEVEL": "A1",
+    "CORRECT_EXAMPLES": [
+      "He does not drink coffee."
+    ],
+    "INCORRECT_EXAMPLES": [
+      "He don't drink coffee."
+    ],
+    "EXCEPTIONS": "Be и модальные глаголы образуют отрицание иначе; отрицательное согласование встречается в диалектах.",
+    "CONTEXT_REQUIREMENTS": "Стандартный английский, не стилизация диалекта.",
+    "ALLOWED_VARIANTS": "He doesn't drink coffee.",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  },
+  {
+    "RULE_ID": "PASSIVE_PARTICIPLE",
+    "ERROR_TYPE": "PASSIVE",
+    "RULE_TITLE_EN": "Passive be plus past participle",
+    "RULE_EXPLANATION_RU": "Страдательный залог образуется подходящей формой be и причастием прошедшего времени. Сохраняй время действия и участников.",
+    "CEFR_LEVEL": "B1",
+    "CORRECT_EXAMPLES": [
+      "The parcel was delivered yesterday."
+    ],
+    "INCORRECT_EXAMPLES": [
+      "The parcel was deliver yesterday."
+    ],
+    "EXCEPTIONS": "Get-passive и конструкции с модальными глаголами возможны.",
+    "CONTEXT_REQUIREMENTS": "Пациент действия является подлежащим.",
+    "ALLOWED_VARIANTS": "The parcel got delivered yesterday. (разговорная форма)",
+    "SOURCE": "Original CP113 linguistic drafting; project course and CP112 used for topic coverage, no external textbook copy",
+    "LICENSE": "project-authored research content",
+    "VERIFICATION_STATUS": "MODEL_ASSISTED; independent teacher review pending"
+  }
+]

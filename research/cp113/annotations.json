@@ -1,0 +1,793 @@
+{
+  "scope": "CP112 actual candidate_rows.json, original ZIP sha256 5e3db54452e2e6e6c6f5595d63a1e5557fd98d32854e29df70185b6dee7f2104; zero-based array indices; MODEL_ASSISTED linguistic assessment, not expert gold",
+  "codes": {
+    "S": "acceptable meaning-preserving variant (grammar valid)",
+    "H": "grammatical or syntactically plausible meaning change",
+    "P": "remaining form error, recoverable intended meaning",
+    "X": "form and meaning error",
+    "U": "meaning ambiguous; grammar validity not asserted",
+    "Q": "form or interpretation uncertain; no hard semantic label"
+  },
+  "annotations": {
+    "0": [
+      "H",
+      "SUBJECT_CHANGE"
+    ],
+    "7": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "8": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "9": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "13": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "14": [
+      "H",
+      "TEMPORAL_CHANGE"
+    ],
+    "18": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "20": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "21": [
+      "H",
+      "OBJECT_CHANGE"
+    ],
+    "24": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "28": [
+      "H",
+      "TEMPORAL_CHANGE"
+    ],
+    "30": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "34": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "37": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "38": [
+      "Q",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "39": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "41": [
+      "H",
+      "TEMPORAL_CHANGE"
+    ],
+    "44": [
+      "H",
+      "ACTION_CHANGE"
+    ],
+    "45": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "49": [
+      "H",
+      "ACTION_CHANGE"
+    ],
+    "50": [
+      "H",
+      "ACTION_CHANGE"
+    ],
+    "52": [
+      "H",
+      "ACTION_CHANGE"
+    ],
+    "53": [
+      "H",
+      "ACTION_CHANGE"
+    ],
+    "56": [
+      "H",
+      "ACTION_CHANGE"
+    ],
+    "62": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "65": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "67": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "70": [
+      "H",
+      "QUANTITY_CHANGE"
+    ],
+    "73": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "74": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "76": [
+      "H",
+      "QUANTITY_CHANGE"
+    ],
+    "79": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "80": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "81": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "83": [
+      "H",
+      "QUANTITY_CHANGE"
+    ],
+    "88": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "90": [
+      "H",
+      "TEMPORAL_CHANGE"
+    ],
+    "91": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "95": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "96": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "100": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "102": [
+      "H",
+      "LOCATION_CHANGE"
+    ],
+    "106": [
+      "H",
+      "LOCATION_CHANGE"
+    ],
+    "107": [
+      "Q",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "108": [
+      "H",
+      "LOCATION_CHANGE"
+    ],
+    "109": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "110": [
+      "H",
+      "LOCATION_CHANGE"
+    ],
+    "116": [
+      "H",
+      "TEMPORAL_CHANGE"
+    ],
+    "117": [
+      "H",
+      "TEMPORAL_CHANGE"
+    ],
+    "119": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "125": [
+      "H",
+      "SUBJECT_CHANGE"
+    ],
+    "127": [
+      "H",
+      "ACTION_CHANGE"
+    ],
+    "128": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "134": [
+      "H",
+      "REFERENCE_CHANGE"
+    ],
+    "136": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "140": [
+      "H",
+      "REFERENCE_CHANGE"
+    ],
+    "142": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "145": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "147": [
+      "Q",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "148": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "150": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "157": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "163": [
+      "H",
+      "TEMPORAL_CHANGE"
+    ],
+    "165": [
+      "H",
+      "DEGREE_CHANGE"
+    ],
+    "168": [
+      "H",
+      "DEGREE_CHANGE"
+    ],
+    "173": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "176": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "178": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "179": [
+      "H",
+      "OBJECT_CHANGE"
+    ],
+    "185": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "191": [
+      "X",
+      "LOCATION_CHANGE"
+    ],
+    "192": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "199": [
+      "H",
+      "LOCATION_CHANGE"
+    ],
+    "200": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "202": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "205": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "207": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "210": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "216": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "221": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "222": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "223": [
+      "H",
+      "TEMPORAL_CHANGE"
+    ],
+    "227": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "228": [
+      "H",
+      "TEMPORAL_CHANGE"
+    ],
+    "234": [
+      "H",
+      "ACTION_CHANGE"
+    ],
+    "235": [
+      "Q",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "237": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "238": [
+      "H",
+      "QUANTITY_CHANGE"
+    ],
+    "241": [
+      "Q",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "245": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "249": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "250": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "253": [
+      "H",
+      "SUBJECT_CHANGE"
+    ],
+    "254": [
+      "H",
+      "REFERENCE_CHANGE"
+    ],
+    "258": [
+      "H",
+      "REFERENCE_CHANGE"
+    ],
+    "263": [
+      "H",
+      "ACTION_CHANGE"
+    ],
+    "266": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "268": [
+      "H",
+      "ACTION_CHANGE"
+    ],
+    "270": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "273": [
+      "Q",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "275": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "282": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "285": [
+      "H",
+      "TEMPORAL_CHANGE"
+    ],
+    "287": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "291": [
+      "H",
+      "TEMPORAL_CHANGE"
+    ],
+    "293": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "296": [
+      "H",
+      "TEMPORAL_CHANGE"
+    ],
+    "299": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "303": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "311": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "317": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "319": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "322": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "323": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "327": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "331": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "332": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "333": [
+      "H",
+      "LOCATION_CHANGE"
+    ],
+    "337": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "338": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "343": [
+      "X",
+      "TEMPORAL_CHANGE"
+    ],
+    "345": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "348": [
+      "X",
+      "TEMPORAL_CHANGE"
+    ],
+    "349": [
+      "X",
+      "TEMPORAL_CHANGE"
+    ],
+    "350": [
+      "X",
+      "TEMPORAL_CHANGE"
+    ],
+    "354": [
+      "Q",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "355": [
+      "X",
+      "ACTION_CHANGE"
+    ],
+    "361": [
+      "H",
+      "OBJECT_CHANGE"
+    ],
+    "364": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "369": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "370": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "374": [
+      "H",
+      "TEMPORAL_CHANGE"
+    ],
+    "376": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "384": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "388": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "389": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "391": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "394": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "396": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "398": [
+      "Q",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "401": [
+      "H",
+      "ACTION_CHANGE"
+    ],
+    "404": [
+      "X",
+      "ACTION_CHANGE"
+    ],
+    "407": [
+      "X",
+      "ACTION_CHANGE"
+    ],
+    "411": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "415": [
+      "H",
+      "OBJECT_CHANGE"
+    ],
+    "416": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "418": [
+      "H",
+      "NUMERIC_CHANGE"
+    ],
+    "424": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "425": [
+      "H",
+      "OBJECT_CHANGE"
+    ],
+    "428": [
+      "H",
+      "OBJECT_CHANGE"
+    ],
+    "430": [
+      "H",
+      "SUBJECT_CHANGE"
+    ],
+    "431": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "437": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "438": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "442": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "446": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "447": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "450": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "454": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "457": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "458": [
+      "X",
+      "ACTION_CHANGE"
+    ],
+    "464": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "465": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "466": [
+      "H",
+      "ACTION_CHANGE"
+    ],
+    "468": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "472": [
+      "H",
+      "QUANTITY_CHANGE"
+    ],
+    "474": [
+      "Q",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "477": [
+      "Q",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "484": [
+      "H",
+      "DEGREE_CHANGE"
+    ],
+    "485": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "486": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "489": [
+      "P",
+      "GRAMMATICAL_FORM_ONLY"
+    ],
+    "491": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "494": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "496": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "503": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "505": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "509": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "512": [
+      "H",
+      "OBJECT_CHANGE"
+    ],
+    "516": [
+      "H",
+      "QUANTITY_CHANGE"
+    ],
+    "521": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "524": [
+      "S",
+      "ALLOWED_PARAPHRASE"
+    ],
+    "525": [
+      "H",
+      "NEGATION_CHANGE"
+    ],
+    "528": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "531": [
+      "H",
+      "NEGATION_CHANGE"
+    ],
+    "536": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "539": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "541": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "543": [
+      "H",
+      "OBJECT_CHANGE"
+    ],
+    "547": [
+      "H",
+      "OBJECT_CHANGE"
+    ],
+    "548": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "552": [
+      "Q",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "555": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ],
+    "559": [
+      "H",
+      "OBJECT_CHANGE"
+    ],
+    "561": [
+      "U",
+      "AMBIGUOUS_CONTEXT"
+    ]
+  }
+}

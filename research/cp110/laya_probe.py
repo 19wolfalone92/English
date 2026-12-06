@@ -28,13 +28,15 @@ cases=[
  ('She must leave now.','She may leave now.','Изменена модальность.','reject'),
  ('I am waiting for the bus.','I am waiting for a bus.','Изменён артикль без контекста.','unclear'),
 ]
-rev='ed6524f5ce8961e6b8dbd25004fa9b8ac8e80ec5'
+model_id=os.environ.get('CP110_LAYA_MODEL','convaiinnovations/laya')
+rev=os.environ.get('CP110_LAYA_REV','ed6524f5ce8961e6b8dbd25004fa9b8ac8e80ec5')
+assert (model_id,rev) in [('convaiinnovations/laya','ed6524f5ce8961e6b8dbd25004fa9b8ac8e80ec5'),('convaiinnovations/laya-multilingual','d271d5625fc09acfb6e28398584275fdbec9134f')]
 torch.manual_seed(42);random.seed(42);torch.set_num_threads(2)
-root=P(snapshot_download('convaiinnovations/laya',revision=rev,allow_patterns=['rl_agent_config.json','model.safetensors','tokenizer/*','encoder/*']))
+root=P(snapshot_download(model_id,revision=rev,allow_patterns=['rl_agent_config.json','model.safetensors','tokenizer/*','encoder/*']))
 assert root.name==rev,(root,rev)
 files={str(p.relative_to(root)):sha(p) for p in sorted(root.rglob('*')) if p.is_file()}
 assert 'model.safetensors' in files and 'rl_agent_config.json' in files
-log('CP110_MODEL',dict(revision=rev,files=files,torch=torch.__version__,cuda=torch.cuda.device_count(),scope='classic English'))
+log('CP110_MODEL',dict(revision=rev,files=files,torch=torch.__version__,cuda=torch.cuda.device_count(),scope='classic '+model_id))
 agent=Agent(str(root.resolve()),device='cpu',vegaml=False,expected_sha256=files)
 g=Governor('cp110-governor.sqlite',approved_gpus=[],gpu_seconds_budget=0)
 d=lambda o:hashlib.sha256(json.dumps(o,sort_keys=True,ensure_ascii=False).encode()).hexdigest()

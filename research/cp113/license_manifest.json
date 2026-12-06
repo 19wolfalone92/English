@@ -1,0 +1,58 @@
+{
+  "scope": "research only, no APK or promotion",
+  "sources": [
+    {
+      "id": "TATOEBA_CC0",
+      "license": "CC0-1.0",
+      "url": "https://tatoeba.org/en/downloads",
+      "download": "https://downloads.tatoeba.org/exports/sentences_CC0.tar.bz2",
+      "admission": "only official CC0 export; no grammatical labels inferred"
+    },
+    {
+      "id": "SNLI_1.0",
+      "license": "CC-BY-SA-4.0",
+      "url": "https://nlp.stanford.edu/projects/snli/",
+      "attribution": "Bowman et al. 2015, Stanford NLP Group",
+      "admission": "directional NLI only; derivative weights withheld pending rights review"
+    },
+    {
+      "id": "BERT",
+      "license": "Apache-2.0",
+      "url": "https://huggingface.co/google/bert_uncased_L-4_H-256_A-4",
+      "admission": "pinned original bytes; trained weights withheld pending data rights"
+    },
+    {
+      "id": "QWEN_0.5B",
+      "license": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "admission": "exact original model"
+    },
+    {
+      "id": "QWEN_1.5B",
+      "license": "Apache-2.0",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "dd26da440ef0330c47919d1ecae0966d24022222",
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "admission": "CPU native inference only"
+    },
+    {
+      "id": "QWEN_3B",
+      "license": "Qwen Research License",
+      "admission": "HOLD; not admitted"
+    },
+    {
+      "id": "GECTOR",
+      "license": "Apache-2.0 code; individual pretrained weight/training data rights unresolved",
+      "url": "https://github.com/grammarly/gector",
+      "admission": "HOLD; no inference until exact weight rights confirmed"
+    },
+    {
+      "id": "T5_BASE",
+      "admission": "existing research model, derivative redistribution not cleared"
+    },
+    {
+      "id": "FCE_WI_NUCLE_LANG8_EFCAMDAT",
+      "admission": "prior license holds preserved"
+    }
+  ]
+}

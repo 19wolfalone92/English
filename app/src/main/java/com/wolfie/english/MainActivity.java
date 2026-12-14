@@ -4,9 +4,7 @@ import android.app.Activity;
 import android.os.Bundle;
 import android.content.Intent;
 import android.content.ActivityNotFoundException;
-import android.speech.RecognizerIntent;
 import org.json.JSONObject;
-import java.util.ArrayList;
 import android.graphics.Color;
 import android.view.View;
 import android.view.WindowInsets;
@@ -33,7 +31,6 @@ public final class MainActivity extends Activity {
     private static final int EXPORT_REQUEST=1043, IMPORT_REQUEST=1044;
     private TextToSpeech tts;
     private volatile boolean ttsInitialized;
-    private static final int SPEECH_REQUEST = 1042;
     private static final String LOCAL_URL = "file:///android_asset/index.html";
 
     @Override public void onCreate(Bundle state) {
@@ -204,20 +201,15 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public void recognizeSpeechFor(String languageTag) {
             Locale locale = speechLocale(languageTag);
             runOnUiThread(() -> {
-                if(!rendererWrites.isOpen())return;
-                Intent voice = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
-                voice.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
-                voice.putExtra(RecognizerIntent.EXTRA_LANGUAGE, locale.toLanguageTag());
-                voice.putExtra(RecognizerIntent.EXTRA_PROMPT, "Say your English answer");
-                voice.putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE,true);
-                try { startActivityForResult(voice, SPEECH_REQUEST); }
-                catch (ActivityNotFoundException error) { speechToWeb(""); }
+                if(!rendererWrites.isOpen() || localTools==null)return;
+                // An external recognition Intent's offline preference is not a guarantee.
+                localTools.recognizeLegacy(locale.toLanguageTag(),MainActivity.this::speechToWeb);
             });
         }
     }
 
     private void speechToWeb(String text) {
-        if (webView != null) webView.evaluateJavascript("if(window.WOLFIE_SPEECH_CALLBACK){window.WOLFIE_SPEECH_CALLBACK("+JSONObject.quote(text)+");}", null);
+        if (rendererWrites.isOpen() && webView != null && !isDestroyed()) webView.evaluateJavascript("if(window.WOLFIE_SPEECH_CALLBACK){window.WOLFIE_SPEECH_CALLBACK("+JSONObject.quote(text)+");}", null);
     }
 
     @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
@@ -248,13 +240,7 @@ public final class MainActivity extends Activity {
             },"wolfie-backup").start();
             return;
         }
-        if (requestCode != SPEECH_REQUEST) return;
-        String answer = "";
-        if (resultCode == RESULT_OK && data != null) {
-            ArrayList<String> phrases = data.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS);
-            if (phrases != null && !phrases.isEmpty()) answer = phrases.get(0);
-        }
-        speechToWeb(answer);
+        // No external speech-activity results are accepted.
     }
 
     private void backupStatus(String message) {

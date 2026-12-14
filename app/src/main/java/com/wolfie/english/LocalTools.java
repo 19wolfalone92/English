@@ -188,6 +188,11 @@ public final class LocalTools {
         },()->{if(id.equals(speechId))speechId=null;if(!success.get()){event("neural-speech-status","Синтез отменён или недоступен.");if(!turn.isEmpty())event("voice-tts-fail:"+turn,"Cancelled or unavailable");}});
     }
     @JavascriptInterface public synchronized void cancel(){importStop.set(true);textStop.set(true);neuralStop.set(true);recordStop.set(true);String tid=textId; boolean clear=cacheUsedByUi;cacheUsedByUi=false;if(tid!=null||clear)TEXT_CANCEL.execute(()->{try{if(tid!=null)textCall("cancel",tid,null);if(clear){android.os.Bundle a=new android.os.Bundle();a.putString("cache_scope",cacheScope);a.putBinder("cache_owner",cacheOwner);textCall("clear-cache",newSpeechId(),a);}}catch(RuntimeException ignored){}});String id=speechId;activity.runOnUiThread(this::releasePlayer);if(id!=null)SPEECH_CANCEL.execute(()->{try{speechCall("cancel",id,null);}catch(RuntimeException ignored){}});}
+    void recognizeLegacy(String language,java.util.function.Consumer<String> completion){
+        if(closed)return;
+        if(busy.get()){event("speech-status","Дождись завершения текущей операции.");completion.accept("");return;}
+        speech.start(language,completion);
+    }
     @JavascriptInterface public void recognizeLocal(String language){if(!closed)speech.start(language);}
     @JavascriptInterface public void stopLocalSpeech(){speech.stop();}
     void pause(){event("voice-abort","");speech.stop();cancel();}

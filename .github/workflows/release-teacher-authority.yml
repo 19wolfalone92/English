@@ -1,0 +1,44 @@
+name: Release First Teacher authority reply defect
+on:
+  push:
+    branches: ['feature/wolfie-release-first-v1-candidate-20261214']
+    paths: ['.github/workflows/release-teacher-authority.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore exact verified upstream model
+        run: |
+          set -euo pipefail
+          mkdir -p model teacher-authority-evidence
+          git rev-parse HEAD > teacher-authority-evidence/commit.txt
+          python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install transformers==4.57.1 safetensors==0.6.2
+          python - <<'PY'
+          from huggingface_hub import snapshot_download
+          import hashlib
+          snapshot_download('Qwen/Qwen2.5-0.5B-Instruct',revision='c89bee90d9f811437d9735454613c35b4a3c4dc8',local_dir='model',allow_patterns=['*.json','*.safetensors','*.txt','*.tiktoken'])
+          with open('model/model.safetensors','rb') as f:
+              assert hashlib.file_digest(f,'sha256').hexdigest()=='fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe'
+          PY
+      - name: Verify native chat format and isolate natural reply generation
+        run: |
+          set -euo pipefail
+          python -m py_compile research/release-first-teacher/authority_reply_probe.py
+          python research/release-first-teacher/authority_reply_probe.py model teacher-authority-evidence | tee teacher-authority-evidence/run.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-Teacher-authority-reply-evidence
+          path: teacher-authority-evidence/
+          if-no-files-found: error

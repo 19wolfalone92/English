@@ -298,7 +298,7 @@ jobs:
         run: |
           set -uo pipefail
           failed=0
-          for spec in SpeechProductIntegrationTest:300 Cp98IntegratedTeacherTest:300 VoiceTutorQualificationTest:420 Cp98VoiceIntegratedRegressionTest:900 Cp88RendererRecoveryTest:120; do
+          for spec in SpeechProductIntegrationTest:300 Cp98IntegratedTeacherTest:300 VoiceTutorQualificationTest:420 Cp98VoiceIntegratedRegressionTest:900 Cp88RendererRecoveryTest:120 TeacherLearnerVoiceAcceptanceTest:600; do
             cls="${spec%:*}"; limit="${spec#*:}"
             adb shell am force-stop com.wolfie.english
             if timeout "$limit" adb shell am instrument -w -e class "com.wolfie.english.$cls" com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee "native-evidence/$cls.txt" && grep -F 'OK (1 test)' "native-evidence/$cls.txt"; then

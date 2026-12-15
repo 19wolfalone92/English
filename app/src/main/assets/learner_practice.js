@@ -62,12 +62,15 @@ function fromLesson(store,lesson,key,skill,attempt,correct,assisted,now=Date.now
  if(!/^(?:foundation-v1|mission-v2)-\d{3}$/.test(lesson)||!safe(key)||!Number.isSafeInteger(attempt)||attempt<1)throw Error('Invalid authored exercise identity');
  return apply(store,[lesson+':'+key+':'+attempt,skill,lesson+':'+key,Math.floor(now/86400000),correct,assisted,SCOPE]);
 }
+function fromTeacher(store,turnId,item,correct,assisted=false,now=Date.now()){
+ if(!/^v[0-9a-f]{24}$/.test(turnId)||!/^((rule|quiz):)[a-zA-Z0-9][a-zA-Z0-9_-]{0,150}$/.test(item))throw Error('Invalid teacher practice identity');
+ return apply(store,[turnId+':practice','grammar',item,Math.floor(now/86400000),correct,assisted,SCOPE]);
+}
 function fromRule(store,turnId,ruleId,correct,assisted=false,now=Date.now()){
- if(!/^v[0-9a-f]{24}$/.test(turnId)||!safe(ruleId))throw Error('Invalid voice practice identity');
- return apply(store,[turnId+':practice','grammar','rule:'+ruleId,Math.floor(now/86400000),correct,assisted,SCOPE]);
+ return fromTeacher(store,turnId,'rule:'+ruleId,correct,assisted,now);
 }
 function summary(store,day=dayNow()){
  const st=store[FIELD]?.state||blank();return {...plan(st,day),attempts:Object.values(st.attempts).reduce((a,b)=>a+b,0),practiceMastered:Object.values(st.items).filter(x=>mastery(x,day)).length};
 }
-window.WOLFIE_LEARNER={FIELD,SCOPE,blank,record,mastery,plan,validate,apply,fromLesson,fromRule,summary,dayNow};
+window.WOLFIE_LEARNER={FIELD,SCOPE,blank,record,mastery,plan,validate,apply,fromLesson,fromRule,fromTeacher,summary,dayNow};
 })();

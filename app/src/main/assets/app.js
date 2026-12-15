@@ -36,14 +36,34 @@ function persist(raw,restore=false){
  }catch(e){storageMessage('Не удалось сохранить прогресс. Экспортируй резервную копию перед выходом.');console.warn('Unable to save progress',e);return false;}
 }
 const save=()=>persist(JSON.stringify(store));
+// A completed, ungraded teacher turn can offer a separately authored objective
+// question. Never derive the answer key or a grade from generated model text.
+function teacherPractice(turnId){
+ const v=store.voiceLast,L=window.WOLFIE_LEARNER;
+ if(!v||v.turnId!==turnId||!L||!/^v[0-9a-f]{24}$/.test(turnId)||store[L.FIELD]?.events.some(e=>e[0]===turnId+':practice'))return null;
+ const source=window.WOLFIE_KNOWLEDGE?.corpus().find(x=>x.id===v.source);
+ if(!source||source.examples[0]!==v.example)return null;
+ const items=source.id.startsWith('rule:')?[source.id]:(window.WOLFIE_GRAMMAR_QUIZ?.[source.title]||[]).map(q=>'quiz:'+q.id);
+ const day=L.dayNow(),state=store[L.FIELD]?.state.items||{};
+ const candidates=items.map(item=>({item,q:practiceDescriptor(item),state:state['grammar:'+item]}))
+   .filter(x=>x.q?.type==='choice')
+   .sort((a,b)=>{const rank=x=>x.state?.needs_recheck&&x.state.due<=day?0:!x.state?1:x.state.due<=day?2:3;return rank(a)-rank(b)||(a.state?.due??day)-(b.state?.due??day)||(a.state?.stage??0)-(b.state?.stage??0)||a.item.localeCompare(b.item);});
+ const chosen=candidates[0];return chosen?{item:chosen.item,prompt:chosen.q.prompt,options:chosen.q.options.slice()}:null;
+}
 window.WOLFIE_LEARNER_BRIDGE={
- recordRule(turnId,choice){
-  const v=store.voiceLast;if(!v||v.turnId!==turnId||!v.source.startsWith('rule:'))return {saved:false};
-  const r=window.WOLFIE_TEACHER.analyze(v.transcript),rule=window.WOLFIE_TEACHER.rules.find(x=>x.id===r.ruleId),p=rule?.practice;
-  if(!p||v.source!=='rule:'+rule.id||!window.WOLFIE_TEACHER.validateProposal(r,{rule_id:rule.id,correction:v.proposal})||!Number.isInteger(choice)||choice<0||choice>=p.options.length)return {saved:false};
-  const correct=choice===p.correct;let rollback=()=>{};
-  try{rollback=window.WOLFIE_LEARNER.fromRule(store,turnId,rule.id,correct,true);if(save()===false)throw Error('Save failed');return {saved:true,correct};}
+ practiceForVoice:teacherPractice,
+ recordVoicePractice(turnId,item,choice){
+  const p=teacherPractice(turnId);if(!p||p.item!==item||!Number.isInteger(choice)||choice<0||choice>=p.options.length)return {saved:false};
+  const correct=practiceDescriptor(item).check(choice);let rollback=()=>{};
+  try{rollback=window.WOLFIE_LEARNER.fromTeacher(store,turnId,item,correct,true);if(save()===false)throw Error('Save failed');return {saved:true,correct,expected:p.options[practiceDescriptor(item).correct]};}
   catch{rollback();return {saved:false};}
+ },
+ recordRule(turnId,choice){const p=teacherPractice(turnId);return p?.item.startsWith('rule:')?this.recordVoicePractice(turnId,p.item,choice):{saved:false};},
+ context(){
+  const l=store.activeLessonV1;
+  const p=l?.kind==='context'?window.WOLFIE_CONTEXT.packs.find(x=>x.id===l.id):l?.kind==='foundation'?window.WOLFIE_FOUNDATIONS.lessons.find(x=>x.id===l.id):null;
+  const plan=window.WOLFIE_LEARNER.summary(store);
+  return {lesson:p?{id:p.id,level:p.level,goal:String(p.goal||p.ru||p.title||'').slice(0,200)}:null,priority:plan.priority};
  }
 };
 function commitFields(changes,remove=[]){
@@ -127,6 +147,10 @@ function practiceDescriptor(item){
   const p=window.WOLFIE_TEACHER.rules.find(x=>x.id===key)?.practice;
   return p?choice(p.prompt,p.options,p.correct):null;
  }
+ if(lesson==='quiz'){
+  const hits=Object.values(window.WOLFIE_GRAMMAR_QUIZ||{}).flat().filter(q=>q.id===key);
+  return hits.length===1?choice(hits[0].prompt,hits[0].options,hits[0].correct):null;
+ }
  if(lesson.startsWith('foundation-v1-')){
   const p=window.WOLFIE_FOUNDATIONS.lessons.find(x=>x.id===lesson);
   const ex=p&&window.WOLFIE_FOUNDATIONS.exercises(p,foundationCards.perLesson[p.id]).find(x=>x.id===key);
@@ -136,12 +160,17 @@ function practiceDescriptor(item){
  }
  if(lesson.startsWith('mission-v2-')){
   const p=window.WOLFIE_CONTEXT.packs.find(x=>x.id===lesson);if(!p)return null;
-  if(/^g\\d+$/.test(key)){
+  if(/^g\d+$/.test(key)){
    const ex=p.grammar.exercises[Number(key.slice(1))];
    if(ex?.[0]==='choice')return choice(ex[1],ex[2],ex[3]);
    if(ex?.[0]==='order')return {type:'order',prompt:ex[1],tokens:ex[2],check:v=>window.WOLFIE_CONTEXT.answerOk(ex,v)};
   }
-  if(/^r\\d+$/.test(key)){const q=p.reading.questions[Number(key.slice(1))];if(q)return choice(q[0],q[1],q[2],p.reading.paragraphs.join('\\n'));}
+  if(/^r\d+$/.test(key)){const q=p.reading.questions[Number(key.slice(1))];if(q)return choice(q[0],q[1],q[2],p.reading.paragraphs.join('\n'));}
+  if(key==='audio'&&Array.isArray(p.listening)){
+   const q=p.listening,neural=(window.WOLFIE_MAIN_NEURAL||[]).find(x=>x.id===p.id&&x.transcript===p.dialogue.map(r=>r[1]).join('\n'));
+   const fallback=(window.WOLFIE_NEURAL_DIALOGUES||[]).find(x=>x.id===p.id);
+   return {...choice(q[0],q[1],q[2]),audio:neural?'main_neural/'+neural.file:fallback?'neural_dialogue/'+fallback.file:'context_audio/'+p.id+'.mp3'};
+  }
  }
  return null;
 }

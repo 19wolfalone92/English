@@ -173,6 +173,8 @@ jobs:
           base64 -d research/release-first-teacher/learner_parity_fixture.json.gz.b64 | gzip -d > "$RUNNER_TEMP/learner-parity.json"
           node scripts/test_learner_practice.cjs app/src/main/assets/learner_practice.js "$RUNNER_TEMP/learner-parity.json"
           python3 scripts/ui_learner_test.py
+          node scripts/test_teacher_course_practice.cjs app/src/main/assets
+          python3 scripts/ui_teacher_learner_test.py
       - name: Verify all authored context packages in real browser
         run: python3 scripts/ui_context_test.py
       - name: Exercise Study Studio in real browser

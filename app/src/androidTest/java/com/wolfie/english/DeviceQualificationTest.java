@@ -131,4 +131,42 @@ public class DeviceQualificationTest {
   }
  }
 
+
+ @Test public void actualLearnerContextReviewPersists()throws Exception{
+  String snapshot;
+  try(ActivityScenario<MainActivity> s=ActivityScenario.launch(MainActivity.class)){
+   waitTrue(s,"document.querySelector('[data-course=\"60\"]') && window.WOLFIE_LEARNER");
+   js(s,"document.querySelector('[data-course=\"60\"]').click();document.querySelector('#begin-course').click();true");
+   waitTrue(s,"document.querySelector('#study-context')");
+   js(s,"document.querySelector('#study-context').click();document.querySelector('[data-ctx-tab=\"grammar\"]').click();true");
+   waitTrue(s,"document.querySelector('[id^=\"ctx-gcheck-\"]')");
+   js(s,"(()=>{const p=window.WOLFIE_CONTEXT.packs.find(x=>x.day===61),i=p.grammar.exercises.findIndex(e=>e[0]==='choice'),e=p.grammar.exercises[i],wrong=(e[3]+1)%e[2].length;document.querySelector('[name=\"ctx-g-'+i+'\"][value=\"'+wrong+'\"]').click();document.querySelector('#ctx-gcheck-'+i).click();return true;})()");
+   js(s,"document.querySelector('[data-ctx-tab=\"reading\"]').click();(()=>{const e=window.WOLFIE_CONTEXT.packs.find(x=>x.day===61).reading.questions[0];document.querySelector('[name=\"ctx-mc-r0\"][value=\"'+((e[2]+1)%e[1].length)+'\"]').click();document.querySelector('#ctx-mc-r0').click();})();true");
+   js(s,"document.querySelector('[data-ctx-tab=\"audio\"]').click();document.querySelector('#ctx-transcript summary').click();(()=>{const e=window.WOLFIE_CONTEXT.packs.find(x=>x.day===61).listening;document.querySelector('[name=\"ctx-mc-audio\"][value=\"'+e[2]+'\"]').click();document.querySelector('#ctx-mc-audio').click();})();true");
+   waitTrue(s,"(()=>{const e=JSON.parse(WolfieAndroid.loadProgress()).learnerPracticeV1?.events;return e?.length===3&&e[0][1]==='grammar'&&!e[0][4]&&e[1][1]==='reading'&&!e[1][4]&&e[2][1]==='listening'&&e[2][4]&&e[2][5];})()");
+   snapshot=js(s,"JSON.parse(WolfieAndroid.loadProgress()).learnerPracticeV1");
+  }
+  try(ActivityScenario<MainActivity> s=ActivityScenario.launch(MainActivity.class)){
+   waitTrue(s,"document.querySelector('#ctx-audio') && JSON.parse(WolfieAndroid.loadProgress()).learnerPracticeV1?.events.length===3");
+   assertEquals(snapshot,js(s,"JSON.parse(WolfieAndroid.loadProgress()).learnerPracticeV1"));
+   js(s,"document.querySelector('#ctx-exit').click();document.querySelector('#study-exit').click();document.querySelector('#open-learner-review').click();true");
+   waitTrue(s,"document.body.textContent.includes('Доступно: 0.')");
+   // Advance only the disposable WebView test clock; Android wall clock and app data are untouched.
+   js(s,"window.learnerTestOriginalNow=Date.now.bind(Date);Date.now=()=>window.learnerTestOriginalNow()+86400000;[...document.querySelectorAll('button')].find(x=>x.textContent==='← Главная').click();document.querySelector('#open-learner-review').click();true");
+   waitTrue(s,"document.body.textContent.includes('Доступно: 3.') && document.querySelectorAll('.studio-card').length===3");
+   waitTrue(s,"(()=>{const a=document.querySelector('.studio-card audio');return a&&a.readyState>=1&&a.duration>5&&a.currentSrc.startsWith('file:///android_asset/');})()");
+   js(s,"document.querySelector('.studio-card audio').closest('section').querySelector('button').click();true");
+   waitTrue(s,"JSON.parse(WolfieAndroid.loadProgress()).learnerPracticeV1.events.length===3 && document.body.textContent.includes('Сначала прослушай запись полностью.')");
+   js(s,"(()=>{const p=window.WOLFIE_CONTEXT.packs.find(x=>x.day===61);const g=p.grammar.exercises.find(e=>e[0]==='choice'),r=p.reading.questions[0];for(const e of [[g[1],g[2][g[3]]],[r[0],r[1][r[2]]]]){const card=[...document.querySelectorAll('.studio-card')].find(x=>x.querySelector('h3')?.textContent===e[0]);[...card.querySelectorAll('button')].find(x=>x.textContent===e[1]).click();}return true;})()");
+   waitTrue(s,"(()=>{const l=JSON.parse(WolfieAndroid.loadProgress()).learnerPracticeV1,e=l.events;return e.length===5&&e.slice(3).every(x=>x[3]===e[0][3]+1&&x[4]&&!x[5])&&l.state.level==='UNASSESSED';})()");
+   snapshot=js(s,"JSON.parse(WolfieAndroid.loadProgress()).learnerPracticeV1");
+  }
+  try(ActivityScenario<MainActivity> s=ActivityScenario.launch(MainActivity.class)){
+   waitTrue(s,"document.querySelector('#home-course-progress') && JSON.parse(WolfieAndroid.loadProgress()).learnerPracticeV1?.events.length===5");
+   assertEquals(snapshot,js(s,"JSON.parse(WolfieAndroid.loadProgress()).learnerPracticeV1"));
+   assertEquals("\"0/300\"",js(s,"document.querySelector('#home-course-progress').textContent"));
+   android.util.Log.i("WolfieLearnerAcceptance","3 course events + 2 spaced review events; actual Android WebView and vault; next-day clock simulated; audio guard; restart readback; CEFR unassessed.");
+  }
+ }
+
 }

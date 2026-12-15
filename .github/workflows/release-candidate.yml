@@ -1,6 +1,15 @@
 name: Owner-signed release candidate
 on:
   workflow_dispatch:
+    inputs:
+      installed_certificate_sha256:
+        description: 'SHA-256 certificate of the existing installed com.wolfie.english APK (lowercase hex)'
+        required: true
+        type: string
+      qualified_source_commit:
+        description: 'Exact fully accepted source commit (40 lowercase hex)'
+        required: true
+        type: string
 jobs:
   release:
     runs-on: ubuntu-latest
@@ -10,6 +19,24 @@ jobs:
       actions: read
     steps:
       - uses: actions/checkout@v4
+      - name: Require accepted source and pinned installed signer before any build
+        env:
+          INSTALLED_CERT: ${{ inputs.installed_certificate_sha256 }}
+          ACCEPTED_COMMIT: ${{ inputs.qualified_source_commit }}
+          EXPECTED_CERT: ${{ vars.WOLFIE_RELEASE_CERT_SHA256 }}
+          STORE_PRESENT: ${{ secrets.WOLFIE_RELEASE_KEYSTORE_BASE64 != '' }}
+          STORE_PASSWORD_PRESENT: ${{ secrets.WOLFIE_RELEASE_STORE_PASSWORD != '' }}
+          ALIAS_PRESENT: ${{ secrets.WOLFIE_RELEASE_KEY_ALIAS != '' }}
+          KEY_PASSWORD_PRESENT: ${{ secrets.WOLFIE_RELEASE_KEY_PASSWORD != '' }}
+        run: |
+          set -euo pipefail
+          [[ "$INSTALLED_CERT" =~ ^[0-9a-f]{64}$ ]]
+          [[ "$ACCEPTED_COMMIT" =~ ^[0-9a-f]{40}$ ]]
+          test "$INSTALLED_CERT" = "$EXPECTED_CERT" || { echo "Installed certificate is not the pinned owner certificate"; exit 1; }
+          test "$(git rev-parse HEAD)" = "$ACCEPTED_COMMIT" || { echo "Checkout is not the specified accepted commit"; exit 1; }
+          for v in STORE_PRESENT STORE_PASSWORD_PRESENT ALIAS_PRESENT KEY_PASSWORD_PRESENT; do
+            test "${!v}" = true || { echo "Required owner signing input not configured: $v"; exit 1; }
+          done
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -80,8 +107,19 @@ jobs:
           ref: a7a98e0fffed794396b3fbad4dcdbbc184963645
           path: research-models/llama-source
           persist-credentials: false
+      - uses: android-actions/setup-android@07976c6290703d34c16d382cb36445f98bb43b1f
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
+          log-accepted-android-sdk-licenses: 'false'
       - name: Provision pinned native Android toolchain
         run: sdkmanager --install 'ndk;27.2.12479018' 'cmake;3.22.1' 'platforms;android-35' 'build-tools;35.0.0'
+      - name: Restore exact verified native speech and grammar inputs before reading signing key
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends patchelf
+          bash scripts/verify_release_native_inputs.sh
       - name: Require owner-provided signing material
         shell: bash
         env:
@@ -89,6 +127,7 @@ jobs:
           WOLFIE_RELEASE_STORE_PASSWORD: ${{ secrets.WOLFIE_RELEASE_STORE_PASSWORD }}
           WOLFIE_RELEASE_KEY_ALIAS: ${{ secrets.WOLFIE_RELEASE_KEY_ALIAS }}
           WOLFIE_RELEASE_KEY_PASSWORD: ${{ secrets.WOLFIE_RELEASE_KEY_PASSWORD }}
+          WOLFIE_EXPECTED_CERT_SHA256: ${{ vars.WOLFIE_RELEASE_CERT_SHA256 }}
         run: |
           set -euo pipefail
           for name in WOLFIE_RELEASE_KEYSTORE_BASE64 WOLFIE_RELEASE_STORE_PASSWORD WOLFIE_RELEASE_KEY_ALIAS WOLFIE_RELEASE_KEY_PASSWORD; do
@@ -99,6 +138,10 @@ jobs:
           done
           printf '%s' "$WOLFIE_RELEASE_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/wolfie-release.jks"
           chmod 600 "$RUNNER_TEMP/wolfie-release.jks"
+          keytool -exportcert -keystore "$RUNNER_TEMP/wolfie-release.jks" -storepass:env WOLFIE_RELEASE_STORE_PASSWORD -alias "$WOLFIE_RELEASE_KEY_ALIAS" -file "$RUNNER_TEMP/wolfie-owner-cert.der" >/dev/null 2>&1
+          actual="$(sha256sum "$RUNNER_TEMP/wolfie-owner-cert.der" | cut -d' ' -f1)"
+          rm -f "$RUNNER_TEMP/wolfie-owner-cert.der"
+          test "$actual" = "$WOLFIE_EXPECTED_CERT_SHA256" || { echo "Existing keystore certificate does not match installed owner certificate"; exit 1; }
           echo "WOLFIE_RELEASE_STORE_FILE=$RUNNER_TEMP/wolfie-release.jks" >> "$GITHUB_ENV"
       - name: Build owner-signed release APK
         env:
@@ -128,7 +171,7 @@ jobs:
       - name: Remove temporary owner key
         if: always()
         shell: bash
-        run: rm -f "$RUNNER_TEMP/wolfie-release.jks"
+        run: rm -f "$RUNNER_TEMP/wolfie-release.jks" "$RUNNER_TEMP/wolfie-owner-cert.der"
       - uses: actions/upload-artifact@v4
         with:
           name: Wolfie-English-owner-signed-release

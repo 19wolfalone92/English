@@ -134,6 +134,7 @@ jobs:
           cp app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk runtime-inputs/
           python3 scripts/verify_context_apk.py runtime-inputs/app-debug.apk
           python3 scripts/verify_native_apk.py runtime-inputs/app-debug.apk | tee native-evidence/native-elf.jsonl
+          python3 scripts/verify_offline_manifest.py runtime-inputs/app-debug.apk
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --print-certs runtime-inputs/app-debug.apk | tee native-evidence/cert.txt
           "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -P 16 -v 4 runtime-inputs/app-debug.apk > native-evidence/zipalign.txt
           sha256sum runtime-inputs/app-debug*.apk > native-evidence/runtime-apks.sha256

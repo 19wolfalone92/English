@@ -71,11 +71,10 @@ public class DeviceQualificationTest {
    waitTrue(scenario,"JSON.parse(WolfieAndroid.loadProgress()).contextLessons['mission-v2-002'].drafts.w0==='Native offline draft — проверка'");
   }
   try(ActivityScenario<MainActivity> scenario=ActivityScenario.launch(MainActivity.class)){
-   waitTrue(scenario,"document.querySelector('#home-course-progress')");
-   js(scenario,"document.querySelector('[data-course=\"1\"]').click();document.querySelector('#begin-course').click();true");
-   waitTrue(scenario,"document.querySelector('#study-context')");
-   js(scenario,"document.querySelector('#study-context').click();true");
+   // The saved active lesson must resume automatically; navigating from home would conceal a recovery regression.
    waitTrue(scenario,"document.querySelector('#ctx-writing') && document.querySelector('#ctx-writing').value==='Native offline draft — проверка'");
+   assertEquals("\"page\"",js(scenario,"document.querySelector('[data-ctx-tab=\"writing\"]').getAttribute('aria-current')"));
+   waitTrue(scenario,"JSON.parse(WolfieAndroid.loadProgress()).contextLessons['mission-v2-002'].drafts.w0==='Native offline draft — проверка'");
    assertEquals("\"0/300\"",js(scenario,"document.querySelector('#ctx-exit').click();document.querySelector('#study-exit').click();document.querySelector('#home-course-progress').textContent"));
   }
  }

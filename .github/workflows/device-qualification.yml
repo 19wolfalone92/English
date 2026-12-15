@@ -23,7 +23,8 @@ jobs:
       actions: read
     strategy:
       fail-fast: false
-      max-parallel: 5
+      # Reduce simultaneous cold Gradle downloads after the API 37 Maven Central HTTP 429 failures.
+      max-parallel: 2
       matrix:
         api: [33, 34, 35, 36, 37] # API 33 previously booted and passed both native tests.
     steps:

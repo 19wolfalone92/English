@@ -236,6 +236,12 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends patchelf
           bash scripts/verify_release_native_inputs.sh
+      - name: Retain verified original offline speech model pack
+        uses: actions/upload-artifact@v4
+        with:
+          name: Wolfie-English-offline-speech-models-v1
+          path: speech-pack/
+          if-no-files-found: error
       - name: Run Android lint, unit tests and build
         run: gradle --no-daemon -PwolfieLlamaSource="$GITHUB_WORKSPACE/research-models/llama-source" :app:lintDebug :app:testDebugUnitTest :app:assembleDebug :app:assemblePreview
       - name: Verify release signing fails closed without owner inputs

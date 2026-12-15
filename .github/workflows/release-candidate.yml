@@ -1,5 +1,8 @@
 name: Owner-signed release candidate
 on:
+  push:
+    branches: ['feature/wolfie-release-first-v1-candidate-20261214']
+    paths: ['.github/workflows/release-candidate.yml']
   workflow_dispatch:
     inputs:
       installed_certificate_sha256:
@@ -11,7 +14,49 @@ on:
         required: true
         type: string
 jobs:
+  owner-key-preflight:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - name: Check existing signing configuration without disclosing secrets
+        id: availability
+        env:
+          STORE_PRESENT: ${{ secrets.WOLFIE_RELEASE_KEYSTORE_BASE64 != '' }}
+          STORE_PASSWORD_PRESENT: ${{ secrets.WOLFIE_RELEASE_STORE_PASSWORD != '' }}
+          ALIAS_PRESENT: ${{ secrets.WOLFIE_RELEASE_KEY_ALIAS != '' }}
+          KEY_PASSWORD_PRESENT: ${{ secrets.WOLFIE_RELEASE_KEY_PASSWORD != '' }}
+          EXPECTED_CERT: ${{ vars.WOLFIE_RELEASE_CERT_SHA256 }}
+        run: |
+          set -euo pipefail
+          ready=true
+          for v in STORE_PRESENT STORE_PASSWORD_PRESENT ALIAS_PRESENT KEY_PASSWORD_PRESENT; do
+            if [[ "${!v}" == true ]]; then printf '%s: PRESENT\n' "$v"; else printf '%s: MISSING\n' "$v"; ready=false; fi
+          done
+          if [[ "$EXPECTED_CERT" =~ ^[0-9a-f]{64}$ ]]; then echo "PINNED_CERT: PRESENT"; else echo "PINNED_CERT: MISSING_OR_INVALID"; ready=false; fi
+          printf 'ready=%s\n' "$ready" >> "$GITHUB_OUTPUT"
+          if [[ "$ready" != true ]]; then echo "Owner signing remains BLOCKED; no signing or key generation performed."; fi
+      - name: Verify configured existing keystore against public certificate pin
+        if: steps.availability.outputs.ready == 'true'
+        env:
+          WOLFIE_RELEASE_KEYSTORE_BASE64: ${{ secrets.WOLFIE_RELEASE_KEYSTORE_BASE64 }}
+          WOLFIE_RELEASE_STORE_PASSWORD: ${{ secrets.WOLFIE_RELEASE_STORE_PASSWORD }}
+          WOLFIE_RELEASE_KEY_ALIAS: ${{ secrets.WOLFIE_RELEASE_KEY_ALIAS }}
+          EXPECTED_CERT: ${{ vars.WOLFIE_RELEASE_CERT_SHA256 }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          dir="$(mktemp -d "$RUNNER_TEMP/owner-check.XXXXXX")"
+          trap 'rm -rf -- "$dir"' EXIT
+          printf '%s' "$WOLFIE_RELEASE_KEYSTORE_BASE64" | base64 --decode > "$dir/key.jks"
+          keytool -exportcert -keystore "$dir/key.jks" -storepass:env WOLFIE_RELEASE_STORE_PASSWORD -alias "$WOLFIE_RELEASE_KEY_ALIAS" -file "$dir/public.der" >/dev/null 2>&1
+          actual="$(sha256sum "$dir/public.der" | cut -d' ' -f1)"
+          test "$actual" = "$EXPECTED_CERT" || { echo "Existing keystore public certificate differs from pin"; exit 1; }
+          echo "Existing key store certificate matches public pin. Installed-device certificate still required."
   release:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:

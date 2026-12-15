@@ -168,7 +168,8 @@ jobs:
           python -m pip install --upgrade playwright
           python -m playwright install --with-deps chromium
       - name: Run real browser UI smoke tests
-        run: python3 scripts/ui_smoke_test.py
+        run: |
+          python3 scripts/ui_smoke_test.py
           base64 -d research/release-first-teacher/learner_parity_fixture.json.gz.b64 | gzip -d > "$RUNNER_TEMP/learner-parity.json"
           node scripts/test_learner_practice.cjs app/src/main/assets/learner_practice.js "$RUNNER_TEMP/learner-parity.json"
           python3 scripts/ui_learner_test.py

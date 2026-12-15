@@ -53,4 +53,4 @@ def check(a,raw):
     return {'structural_ok':not reason,'reason':reason,'authority_sha256':hashlib.sha256(prompt(a).encode()).hexdigest(),
             'decision':a['decision'],'approved_correction':a['correction'],'reply':v.get('reply') if type(v) is dict and not reason else None,
             'exercise':v.get('exercise') if type(v) is dict and not reason else None,
-            'semantic_verification':'REVIEW_REQUIRED' if not reason else 'NOT_ADMITTED','delivery':False,'mastery_update':False}
+            'semantic_verification':'REVIEW_REQUIRED' if not reason else 'NOT_ADMITTED','pedagogical_status':'NOT_EVALUATED','delivery':None,'mastery_update':False}

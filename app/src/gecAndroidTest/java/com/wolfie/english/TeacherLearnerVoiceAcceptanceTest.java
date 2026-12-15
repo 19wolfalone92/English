@@ -23,7 +23,13 @@ public class TeacherLearnerVoiceAcceptanceTest {
   int before;
   String saved;
   try(ActivityScenario<MainActivity>s=ActivityScenario.launch(MainActivity.class)){
+   // Reproduce the renderer-recovery defect in this test itself, regardless of order.
+   waitFor(s,"window.WOLFIE_RECOVERY && document.querySelector('#local-tools-button')");
+   assertEquals("true",js(s,"WOLFIE_RECOVERY.beginVoice({id:'v0123456789abcdef01234567',transcript:'He has a red coat.',topic:'Articles',digest:'a'.repeat(64),locale:'en-GB'})"));
+   String draftBefore=js(s,"WolfieAndroid.loadProgress()");
    open(s);
+   assertEquals(draftBefore,js(s,"WolfieAndroid.loadProgress()"));
+   assertEquals("true",js(s,"document.querySelector('#voice-transcript').value==='He has a red coat.' && document.querySelector('#voice-tutor').dataset.voiceState==='recovered' && document.querySelector('#local-model-select').value==='74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db' && JSON.parse(WolfieLocal.inventory()).native && WolfieLocal.gecAvailable() && WolfieLocal.speechPackReady() && !WolfieLocal.operationBusy()"));
    before=Integer.parseInt(js(s,"(JSON.parse(WolfieAndroid.loadProgress()).learnerPracticeV1?.events||[]).length"));
    js(s,"document.querySelector('#voice-topic').value='';document.querySelector('#voice-transcript').value=\"She don't drive to work.\";document.querySelector('#voice-process').click();true");
    waitFor(s,"document.querySelector('#voice-tutor').dataset.voiceState==='complete' && !WolfieLocal.operationBusy()");

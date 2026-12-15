@@ -46,6 +46,13 @@ function prepare(question,context={}){
   const verified=actual?.status==='supported-pattern'&&actual.ruleId===context.verifiedRule&&question===context.verifiedSentence+'\n'+actual.title?corpus().find(r=>r.id==='rule:'+actual.ruleId&&norm(r.title)===norm(context.topic)):null;
   if(verified)sources=[verified];
  }
+ // A retry is tied to an already verified local correction only if every identity
+ // agrees. Other follow-ups remain ordinary open questions for retrieval/Qwen.
+ const retry=context.retry,prior=retry?.prior;
+ if(prior&&typeof prior.transcript==='string'&&typeof prior.proposal==='string'&&prior.proposal!==prior.transcript&&retry.current===prior.proposal&&question===retry.topic){
+  const original=window.WOLFIE_TEACHER?.analyze(prior.transcript),source=corpus().find(r=>r.id===prior.source);
+  if(source&&prior.example===source.examples[0]&&retry.topic===source.title&&original?.status==='supported-pattern'&&source.id==='rule:'+original.ruleId&&window.WOLFIE_TEACHER.validateProposal(original,{rule_id:original.ruleId,correction:prior.proposal})&&window.WOLFIE_HYBRID.semanticScreen(prior.transcript,prior.proposal).passes)sources=[source];
+ }
  if(!sources.length)return {status:'abstain',sources:[],reason:'Не найден достаточно связанный материал. Уточните грамматическую тему.'};
  const data={question,source_options:sources.map(({id,title,explanation,examples})=>({id,title,explanation,examples}))};
  // Only include explicit follow-up context or an actual active lesson. They may help
@@ -63,5 +70,9 @@ function select(session,raw){
  if(session?.status!=='ready'||typeof raw!=='string'||raw.length>500)return null;
  try{const x=JSON.parse(raw);if(!x||Array.isArray(x)||Object.keys(x).join(',')!=='id'||typeof x.id!=='string')return null;return session.sources.find(r=>r.id===x.id)||null;}catch{return null;}
 }
-window.WOLFIE_KNOWLEDGE={retrieve,prepare,select,corpus};
+function spokenExample(source,original,proposal,rule){
+ if(source?.id==='rule:'+rule?.ruleId&&rule?.status==='supported-pattern'&&typeof proposal==='string'&&proposal.length<=500&&proposal!==original&&window.WOLFIE_TEACHER.validateProposal(rule,{rule_id:rule.ruleId,correction:proposal})&&window.WOLFIE_HYBRID.semanticScreen(original,proposal).passes)return proposal;
+ return source.examples[0];
+}
+window.WOLFIE_KNOWLEDGE={retrieve,prepare,select,corpus,spokenExample};
 })();

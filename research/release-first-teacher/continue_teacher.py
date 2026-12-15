@@ -89,7 +89,7 @@ def main():
  model.eval();trained_cal=ce(model,cal);trained_dev=ce(model,dev);trained_gen=[generate(model,r) for r in fresh]
  def counts(rs):
     return dict(n=len(rs),eos=sum(x['stop']=='EOS' for x in rs),repeat8=sum(x['repeat8'] for x in rs),
-      structural=sum(x['verifier']['structural_ok'] for x in rs),delivery=sum(x['verifier']['delivery'] for x in rs))
+      structural=sum(x['verifier']['structural_ok'] for x in rs),delivery=None,delivery_evaluated=0)
  result=dict(original_parameters=494032768,loading_info=info,train=len(train),calibration=len(cal),dev=len(dev),fresh=len(fresh),steps=len(history),trainable=147456,
      base_cal=base_cal,base_dev=base_dev,trained_cal=trained_cal,trained_dev=trained_dev,curves=curves,best_epoch=best_epoch,evaluated_epoch=selected,base={'scope':'previous CP128 independent evidence; no redundant generation'},trained=counts(trained_gen),base_generation=base_gen,trained_generation=trained_gen,
      total_seconds=time.perf_counter()-start,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,

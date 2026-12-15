@@ -39,6 +39,12 @@ function mount(view,{pack:p,store,save,score,onExit,speak,getReviewItems}){
  const plans={quick:{name:'10 минут',keys:['review','final']},short:{name:'24 минуты',keys:['review','vocab','audio']},standard:{name:'60 минут',keys:['review','vocab','grammar','audio','reading','speaking','writing','final']},intensive:{name:'75 минут и больше',keys:['review','vocab','grammar','audio','reading','speaking','writing','final']},free:{name:'Свободная практика',keys:[]}};
  if(!Object.prototype.hasOwnProperty.call(plans,s.mode))s.mode='standard';
  const finalItems=window.WOLFIE_CONTEXT_CHECKS?.[p.id]||[];
+ function commitCheck(key,entry,skill){
+  let rollback=()=>{};const prior=s.checks[key];s.checks[key]=entry;
+  try{if(skill&&window.WOLFIE_LEARNER)rollback=window.WOLFIE_LEARNER.fromLesson(store,p.id,key,skill,1,entry.ok,!!entry.assisted);
+   if(save()===false)throw Error('Сохранение ответа не подтверждено.');return true;
+  }catch(err){rollback();if(prior)s.checks[key]=prior;else delete s.checks[key];const n=document.createElement('p');n.setAttribute('role','status');n.textContent=err.message;view.append(n);return false;}
+ }
  const node=x=>view.querySelector(x);
  function draw(tab,html){
   stopTimer();view.querySelector('#ctx-audio')?.pause();s.tab=tab;window.WOLFIE_RECOVERY?.setLesson('context',p.id);save();view.innerHTML='<section class="context-shell"><button id="ctx-exit" class="secondary">← План дня</button><p class="context-kicker">'+p.level+' · День '+p.day+' · Тематическая миссия</p><h1>'+esc(p.ru)+'</h1><p>'+esc(p.goal)+'</p><div class="context-tabs" aria-label="Блоки тематической миссии">'+tabs.map(([k,t])=>'<button data-ctx-tab="'+k+'" class="secondary" '+(k===tab?'aria-current="page"':'')+'>'+t+'</button>').join('')+'</div><div id="ctx-body">'+html+'</div></section>';
@@ -75,7 +81,7 @@ function mount(view,{pack:p,store,save,score,onExit,speak,getReviewItems}){
     view.querySelectorAll('[data-order-group="'+i+'"]').forEach(b=>b.onclick=()=>{const order=Array.isArray(s.answers[key])?s.answers[key]:[];const j=Number(b.dataset.orderIndex);if(!order.includes(j))s.answers[key]=[...order,j];save();update();});
     node('#ctx-undo-'+i).onclick=()=>{s.answers[key]=(s.answers[key]||[]).slice(0,-1);save();update();};update();
    }
-   node('#ctx-gcheck-'+i).onclick=()=>{if(s.checks[key])return;const value=s.answers[key];if(value===undefined||value===''||(ex[0]==='order'&&(!Array.isArray(value)||value.length!==ex[2].length)))return; s.checks[key]={ok:answerOk(ex,value),kind:ex[0]};save();grammar();};
+   node('#ctx-gcheck-'+i).onclick=()=>{if(s.checks[key])return;const value=s.answers[key];if(value===undefined||value===''||(ex[0]==='order'&&(!Array.isArray(value)||value.length!==ex[2].length)))return; if(commitCheck(key,{ok:answerOk(ex,value),kind:ex[0]},['choice','order'].includes(ex[0])?'grammar':null))grammar();};
   });
  }
  function exerciseHtml(ex,i){
@@ -87,7 +93,7 @@ function mount(view,{pack:p,store,save,score,onExit,speak,getReviewItems}){
  function mc(q,key){const check=s.checks[key];return '<section class="context-question"><fieldset class="study-questions"><legend>'+esc(q[0])+'</legend>'+q[1].map((x,j)=>'<label><input type="radio" name="ctx-mc-'+key+'" value="'+j+'" '+(s.answers[key]===j?'checked':'')+' '+(check?'disabled':'')+'> '+esc(x)+'</label>').join('')+'</fieldset><button class="secondary" id="ctx-mc-'+key+'" '+(check?'disabled':'')+'>Проверить</button>'+(check?'<p role="status">'+esc(feedback(check.ok,q[1][q[2]]))+'</p>':'')+'</section>';}
  function bindMC(q,key,refresh,guard=()=>true){
   if(s.checks[key])return;view.querySelectorAll('[name="ctx-mc-'+key+'"]').forEach(b=>b.onchange=()=>{s.answers[key]=Number(b.value);save();});
-  node('#ctx-mc-'+key).onclick=()=>{if(s.checks[key]||!Number.isInteger(s.answers[key])||!guard())return;s.checks[key]={ok:s.answers[key]===q[2],kind:'choice',assisted:key==='audio'&&!!s.transcriptSeen};save();refresh();};
+  node('#ctx-mc-'+key).onclick=()=>{if(s.checks[key]||!Number.isInteger(s.answers[key])||!guard())return;if(commitCheck(key,{ok:s.answers[key]===q[2],kind:'choice',assisted:key==='audio'&&!!s.transcriptSeen},key==='audio'?'listening':'reading'))refresh();};
  }
  function reading(){draw('reading','<article class="study-reading"><h2 lang="en">'+esc(p.reading.title)+'</h2>'+p.reading.paragraphs.map(x=>'<p lang="en">'+esc(x)+'</p>').join('')+'</article>'+p.reading.questions.map((q,i)=>mc(q,'r'+i)).join(''));p.reading.questions.forEach((q,i)=>bindMC(q,'r'+i,reading));}
  function audio(){

@@ -36,6 +36,16 @@ function persist(raw,restore=false){
  }catch(e){storageMessage('Не удалось сохранить прогресс. Экспортируй резервную копию перед выходом.');console.warn('Unable to save progress',e);return false;}
 }
 const save=()=>persist(JSON.stringify(store));
+window.WOLFIE_LEARNER_BRIDGE={
+ recordRule(turnId,choice){
+  const v=store.voiceLast;if(!v||v.turnId!==turnId||!v.source.startsWith('rule:'))return {saved:false};
+  const r=window.WOLFIE_TEACHER.analyze(v.transcript),rule=window.WOLFIE_TEACHER.rules.find(x=>x.id===r.ruleId),p=rule?.practice;
+  if(!p||v.source!=='rule:'+rule.id||!window.WOLFIE_TEACHER.validateProposal(r,{rule_id:rule.id,correction:v.proposal})||!Number.isInteger(choice)||choice<0||choice>=p.options.length)return {saved:false};
+  const correct=choice===p.correct;let rollback=()=>{};
+  try{rollback=window.WOLFIE_LEARNER.fromRule(store,turnId,rule.id,correct,true);if(save()===false)throw Error('Save failed');return {saved:true,correct};}
+  catch{rollback();return {saved:false};}
+ }
+};
 function commitFields(changes,remove=[]){
  if(loadError)return false;
  const next={...store,...changes};for(const k of remove)delete next[k];
@@ -92,6 +102,7 @@ function clearClock(){if(clock){clearInterval(clock);clock=null;}}
 function nav(show=true){document.querySelector('.bottom').hidden=!show;document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('selected',b.dataset.tab===tab));}
 function showHome(){clearLesson();clearClock();sess=null;tab='home';nav();header();const pending=courseNext();const required=['review','vocab','grammar','reading','listening','speaking','writing'];const goals=pending?required.filter(k=>store.study?.[pending.id]?.done?.[k]).length:7;const activePack=pending&&window.WOLFIE_CONTEXT?.get(pending);const authored=window.WOLFIE_CONTEXT?.packs||[];let out=`<section class="foundation-home course-intro"><span class="eyebrow">НОВЫЙ ОСНОВНОЙ МАРШРУТ</span><h1>Английский с нуля до B2</h1><p>60 новых начальных занятий. Старые материалы и прогресс сохранены. Новый маршрут развивается.</p><button id="open-foundations" class="primary">Открыть карту A0–B2 →</button></section><section class="hero"><img class="hero-mascot" src="wolfie_icon.webp" alt="" loading="eager"><div class="row"><span class="eyebrow">Прежний маршрут · дополнительная практика</span><span class="pill">${goals}/7 блоков</span></div><h1>${activePack?h(activePack.ru):"Продолжаем учиться?"}</h1><p>${activePack?h(activePack.goal):"7 учебных блоков и итоговый тест: повторение, лексика, грамматика, аудирование, чтение, речь и письмо."}</p><div class="bar" aria-label="Цель дня"><div style="width:${Math.round(goals/7*100)}%"></div></div><p class="muted">${goals>=7?'Учебные блоки завершены — доступен тест.':'До завершения: '+(7-goals)+' учебных блоков'}</p><button class="primary" id="quick">${pending?'▶ День '+(pending.index+1)+' из 300':'🏆 Курс пройден'}</button></section>`;
 out+=`<div class="home-overview"><div class="overview-item"><strong>🔥 ${streak()}</strong><small>Дней подряд</small></div><div class="overview-item"><strong>⚡ ${store.xp||0}</strong><small>Очков опыта</small></div><div class="overview-item"><strong id="home-course-progress">${courseDone()}/${course.length}</strong><small>Дней прежней программы пройдено</small></div></div><div class="section-head"><h2>Выбери тренировку</h2><span class="pill">A2 → B2</span></div><div class="shortcut-grid"><button type="button" class="shortcut" data-go="cards-words"><span class="shortcut-icon">📖</span><strong>Слова</strong><small>Пополняй словарь</small></button><button type="button" class="shortcut" data-go="cards-phrases"><span class="shortcut-icon">💬</span><strong>Фразы</strong><small>Повседневная речь</small></button><button type="button" class="shortcut" data-go="listen"><span class="shortcut-icon">🎧</span><strong>Аудирование</strong><small>Понимай на слух</small></button><button type="button" class="shortcut" data-go="practice"><span class="shortcut-icon">🃏</span><strong>Карточки</strong><small>Запоминай легко</small></button><button type="button" class="shortcut" data-go="review"><span class="shortcut-icon">↻</span><strong>Повторение</strong><small>Закрепляй знания</small></button><button type="button" class="shortcut" data-go="stats"><span class="shortcut-icon">📊</span><strong>Мой прогресс</strong><small>Твои достижения</small></button></div>`;
+if(window.WOLFIE_LEARNER){const p=window.WOLFIE_LEARNER.summary(store);out+='<section class="diagnostic-entry"><div><h2>Учебная практика</h2><p>Проверенных попыток: '+p.attempts+' · к повторению: '+p.due+' · устойчивых повторений по модели: '+p.practiceMastered+'. Не оценка уровня CEFR.</p></div><button id="open-learner-review" class="secondary">Повторить упражнения</button></section>';}
 out+='<section class="diagnostic-entry"><div><span class="eyebrow">STUDY STUDIO</span><h2>Учебная библиотека и личная практика</h2><p>Чтение, словарь, грамматические сравнения, редактор и журнал реальных ошибок.</p></div><div class="shortcut-grid"><button id="open-studio" class="primary">Открыть студию</button><button id="open-studio-profile" class="secondary">Мои компетенции</button><button id="open-teacher" class="secondary">Грамматический наставник</button><button id="open-writing" class="secondary">Проверить своё сообщение</button></div></section>';
 out+='<section class="diagnostic-entry"><div><h2>Профессиональный английский · РЗА</h2><p>Рабочие диалоги, документация и отчёты.</p></div><button id="open-professional" class="secondary">Открыть РЗА</button></section>';
 out+='<section class="diagnostic-entry"><div><span class="eyebrow">ПРОВЕРКА ЗНАНИЙ</span><h2>Где твой уровень?</h2><p>Новые задания A2–B2, отдельно от ежедневных тренировок.</p></div><button id="open-diagnostic" class="primary">Открыть диагностику</button></section>';
@@ -108,7 +119,61 @@ for(const m of roadmap.months){
 }
 out+='<details class="legacy-lessons"><summary><strong>Дополнительные тематические уроки (25)</strong><small>Ранее созданные тренировки доступны отдельно</small></summary>';
 let last='';for(const u of lessons){if(u.level!==last){last=u.level;out+=`<div class="section-head"><h2>${last} · ${last==='A2'?'Основа':last==='B1'?'Уверенная речь':'Продвинутые темы'}</h2><span class="pill">${lessons.filter(x=>x.level===last&&store.finished[x.id]?.done).length}/${lessons.filter(x=>x.level===last).length}</span></div>`;}const done=store.finished[u.id]?.done;const unlock=eligible(u);out+=`<button class="lesson ${done?'pass':''}" type="button" data-unit="${u.id}" ${unlock?'':'disabled'}><span class="symbol">${!unlock?'🔒':done?'🏆':'📚'}</span><span class="detail"><strong>${h(u.title)}</strong><small>${u.pairs.length} фраз · ${done?'Пройдено · лучший результат '+store.finished[u.id].best+'/10':unlock?'Доступно':'Открой предыдущий урок'}</small></span><span class="marker">${done?'✓':unlock?'›':'·'}</span></button>`;}
-out+='</details>';view.innerHTML=out;document.getElementById('open-foundations').onclick=showFoundations;document.getElementById('open-professional').onclick=()=>{clearLesson();clearClock();sess=null;tab='practice';nav();window.WOLFIE_PROFESSIONAL.mount(view,{store,save,speak,onExit:showHome});};document.getElementById('open-studio').onclick=()=>showStudio('library');document.getElementById('open-studio-profile').onclick=()=>showStudio('profile');document.getElementById('open-teacher').onclick=()=>showStudio('teacher');document.getElementById('open-writing').onclick=()=>showStudio('writing');document.getElementById('open-diagnostic').addEventListener('click',showDiagnostic);view.querySelectorAll('[data-course]').forEach(b=>b.addEventListener('click',()=>showCourseUnit(Number(b.dataset.course))));view.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.go==='review')showReview();else if(b.dataset.go==='stats')showStats();else showPractice(b.dataset.go);}));document.getElementById('quick').addEventListener('click',()=>pending?showCourseUnit(pending.index):showStats());view.querySelectorAll('[data-unit]').forEach(b=>b.addEventListener('click',()=>startUnit(b.dataset.unit)));}
+out+='</details>';view.innerHTML=out;const learnerReview=document.getElementById('open-learner-review');if(learnerReview)learnerReview.onclick=showLearnerReview;document.getElementById('open-foundations').onclick=showFoundations;document.getElementById('open-professional').onclick=()=>{clearLesson();clearClock();sess=null;tab='practice';nav();window.WOLFIE_PROFESSIONAL.mount(view,{store,save,speak,onExit:showHome});};document.getElementById('open-studio').onclick=()=>showStudio('library');document.getElementById('open-studio-profile').onclick=()=>showStudio('profile');document.getElementById('open-teacher').onclick=()=>showStudio('teacher');document.getElementById('open-writing').onclick=()=>showStudio('writing');document.getElementById('open-diagnostic').addEventListener('click',showDiagnostic);view.querySelectorAll('[data-course]').forEach(b=>b.addEventListener('click',()=>showCourseUnit(Number(b.dataset.course))));view.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.go==='review')showReview();else if(b.dataset.go==='stats')showStats();else showPractice(b.dataset.go);}));document.getElementById('quick').addEventListener('click',()=>pending?showCourseUnit(pending.index):showStats());view.querySelectorAll('[data-unit]').forEach(b=>b.addEventListener('click',()=>startUnit(b.dataset.unit)));}
+function practiceDescriptor(item){
+ const parts=item.split(':');if(parts.length!==2)return null;const [lesson,key]=parts;
+ const choice=(prompt,options,correct,context='')=>({type:'choice',prompt,options,correct,context,check:v=>Number.isInteger(v)&&v===correct});
+ if(lesson==='rule'){
+  const p=window.WOLFIE_TEACHER.rules.find(x=>x.id===key)?.practice;
+  return p?choice(p.prompt,p.options,p.correct):null;
+ }
+ if(lesson.startsWith('foundation-v1-')){
+  const p=window.WOLFIE_FOUNDATIONS.lessons.find(x=>x.id===lesson);
+  const ex=p&&window.WOLFIE_FOUNDATIONS.exercises(p,foundationCards.perLesson[p.id]).find(x=>x.id===key);
+  if(!ex)return null;
+  if(ex.type==='choice')return choice(ex.prompt,ex.options,ex.correct,ex.stage==='reading'?[p.reading,p.readingContinuation].filter(Boolean).join('\n'):'');
+  if(ex.type==='order')return {type:'order',prompt:ex.prompt,tokens:ex.tokens,check:v=>window.WOLFIE_FOUNDATIONS.answer(ex,v)};
+ }
+ if(lesson.startsWith('mission-v2-')){
+  const p=window.WOLFIE_CONTEXT.packs.find(x=>x.id===lesson);if(!p)return null;
+  if(/^g\\d+$/.test(key)){
+   const ex=p.grammar.exercises[Number(key.slice(1))];
+   if(ex?.[0]==='choice')return choice(ex[1],ex[2],ex[3]);
+   if(ex?.[0]==='order')return {type:'order',prompt:ex[1],tokens:ex[2],check:v=>window.WOLFIE_CONTEXT.answerOk(ex,v)};
+  }
+  if(/^r\\d+$/.test(key)){const q=p.reading.questions[Number(key.slice(1))];if(q)return choice(q[0],q[1],q[2],p.reading.paragraphs.join('\\n'));}
+ }
+ return null;
+}
+function showLearnerReview(){
+ clearLesson();clearClock();sess=null;tab='practice';nav();header();view.replaceChildren();
+ const el=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e;};
+ const back=el('button','← Главная');back.onclick=showHome;view.append(back,el('h2','Повторение проверенных упражнений'));
+ const L=window.WOLFIE_LEARNER,day=L.dayNow(),rows=Object.values(store[L.FIELD]?.state.items||{}).filter(x=>x.due<=day).sort((a,b)=>a.due-b.due||a.last-b.last);
+ const items=rows.map(x=>({x,q:practiceDescriptor(x.item)})).filter(r=>r.q&&r.x.last<day);
+ view.append(el('p','Отложенное повторение без подсказок. Доступно: '+items.length+'. Не является оценкой CEFR.'));
+ 
+ const {minutes,priority}=L.summary(store,day);view.append(el('p','План на 60 минут (рекомендация): '+Object.entries(minutes).map(([k,v])=>k+' '+v).join(' · ')));
+ for(const {x,q} of items.slice(0,12)){
+  const section=el('section','');section.className='studio-card';if(q.context)section.append(el('p',q.context));section.append(el('h3',q.prompt));
+  const status=el('p','');status.setAttribute('role','status');const controls=[];let selected=[],played=!q.audio;
+  if(q.audio){const audio=document.createElement('audio');audio.src=q.audio;audio.controls=true;audio.preload='metadata';let continuous=false,last=0;
+   audio.onplay=()=>{if(audio.currentTime<.5){continuous=true;last=0;played=false;}};
+   audio.ontimeupdate=()=>{if(audio.currentTime-last>2.5)continuous=false;last=audio.currentTime;};
+   audio.onseeking=()=>{continuous=false;played=false;};audio.onended=()=>{played=continuous&&Number.isFinite(audio.duration)&&last>=audio.duration-2.5;};
+   audio.onerror=()=>{played=false;status.textContent='Не удалось воспроизвести запись.';};section.append(audio);}
+  const submit=v=>{
+   if(!played){status.textContent='Сначала прослушай запись полностью.';return;}
+   if(q.type==='order'&&v.length!==q.tokens.length){status.textContent='Используй все слова.';return;}
+   const correct=q.check(v);let rollback=()=>{};
+   try{rollback=L.apply(store,['review:'+x.item+':'+(x.attempts+1),x.skill,x.item,day,correct,false,L.SCOPE]);if(save()===false)throw Error('Сохранение не подтверждено.');controls.forEach(b=>b.disabled=true);status.textContent=correct?'Верно. Повторение сохранено.':'Не совпало. Повтори материал в уроке.';}
+   catch(e){rollback();status.textContent=e.message;}
+  };
+  if(q.type==='choice'){q.options.forEach((v,i)=>{const b=el('button',v);b.onclick=()=>submit(i);controls.push(b);section.append(b);});}
+  else {const chosen=el('p','');section.append(chosen);const tokens=q.tokens.map((v,i)=>{const b=el('button',v);b.onclick=()=>{selected.push(i);b.disabled=true;chosen.textContent=selected.map(j=>q.tokens[j]).join(' ');};return b;});controls.push(...tokens);section.append(...tokens);const reset=el('button','Сбросить');reset.onclick=()=>{selected=[];tokens.forEach(b=>b.disabled=false);chosen.textContent='';};const check=el('button','Проверить');check.onclick=()=>submit(selected);controls.push(reset,check);section.append(reset,check);}
+  section.append(status);view.append(section);
+ }
+}
 function showFoundations(resumeId=null){clearClock();sess=null;tab='home';nav(false);header();window.WOLFIE_FOUNDATIONS.mount(view,{store,save,score,speak,voiceAvailable,onExit:showHome,oldUnits:course,packs:window.WOLFIE_CONTEXT.packs,openOld:showCourseUnit,cardIndex:foundationCards,resumeId:typeof resumeId==='string'?resumeId:null});}
 function showStudio(mode='library'){clearLesson();clearClock();sess=null;tab='practice';nav();header();window.WOLFIE_STUDIO.mount(view,{store,save,all,speak,onExit:showHome,onDay:showCourseUnit},mode);}
 function showDiagnostic(){clearLesson();clearClock();sess=null;tab='home';nav();window.WOLFIE_DIAGNOSTIC.mount(view,{store,save,speak,onExit:showHome,onPractice:()=>showPractice()});}

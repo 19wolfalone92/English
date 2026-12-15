@@ -80,6 +80,7 @@ function validate(raw){
   if(d.active){const f=form(d.active.formId);if(!f||!integer(d.active.index)||d.active.index>f.items.length||!map(d.active.answers)||typeof d.active.writing!=='string'||typeof d.active.speaking!=='string')throw Error('Некорректный черновик диагностики.');verifyAttempt(d.active,f,false);}
   for(const h of d.history){if(!map(h)||!form(h.formId)||!map(h.answers)||!map(h.report)||!integer(h.at))throw Error('Некорректный результат диагностики.');verifyAttempt(h,form(h.formId),true);}
  }
+ if(own(v,"learnerPracticeV1"))window.WOLFIE_LEARNER.validate(v.learnerPracticeV1);
  return {...{items:{},finished:{},xp:0,days:{},correct:0,attempts:0,speed:false,study:{},settings:{}},...v,schemaVersion:2};
 }
 async function hash(raw,android){

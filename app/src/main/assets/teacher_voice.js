@@ -20,6 +20,13 @@ function mount(p){if(root)return;panel=p;root=document.createElement('section');
  q('voice-cancel').onclick=cancel;p.querySelector('#local-close').addEventListener('click',cancel);
  p.querySelector('#local-cancel').addEventListener('click',cancel);
 }
+function renderPractice(t){
+ const rule=t.rule&&window.WOLFIE_TEACHER.rules.find(r=>r.id===t.rule.ruleId),p=rule?.practice;
+ if(!p||t.topic||t.source.id!=='rule:'+rule.id||!window.WOLFIE_TEACHER.validateProposal(t.rule,{rule_id:rule.id,correction:t.proposal}))return;
+ const box=txt('section','');box.id='voice-objective-practice';box.append(txt('h4','Закрепи правило'),txt('p',p.prompt));const status=txt('p','');status.setAttribute('role','status');
+ const buttons=p.options.map((o,i)=>{const b=txt('button',o);b.type='button';b.className='secondary';b.onclick=()=>{const r=window.WOLFIE_LEARNER_BRIDGE?.recordRule(t.id,i);if(!r?.saved){status.textContent='Ответ не сохранён.';return;}buttons.forEach(x=>x.disabled=true);status.textContent=(r.correct?'Верно. ':'Ожидаемый вариант: '+p.options[p.correct]+'. ')+'Записано как практика с подсказкой, не оценка речи.';};return b;});
+ box.append(...buttons,status);q('voice-answer').append(box);
+}
 function advance(){if(!turn||b()?.operationBusy?.())return;
  if(turn.stage==='gec-idle'){
   const r=window.WOLFIE_TEACHER.analyze(turn.original);turn.rule=r.status==='supported-pattern'?r:null;
@@ -58,7 +65,7 @@ function event(type,value){if(!root)return false;if(type==='voice-abort'){if(tur
  if(type==='knowledge-fail:'+t.llm&&t.stage==='llm'){finish('Qwen не завершила выбор.');return true;}
  if(type==='knowledge-done:'+t.llm&&t.stage==='llm'){if(!t.started){finish('Недопустимый ответ модели.');return true;}t.stage='llm-idle';state('llm-idle','Источник получен; проверка…');return true;}
  if(type==='voice-tts-playing:'+t.id&&t.stage==='tts'){t.stage='playing';state('playing','Воспроизводится синтезированный Piper пример.');return true;}
- if(type==='voice-tts-done:'+t.id&&t.stage==='playing'){const ok=window.WOLFIE_VOICE_HISTORY?.save(t.original,t.proposal,t.source.id,t.source.examples[0],t.id);if(ok)q('voice-history').textContent='Последний сохранённый разбор (без оценки): '+t.original+' — '+t.source.id;finish(ok?'Диалог завершён, разбор сохранён.':'Диалог завершён, сохранение не подтверждено.',ok?'complete':'save-failed');return true;}
+ if(type==='voice-tts-done:'+t.id&&t.stage==='playing'){const ok=window.WOLFIE_VOICE_HISTORY?.save(t.original,t.proposal,t.source.id,t.source.examples[0],t.id);if(ok){q('voice-history').textContent='Последний сохранённый разбор (без оценки): '+t.original+' — '+t.source.id;renderPractice(t);}finish(ok?'Диалог завершён, разбор сохранён.':'Диалог завершён, сохранение не подтверждено.',ok?'complete':'save-failed');return true;}
  return /^voice-(?:asr|tts)-/.test(type);
 }
 window.WOLFIE_VOICE={mount,event,cancel};

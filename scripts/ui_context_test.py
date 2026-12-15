@@ -81,10 +81,13 @@ async def main():
       await page.locator('#ctx-writing-choice').select_option('0')
       assert await page.locator('#ctx-writing').input_value()=='A private draft for this task.'
       await page.reload(wait_until='networkidle')
-      month=page.locator('.course-month').first
-      if not await month.evaluate('(e)=>e.open'):await month.locator('summary').click()
-      await page.locator('[data-course="1"]').click()
-      await page.locator('#begin-course').click();await page.locator('#study-context').click()
+      # Recovery now resumes the exact active lesson and tab, not the course map.
+      assert await page.get_by_role('heading',name=pack['ru'],exact=True).is_visible(),errors
+      assert await page.locator('[data-ctx-tab="writing"]').get_attribute('aria-current')=='page'
+      assert await page.locator('#ctx-writing').input_value()=='A private draft for this task.'
+      await page.locator('#ctx-writing-choice').select_option('1')
+      assert await page.locator('#ctx-writing').input_value()=='Another draft.'
+      await page.locator('#ctx-writing-choice').select_option('0')
       assert await page.locator('#ctx-writing').input_value()=='A private draft for this task.'
       saved=await page.evaluate("JSON.parse(localStorage.getItem('wolfie-progress'))")
       s=saved['contextLessons'][pack['id']]

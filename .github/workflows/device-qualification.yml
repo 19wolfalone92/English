@@ -5,6 +5,7 @@ on:
     paths:
       - 'app/**'
       - '.github/workflows/device-qualification.yml'
+      - 'scripts/verify_release_native_inputs.sh'
       - 'scripts/verify_native_screenshot.py'
       - 'scripts/build_context_audio.py'
       - 'scripts/import_neural_pilot.py'
@@ -15,7 +16,8 @@ jobs:
   device:
     name: Android API ${{ matrix.api }} native qualification
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    # Prior run spent ~14 minutes before Gradle compilation; restore native inputs and allow actual tests.
+    timeout-minutes: 35
     permissions:
       contents: read
       actions: read
@@ -47,6 +49,13 @@ jobs:
           persist-credentials: false
       - name: Provision pinned native Android toolchain
         run: sdkmanager --install 'ndk;27.2.12479018' 'cmake;3.22.1' 'platforms;android-35' 'build-tools;35.0.0'
+      - name: Restore pinned speech and grammar build inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends patchelf
+          bash scripts/verify_release_native_inputs.sh
       - name: Generate frozen main-route neural build inputs
         env:
           ORT_DISABLE_TELEMETRY: '1'
@@ -273,7 +282,7 @@ jobs:
           "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$RUNNER_TEMP/new-test.apk" > device-evidence/upgrade/new-package.txt
           grep -F "name='com.wolfie.english' versionCode='22'" device-evidence/upgrade/old-package.txt
           expected_new_code="$(awk '$1 == "versionCode" {print $2; exit}' app/build.gradle)"
-          expected_new_name="$(awk -F"'" '/versionName/ {print $2; exit}' app/build.gradle)"
+          expected_new_name="$(awk '$1 == "versionName" {gsub(/["\047]/,"",$2); print $2; exit}' app/build.gradle)"
           [[ "$expected_new_code" =~ ^[1-9][0-9]*$ ]]
           test "$expected_new_code" -gt 22
           test -n "$expected_new_name"
@@ -311,6 +320,7 @@ jobs:
           name: Wolfie-Android-API-${{ matrix.api }}-evidence
           path: |
             device-evidence/
+            native-evidence/
             app/build/outputs/androidTest-results/connected/
             app/build/reports/androidTests/connected/
           if-no-files-found: warn

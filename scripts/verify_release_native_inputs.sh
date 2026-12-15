@@ -74,6 +74,7 @@ for pair in aarch64-linux-android:arm64-v8a x86_64-linux-android:x86_64; do
   mkdir -p "../app/src/gec/jniLibs/$abi"
   cp "target/$target/release/libwolfie_tokenizer.so" "../app/src/gec/jniLibs/$abi/"
 done
+cd ..
 set -euo pipefail
 mkdir -p gec-models
 base=https://huggingface.co/visheratin/t5-efficient-tiny-grammar-correction/resolve/a98f126664317cf2e68d33234c7072fdd6b289f3

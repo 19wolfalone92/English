@@ -37,7 +37,9 @@ async def main():
       if tab=='grammar':assert await page.locator('[id^="ctx-gcheck-"]').count()==pack['grammarCount']
       if tab=='reading':assert await page.locator('.study-reading').is_visible()
       if tab=='speaking':assert await page.locator('[id^="ctx-s-"]').count()==5
-      if tab=='writing':assert await page.locator('#ctx-writing-choice option').count()==3
+      if tab=='writing':
+       assert await page.locator('#ctx-writing-choice option').count()==3
+       assert await page.locator('#ctx-translation textarea').count()==(2 if day>60 else 0)
       if tab=='audio':
        await page.wait_for_function("document.querySelector('#ctx-audio').readyState>=1")
        assert await page.locator('#ctx-audio').evaluate('(a)=>Number.isFinite(a.duration)&&a.duration>5')
@@ -98,6 +100,21 @@ async def main():
       await page.get_by_role('button',name='Включить тёмную тему').click()
       await page.screenshot(path=str(EVIDENCE/f'context-writing-dark-{width}.png'))
       await page.get_by_role('button',name='Включить светлую тему').click()
+     if day==61:
+      await page.locator('[data-ctx-tab="writing"]').click()
+      baseline=await page.evaluate("JSON.parse(localStorage.getItem('wolfie-progress')).contextLessons['mission-v2-061'].checks")
+      await page.locator('[data-ctx-tr="0"]').click()
+      assert await page.locator('#ctx-tr-ref-0').inner_text()==''
+      await page.locator('#ctx-tr-0').fill('Мой самостоятельный вариант')
+      await page.locator('[data-ctx-tr="0"]').click()
+      assert await page.locator('#ctx-tr-ref-0').inner_text()
+      await page.locator('#ctx-tr-1').fill('<img src=x onerror=alert(1)>')
+      await page.reload(wait_until='networkidle')
+      assert await page.locator('#ctx-tr-0').input_value()=='Мой самостоятельный вариант'
+      assert await page.locator('[data-ctx-tr="0"]').is_disabled()
+      assert await page.locator('#ctx-tr-1').input_value()=='<img src=x onerror=alert(1)>'
+      assert await page.locator('#ctx-translation img').count()==0
+      assert await page.evaluate("JSON.parse(localStorage.getItem('wolfie-progress')).contextLessons['mission-v2-061'].checks")==baseline
      assert await page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
      await page.locator('#ctx-exit').click();await page.locator('#study-exit').click()
     assert not errors,errors

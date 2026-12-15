@@ -108,6 +108,8 @@ jobs:
           node scripts/test_foundations_104.mjs
           node scripts/test_foundation_practice_105.mjs
           node scripts/test_exams_110.mjs
+      - name: Verify recovered curriculum graph and original translation registry
+        run: node scripts/verify_release_curriculum.mjs
       - name: Validate professional supplements and persisted assessment
         run: node scripts/test_rza_depth_104.mjs
       - name: Validate authored contextual learning packages

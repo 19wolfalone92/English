@@ -1,5 +1,8 @@
 (()=>{'use strict';
 const packs=window.WOLFIE_CONTEXT_PACKS||[];
+const translationRegistry=Object.fromEntries(packs.filter(p=>p.day>=61&&p.day<=300).map(p=>{const [a,b]=p.dialogue;const tasks=[{id:p.id+'-translation-en_ru',direction:'en_ru',prompt:a[1],reference:a[2],source:'dialogue:0',scope:'authored-reference-practice-not-graded'},{id:p.id+'-translation-ru_en',direction:'ru_en',prompt:b[2],reference:b[1],source:'dialogue:1',scope:'authored-reference-practice-not-graded'}];return [p.id,{level:p.level,day:p.day,title:p.title,tasks}];}));
+const translationBlocks=Object.fromEntries(Object.entries(translationRegistry).map(([id,r])=>[id,r.tasks]));
+
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=x=>String(x??'').normalize('NFKC').toLowerCase().replace(/[‘’]/g,"'").replace(/[.!?,;:]+/g,' ').replace(/\s+/g,' ').trim();
 const lex=x=>norm(x).replace(/^(a|an|to)\s+/,'');
@@ -113,7 +116,29 @@ function mount(view,{pack:p,store,save,score,onExit,speak,getReviewItems}){
   bindMC(p.listening,'audio',audio,()=>{if(node('#ctx-transcript').open){s.transcriptSeen=true;save();}if(s.playbackEnded||s.transcriptSeen)return true;status.textContent='Сначала прослушай запись полностью или открой транскрипт для практики с подсказкой.';return false;});
  }
  function speaking(){draw('speaking','<h2>Разговорная практика</h2><p>Ответь вслух и сохрани заметки. Критерии для самопроверки: выполнение конкретной задачи, понятность, связность, грамматика и подходящая лексика. Заметки не подтверждают произношение или качество речи.</p>'+(p.pronunciation?'<section class="context-question"><h3>Произношение</h3><p>'+esc(p.pronunciation)+'</p></section>':'')+p.speaking.map((x,i)=>'<section class="context-question"><label for="ctx-s-'+i+'" lang="en">'+esc(x)+'</label><textarea class="study-input" id="ctx-s-'+i+'" rows="3">'+esc(s.drafts['s'+i]||'')+'</textarea></section>').join(''));p.speaking.forEach((_,i)=>node('#ctx-s-'+i).oninput=e=>{s.drafts['s'+i]=e.target.value;save();});}
- function writing(){const i=Number.isInteger(s.writingIndex)&&s.writingIndex>=0&&s.writingIndex<p.writing.length?s.writingIndex:0;draw('writing','<h2>Письменная практика</h2><p>Выбери одно задание. Остальные доступны как дополнительные. Проверь выполнение цели, ясность, связность, точность и регистр. Автоматическая оценка смысла пока недоступна.</p><label for="ctx-writing-choice">Задание</label><select id="ctx-writing-choice" class="input">'+p.writing.map((_,j)=>'<option value="'+j+'" '+(i===j?'selected':'')+'>Вариант '+(j+1)+'</option>').join('')+'</select><label for="ctx-writing" lang="en">'+esc(p.writing[i])+'</label><textarea class="study-input" id="ctx-writing" rows="9">'+esc(s.drafts['w'+i]||'')+'</textarea><details><summary>Пример тематического ответа (не эталон для всех вариантов)</summary><p lang="en">'+esc(p.model)+'</p></details>');node('#ctx-writing-choice').onchange=e=>{s.writingIndex=Number(e.target.value);save();writing();};node('#ctx-writing').oninput=e=>{s.drafts['w'+i]=e.target.value;save();};}
+
+ function translationHtml(){
+  const tasks=translationBlocks[p.id]||[];
+  if(!tasks.length)return '';
+  return '<section id="ctx-translation"><h2>Перевод в обе стороны</h2><p>Переведи реплику самостоятельно. Затем сравни с авторским вариантом. Другой перевод может быть правильным. Эта практика не начисляет баллы и не изменяет оценку грамматики.</p>'+tasks.map((t,i)=>{
+   const key='translationV1_'+t.direction,seen=s.translationRevealedV1?.[key]===true;
+   return '<section class="context-question"><label for="ctx-tr-'+i+'">'+(t.direction==='en_ru'?'EN → RU: ':'RU → EN: ')+esc(t.prompt)+'</label><textarea class="study-input" id="ctx-tr-'+i+'" rows="3">'+esc(s.drafts[key]||'')+'</textarea><button class="secondary" data-ctx-tr="'+i+'" '+(seen?'disabled':'')+'>Показать вариант</button><p id="ctx-tr-ref-'+i+'" role="status">'+(seen?esc(t.reference):'')+'</p></section>';
+  }).join('')+'</section>';
+ }
+ function bindTranslation(){
+  const tasks=translationBlocks[p.id]||[];
+  tasks.forEach((t,i)=>{
+   const key='translationV1_'+t.direction, input=node('#ctx-tr-'+i), button=node('[data-ctx-tr="'+i+'"]');
+   input.oninput=()=>{s.drafts[key]=input.value;save();};
+   button.onclick=()=>{
+    if(!input.value.trim())return;
+    if(s.translationRevealedV1?.[key]===true)return;
+    s.drafts[key]=input.value;s.translationRevealedV1=s.translationRevealedV1||{};
+    s.translationRevealedV1[key]=true;save();button.disabled=true;node('#ctx-tr-ref-'+i).textContent=t.reference;
+   };
+  });
+ }
+ function writing(){const i=Number.isInteger(s.writingIndex)&&s.writingIndex>=0&&s.writingIndex<p.writing.length?s.writingIndex:0;draw('writing','<h2>Письменная практика</h2><p>Выбери одно задание. Остальные доступны как дополнительные. Проверь выполнение цели, ясность, связность, точность и регистр. Автоматическая оценка смысла пока недоступна.</p><label for="ctx-writing-choice">Задание</label><select id="ctx-writing-choice" class="input">'+p.writing.map((_,j)=>'<option value="'+j+'" '+(i===j?'selected':'')+'>Вариант '+(j+1)+'</option>').join('')+'</select><label for="ctx-writing" lang="en">'+esc(p.writing[i])+'</label><textarea class="study-input" id="ctx-writing" rows="9">'+esc(s.drafts['w'+i]||'')+'</textarea><details><summary>Пример тематического ответа (не эталон для всех вариантов)</summary><p lang="en">'+esc(p.model)+'</p></details>'+translationHtml());bindTranslation();node('#ctx-writing-choice').onchange=e=>{s.writingIndex=Number(e.target.value);save();writing();};node('#ctx-writing').oninput=e=>{s.drafts['w'+i]=e.target.value;save();};}
  function final(){
   draw('final','<h2>Проверка переноса знаний</h2><p>Новые задачи по теме, а не повтор показанных предложений. Ответы открываются после отправки всех трёх заданий. Это учебная проверка, не независимый экзамен.</p>'+finalItems.map((ex,i)=>{
    const key='f'+i,a=s.answers[key],off=s.finalSubmitted?'disabled':'';
@@ -134,5 +159,5 @@ function mount(view,{pack:p,store,save,score,onExit,speak,getReviewItems}){
  function open(k){const screens={overview,review,vocab,grammar,reading,audio,speaking,writing,final,result};(Object.prototype.hasOwnProperty.call(screens,k)?screens[k]:overview)();}
  open(s.tab);
 }
-window.WOLFIE_CONTEXT={packs,get,newCards,answerOk,norm,mount};
+window.WOLFIE_CONTEXT={packs,get,newCards,answerOk,norm,mount,translationRegistry};
 })();

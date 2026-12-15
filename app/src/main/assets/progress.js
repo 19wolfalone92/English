@@ -30,6 +30,7 @@ function validate(raw){
   for(const k of ['answers','drafts','checks'])if(!map(x[k]))throw Error('Некорректный раздел миссии.');
   for(const [k,a] of Object.entries(x.answers))if(!/^(v\d+|g\d+|r\d+|rev\d+|f\d+|audio)$/.test(k)||!(typeof a==='string'||integer(a)||Array.isArray(a)&&a.every(integer)))throw Error('Некорректный ответ миссии.');
   for(const a of Object.values(x.drafts))if(typeof a!=='string')throw Error('Некорректный черновик миссии.');
+  if(own(x,'translationRevealedV1')&&(!map(x.translationRevealedV1)||Number(id.slice(-3))<61||Number(id.slice(-3))>300||Object.entries(x.translationRevealedV1).some(([k,v])=>!['translationV1_en_ru','translationV1_ru_en'].includes(k)||v!==true)))throw Error('Некорректная отметка перевода.');
   for(const a of Object.values(x.checks))if(!map(a)||typeof a.ok!=='boolean')throw Error('Некорректная проверка миссии.');
   if(own(x,'dialogueVoice')&&!['kokoro','espeak'].includes(x.dialogueVoice))throw Error('Некорректный источник озвучивания.');
   if(own(x,'mode')&&!['quick','short','standard','intensive','free'].includes(x.mode))throw Error('Некорректный режим миссии.');

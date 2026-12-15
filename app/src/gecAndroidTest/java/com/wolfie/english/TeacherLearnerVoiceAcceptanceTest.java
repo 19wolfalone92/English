@@ -33,12 +33,16 @@ public class TeacherLearnerVoiceAcceptanceTest {
    before=Integer.parseInt(js(s,"(JSON.parse(WolfieAndroid.loadProgress()).learnerPracticeV1?.events||[]).length"));
    js(s,"document.querySelector('#voice-topic').value='';document.querySelector('#voice-transcript').value=\"She don't drive to work.\";document.querySelector('#voice-process').click();true");
    waitFor(s,"document.querySelector('#voice-tutor').dataset.voiceState==='complete' && !WolfieLocal.operationBusy()");
+   assertEquals("true",js(s,"['1','2'].includes(document.querySelector('#voice-answer').dataset.teacherFocus) && !!document.querySelector('#voice-verified-explanation')"));
+   android.util.Log.i("WolfieTeacherLearner","Verified-rule focus obtained from actual Qwen; authored correction authority unchanged");
    assertEquals("true",js(s,"(()=>{const v=JSON.parse(WolfieAndroid.loadProgress()).voiceLast;return v.proposal===\"She doesn't drive to work.\"&&v.source==='rule:third-negative'&&v.status==='ungraded';})()"));
    waitFor(s,"document.querySelector('#voice-objective-practice') && document.querySelector('#voice-answer').textContent.includes('Новая самостоятельная попытка')");
    js(s,"(()=>{const v=JSON.parse(WolfieAndroid.loadProgress()).voiceLast,p=window.WOLFIE_LEARNER_BRIDGE.practiceForVoice(v.turnId),rule=window.WOLFIE_TEACHER.rules.find(r=>r.id==='third-negative');document.querySelectorAll('#voice-objective-practice button')[(rule.practice.correct+1)%p.options.length].click();return true;})()");
    waitFor(s,"(()=>{const l=JSON.parse(WolfieAndroid.loadProgress()).learnerPracticeV1,e=l.events;return e.length==="+(before+1)+"&&e[e.length-1][2]==='rule:third-negative'&&!e[e.length-1][4]&&e[e.length-1][5]&&l.state.level==='UNASSESSED';})()");
    js(s,"document.querySelector('#voice-followup').click();document.querySelector('#voice-transcript').value=\"She doesn't drive to work.\";document.querySelector('#voice-process').click();true");
    waitFor(s,"document.querySelector('#voice-tutor').dataset.voiceState==='complete' && !WolfieLocal.operationBusy()");
+   assertEquals("true",js(s,"['1','2'].includes(document.querySelector('#voice-answer').dataset.teacherFocus) && !!document.querySelector('#voice-verified-explanation')"));
+   android.util.Log.i("WolfieTeacherLearner","Verified-rule focus obtained from actual Qwen; authored correction authority unchanged");
    assertEquals("true",js(s,"(()=>{const v=JSON.parse(WolfieAndroid.loadProgress()).voiceLast;return v.transcript===\"She doesn't drive to work.\"&&v.proposal===v.transcript&&v.status==='ungraded';})()"));
    waitFor(s,"document.querySelector('#voice-objective-practice')");
    js(s,"(()=>{const v=JSON.parse(WolfieAndroid.loadProgress()).voiceLast,p=window.WOLFIE_LEARNER_BRIDGE.practiceForVoice(v.turnId),id=p.item;let q;if(id.startsWith('rule:'))q=window.WOLFIE_TEACHER.rules.find(r=>'rule:'+r.id===id).practice;else q=Object.values(window.WOLFIE_GRAMMAR_QUIZ).flat().find(r=>'quiz:'+r.id===id);document.querySelectorAll('#voice-objective-practice button')[q.correct].click();return true;})()");

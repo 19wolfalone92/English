@@ -43,7 +43,13 @@ function teacherPractice(turnId){
  if(!v||v.turnId!==turnId||!L||!/^v[0-9a-f]{24}$/.test(turnId)||store[L.FIELD]?.events.some(e=>e[0]===turnId+':practice'))return null;
  const source=window.WOLFIE_KNOWLEDGE?.corpus().find(x=>x.id===v.source);
  if(!source||source.examples[0]!==v.example)return null;
- const items=source.id.startsWith('rule:')?[source.id]:(window.WOLFIE_GRAMMAR_QUIZ?.[source.title]||[]).map(q=>'quiz:'+q.id);
+ let items=source.id.startsWith('rule:')?[source.id]:(window.WOLFIE_GRAMMAR_QUIZ?.[source.title]||[]).map(q=>'quiz:'+q.id);
+ if(source.id==='rule:lex-be'){
+  const proof=window.WOLFIE_LANGUAGE?.reviewCandidateEdits(v.transcript,v.proposal);
+  const exact=proof?.correction===v.proposal&&proof.components?.some(e=>e.ruleId==='lex-be'&&e.replacement.toLowerCase()==='have');
+  const matched=v.transcript===v.proposal&&/^(?:I|you|we|they) have\b/i.test(v.transcript);
+  if(exact||matched)items=['foundation-v1-024:g'];
+ }
  const day=L.dayNow(),state=store[L.FIELD]?.state.items||{};
  const candidates=items.map(item=>({item,q:practiceDescriptor(item),state:state['grammar:'+item]}))
    .filter(x=>x.q?.type==='choice')

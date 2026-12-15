@@ -84,8 +84,11 @@ public final class LocalTools {
         };
     }
     private android.os.Bundle generateText(String op,String digest,String prompt,int limit,AtomicBoolean stop,java.util.function.Consumer<String> sink)throws IOException{
+        return generateText(op,digest,prompt,limit,stop,sink,0);
+    }
+    private android.os.Bundle generateText(String op,String digest,String prompt,int limit,AtomicBoolean stop,java.util.function.Consumer<String> sink,int focusChoices)throws IOException{
         if(stop.get())throw new InterruptedIOException("Cancelled");
-        android.os.Bundle args=new android.os.Bundle();args.putString("digest",digest);args.putString("prompt",prompt);args.putInt("limit",limit);args.putBinder("sink",textSink(stop,sink));if(LocalModel.KV_CACHE_QUALIFIED){cacheUsedByUi=true;args.putString("cache_scope",cacheScope);args.putBinder("cache_owner",cacheOwner);}
+        android.os.Bundle args=new android.os.Bundle();args.putString("digest",digest);args.putString("prompt",prompt);args.putInt("limit",limit);args.putBinder("sink",textSink(stop,sink));if(focusChoices==2)args.putInt("teacher_focus_choices",2);if(LocalModel.KV_CACHE_QUALIFIED){cacheUsedByUi=true;args.putString("cache_scope",cacheScope);args.putBinder("cache_owner",cacheOwner);}
         int diagnostic=(activity.getApplicationInfo().flags&android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE)!=0?cp97VoiceMode:-1;
         if(diagnostic>=0){
             args.putBoolean("cp97_model_qualify",true);args.putInt("cp97_model_mode",diagnostic);args.putBoolean("cp90_trace",true);
@@ -103,6 +106,15 @@ public final class LocalTools {
     }
     /** Tagged stream for experimental review; never writes progress or grades. */
     @JavascriptInterface public synchronized void generateTutor(String digest,String prompt,String id){
+        generateTutorInternal(digest,prompt,id,0);
+    }
+    /** The verified-rule focus has two valid educational actions and an explicit abstention.
+     * Its bounded grammar controls syntax only; it confers no correction or grading authority. */
+    @JavascriptInterface public synchronized void generateTeacherFocus(String digest,String prompt,String id){
+        if(id==null||!id.matches("k[0-9a-f]{24}"))return;
+        generateTutorInternal(digest,prompt,id,2);
+    }
+    private void generateTutorInternal(String digest,String prompt,String id,int focusChoices){
         if(id==null||!id.matches("[tk][0-9a-f]{24}"))return;
         final String prefix=id.startsWith("k")?"knowledge-":"tutor-";
         if(!AudioCatalog.hash(digest)||!packagedLlm()||closed||busy.get()){event(prefix+"fail:"+id,"");return;}
@@ -114,7 +126,7 @@ public final class LocalTools {
             // piece through WebView adds JNI/DOM scheduling with no visible benefit.
             if(id.startsWith("k")){
                 StringBuilder answer=new StringBuilder();
-                generateText(op,digest,prompt,256,stop,t->{synchronized(answer){if(answer.length()+t.length()>500)throw new IllegalArgumentException("Knowledge answer limit");answer.append(t);}});
+                generateText(op,digest,prompt,focusChoices==2?32:256,stop,t->{synchronized(answer){if(answer.length()+t.length()>500)throw new IllegalArgumentException("Knowledge answer limit");answer.append(t);}},focusChoices);
                 if(!stop.get()){synchronized(answer){event(prefix+"token:"+id,answer.toString());}}
             }else generateText(op,digest,prompt,256,stop,t->event(prefix+"token:"+id,t));
             if(!stop.get()){terminal.set(true);event(prefix+"done:"+id,"");}

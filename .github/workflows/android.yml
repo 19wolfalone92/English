@@ -177,6 +177,8 @@ jobs:
           python3 scripts/ui_teacher_learner_test.py
           node scripts/test_voice_readiness.cjs app/src/main/assets
           python3 scripts/ui_voice_recovery.py
+          node scripts/test_teacher_verified_focus.cjs app/src/main/assets > "$RUNNER_TEMP/verified-focus-cases.json"
+          node scripts/test_teacher_have_practice.cjs app/src/main/assets
       - name: Verify all authored context packages in real browser
         run: python3 scripts/ui_context_test.py
       - name: Exercise Study Studio in real browser

@@ -17,10 +17,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 254557befd2add5d0d5d4c6941ba9552462f80bc
+          ref: ${{ github.sha }}
           persist-credentials: false
       - name: Require exact candidate source identity
-        run: test "$(git rev-parse HEAD)" = 254557befd2add5d0d5d4c6941ba9552462f80bc
+        run: test "$(git rev-parse HEAD)" = ${{ github.sha }}
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -298,9 +298,10 @@ jobs:
         run: |
           set -uo pipefail
           failed=0
-          for spec in SpeechProductIntegrationTest:300 Cp98IntegratedTeacherTest:300 VoiceTutorQualificationTest:420 Cp98VoiceIntegratedRegressionTest:900 Cp88RendererRecoveryTest:120 TeacherLearnerVoiceAcceptanceTest:600; do
+          for spec in SpeechProductIntegrationTest:300 Cp98VoiceIntegratedRegressionTest:900 Cp98IntegratedTeacherTest:300 VoiceTutorQualificationTest:420 Cp88RendererRecoveryTest:120 TeacherLearnerVoiceAcceptanceTest:600; do
             cls="${spec%:*}"; limit="${spec#*:}"
             adb shell am force-stop com.wolfie.english
+            adb shell cat /proc/meminfo > "native-evidence/$cls-memory-before.txt"
             if timeout "$limit" adb shell am instrument -w -e class "com.wolfie.english.$cls" com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee "native-evidence/$cls.txt" && grep -F 'OK (1 test)' "native-evidence/$cls.txt"; then
               printf '%s PASS\n' "$cls" | tee -a native-evidence/summary.txt
             else

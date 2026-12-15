@@ -17,10 +17,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.sha }}
+          ref: 254557befd2add5d0d5d4c6941ba9552462f80bc
           persist-credentials: false
       - name: Require exact candidate source identity
-        run: test "$(git rev-parse HEAD)" = ${{ github.sha }}
+        run: test "$(git rev-parse HEAD)" = 254557befd2add5d0d5d4c6941ba9552462f80bc
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

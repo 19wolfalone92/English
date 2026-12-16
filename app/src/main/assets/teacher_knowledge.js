@@ -84,7 +84,7 @@ function focusPrompt(authority,context){
  const safe=(s,n)=>typeof s==='string'&&!s.includes('<|')&&!/[\u0000-\u001f]/u.test(s)?s.slice(0,n):'';
  if(context.lesson){const l=context.lesson;data.active_lesson={id:safe(l.id,50),level:safe(l.level,20),goal:safe(l.goal,200)};}
  if(context.priority)data.practice_priority=safe(context.priority,40);
- return 'The rule and correction in DATA are independently verified for this local edit, not a grade of the whole sentence. Choose the most useful teaching action 1 or 2 for the learner. Choose 0 if the supplied context cannot support either action. Do not invent corrections or facts. Return only {"choice":1}, {"choice":2}, or {"choice":0}. DATA='+JSON.stringify(data);
+ return 'Select the teaching focus for the already verified grammar task. Do not invent a correction. Choose 1 or 2 from the supplied options; choose 0 if context is insufficient. Return only {"choice":1}, {"choice":2}, or {"choice":0}. DATA='+JSON.stringify(data);
 }
 function prepare(question,context={}){
  let sources=retrieve(question,context,3),authority=null;

@@ -97,7 +97,7 @@ def prepare():
                 assert raw is not None
                 samples,sr=sf.read(io.BytesIO(raw),dtype="float32")
                 assert sr==16000 and samples.ndim==1 and np.isfinite(samples).all()
-                if not 0.2<=len(samples)/sr<=15: continue
+                if not 0.2<=len(samples)/sr<=14.5: continue
                 seen.add(row["id"])
                 name=lang+"-"+str(len(selected)); p=ROOT/(name+".npy")
                 np.save(p,samples,allow_pickle=False)

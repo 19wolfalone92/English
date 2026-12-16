@@ -18,4 +18,12 @@ public class SpeechInputGuardTest {
  @Test public void keepsActualWords()throws Exception{
   for(String s:new String[]{"Silence is important.","Music","I heard no speech.","[Silence] is a title."})assertEquals(s,SpeechInputGuard.requireTranscript(s));
  }
+ @Test public void rejectsSeparatedDecoderMarkersWithoutBacktracking()throws Exception{
+  for(String s:new String[]{"[Noise] [Silence]","(music)\t[NO_SPEECH]","[Noise]\n( silence ) [blank_audio]","[Noise]  [Silence] (music)","[noise]_[silence]","[NOISE] (MUSIC)\r\n[blank audio]","[Noise] ".repeat(10000)}){
+   try{SpeechInputGuard.requireTranscript(s);fail("accepted marker sequence");}catch(SpeechInputGuard.NoSpeechException expected){}
+  }
+ }
+ @Test public void preservesMixedAndUnrecognizedText()throws Exception{
+  for(String s:new String[]{"[Noise] I can hear you.","The word [Silence] is a title.","Music and noise","[Noise] [unexpected]","[Noise] (music) hello","[Noise] [Silence","(noise]","[Noise] 42","The student said hello.","[noise] [silence] [applause]"})assertEquals(s,SpeechInputGuard.requireTranscript(s));
+ }
 }

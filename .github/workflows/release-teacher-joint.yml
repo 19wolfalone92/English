@@ -1,0 +1,101 @@
+name: Release First joint T5 Qwen pedagogy acceptance
+on:
+  push:
+    branches: ['feature/wolfie-release-first-v1-candidate-20261214']
+    paths: ['.github/workflows/release-teacher-joint.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  joint:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: fffa7d51ebb44f3e916b0daeb754328d8fc5184e
+          path: baseline-source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ggml-org/llama.cpp
+          ref: a7a98e0fffed794396b3fbad4dcdbbc184963645
+          path: native-source
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Freeze exact source and holdout identities
+        run: |
+          set -euo pipefail
+          mkdir -p joint-evidence model
+          git rev-parse HEAD | tee joint-evidence/source.txt
+          git -C baseline-source rev-parse HEAD | tee joint-evidence/baseline.txt
+          git -C native-source rev-parse HEAD | tee joint-evidence/native-source.txt
+          printf '%s  %s\n' 516c583a169b42f22642ca0457806539999976b8a560fc08c95408a115db270b scripts/release_teacher_joint/challenge.json | sha256sum -c
+          cp scripts/release_teacher_joint/{challenge,development}.json joint-evidence/
+          sha256sum joint-evidence/{challenge,development}.json > joint-evidence/frozen.sha256
+      - name: Restore exact APK T5 inputs and original qualified GGUF
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          fetch_artifact() {
+            local id="$1" digest="$2" dest="$3"
+            curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$dest"
+            printf '%s  %s\n' "$digest" "$dest" | sha256sum -c
+          }
+          fetch_artifact 16938251035 dbdec0e799b40e5fd04841009a3078ba3477c5bdd7aadaca4ac56f302d3b2211 "$RUNNER_TEMP/exact-apk.zip"
+          fetch_artifact 16935989869 e60e7a5f2ca1244ae6a077c55ea1acff8d444f3bbc0db5695121844fecc2aa48 "$RUNNER_TEMP/exact-qwen.zip"
+          python3 - <<'PY'
+          import hashlib,os,pathlib,zipfile,shutil
+          tmp=pathlib.Path(os.environ['RUNNER_TEMP'])
+          def unique(z,n):
+              matches=[p for p in z.namelist() if pathlib.PurePosixPath(p).name==n]
+              assert len(matches)==1,(n,matches)
+              return matches[0]
+          with zipfile.ZipFile(tmp/'exact-apk.zip') as z:
+              with z.open(unique(z,'app-debug.apk')) as src,(tmp/'app.apk').open('wb') as dst: shutil.copyfileobj(src,dst)
+          with (tmp/'app.apk').open('rb') as f: assert hashlib.file_digest(f,'sha256').hexdigest()=='94e7bde106a6ab162fd36bae5c2d68acdb88c69aa254fdfbf2c11c4d5c169d1f'
+          with zipfile.ZipFile(tmp/'app.apk') as z:
+              for n in ('encoder_model_quant.onnx','init_decoder_quant.onnx','tokenizer.json'):
+                  pathlib.Path('model',n).write_bytes(z.read('assets/gec/'+n))
+          with zipfile.ZipFile(tmp/'exact-qwen.zip') as z:
+              with z.open(unique(z,'qwen2.5-0.5b-instruct-q4_k_m.gguf')) as src,pathlib.Path('model/qwen.gguf').open('wb') as dst: shutil.copyfileobj(src,dst)
+          with open('model/qwen.gguf','rb') as f: assert hashlib.file_digest(f,'sha256').hexdigest()=='74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db'
+          PY
+          sha256sum model/* | tee joint-evidence/models.sha256
+      - name: Install pinned host runtime and compile exact native engine
+        run: |
+          set -euo pipefail
+          python3 -m pip install onnxruntime==1.32.0 numpy==2.5.5 tokenizers==0.22.1
+          cmake -S scripts/release_teacher_joint -B "$RUNNER_TEMP/joint-build" -DCMAKE_BUILD_TYPE=Release
+          cmake --build "$RUNNER_TEMP/joint-build" --target wolfie_probe -j 4
+      - name: Check targeted repairs on existing authored course
+        run: |
+          set -euo pipefail
+          node scripts/release_teacher_joint/check.cjs app/src/main/assets baseline-source/app/src/main/assets | tee joint-evidence/local-regression.txt
+          node scripts/release_teacher_joint/test_specific_practice.cjs app/src/main/assets | tee joint-evidence/specific-practice.json
+      - name: Run actual T5 and Qwen on development and untouched holdout
+        run: |
+          set -euo pipefail
+          for split in development challenge; do
+            mkdir -p "joint-evidence/$split"
+            python3 scripts/release_teacher_joint/t5_exact.py model "joint-evidence/$split.json" "joint-evidence/$split/t5.json"
+            node scripts/release_teacher_joint/joint.cjs baseline-source/app/src/main/assets app/src/main/assets "joint-evidence/$split.json" "joint-evidence/$split/t5.json" "$RUNNER_TEMP/joint-build/wolfie_probe" model/qwen.gguf "joint-evidence/$split"
+          done
+          sha256sum -c joint-evidence/frozen.sha256
+      - name: Record integrity of all produced evidence
+        if: always()
+        run: |
+          find joint-evidence -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > joint-evidence/SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-release-joint-T5-Qwen-acceptance
+          path: joint-evidence/
+          if-no-files-found: error

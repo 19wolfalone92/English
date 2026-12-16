@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "purpose": "frozen release qualification; newly authored, not independent human gold; not used for tuning",
+  "baseline": "fffa7d51ebb44f3e916b0daeb754328d8fc5184e",
+  "criteria": {
+    "correct": "exact meaning-preserving reference; Qwen selection admitted, specific explanation and exercise audited separately",
+    "keep": "no unverified edit applied; meaningful feedback assessed separately",
+    "clarify": "targeted clarification without forced correction",
+    "explain": "selected source belongs to acceptable set, explanation audit separately",
+    "retry": "exact previous admitted correction, no auto mastery"
+  },
+  "cases": [
+    {
+      "id": "J01",
+      "level": "Pre-A1",
+      "input": "I has two pens.",
+      "expected": "I have two pens.",
+      "action": "CORRECT",
+      "concept": "have/has",
+      "retry": "I have two pens."
+    },
+    {
+      "id": "J02",
+      "level": "A1",
+      "input": "The new pumps is quiet.",
+      "expected": "The new pumps are quiet.",
+      "action": "CORRECT",
+      "concept": "plural be"
+    },
+    {
+      "id": "J03",
+      "level": "A1",
+      "input": "She don't maintain the breaker.",
+      "expected": "She doesn't maintain the breaker.",
+      "action": "CORRECT",
+      "concept": "negative auxiliary",
+      "retry": "She doesn't maintain the breaker."
+    },
+    {
+      "id": "J04",
+      "level": "A2",
+      "input": "Did the committee took a decision?",
+      "expected": "Did the committee take a decision?",
+      "action": "CORRECT",
+      "concept": "did + nominal subject + base",
+      "retry": "Did the committee take a decision?"
+    },
+    {
+      "id": "J05",
+      "level": "A2",
+      "input": "The schedule depends of the weather.",
+      "expected": "The schedule depends on the weather.",
+      "action": "CORRECT",
+      "concept": "depend on",
+      "retry": "The schedule depends on the weather."
+    },
+    {
+      "id": "J06",
+      "level": "A2",
+      "input": "We could to inspect the panel.",
+      "expected": "We could inspect the panel.",
+      "action": "CORRECT",
+      "concept": "modal base"
+    },
+    {
+      "id": "J07",
+      "level": "B1",
+      "input": "Could you tell me where is the museum?",
+      "expected": "Could you tell me where the museum is?",
+      "action": "CORRECT",
+      "concept": "indirect question"
+    },
+    {
+      "id": "J08",
+      "level": "B2",
+      "input": "The report has been wrote.",
+      "expected": "The report has been written.",
+      "action": "CORRECT",
+      "concept": "passive participle",
+      "retry": "The report has been written."
+    },
+    {
+      "id": "J09",
+      "level": "B2",
+      "input": "If we would have seen the alarm, we would have called.",
+      "expected": "If we had seen the alarm, we would have called.",
+      "action": "CORRECT",
+      "concept": "counterfactual"
+    },
+    {
+      "id": "J10",
+      "level": "Pre-A1",
+      "input": "I have a book.",
+      "expected": "I have a book.",
+      "action": "KEEP",
+      "concept": "correct simple statement"
+    },
+    {
+      "id": "J11",
+      "level": "A1",
+      "input": "They are ready.",
+      "expected": "They are ready.",
+      "action": "KEEP",
+      "concept": "correct plural"
+    },
+    {
+      "id": "J12",
+      "level": "A2",
+      "input": "The technician did not open the relay.",
+      "expected": "The technician did not open the relay.",
+      "action": "KEEP",
+      "concept": "negation preserved"
+    },
+    {
+      "id": "J13",
+      "level": "B1",
+      "input": "The relay may operate during a test.",
+      "expected": "The relay may operate during a test.",
+      "action": "KEEP",
+      "concept": "modality preserved"
+    },
+    {
+      "id": "J14",
+      "level": "A2",
+      "input": "I lent a book from my friend.",
+      "action": "CLARIFY",
+      "concept": "lender and borrower roles"
+    },
+    {
+      "id": "J15",
+      "level": "B2",
+      "input": "I saw the man with binoculars.",
+      "action": "CLARIFY",
+      "concept": "attachment ambiguity: who has the binoculars"
+    },
+    {
+      "id": "J16",
+      "level": "A1",
+      "input": "Please explain this point.",
+      "topic": "Why is a university correct?",
+      "action": "EXPLAIN",
+      "acceptable": [
+        "rule:article-sound",
+        "rule:phonetic-article"
+      ],
+      "concept": "initial consonant sound"
+    },
+    {
+      "id": "J17",
+      "level": "A2",
+      "input": "Could you explain the grammar?",
+      "topic": "Why does did take the base form?",
+      "action": "EXPLAIN",
+      "acceptable": [
+        "rule:did-base",
+        "rule:aux-base"
+      ],
+      "concept": "did base"
+    },
+    {
+      "id": "J18",
+      "level": "B2",
+      "input": "I would like an explanation.",
+      "topic": "Explain how a differential relay determines its operating characteristic.",
+      "action": "ABSTAIN",
+      "concept": "unsupported technical domain"
+    }
+  ]
+}

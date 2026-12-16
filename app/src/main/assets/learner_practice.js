@@ -63,7 +63,7 @@ function fromLesson(store,lesson,key,skill,attempt,correct,assisted,now=Date.now
  return apply(store,[lesson+':'+key+':'+attempt,skill,lesson+':'+key,Math.floor(now/86400000),correct,assisted,SCOPE]);
 }
 function fromTeacher(store,turnId,item,correct,assisted=false,now=Date.now()){
- if(!/^v[0-9a-f]{24}$/.test(turnId)||!(item==='foundation-v1-024:g'||/^((rule|quiz):)[a-zA-Z0-9][a-zA-Z0-9_-]{0,150}$/.test(item)))throw Error('Invalid teacher practice identity');
+ if(!/^v[0-9a-f]{24}$/.test(turnId)||!(item==='foundation-v1-024:g'||item==='mission-v2-237:g2'||/^((rule|quiz):)[a-zA-Z0-9][a-zA-Z0-9_-]{0,150}$/.test(item)))throw Error('Invalid teacher practice identity');
  return apply(store,[turnId+':practice','grammar',item,Math.floor(now/86400000),correct,assisted,SCOPE]);
 }
 function fromRule(store,turnId,ruleId,correct,assisted=false,now=Date.now()){

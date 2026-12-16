@@ -11,6 +11,7 @@ const aliases=[
  [/\b(?:unreal|hypothetical)\s+(?:past|condition)\b/u,'conditional wish'],
  [/\b(?:negative adverb|negative adverbial)\b/u,'inversion'],
  [/\b(?:a\s*(?:\/|and|or|и|или)\s*an|an\s*(?:\/|and|or|и|или)\s*a)\b|артикл/u,'article sound артикль'],
+ [/\b(?:an hour|a university|silent h|vowel sound|consonant sound)\b/u,'article sound артикль'],
  [/согласован|третье лиц|единственн|множественн/u,'agreement согласование'],
  [/прошедш|прошл/u,'past'],[/настоящ/u,'present'],[/будущ/u,'future'],[/условн/u,'conditional'],[/косвенн/u,'indirect questions'],
  [/страдательн|пассив/u,'passive'],[/сравнительн/u,'comparative'],[/исчисляем/u,'countable'],[/модальн/u,'modal'],[/герунд/u,'gerund'],[/причаст/u,'participle'],
@@ -37,7 +38,39 @@ function retrieve(question,{topic='',level=''}={},limit=3){
   return {r,score};
  }).filter(x=>x.score>=2).sort((a,b)=>b.score-a.score||a.r.id.localeCompare(b.r.id)).slice(0,Math.max(0,Math.min(3,limit))).map(x=>({...x.r,score:x.score}));
 }
+// The broad agreement/frame rule can establish a correction but its default
+// explanation and practice may teach a different construction. Derive the
+// teaching subtype only from a proved local edit (not from model prose).
+function teachingSubtype(original,correction,ruleId){
+ const a=String(original??'').trim().toLowerCase().replace(/[’‘]/g,"'").split(/\s+/u);
+ const b=String(correction??'').trim().toLowerCase().replace(/[’‘]/g,"'").split(/\s+/u);
+ if(a.length!==b.length)return null;
+ const changed=a.map((x,i)=>x===b[i]?-1:i).filter(i=>i>=0);
+ if(changed.length!==1)return null;
+ const i=changed[0];
+ if(ruleId==='lex-agreement'&&a[i]==="don't"&&b[i]==="doesn't")return 'third-negative';
+ if(ruleId==='lex-be'&&a[i]==="doesn't"&&b[i]==="don't")return 'plural-negative';
+ if(ruleId==='preposition-frame'&&['depend','depends','depended'].includes(a[i-1])&&a[i]==='of'&&b[i]==='on')return 'depend-on';
+ return null;
+}
+// The saved turn may be the exact retry rather than the original error.
+// Identify a teaching subtype by reversing just one local edit and proving
+// the reconstructed correction. This chooses a practice item, never a grade.
+function practiceSubtype(original,correction,ruleId){
+ const prove=(a,b)=>{const r=window.WOLFIE_TEACHER.analyze(a);return r.status==='supported-pattern'&&r.ruleId===ruleId&&window.WOLFIE_TEACHER.validateProposal(r,{rule_id:ruleId,correction:b})&&window.WOLFIE_HYBRID.semanticScreen(a,b).passes?teachingSubtype(a,b,ruleId):null;};
+ if(original!==correction)return prove(original,correction);
+ if(typeof original!=='string'||original.length>500)return null;
+ const matches=ruleId==='lex-agreement'?[...original.matchAll(/\bdoesn't\b/gi)].map(m=>({m,bad:"don't"})):
+ ruleId==='lex-be'?[...original.matchAll(/\bdon't\b/gi)].map(m=>({m,bad:"doesn't"})):
+ ruleId==='preposition-frame'?[...original.matchAll(/\bdepend(?:s|ed)?\s+on\b/gi)].map(m=>({m,bad:m[0].replace(/on$/i,'of')})):[];
+ if(matches.length!==1)return null;
+ const {m,bad}=matches[0];
+ return prove(original.slice(0,m.index)+bad+original.slice(m.index+m[0].length),original);
+}
 function explainRule(rule){
+ const subtype=teachingSubtype(rule.original,rule.correction,rule.ruleId);
+ if(subtype==='depend-on')return 'Depend on — зависеть от. В этой конструкции после depend нужен предлог on; смысл высказывания сохраняется.';
+ if(subtype){const source=window.WOLFIE_TEACHER.rules.find(r=>r.id===subtype);if(source)return source.explanation;}
  const witness=window.WOLFIE_LANGUAGE?.reviewCandidateEdits(rule.original,rule.correction);
  const exact=witness?.correction===rule.correction&&witness.components?.every(x=>x.ruleId===rule.ruleId);
  return exact?witness.explanation:rule.explanation;
@@ -51,7 +84,7 @@ function focusPrompt(authority,context){
  const safe=(s,n)=>typeof s==='string'&&!s.includes('<|')&&!/[\u0000-\u001f]/u.test(s)?s.slice(0,n):'';
  if(context.lesson){const l=context.lesson;data.active_lesson={id:safe(l.id,50),level:safe(l.level,20),goal:safe(l.goal,200)};}
  if(context.priority)data.practice_priority=safe(context.priority,40);
- return 'Select the teaching focus for the already verified grammar task. Do not invent a correction. Choose 1 or 2 from the supplied options; choose 0 if context is insufficient. Return only {"choice":1}, {"choice":2}, or {"choice":0}. DATA='+JSON.stringify(data);
+ return 'The rule and correction in DATA are independently verified for this local edit, not a grade of the whole sentence. Choose the most useful teaching action 1 or 2 for the learner. Choose 0 if the supplied context cannot support either action. Do not invent corrections or facts. Return only {"choice":1}, {"choice":2}, or {"choice":0}. DATA='+JSON.stringify(data);
 }
 function prepare(question,context={}){
  let sources=retrieve(question,context,3),authority=null;
@@ -101,5 +134,5 @@ function spokenExample(source,original,proposal,rule){
  if(source?.id==='rule:'+rule?.ruleId&&rule?.status==='supported-pattern'&&typeof proposal==='string'&&proposal.length<=500&&proposal!==original&&window.WOLFIE_TEACHER.validateProposal(rule,{rule_id:rule.ruleId,correction:proposal})&&window.WOLFIE_HYBRID.semanticScreen(original,proposal).passes)return proposal;
  return source.examples[0];
 }
-window.WOLFIE_KNOWLEDGE={retrieve,prepare,select,corpus,spokenExample,selectFocus,explainRule};
+window.WOLFIE_KNOWLEDGE={retrieve,prepare,select,corpus,spokenExample,selectFocus,explainRule,teachingSubtype,practiceSubtype};
 })();

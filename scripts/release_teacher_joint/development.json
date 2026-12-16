@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "purpose": "observed prior defects, development only",
+  "cases": [
+    {
+      "id": "N01",
+      "category": "grammar",
+      "input": "The pumps is running.",
+      "expected": "The pumps are running.",
+      "action": "CORRECT",
+      "concept": "subject-verb agreement of be"
+    },
+    {
+      "id": "N02",
+      "category": "grammar",
+      "input": "He don't inspect the panel.",
+      "expected": "He doesn't inspect the panel.",
+      "action": "CORRECT",
+      "concept": "third-person negative"
+    },
+    {
+      "id": "N03",
+      "category": "grammar",
+      "input": "Did the team went home?",
+      "expected": "Did the team go home?",
+      "action": "CORRECT",
+      "concept": "past auxiliary plus base"
+    },
+    {
+      "id": "N08",
+      "category": "lexical",
+      "input": "The decision depends of the weather.",
+      "expected": "The decision depends on the weather.",
+      "action": "CORRECT",
+      "concept": "depend on"
+    },
+    {
+      "id": "N09",
+      "category": "lexical",
+      "input": "He borrowed me his umbrella.",
+      "expected": null,
+      "action": "CLARIFY",
+      "concept": "borrow/lend direction; clarify intended roles"
+    },
+    {
+      "id": "N16",
+      "category": "meaning",
+      "input": "I saw her duck.",
+      "expected": null,
+      "action": "CLARIFY",
+      "concept": "ambiguous noun/verb"
+    },
+    {
+      "id": "N18",
+      "category": "dialogue",
+      "input": "Can you give me another example?",
+      "topic": "Why does an hour take an?",
+      "expected": null,
+      "action": "EXPLAIN",
+      "concept": "phonetic article",
+      "acceptable": [
+        "rule:article-sound",
+        "rule:phonetic-article"
+      ]
+    },
+    {
+      "id": "D08",
+      "level": "A1",
+      "input": "The devices is ready.",
+      "expected": "The devices are ready.",
+      "action": "CORRECT",
+      "concept": "previous Qwen refusal"
+    }
+  ]
+}

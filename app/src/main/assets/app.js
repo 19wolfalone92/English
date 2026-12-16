@@ -50,6 +50,12 @@ function teacherPractice(turnId){
   const matched=v.transcript===v.proposal&&/^(?:I|you|we|they) have\b/i.test(v.transcript);
   if(exact||matched)items=['foundation-v1-024:g'];
  }
+ // Route a broad rule to the existing exercise matching the proved construction.
+ if(source.id.startsWith('rule:')){
+  const subtype=window.WOLFIE_KNOWLEDGE.practiceSubtype(v.transcript,v.proposal,source.id.slice(5));
+  if(subtype==='depend-on')items=['mission-v2-237:g2'];
+  else if(subtype)items=['rule:'+subtype];
+ }
  const day=L.dayNow(),state=store[L.FIELD]?.state.items||{};
  const candidates=items.map(item=>({item,q:practiceDescriptor(item),state:state['grammar:'+item]}))
    .filter(x=>x.q?.type==='choice')

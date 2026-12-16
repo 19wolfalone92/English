@@ -1,0 +1,62 @@
+name: WE-P10-P11 host bilingual ASR and VAD diagnostic
+on:
+  push:
+    branches: ['parallel/we-p02-voice-guard-20261216']
+    paths: ['.github/workflows/we-p10-bilingual-host.yml', 'research/we-p10/qualify_offline_host.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: wolfie-we-p10-host
+  cancel-in-progress: false
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install same Sherpa release as original Android AAR
+        run: python -m pip install sherpa-onnx==1.12.20 numpy==2.2.6 soundfile==0.13.1 pyarrow==19.0.1 huggingface-hub==0.30.2
+      - name: Restore original English model pack and acquire upstream VAD
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p we-p10-inputs we-p10-evidence
+          curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15465879306/zip" -o we-p10-inputs/original-outer.zip
+          printf '%s  %s\n' cfc17dd656b402776a982954ea1079bbf025bd3af409b4992845698cefb8b9d8 we-p10-inputs/original-outer.zip | sha256sum -c
+          curl --fail --silent --show-error --location --retry 2 https://api.github.com/repos/k2-fsa/sherpa-onnx/releases/tags/asr-models -o we-p10-inputs/vad-release.json
+          curl --fail --silent --show-error --location --retry 2 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx -o we-p10-inputs/silero_vad.onnx
+          python research/we-p10/qualify_offline_host.py prepare
+          python -m pip freeze > we-p10-evidence/requirements-actual.txt
+      - name: Local CPU inference without network namespace routes
+        env:
+          HF_HUB_OFFLINE: '1'
+          OMP_NUM_THREADS: '2'
+        run: |
+          set -uo pipefail
+          failed=0
+          py="$(command -v python)"
+          for mode in english multi-auto multi-en multi-ru vad; do
+            if sudo -n unshare --net -- "$py" research/we-p10/qualify_offline_host.py "$mode" > "we-p10-evidence/$mode.log" 2>&1; then
+              echo "$mode EXECUTED" | tee -a we-p10-evidence/status.txt
+            else
+              echo "$mode FAIL" | tee -a we-p10-evidence/status.txt
+              failed=1
+            fi
+          done
+          sudo chown -R "$(id -u):$(id -g)" we-p10-evidence
+          exit "$failed"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-WE-P10-P11-host-diagnostic
+          path: we-p10-evidence/
+          retention-days: 1
+          if-no-files-found: warn

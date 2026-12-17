@@ -228,18 +228,25 @@ function prepare(question,context={}){
  if(new TextEncoder().encode(prompt).length>4096)return {status:'sources-only',sources,reason:'Контекст модели превышает лимит.'};
  const focus=authority?{authority,prompt:focusPrompt(authority,context)}:null;
  if(focus&&new TextEncoder().encode(focus.prompt).length>4096)return {status:'sources-only',sources,reason:'Контекст модели превышает лимит.'};
- return {status:'ready',sources,prompt,focus,...(grounded?{grounded}: {})};
+ // The source identity has already been proved by the explicit-topic verifier.
+ // The neural model chooses teaching order, not a free-form source ID.
+ const topicFocus=grounded?{prompt:'Choose the teaching order for the independently verified topic. Do not invent a correction or a source. Choose 1 for explanation then example, 2 for example then explanation, or 0 if context is insufficient. Return only {"choice":1}, {"choice":2}, or {"choice":0}. DATA='+JSON.stringify(data)}:null;
+ if(topicFocus&&new TextEncoder().encode(topicFocus.prompt).length>4096)return {status:'sources-only',sources,reason:'Контекст модели превышает лимит.'};
+ return {status:'ready',sources,prompt,focus,...(grounded?{grounded,topicFocus}: {})};
 }
 function select(session,raw){
  if(session?.status!=='ready'||typeof raw!=='string'||raw.length>500)return null;
  try{const x=JSON.parse(raw);if(!x||Array.isArray(x)||Object.keys(x).join(',')!=='id'||typeof x.id!=='string')return null;return session.sources.find(r=>r.id===x.id)||null;}catch{return null;}
 }
-// Only explicit, independently revalidated named-topic evidence can support a
-// model abstention. Never accept malformed output, an unknown ID or a correction.
-function groundedVoiceFallback(session,raw){
- if(session?.status!=='ready'||!session.grounded||session.focus||session.sources.length!==1||typeof raw!=='string'||!/^\s*\{\s*"id"\s*:\s*null\s*\}\s*$/.test(raw))return null;
- const s=corpus().find(x=>x.id===session.grounded.source.id);
- return s&&s.id===session.sources[0].id&&s.examples[0]===session.sources[0].examples[0]?s:null;
+// The existing native grammar admits only 0/1/2. Revalidate the named-topic
+// source independently; 0 is an explicit abstention, not a semantic success.
+function selectGroundedFocus(session,raw,question){
+ if(session?.status!=='ready'||!session.grounded||!session.topicFocus||session.focus||session.sources.length!==1||typeof raw!=='string')return null;
+ const m=/^\s*\{\s*"choice"\s*:\s*([012])\s*\}\s*$/.exec(raw);
+ if(!m)return null;
+ const proved=groundedTopic(question),s=corpus().find(x=>x.id===session.grounded.source.id);
+ if(!proved||!s||proved.source?.id!==s.id||s.id!==session.sources[0].id||s.examples[0]!==session.sources[0].examples[0])return null;
+ return {source:s,choice:Number(m[1]),modelAbstained:m[1]==='0'};
 }
 function selectFocus(session,raw){
  if(session?.status!=='ready'||!session.focus||session.sources.length!==1||typeof raw!=='string')return null;
@@ -263,5 +270,5 @@ function spokenExample(source,original,proposal,rule){
  if(source?.id==='rule:'+rule?.ruleId&&rule?.status==='supported-pattern'&&typeof proposal==='string'&&proposal.length<=500&&proposal!==original&&window.WOLFIE_TEACHER.validateProposal(rule,{rule_id:rule.ruleId,correction:proposal})&&window.WOLFIE_HYBRID.semanticScreen(original,proposal).passes)return proposal;
  return source.examples[0];
 }
-window.WOLFIE_KNOWLEDGE={retrieve,prepare,select,corpus,spokenExample,selectFocus,explainRule,teachingSubtype,practiceSubtype,verifiedFallback,groundedTopic,groundedVoiceFallback};
+window.WOLFIE_KNOWLEDGE={retrieve,prepare,select,corpus,spokenExample,selectFocus,explainRule,teachingSubtype,practiceSubtype,verifiedFallback,groundedTopic,selectGroundedFocus};
 })();

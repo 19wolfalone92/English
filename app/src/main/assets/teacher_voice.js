@@ -27,7 +27,7 @@ function mount(p){if(root)return;panel=p;root=document.createElement('section');
  const draft=window.WOLFIE_RECOVERY?.readVoiceDraft();if(draft){q('voice-transcript').value=draft.transcript;q('voice-topic').value=draft.topic;panel.querySelector('#local-speech-lang').value=draft.locale;state('recovered','Восстановлен незавершённый разбор. Подтверди текст для новой попытки; баллы не начислялись.');}else state('ready','Установи речевой пакет и Qwen.');if(!draft&&saved?.turnId)renderPractice({id:saved.turnId,original:saved.transcript,proposal:saved.proposal,rule:null});
  q('voice-record').onclick=()=>{if(!prerequisite())return;turn={id:id('v'),stage:'recording'};q('voice-transcript').value='';q('voice-answer').replaceChildren();state('recording','Запуск микрофона…');b().whisperStartFor(turn.id);};
  q('voice-end').onclick=()=>{if(turn?.stage!=='recording')return;turn.stage='recognizing';state('recognizing','Распознавание Whisper…');b().whisperStop();};
- q('voice-process').onclick=()=>{if(!prerequisite())return;const original=q('voice-transcript').value.trim(),topic=q('voice-topic').value.trim();if(!original||original.length>500||topic.length>300){finish('Подтверди текст до 500 символов.');return;}turn={id:id('v'),gec:id('g'),llm:id('k'),stage:'gec',original,topic,digest:panel.querySelector('#local-model-select').value,locale:panel.querySelector('#local-speech-lang').value,raw:'',started:false,followup:followup?window.WOLFIE_VOICE_HISTORY?.read():null,lessonContext:window.WOLFIE_LEARNER_BRIDGE?.context()};followup=false;if(!window.WOLFIE_RECOVERY?.beginVoice({id:turn.id,transcript:original,topic,digest:turn.digest,locale:turn.locale})){finish('Не удалось сохранить черновик. Нейросети не запущены.');return;}q('voice-answer').replaceChildren(txt('p','Исходный текст: '+original));delete q('voice-answer').dataset.teacherFocus;delete q('voice-answer').dataset.clarification;const ambiguity=!topic&&window.WOLFIE_HYBRID.clarification(original);if(ambiguity){clarifyTurn(ambiguity);return;}state('gec','T5 выполняет коррекцию…');b().reviewGec(original,turn.gec);};
+ q('voice-process').onclick=()=>{if(!prerequisite())return;const original=q('voice-transcript').value.trim(),topic=q('voice-topic').value.trim();if(!original||original.length>500||topic.length>300){finish('Подтверди текст до 500 символов.');return;}turn={id:id('v'),gec:id('g'),llm:id('k'),stage:'gec',original,topic,digest:panel.querySelector('#local-model-select').value,locale:panel.querySelector('#local-speech-lang').value,raw:'',started:false,followup:followup?window.WOLFIE_VOICE_HISTORY?.read():null,lessonContext:window.WOLFIE_LEARNER_BRIDGE?.context()};followup=false;if(!window.WOLFIE_RECOVERY?.beginVoice({id:turn.id,transcript:original,topic,digest:turn.digest,locale:turn.locale})){finish('Не удалось сохранить черновик. Нейросети не запущены.');return;}q('voice-answer').replaceChildren(txt('p','Исходный текст: '+original));delete q('voice-answer').dataset.teacherFocus;delete q('voice-answer').dataset.topicFocus;delete q('voice-answer').dataset.clarification;const ambiguity=!topic&&window.WOLFIE_HYBRID.clarification(original);if(ambiguity){clarifyTurn(ambiguity);return;}state('gec','T5 выполняет коррекцию…');b().reviewGec(original,turn.gec);};
  q('voice-followup').onclick=()=>{
   const prior=window.WOLFIE_VOICE_HISTORY?.read(),source=window.WOLFIE_KNOWLEDGE.corpus().find(x=>x.id===prior?.source);
   if(!source)return;
@@ -56,14 +56,14 @@ function clarifyTurn(ambiguity){
  out.append(txt('h4','Уточнение смысла'),txt('p',ambiguity.question),txt('p','Исходная фраза не исправлена и не оценена. Переформулируй её в поле текста или запиши заново и подтверди.'));
  finish(ambiguity.question,'abstain');
 }
-function deliverSource(selected,focus,grounded=false,modelAbstained=false){
+function deliverSource(selected,focus,grounded=false,topicFocus=null){
   turn.source=selected;const out=q('voice-answer');out.append(txt('h4',selected.title));
   if(focus){
    const a=focus.authority,feedback=txt('p',a.kind==='retry'?'Повторная попытка совпадает с ранее проверенным исправлением: '+a.correction:'Исправленный вариант: '+a.correction);
    const explanation=txt('p',a.rule);explanation.id='voice-verified-explanation';turn.focus=focus;out.dataset.teacherFocus=focus.modelAbstained?'0':String(focus.choice);
    if(focus.choice===1)out.append(explanation,feedback);else out.append(feedback,explanation);
    out.append(txt('small',focus.modelAbstained?'Qwen воздержалась; показан независимо подтверждённый локальный разбор без оценки.':'Qwen выбрала порядок учебной обратной связи; правило проверено отдельно.'));
-  }else {out.append(txt('p',selected.explanation),txt('p',selected.examples[0]));if(grounded)out.append(txt('small',(modelAbstained?'Qwen воздержалась; ':'')+'Учебный источник подтверждён по явно названной грамматической теме; это не проверка всей фразы.'));}
+  }else {const explanation=txt('p',selected.explanation),example=txt('p',selected.examples[0]);if(topicFocus?.choice===2)out.append(example,explanation);else out.append(explanation,example);if(grounded){out.dataset.topicFocus=String(topicFocus.choice);out.append(txt('small',(topicFocus.modelAbstained?'Qwen воздержалась; ':'Qwen выбрала порядок объяснения; ')+'учебный источник подтверждён по явно названной грамматической теме; это не проверка всей фразы.'));}}
   out.append(txt('small','Источник: '+selected.source));
   // Read the actual independently verified correction, not an unrelated source example.
   const spoken=focus?focus.authority.correction:window.WOLFIE_KNOWLEDGE.spokenExample(selected,turn.original,turn.proposal,turn.rule);
@@ -93,19 +93,18 @@ function advance(){if(!turn||b()?.operationBusy?.())return;
   if(session.grounded)turn.proposal=turn.original;
   if(session.status!=='ready'){finish(session.reason||'Недостаточно проверенных материалов. Уточни тему.','abstain');return;}
   if(session.focus&&turn.proposal!==session.focus.authority.correction){finish('Исправление и проверенный учебный контекст не совпали.','abstain');return;}
-  turn.session=session;turn.stage='llm';
-  if(session.focus){
+  turn.session=session;turn.question=question;turn.stage='llm';
+  if(session.focus||session.topicFocus){
    if(typeof b().generateTeacherFocus!=='function'){finish('Локальный режим педагогического выбора недоступен.');return;}
-   state('llm','Qwen выбирает следующий учебный шаг…');b().generateTeacherFocus(turn.digest,session.focus.prompt,turn.llm);
+   state('llm','Qwen выбирает следующий учебный шаг…');b().generateTeacherFocus(turn.digest,(session.focus||session.topicFocus).prompt,turn.llm);
   }else{state('llm','Qwen выбирает учебный источник…');b().generateTutor(turn.digest,session.prompt,turn.llm);}
  }else if(turn.stage==='llm-idle'){
   const focus=turn.session.focus?(window.WOLFIE_KNOWLEDGE.selectFocus(turn.session,turn.raw)||window.WOLFIE_KNOWLEDGE.verifiedFallback(turn.session,turn.raw,turn.proposal)):null;
-  const modelSource=turn.session.focus?focus?.source:window.WOLFIE_KNOWLEDGE.select(turn.session,turn.raw);
-  const fallback=!modelSource&&turn.session.grounded?window.WOLFIE_KNOWLEDGE.groundedVoiceFallback(turn.session,turn.raw):null;
-  const selected=modelSource||fallback;
+  const topicFocus=turn.session.topicFocus?window.WOLFIE_KNOWLEDGE.selectGroundedFocus(turn.session,turn.raw,turn.question):null;
+  const selected=turn.session.topicFocus?topicFocus?.source:turn.session.focus?focus?.source:window.WOLFIE_KNOWLEDGE.select(turn.session,turn.raw);
   if(!selected||!selected.examples?.[0]||selected.examples[0].length>500){finish('Модель не выбрала допустимый источник. Уточни тему.','abstain');return;}
   if(!turn.topic&&turn.rule&&selected.id!=='rule:'+turn.rule.ruleId){finish('Выбранный источник не подтверждает обнаруженное правило.','abstain');return;}
-  deliverSource(selected,focus,!!turn.session.grounded,!!fallback);
+  deliverSource(selected,focus,!!turn.session.grounded,topicFocus);
  }
 }
 function event(type,value){if(!root)return false;if(type==='voice-abort'){if(turn)finish('Диалог прерван при переходе в фон.','cancelled');return true;}

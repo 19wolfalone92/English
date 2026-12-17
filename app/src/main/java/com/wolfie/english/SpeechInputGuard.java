@@ -27,7 +27,7 @@ final class SpeechInputGuard {
     static String requireTranscript(String value)throws IOException{
         if(value==null)throw new NoSpeechException();
         String text=value.trim(),normalized=text.toLowerCase(Locale.ROOT).replaceAll("[\\s_]+"," ");
-        if(text.isEmpty()||normalized.matches("(?:\\[\\s*(?:silence|blank audio|no speech|music|noise)\\s*\\]|\\(\\s*(?:silence|blank audio|no speech|music|noise)\\s*\\))+"))throw new NoSpeechException();
+        if(text.isEmpty()||normalized.matches("(?:(?:\\[\\s*(?:silence|blank audio|no speech|music|noise)\\s*\\]|\\(\\s*(?:silence|blank audio|no speech|music|noise)\\s*\\)) *+)++"))throw new NoSpeechException();
         return text;
     }
 }

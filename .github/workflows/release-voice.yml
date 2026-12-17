@@ -1,4 +1,4 @@
-name: Wolfie release offline voice and teacher qualification
+name: Wolfie V1 integrated offline voice profiles
 on:
   push:
     branches: ['feature/wolfie-release-first-v1-candidate-20261214']
@@ -14,13 +14,24 @@ jobs:
   voice:
     runs-on: ubuntu-24.04
     timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - tag: google_apis
+            pages: 4096
+          - tag: google_apis_ps16k
+            pages: 16384
+    env:
+      IMAGE_TAG: ${{ matrix.tag }}
+      EXPECTED_PAGE_SIZE: ${{ matrix.pages }}
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: e98c84d488dcd801ddcc770e59c4f19aeaa31231
+          ref: ${{ github.sha }}
           persist-credentials: false
       - name: Require exact candidate source identity
-        run: test "$(git rev-parse HEAD)" = e98c84d488dcd801ddcc770e59c4f19aeaa31231
+        run: test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -159,7 +170,7 @@ jobs:
           sudo chmod a+rw /dev/kvm
           test -r /dev/kvm && test -w /dev/kvm
           "$ANDROID_HOME/emulator/emulator" -accel-check | tee native-evidence/prebuild-accel-check.txt
-      - name: Create and independently verify genuine 16 KiB AVD
+      - name: Create and independently verify target AVD
         shell: bash
         run: |
           set -euo pipefail
@@ -171,9 +182,9 @@ jobs:
           mkdir -p "$ANDROID_AVD_HOME"
           printf '%s\n' "ANDROID_USER_HOME=$ANDROID_USER_HOME" "ANDROID_AVD_HOME=$ANDROID_AVD_HOME" >> "$GITHUB_ENV"
           printf 'HOME=%s\nANDROID_USER_HOME=%s\nANDROID_AVD_HOME=%s\nANDROID_SDK_HOME=%s\n' "$HOME" "$ANDROID_USER_HOME" "$ANDROID_AVD_HOME" "${ANDROID_SDK_HOME:-unset}" | tee native-evidence/avd-env.txt
-          image='system-images;android-36;google_apis_ps16k;x86_64'
+          image="system-images;android-36;$IMAGE_TAG;x86_64"
           sdkmanager --sdk_root="$ANDROID_HOME" --install "$image" 2>&1 | tee native-evidence/image-install.txt
-          image_dir="$ANDROID_HOME/system-images/android-36/google_apis_ps16k/x86_64"
+          image_dir="$ANDROID_HOME/system-images/android-36/$IMAGE_TAG/x86_64"
           test -f "$image_dir/package.xml"
           test -s "$image_dir/system.img"
           manager="$(realpath "$(command -v avdmanager)")"
@@ -186,7 +197,7 @@ jobs:
           cp "$ANDROID_AVD_HOME/wolfie16k.ini" native-evidence/avd.ini
           cp "$ANDROID_AVD_HOME/wolfie16k.avd/config.ini" native-evidence/avd-config.ini
           grep -Fx "path=$ANDROID_AVD_HOME/wolfie16k.avd" native-evidence/avd.ini
-          grep -F 'system-images/android-36/google_apis_ps16k/x86_64' native-evidence/avd-config.ini
+          grep -F "system-images/android-36/$IMAGE_TAG/x86_64" native-evidence/avd-config.ini
           "$manager" list avd | tee native-evidence/avdmanager-list.txt
           "$ANDROID_HOME/emulator/emulator" -list-avds | tee native-evidence/avds-created.txt
           grep -Fx wolfie16k native-evidence/avds-created.txt
@@ -196,7 +207,7 @@ jobs:
           free -m | tee native-evidence/host-capacity.txt
           test "$(awk '/^MemAvailable:/{print $2}' /proc/meminfo)" -ge 8388608
           printf 'Guest 6144 MiB; existing 4096MiB failure retained\n' > native-evidence/profile.txt
-      - name: Require actual 16384-byte Android runtime and launch
+      - name: Require actual target page size and launch
         shell: bash
         run: |
           set -euo pipefail
@@ -232,7 +243,7 @@ jobs:
           export ANDROID_SERIAL=emulator-5554
           adb devices -l | tee native-evidence/adb-devices.txt
           adb shell getconf PAGE_SIZE | tr -d '\r' | tee native-evidence/page-size.txt
-          grep -Fx 16384 native-evidence/page-size.txt
+          grep -Fx "$EXPECTED_PAGE_SIZE" native-evidence/page-size.txt
           adb shell getprop ro.build.version.sdk | tr -d '\r' | tee native-evidence/api.txt
           grep -Fx 36 native-evidence/api.txt
           adb shell input keyevent 82
@@ -255,18 +266,6 @@ jobs:
           adb shell chmod 644 /data/local/tmp/wolfie-cp84.gguf
           adb shell "run-as com.wolfie.english sh -c 'mkdir -p files/local-models; cp /data/local/tmp/wolfie-cp84.gguf files/local-models/$digest.gguf'"
           adb shell rm -f /data/local/tmp/wolfie-cp84.gguf
-      - name: Preserve exact pinned mobile Qwen
-        run: |
-          set -euo pipefail
-          mkdir -p mobile-model
-          cp "$RUNNER_TEMP/model.gguf" mobile-model/qwen2.5-0.5b-instruct-q4_k_m.gguf
-          (cd mobile-model; sha256sum qwen2.5-0.5b-instruct-q4_k_m.gguf > SHA256SUMS; sha256sum -c SHA256SUMS)
-      - uses: actions/upload-artifact@v4
-        with:
-          name: Wolfie-release-Qwen-0.5B-Q4-K-M
-          path: mobile-model/
-          retention-days: 1
-          if-no-files-found: error
       - name: Restore original public human PCM fixture and install verified speech inputs
         env:
           GH_TOKEN: ${{ github.token }}
@@ -294,21 +293,26 @@ jobs:
           adb shell rm -f /data/local/tmp/cp84-speech.zip /data/local/tmp/cp84-human.pcm
           adb shell am force-stop com.wolfie.english
           adb shell pidof system_server > native-evidence/system-server-before.txt
-      - name: Real offline speech, teacher, fixture cycle and recovery
+      - name: Targeted guard, real human PCM voice cycle and renderer recovery
         shell: bash
         run: |
           set -uo pipefail
           failed=0
-          for spec in SpeechProductIntegrationTest:300 Cp98VoiceIntegratedRegressionTest:900 Cp98IntegratedTeacherTest:300 VoiceTutorQualificationTest:420 Cp88RendererRecoveryTest:120 TeacherLearnerVoiceAcceptanceTest:600; do
+          for spec in WeP14SpeechGuardDeviceTest:300 SpeechProductIntegrationTest:300 Cp98VoiceIntegratedRegressionTest:900 Cp98IntegratedTeacherTest:300 VoiceTutorQualificationTest:420 Cp88RendererRecoveryTest:120 TeacherLearnerVoiceAcceptanceTest:600; do
             cls="${spec%:*}"; limit="${spec#*:}"
             adb shell am force-stop com.wolfie.english
             adb shell cat /proc/meminfo > "native-evidence/$cls-memory-before.txt"
+            adb shell dumpsys meminfo com.wolfie.english > "native-evidence/$cls-app-before.txt" 2>&1 || true
+            started=$(date +%s%3N)
             if timeout "$limit" adb shell am instrument -w -e class "com.wolfie.english.$cls" com.wolfie.english.test/androidx.test.runner.AndroidJUnitRunner | tee "native-evidence/$cls.txt" && grep -F 'OK (1 test)' "native-evidence/$cls.txt"; then
               printf '%s PASS\n' "$cls" | tee -a native-evidence/summary.txt
             else
               printf '%s FAIL\n' "$cls" | tee -a native-evidence/summary.txt
               failed=1
             fi
+            printf "%s wall_ms=%s\n" "$cls" "$(( $(date +%s%3N) - started ))" | tee -a native-evidence/timing.txt
+            adb shell dumpsys meminfo com.wolfie.english > "native-evidence/$cls-app-after.txt" 2>&1 || true
+            adb shell cat /proc/meminfo > "native-evidence/$cls-memory-after.txt"
           done
           adb shell pidof system_server > native-evidence/system-server-after.txt
           cmp native-evidence/system-server-before.txt native-evidence/system-server-after.txt || failed=1
@@ -323,6 +327,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Wolfie-release-voice-API36-16K-evidence
+          name: Wolfie-V1-integrated-API36-${{ matrix.pages }}-evidence
           path: native-evidence/
+          retention-days: 7
           if-no-files-found: warn

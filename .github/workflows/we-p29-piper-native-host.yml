@@ -1,0 +1,51 @@
+name: WE-P29 native Piper 1.5 host comparison (not admission)
+on:
+  push:
+    branches: ['parallel/we-p02-voice-guard-20261216']
+    paths: ['.github/workflows/we-p29-piper-native-host.yml','research/we-p20/measure_native_piper.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install original compatible host runtime only
+        run: |
+          set -euo pipefail
+          python -m pip install piper-tts==1.5.0 onnxruntime==1.32.0 numpy==2.2.6
+      - name: Restore only the previously verified immutable voice files
+        run: |
+          set -euo pipefail
+          mkdir -p ru-tts-inputs ru-tts-evidence
+          rev=614fc090ceb399b07c52e6c9e4c8cc6523a44b9f
+          for n in denis dmitri; do
+            mkdir -p "ru-tts-inputs/$n"
+            for f in "ru_RU-$n-medium.onnx" "ru_RU-$n-medium.onnx.json"; do
+              curl --fail --silent --show-error --location --retry 2 "https://huggingface.co/rhasspy/piper-voices/resolve/$rev/ru/ru_RU/$n/medium/$f" -o "ru-tts-inputs/$n/$f"
+            done
+          done
+          python -m py_compile research/we-p20/measure_native_piper.py
+      - name: Benchmark offline without modifying graph or phoneme dictionary
+        run: |
+          set -uo pipefail
+          py="$(command -v python)"
+          failed=0
+          for n in denis dmitri; do
+            sudo -n unshare --net -- runuser -u "$(id -un)" -- "$py" research/we-p20/measure_native_piper.py "$n" 2>&1 | tee "ru-tts-evidence/$n.log" || failed=1
+          done
+          exit "$failed"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-WE-P29-native-Piper-host-comparison
+          path: ru-tts-evidence/
+          retention-days: 7
+          if-no-files-found: warn

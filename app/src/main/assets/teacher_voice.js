@@ -56,14 +56,14 @@ function clarifyTurn(ambiguity){
  out.append(txt('h4','Уточнение смысла'),txt('p',ambiguity.question),txt('p','Исходная фраза не исправлена и не оценена. Переформулируй её в поле текста или запиши заново и подтверди.'));
  finish(ambiguity.question,'abstain');
 }
-function deliverSource(selected,focus,grounded=false){
+function deliverSource(selected,focus,grounded=false,modelAbstained=false){
   turn.source=selected;const out=q('voice-answer');out.append(txt('h4',selected.title));
   if(focus){
    const a=focus.authority,feedback=txt('p',a.kind==='retry'?'Повторная попытка совпадает с ранее проверенным исправлением: '+a.correction:'Исправленный вариант: '+a.correction);
    const explanation=txt('p',a.rule);explanation.id='voice-verified-explanation';turn.focus=focus;out.dataset.teacherFocus=focus.modelAbstained?'0':String(focus.choice);
    if(focus.choice===1)out.append(explanation,feedback);else out.append(feedback,explanation);
    out.append(txt('small',focus.modelAbstained?'Qwen воздержалась; показан независимо подтверждённый локальный разбор без оценки.':'Qwen выбрала порядок учебной обратной связи; правило проверено отдельно.'));
-  }else {out.append(txt('p',selected.explanation),txt('p',selected.examples[0]));if(grounded)out.append(txt('small','Учебный источник выбран по явно названной грамматической теме; это не проверка всей фразы.'));}
+  }else {out.append(txt('p',selected.explanation),txt('p',selected.examples[0]));if(grounded)out.append(txt('small',(modelAbstained?'Qwen воздержалась; ':'')+'Учебный источник подтверждён по явно названной грамматической теме; это не проверка всей фразы.'));}
   out.append(txt('small','Источник: '+selected.source));
   // Read the actual independently verified correction, not an unrelated source example.
   const spoken=focus?focus.authority.correction:window.WOLFIE_KNOWLEDGE.spokenExample(selected,turn.original,turn.proposal,turn.rule);
@@ -85,13 +85,12 @@ function advance(){if(!turn||b()?.operationBusy?.())return;
   if(!turn.topic&&!turn.rule&&turn.proposal===turn.original&&!/\?\s*$/.test(turn.original)&&!/^\s*(?:please\s+)?(?:explain|tell me|help me|what|why|how|which|when|where|can you|could you)\b/iu.test(turn.original)){
    finish('Нет подтверждённого исправления. Уточни, какой смысл или грамматическую конструкцию нужно проверить.','abstain');return;
   }
+  context.requireNeuralTopic=true;
   const session=window.WOLFIE_KNOWLEDGE.prepare(question,context);
   if(session.status==='clarify'){clarifyTurn(session.clarification);return;}
-  if(session.status==='grounded-topic'){
-   const selected=session.grounded?.source;
-   if(!selected||!selected.examples?.[0]||selected.examples[0].length>500){finish('Тема не подтверждена.','abstain');return;}
-   turn.proposal=turn.original;deliverSource(selected,null,true);return;
-  }
+  // Named topics remain independently grounded, but the voice route must
+  // complete the real Qwen bridge before TTS or persistence.
+  if(session.grounded)turn.proposal=turn.original;
   if(session.status!=='ready'){finish(session.reason||'Недостаточно проверенных материалов. Уточни тему.','abstain');return;}
   if(session.focus&&turn.proposal!==session.focus.authority.correction){finish('Исправление и проверенный учебный контекст не совпали.','abstain');return;}
   turn.session=session;turn.stage='llm';
@@ -101,10 +100,12 @@ function advance(){if(!turn||b()?.operationBusy?.())return;
   }else{state('llm','Qwen выбирает учебный источник…');b().generateTutor(turn.digest,session.prompt,turn.llm);}
  }else if(turn.stage==='llm-idle'){
   const focus=turn.session.focus?(window.WOLFIE_KNOWLEDGE.selectFocus(turn.session,turn.raw)||window.WOLFIE_KNOWLEDGE.verifiedFallback(turn.session,turn.raw,turn.proposal)):null;
-  const selected=turn.session.focus?focus?.source:window.WOLFIE_KNOWLEDGE.select(turn.session,turn.raw);
+  const modelSource=turn.session.focus?focus?.source:window.WOLFIE_KNOWLEDGE.select(turn.session,turn.raw);
+  const fallback=!modelSource&&turn.session.grounded?window.WOLFIE_KNOWLEDGE.groundedVoiceFallback(turn.session,turn.raw):null;
+  const selected=modelSource||fallback;
   if(!selected||!selected.examples?.[0]||selected.examples[0].length>500){finish('Модель не выбрала допустимый источник. Уточни тему.','abstain');return;}
   if(!turn.topic&&turn.rule&&selected.id!=='rule:'+turn.rule.ruleId){finish('Выбранный источник не подтверждает обнаруженное правило.','abstain');return;}
-  deliverSource(selected,focus);
+  deliverSource(selected,focus,!!turn.session.grounded,!!fallback);
  }
 }
 function event(type,value){if(!root)return false;if(type==='voice-abort'){if(turn)finish('Диалог прерван при переходе в фон.','cancelled');return true;}

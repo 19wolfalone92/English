@@ -191,7 +191,7 @@ function prepare(question,context={}){
   const ambiguity=window.WOLFIE_HYBRID?.clarification(question);
   if(ambiguity)return {status:'clarify',sources:[],clarification:ambiguity,reason:ambiguity.question};
  }
- let sources=retrieve(question,context,3),authority=null;
+ let sources=retrieve(question,context,3),authority=null,grounded=null;
  // Caller may pass the rule ID established by the existing verifier, but not an arbitrary top-ranked guess.
  // Preserve the model's right to abstain. Restrict its candidate space only when exact rule/title agree.
  if(typeof question==='string'&&question.trim()&&question.length<=1000&&!/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/u.test(question)&&!question.includes('<|')&&typeof context.verifiedRule==='string'&&typeof context.topic==='string'){
@@ -210,10 +210,10 @@ function prepare(question,context={}){
   if(source&&prior.example===source.examples[0]&&retry.topic===source.title&&original?.status==='supported-pattern'&&source.id==='rule:'+original.ruleId&&window.WOLFIE_TEACHER.validateProposal(original,{rule_id:original.ruleId,correction:prior.proposal})&&window.WOLFIE_HYBRID.semanticScreen(prior.transcript,prior.proposal).passes){sources=[source];authority=verifiedAuthority('retry',original,source);}
  }
  if(!authority&&!context.verifiedRule&&!context.retry&&context.explicitTopic===true){
-  const match=groundedTopic(question);if(match?.kind==='multiple-topics')return {status:'clarify',sources:[],clarification:{kind:'multiple-topics',question:match.question,original:question,scope:match.scope},reason:match.question};if(match)return {status:'grounded-topic',sources:[match.source],grounded:match};
+  const match=groundedTopic(question);if(match?.kind==='multiple-topics')return {status:'clarify',sources:[],clarification:{kind:'multiple-topics',question:match.question,original:question,scope:match.scope},reason:match.question};if(match){if(context.requireNeuralTopic!==true)return {status:'grounded-topic',sources:[match.source],grounded:match};grounded=match;sources=[match.source];}
   // In an explicit ungrounded request lexical retrieval and Qwen's source ID
   // are not enough to prove relevance. Keep abstention, do not claim competence.
-  return {status:'abstain',sources:[],reason:'Не удалось подтвердить конкретную учебную тему. Назови грамматическую конструкцию или приведи два варианта для сравнения.'};
+  if(!grounded)return {status:'abstain',sources:[],reason:'Не удалось подтвердить конкретную учебную тему. Назови грамматическую конструкцию или приведи два варианта для сравнения.'};
  }
  if(!sources.length)return {status:'abstain',sources:[],reason:'Не найден достаточно связанный материал. Уточните грамматическую тему.'};
  const data={question,source_options:sources.map(({id,title,explanation,examples})=>({id,title,explanation,examples}))};
@@ -228,11 +228,18 @@ function prepare(question,context={}){
  if(new TextEncoder().encode(prompt).length>4096)return {status:'sources-only',sources,reason:'Контекст модели превышает лимит.'};
  const focus=authority?{authority,prompt:focusPrompt(authority,context)}:null;
  if(focus&&new TextEncoder().encode(focus.prompt).length>4096)return {status:'sources-only',sources,reason:'Контекст модели превышает лимит.'};
- return {status:'ready',sources,prompt,focus};
+ return {status:'ready',sources,prompt,focus,...(grounded?{grounded}: {})};
 }
 function select(session,raw){
  if(session?.status!=='ready'||typeof raw!=='string'||raw.length>500)return null;
  try{const x=JSON.parse(raw);if(!x||Array.isArray(x)||Object.keys(x).join(',')!=='id'||typeof x.id!=='string')return null;return session.sources.find(r=>r.id===x.id)||null;}catch{return null;}
+}
+// Only explicit, independently revalidated named-topic evidence can support a
+// model abstention. Never accept malformed output, an unknown ID or a correction.
+function groundedVoiceFallback(session,raw){
+ if(session?.status!=='ready'||!session.grounded||session.focus||session.sources.length!==1||typeof raw!=='string'||!/^\s*\{\s*"id"\s*:\s*null\s*\}\s*$/.test(raw))return null;
+ const s=corpus().find(x=>x.id===session.grounded.source.id);
+ return s&&s.id===session.sources[0].id&&s.examples[0]===session.sources[0].examples[0]?s:null;
 }
 function selectFocus(session,raw){
  if(session?.status!=='ready'||!session.focus||session.sources.length!==1||typeof raw!=='string')return null;
@@ -256,5 +263,5 @@ function spokenExample(source,original,proposal,rule){
  if(source?.id==='rule:'+rule?.ruleId&&rule?.status==='supported-pattern'&&typeof proposal==='string'&&proposal.length<=500&&proposal!==original&&window.WOLFIE_TEACHER.validateProposal(rule,{rule_id:rule.ruleId,correction:proposal})&&window.WOLFIE_HYBRID.semanticScreen(original,proposal).passes)return proposal;
  return source.examples[0];
 }
-window.WOLFIE_KNOWLEDGE={retrieve,prepare,select,corpus,spokenExample,selectFocus,explainRule,teachingSubtype,practiceSubtype,verifiedFallback,groundedTopic};
+window.WOLFIE_KNOWLEDGE={retrieve,prepare,select,corpus,spokenExample,selectFocus,explainRule,teachingSubtype,practiceSubtype,verifiedFallback,groundedTopic,groundedVoiceFallback};
 })();

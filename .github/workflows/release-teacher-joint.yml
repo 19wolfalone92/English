@@ -2,7 +2,7 @@ name: Wolfie V1 actual T5 Qwen disclosed regression
 on:
   push:
     branches: ['feature/wolfie-release-first-v1-candidate-20261214']
-    paths: ['.github/workflows/release-teacher-joint.yml']
+    paths: ['.github/workflows/release-teacher-joint.yml', 'app/src/main/assets/teacher_voice.js', 'app/src/main/assets/teacher_knowledge.js']
   workflow_dispatch:
 permissions:
   contents: read

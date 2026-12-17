@@ -1,0 +1,50 @@
+name: WE-P29 Russian Piper candidate preparation (not admission)
+on:
+  push:
+    branches: ['parallel/we-p02-voice-guard-20261216']
+    paths: ['.github/workflows/we-p29-ru-tts-preparation.yml', 'research/we-p20/prepare_ru_tts.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore exact existing Sherpa host runtime
+        run: |
+          set -euo pipefail
+          python -m pip install -f https://k2-fsa.github.io/sherpa/onnx/cpu.html sherpa-onnx==1.12.20 sherpa-onnx-core==1.12.20 numpy==2.2.6 soundfile==0.13.1 onnx==1.19.1 huggingface-hub==0.30.2
+      - name: Verify original candidate and production phonemizer bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p ru-tts-inputs ru-tts-evidence
+          curl --fail --silent --show-error --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15465879306/zip" -o ru-tts-inputs/speech-outer.zip
+          printf '%s  %s\n' cfc17dd656b402776a982954ea1079bbf025bd3af409b4992845698cefb8b9d8 ru-tts-inputs/speech-outer.zip | sha256sum -c
+          python -m py_compile research/we-p20/prepare_ru_tts.py
+          python research/we-p20/prepare_ru_tts.py prepare
+      - name: Compare original voices with local CPU only (no production admission)
+        run: |
+          set -uo pipefail
+          py="$(command -v python)"
+          failed=0
+          for name in denis dmitri; do
+            sudo -n unshare --net -- runuser -u "$(id -un)" -- "$py" research/we-p20/prepare_ru_tts.py measure "$name" 2>&1 | tee "ru-tts-evidence/$name.log" || failed=1
+          done
+          exit "$failed"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wolfie-WE-P29-RU-TTS-preparation
+          path: ru-tts-evidence/
+          retention-days: 7
+          if-no-files-found: warn

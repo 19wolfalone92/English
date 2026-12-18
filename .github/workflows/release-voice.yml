@@ -323,3 +323,4 @@ jobs:
         run: |
           echo "EXPECTED_ANDROID_PAGE_SIZE=$EXPECTED_PAGE_SIZE"
           timeout 25 adb logcat -d -s 'WolfieCp98Voice:I' '*:S' 2>/dev/null | sed -nE 's#^.*(CP98_FOCUS_FAILURE (A1_OFF|E_COLD|E_WARM1|E_NEW_SCOPE) (CANCELLED|NO_REPLY|MANAGER_KV_LEASE_MISMATCH|CANCELLED_OR_EMPTY|CLIENT_DISCONNECTED|UNCLASSIFIED_PROVIDER_REJECT|NO_FOCUS_REJECTION_OBSERVED))$#\1#p' | head -20 || true
+          timeout 25 adb logcat -d -v raw -s 'WolfiePerf:I' '*:S' 2>/dev/null | sed -nE '/^stage=asr_(verify|load|inference|complete) ns=[0-9]{1,19}$/p' | head -40 || true

@@ -27,7 +27,26 @@ public final class LocalTools {
     static void cp97SetVoiceMode(android.content.Context c,int mode){
         if((c.getApplicationInfo().flags&android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE)==0||!(mode>=-1&&mode<=4))throw new SecurityException("Diagnostic only");
         if(busy.get())throw new IllegalStateException("Active operation");
-        cp97VoiceResult=null;cp97VoiceMode=mode;
+        cp97VoiceResult=null;beginCp97Focus();cp97VoiceMode=mode;
+    }
+    private static long cp97FocusGeneration;
+    private static String cp97FocusFailure;
+    static synchronized long beginCp97Focus() {
+        cp97FocusFailure=null;
+        return ++cp97FocusGeneration;
+    }
+    static synchronized void rememberCp97FocusFailure(long generation, boolean stopped, boolean received, String value) {
+        if(generation!=cp97FocusGeneration)return;
+        cp97FocusFailure=cp97FocusFailureClass(stopped,received,value);
+    }
+    static synchronized String cp97LastFocusFailure(){return cp97FocusFailure;}
+    static String cp97FocusFailureClass(boolean stopped, boolean received, String value) {
+        if(stopped)return "CANCELLED";
+        if(!received)return "NO_REPLY";
+        if("Manager KV lease mismatch".equals(value))return "MANAGER_KV_LEASE_MISMATCH";
+        if("Cancelled or empty".equals(value))return "CANCELLED_OR_EMPTY";
+        if("Client disconnected".equals(value))return "CLIENT_DISCONNECTED";
+        return "UNCLASSIFIED_PROVIDER_REJECT";
     }
     static android.os.Bundle cp97LastVoiceResult(){android.os.Bundle b=cp97VoiceResult;return b==null?null:new android.os.Bundle(b);}
     private final String cacheScope=UUID.randomUUID().toString().replace("-","");private final android.os.Binder cacheOwner=new android.os.Binder();private volatile boolean cacheUsedByUi;
@@ -87,15 +106,25 @@ public final class LocalTools {
         return generateText(op,digest,prompt,limit,stop,sink,0);
     }
     private android.os.Bundle generateText(String op,String digest,String prompt,int limit,AtomicBoolean stop,java.util.function.Consumer<String> sink,int focusChoices)throws IOException{
-        if(stop.get())throw new InterruptedIOException("Cancelled");
-        android.os.Bundle args=new android.os.Bundle();args.putString("digest",digest);args.putString("prompt",prompt);args.putInt("limit",limit);args.putBinder("sink",textSink(stop,sink));if(focusChoices==2)args.putInt("teacher_focus_choices",2);if(LocalModel.KV_CACHE_QUALIFIED){cacheUsedByUi=true;args.putString("cache_scope",cacheScope);args.putBinder("cache_owner",cacheOwner);}
         int diagnostic=(activity.getApplicationInfo().flags&android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE)!=0?cp97VoiceMode:-1;
+        final boolean focusDiagnostic=diagnostic>=0 && focusChoices==2;
+        final long focusGeneration=focusDiagnostic?beginCp97Focus():0;
+        if(stop.get()){
+            if(focusDiagnostic)rememberCp97FocusFailure(focusGeneration,true,false,null);
+            throw new InterruptedIOException("Cancelled");
+        }
+        android.os.Bundle args=new android.os.Bundle();args.putString("digest",digest);args.putString("prompt",prompt);args.putInt("limit",limit);args.putBinder("sink",textSink(stop,sink));if(focusChoices==2)args.putInt("teacher_focus_choices",2);if(LocalModel.KV_CACHE_QUALIFIED){cacheUsedByUi=true;args.putString("cache_scope",cacheScope);args.putBinder("cache_owner",cacheOwner);}
         if(diagnostic>=0){
             args.putBoolean("cp97_model_qualify",true);args.putInt("cp97_model_mode",diagnostic);args.putBoolean("cp90_trace",true);
             if(diagnostic>0){cacheUsedByUi=true;args.putString("cache_scope",cacheScope);args.putBinder("cache_owner",cacheOwner);if(diagnostic>=3)args.putBoolean("cp90_cache_qualify",true);}
         }
         android.os.Bundle result=textCall("generate",op,args);
-        if(stop.get()||result==null||!result.getBoolean("ok"))throw new IOException("Text generation failed");
+        if(stop.get()||result==null||!result.getBoolean("ok")){
+            if(focusDiagnostic){
+                rememberCp97FocusFailure(focusGeneration,stop.get(),result!=null,result==null?null:result.getString("value"));
+            }
+            throw new IOException("Text generation failed");
+        }
         if(diagnostic>=0)cp97VoiceResult=new android.os.Bundle(result);
         return result;
     }

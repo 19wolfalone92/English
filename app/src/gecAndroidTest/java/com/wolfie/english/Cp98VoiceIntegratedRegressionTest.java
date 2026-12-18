@@ -40,7 +40,12 @@ public class Cp98VoiceIntegratedRegressionTest {
   assertNotNull(asr);assertTrue(asr.getString("value"),asr.getBoolean("ok"));String transcript=asr.getString("value");assertTrue(transcript.contains("gospel"));
   android.util.Log.i("WolfieCp98Voice","CP98_VOICE_BEGIN "+label);
   js(s,"document.querySelector('#voice-transcript').value="+JSONObject.quote(transcript)+";document.querySelector('#voice-topic').value='Why do we choose a and an by sound?';document.querySelector('#voice-process').click();true");
-  waitFor(s,"document.querySelector('#voice-tutor').dataset.voiceState==='complete' && !WolfieLocal.operationBusy()");
+  try {
+   waitFor(s,"document.querySelector('#voice-tutor').dataset.voiceState==='complete' && !WolfieLocal.operationBusy()");
+  } finally {
+   String category=LocalTools.cp97LastFocusFailure();
+   android.util.Log.i("WolfieCp98Voice","CP98_FOCUS_FAILURE "+label+" "+(category==null?"NO_FOCUS_REJECTION_OBSERVED":category));
+  }
   long end=SystemClock.elapsedRealtime();
   assertEquals("true",js(s,"JSON.parse(WolfieAndroid.loadProgress()).voiceLast.transcript==="+JSONObject.quote(transcript)));
   assertEquals("true",js(s,"JSON.parse(WolfieAndroid.loadProgress()).voiceLast.proposal==="+JSONObject.quote(transcript)));

@@ -1,9 +1,8 @@
-name: Wolfie V1 integrated offline voice profiles
+name: Wolfie R152 focus diagnostics 4K and 16K
 on:
   push:
-    branches: ['feature/wolfie-release-first-v1-candidate-20261214']
-    paths: ['.github/workflows/release-voice.yml', 'app/src/main/assets/teacher_voice.js', 'app/src/main/assets/teacher_knowledge.js']
-  workflow_dispatch:
+    branches: ['qualification/wolfie-r152-focus-diagnostic-20261218']
+    paths: ['.github/workflows/release-voice.yml']
 permissions:
   contents: read
   actions: read
@@ -12,6 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   voice:
+    if: github.repository == '19wolfalone92/English' && github.ref == 'refs/heads/qualification/wolfie-r152-focus-diagnostic-20261218'
     runs-on: ubuntu-24.04
     timeout-minutes: 65
     strategy:
@@ -293,12 +293,12 @@ jobs:
           adb shell rm -f /data/local/tmp/cp84-speech.zip /data/local/tmp/cp84-human.pcm
           adb shell am force-stop com.wolfie.english
           adb shell pidof system_server > native-evidence/system-server-before.txt
-      - name: Targeted guard, real human PCM voice cycle and renderer recovery
+      - name: Targeted CP98 two-call voice crossover
         shell: bash
         run: |
           set -uo pipefail
           failed=0
-          for spec in WeP14SpeechGuardDeviceTest:300 SpeechProductIntegrationTest:300 Cp98VoiceIntegratedRegressionTest:900 Cp98IntegratedTeacherTest:300 VoiceTutorQualificationTest:420 Cp88RendererRecoveryTest:120 TeacherLearnerVoiceAcceptanceTest:600; do
+          for spec in Cp98VoiceIntegratedRegressionTest:900; do
             cls="${spec%:*}"; limit="${spec#*:}"
             adb shell am force-stop com.wolfie.english
             adb shell cat /proc/meminfo > "native-evidence/$cls-memory-before.txt"
@@ -317,17 +317,9 @@ jobs:
           adb shell pidof system_server > native-evidence/system-server-after.txt
           cmp native-evidence/system-server-before.txt native-evidence/system-server-after.txt || failed=1
           exit "$failed"
-      - name: Preserve actual device diagnostics
+      - name: Read allowlisted focus diagnostics without artifact storage
         if: always()
+        shell: bash
         run: |
-          mkdir -p native-evidence
-          adb devices -l > native-evidence/adb-final.txt 2>&1 || true
-          timeout 25 adb logcat -d -b all > native-evidence/logcat-all.txt 2>&1 || true
-          timeout 15 adb shell dumpsys meminfo > native-evidence/meminfo.txt 2>&1 || true
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: Wolfie-V1-integrated-API36-${{ matrix.pages }}-evidence
-          path: native-evidence/
-          retention-days: 7
-          if-no-files-found: warn
+          echo "EXPECTED_ANDROID_PAGE_SIZE=$EXPECTED_PAGE_SIZE"
+          timeout 25 adb logcat -d -s 'WolfieCp98Voice:I' '*:S' 2>/dev/null | sed -nE 's#^.*(CP98_FOCUS_FAILURE (A1_OFF|E_COLD|E_WARM1|E_NEW_SCOPE) (CANCELLED|NO_REPLY|MANAGER_KV_LEASE_MISMATCH|CANCELLED_OR_EMPTY|CLIENT_DISCONNECTED|UNCLASSIFIED_PROVIDER_REJECT|NO_FOCUS_REJECTION_OBSERVED))$#\1#p' | head -20 || true

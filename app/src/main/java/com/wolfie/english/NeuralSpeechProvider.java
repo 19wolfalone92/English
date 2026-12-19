@@ -23,15 +23,18 @@ public final class NeuralSpeechProvider extends ContentProvider {
   if("cancel".equals(method)){synchronized(LOCK){if(id.equals(active)&&stopped!=null)stopped.set(true);}return reply(true,"");}
   if(!"asr".equals(method)&&!"tts".equals(method))return reply(false,"Unknown operation");
   AtomicBoolean stop=new AtomicBoolean();synchronized(LOCK){if(active!=null)return reply(false,"Speech engine busy");active=id;stopped=stop;}
+  int asrPhase="asr".equals(method)?1:0; // 1=verify, 2=PCM, 3=recognize; 0=not ASR
   long operation=PerfTrace.now();long verify=PerfTrace.now();
   try(VerifiedModelPack.Lease lease=SpeechModelStore.openVerified(c,stop::get)){
    PerfTrace.end(method+"_verify",verify);
    if(stop.get())return reply(false,"Cancelled");
    NeuralSpeechEngine e=new NeuralSpeechEngine();File root=SpeechModelStore.root(c);
    if("asr".equals(method)){
+    asrPhase=2;
     File f=io(c,id,"pcm");if(f.length()<3200||f.length()>960000||f.length()%2!=0)throw new IOException("PCM size");
     byte[] b;try(InputStream in=new FileInputStream(f)){b=ProgressCodec.readBounded(in,960000);}
     ShortBuffer s=ByteBuffer.wrap(b).order(ByteOrder.LITTLE_ENDIAN).asShortBuffer();float[] x=new float[s.remaining()];for(int i=0;i<x.length;i++)x[i]=s.get()/32768f;
+    asrPhase=3;
     String result=e.recognize(new File(root,"whisper"),x,16000,stop::get);if(!stop.get())PerfTrace.end("asr_complete",operation);return stop.get()?reply(false,"Cancelled"):reply(true,result);
    }
    if(extras==null)throw new IOException("Missing input");String voice=extras.getString("voice",""),text=extras.getString("text","");
@@ -39,7 +42,10 @@ public final class NeuralSpeechProvider extends ContentProvider {
    GeneratedAudio a=e.synthesize(new File(root,voice),voice+".onnx",text,stop::get);File out=io(c,id,"wav");
    if(stop.get()||!a.save(out.getAbsolutePath())||!out.isFile()||out.length()<44||out.length()>6000000){out.delete();throw new IOException("Invalid output");}
    PerfTrace.end("tts_complete",operation);return reply(true,Integer.toString(a.getSampleRate()));
-  }catch(Exception|LinkageError ex){return reply(false,ex.getClass().getSimpleName());}finally{synchronized(LOCK){active=null;stopped=null;}}
+  }catch(Exception|LinkageError ex){
+   if(asrPhase!=0&&!stop.get()&&!(ex instanceof java.util.concurrent.CancellationException))try{PerfTrace.count("asr_failure",asrPhase);}catch(RuntimeException ignored){}
+   return reply(false,ex.getClass().getSimpleName());
+  }finally{synchronized(LOCK){active=null;stopped=null;}}
  }
  @Override public Cursor query(Uri u,String[] p,String s,String[] a,String o){throw new UnsupportedOperationException();}
  @Override public String getType(Uri u){return null;}

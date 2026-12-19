@@ -1,0 +1,60 @@
+name: Linux x86_64 KVM preflight
+on:
+  push:
+    branches:
+      - qualification/wolfie-kvm-github-20261220
+permissions: {}
+concurrency:
+  group: wolfie-kvm-single-preflight
+  cancel-in-progress: false
+jobs:
+  kvm:
+    if: github.repository == '19wolfalone92/English' && github.ref == 'refs/heads/qualification/wolfie-kvm-github-20261220'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Check KVM without checkout or Android
+        shell: bash
+        run: |
+          /usr/bin/env -i PATH=/usr/bin:/bin LC_ALL=C /usr/bin/python3 -I - <<'PY'
+          import errno, fcntl, os, platform, stat, sys
+          def stop(marker, code):
+              print(marker)
+              sys.exit(code)
+          if platform.machine() != "x86_64":
+              stop("ARCH_UNSUPPORTED", 40)
+          print("ARCH_X86_64")
+          try:
+              mode = os.stat("/dev/kvm").st_mode
+          except FileNotFoundError:
+              stop("KVM_DEVICE_ABSENT", 41)
+          if not stat.S_ISCHR(mode):
+              stop("KVM_DEVICE_NOT_CHARACTER", 41)
+          allowed = os.access("/dev/kvm", os.R_OK | os.W_OK)
+          print("KVM_ACCESS_RW=" + ("YES" if allowed else "NO"))
+          try:
+              fd = os.open("/dev/kvm", os.O_RDWR | os.O_CLOEXEC)
+          except OSError as exc:
+              print("KVM_OPEN_ERRNO=" + errno.errorcode.get(exc.errno, "UNKNOWN"))
+              stop("KVM_OPEN_FAIL", 42)
+          print("KVM_OPEN_OK")
+          try:
+              try:
+                  version = fcntl.ioctl(fd, 0xAE00, 0)
+              except OSError as exc:
+                  print("KVM_GET_API_VERSION_ERRNO=" + errno.errorcode.get(exc.errno, "UNKNOWN"))
+                  stop("KVM_GET_API_VERSION_FAIL", 43)
+              print("KVM_API_VERSION=" + str(version))
+              if version != 12:
+                  stop("KVM_API_VERSION_UNEXPECTED", 43)
+              try:
+                  vm = fcntl.ioctl(fd, 0xAE01, 0)
+              except OSError as exc:
+                  print("KVM_CREATE_VM_ERRNO=" + errno.errorcode.get(exc.errno, "UNKNOWN"))
+                  stop("KVM_CREATE_VM_FAIL", 44)
+              else:
+                  os.close(vm)
+                  print("KVM_CREATE_VM_OK")
+          finally:
+              os.close(fd)
+          PY

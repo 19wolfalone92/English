@@ -25,7 +25,8 @@ public final class NeuralSpeechProvider extends ContentProvider {
   AtomicBoolean stop=new AtomicBoolean();synchronized(LOCK){if(active!=null)return reply(false,"Speech engine busy");active=id;stopped=stop;}
   int asrPhase="asr".equals(method)?1:0; // 1=verify, 2=PCM, 3=recognize; 0=not ASR
   long operation=PerfTrace.now();long verify=PerfTrace.now();
-  try(VerifiedModelPack.Lease lease=SpeechModelStore.openVerified(c,stop::get)){
+  int[] asrVerify=asrPhase==1?new int[1]:null;
+  try(VerifiedModelPack.Lease lease=asrVerify==null?SpeechModelStore.openVerified(c,stop::get):SpeechModelStore.openVerified(c,stop::get,asrVerify)){
    PerfTrace.end(method+"_verify",verify);
    if(stop.get())return reply(false,"Cancelled");
    NeuralSpeechEngine e=new NeuralSpeechEngine();File root=SpeechModelStore.root(c);
@@ -44,6 +45,7 @@ public final class NeuralSpeechProvider extends ContentProvider {
    PerfTrace.end("tts_complete",operation);return reply(true,Integer.toString(a.getSampleRate()));
   }catch(Exception|LinkageError ex){
    if(asrPhase!=0&&!stop.get()&&!(ex instanceof java.util.concurrent.CancellationException))try{PerfTrace.count("asr_failure",asrPhase);}catch(RuntimeException ignored){}
+   if(asrPhase==1&&asrVerify[0]!=0&&!stop.get()&&!Thread.currentThread().isInterrupted()&&!(ex instanceof java.util.concurrent.CancellationException)&&!(ex instanceof InterruptedIOException))try{PerfTrace.count("asr_verify_failure",asrVerify[0]);}catch(RuntimeException ignored){}
    return reply(false,ex.getClass().getSimpleName());
   }finally{synchronized(LOCK){active=null;stopped=null;}}
  }

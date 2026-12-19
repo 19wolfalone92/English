@@ -123,9 +123,11 @@ final class VerifiedModelPack {
  void verify(Map<String,Entry> expected,BooleanSupplier stop)throws Exception{
   try(Lease ignored=acquire()){verifyLocked(expected,stop);}
  }
- Lease openVerified(Map<String,Entry> expected,BooleanSupplier stop)throws Exception{
+ Lease openVerified(Map<String,Entry> expected,BooleanSupplier stop)throws Exception{return openVerified(expected,stop,null);}
+ Lease openVerified(Map<String,Entry> expected,BooleanSupplier stop,int[] phase)throws Exception{
+  if(phase!=null)phase[0]=2;
   Lease lease=acquire();boolean ok=false;
-  try{verifyLocked(expected,stop);ok=true;return lease;}finally{if(!ok)lease.close();}
+  try{if(phase!=null)phase[0]=3;verifyLocked(expected,stop);if(phase!=null)phase[0]=0;ok=true;return lease;}finally{if(!ok)lease.close();}
  }
  private void verifyLocked(Map<String,Entry> expected,BooleanSupplier stop)throws Exception{
   total(expected);

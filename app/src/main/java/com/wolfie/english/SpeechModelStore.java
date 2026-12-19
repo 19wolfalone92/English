@@ -26,5 +26,10 @@ final class SpeechModelStore {
  static boolean ready(Context c){return pack(c).ready();}
  static void install(Context c,InputStream input,BooleanSupplier stop)throws Exception{pack(c).install(input,manifest(c),stop);}
  static void verify(Context c)throws Exception{pack(c).verify(manifest(c),()->false);}
- static VerifiedModelPack.Lease openVerified(Context c,BooleanSupplier stop)throws Exception{return pack(c).openVerified(manifest(c),stop);}
+ static VerifiedModelPack.Lease openVerified(Context c,BooleanSupplier stop)throws Exception{return openVerified(c,stop,null);}
+ static VerifiedModelPack.Lease openVerified(Context c,BooleanSupplier stop,int[] phase)throws Exception{
+  VerifiedModelPack model=pack(c);
+  if(phase!=null)phase[0]=1;
+  return model.openVerified(manifest(c),stop,phase);
+ }
 }

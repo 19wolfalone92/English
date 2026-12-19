@@ -1,4 +1,4 @@
-name: Linux x86_64 KVM preflight
+name: Linux x86_64 KVM access recovery
 on:
   push:
     branches:
@@ -13,48 +13,64 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 3
     steps:
-      - name: Check KVM without checkout or Android
+      - name: Confirm KVM access as root and unprivileged user
         shell: bash
         run: |
-          /usr/bin/env -i PATH=/usr/bin:/bin LC_ALL=C /usr/bin/python3 -I - <<'PY'
-          import errno, fcntl, os, platform, stat, sys
-          def stop(marker, code):
-              print(marker)
-              sys.exit(code)
-          if platform.machine() != "x86_64":
-              stop("ARCH_UNSUPPORTED", 40)
-          print("ARCH_X86_64")
-          try:
-              mode = os.stat("/dev/kvm").st_mode
-          except FileNotFoundError:
-              stop("KVM_DEVICE_ABSENT", 41)
-          if not stat.S_ISCHR(mode):
-              stop("KVM_DEVICE_NOT_CHARACTER", 41)
-          allowed = os.access("/dev/kvm", os.R_OK | os.W_OK)
-          print("KVM_ACCESS_RW=" + ("YES" if allowed else "NO"))
-          try:
-              fd = os.open("/dev/kvm", os.O_RDWR | os.O_CLOEXEC)
-          except OSError as exc:
-              print("KVM_OPEN_ERRNO=" + errno.errorcode.get(exc.errno, "UNKNOWN"))
-              stop("KVM_OPEN_FAIL", 42)
-          print("KVM_OPEN_OK")
-          try:
+          set -euo pipefail
+          test "$(uname -m)" = x86_64
+          echo ARCH_X86_64
+          test -c /dev/kvm
+          id
+          groups
+          ls -l /dev/kvm
+          if command -v getfacl >/dev/null 2>&1; then getfacl -p /dev/kvm; else echo GETFACL_UNAVAILABLE; fi
+          if sudo -n /usr/bin/true; then echo SUDO_NONINTERACTIVE_OK; else echo SUDO_NONINTERACTIVE_FAIL; exit 45; fi
+          me="$(id -un)"
+          test "$(id -u)" -ne 0
+          probe="$(mktemp "$RUNNER_TEMP/kvm-probe.XXXXXX.py")"
+          trap 'rm -f -- "$probe"' EXIT
+          cat > "$probe" <<'PY'
+          import errno, fcntl, os, sys
+          mode=sys.argv[1]
+          print("PROBE=" + mode + " EUID=" + str(os.geteuid()) + " EGID=" + str(os.getegid()), flush=True)
+          if mode=="privileged" and os.geteuid()!=0 or mode!="privileged" and os.geteuid()==0:
+              sys.exit(46)
+          def probe(stage, f):
               try:
-                  version = fcntl.ioctl(fd, 0xAE00, 0)
+                  v=f()
               except OSError as exc:
-                  print("KVM_GET_API_VERSION_ERRNO=" + errno.errorcode.get(exc.errno, "UNKNOWN"))
-                  stop("KVM_GET_API_VERSION_FAIL", 43)
-              print("KVM_API_VERSION=" + str(version))
-              if version != 12:
-                  stop("KVM_API_VERSION_UNEXPECTED", 43)
-              try:
-                  vm = fcntl.ioctl(fd, 0xAE01, 0)
-              except OSError as exc:
-                  print("KVM_CREATE_VM_ERRNO=" + errno.errorcode.get(exc.errno, "UNKNOWN"))
-                  stop("KVM_CREATE_VM_FAIL", 44)
-              else:
-                  os.close(vm)
-                  print("KVM_CREATE_VM_OK")
+                  print(stage+"_ERRNO="+errno.errorcode.get(exc.errno,"UNKNOWN"), flush=True)
+                  sys.exit({"KVM_OPEN":42,"KVM_GET_API_VERSION":43,"KVM_CREATE_VM":44}[stage])
+              return v
+          fd=probe("KVM_OPEN",lambda: os.open("/dev/kvm",os.O_RDWR|os.O_CLOEXEC))
+          print("KVM_OPEN_OK",flush=True)
+          try:
+              version=probe("KVM_GET_API_VERSION",lambda: fcntl.ioctl(fd,0xAE00,0))
+              print("KVM_API_VERSION="+str(version),flush=True)
+              if version!=12:
+                  sys.exit(43)
+              vm=probe("KVM_CREATE_VM",lambda: fcntl.ioctl(fd,0xAE01,0))
+              os.close(vm)
+              print("KVM_CREATE_VM_OK",flush=True)
           finally:
               os.close(fd)
           PY
+          sudo -n /usr/bin/env -i PATH=/usr/bin:/bin LC_ALL=C /usr/bin/python3 -I "$probe" privileged
+          if /usr/bin/env -i PATH=/usr/bin:/bin LC_ALL=C /usr/bin/python3 -I "$probe" original-user; then
+            echo KVM_NONROOT_ALREADY_OK
+            exit 0
+          else
+            rc=$?
+          fi
+          if [ "$rc" -ne 42 ]; then echo KVM_NONROOT_NON_OPEN_FAILURE; exit "$rc"; fi
+          getent group kvm >/dev/null || sudo -n groupadd --system kvm
+          if ! id -nG "$me" | tr ' ' '\n' | grep -Fxq kvm; then
+            sudo -n usermod -a -G kvm "$me"
+          fi
+          if [ "$(stat -c '%G' /dev/kvm)" != kvm ]; then sudo -n chgrp kvm /dev/kvm; fi
+          sudo -n chmod g+rw /dev/kvm
+          ls -l /dev/kvm
+          if command -v getfacl >/dev/null 2>&1; then getfacl -p /dev/kvm; fi
+          export KVM_PROBE_PATH="$probe"
+          sg kvm -c '/usr/bin/env -i PATH=/usr/bin:/bin LC_ALL=C /usr/bin/python3 -I "$KVM_PROBE_PATH" kvm-group-user'
+          echo KVM_NONROOT_GROUP_OK
